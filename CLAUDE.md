@@ -2,7 +2,7 @@
 
 Read this first, then `docs/PLAN.md` for status and open questions, and `docs/SOURCES.md` before touching any fact, number, picture or sound.
 
-**Status: the plan is accepted, and M1 has the owner's go (2026-12-29).** Later milestones each wait for their own.
+**Status: M1 (Gomukh to Haridwar) is published and waits for the owner's verdict (2026-12-29).** Later milestones each wait for their own go.
 
 ## What it is
 
@@ -74,15 +74,17 @@ No panel opens by itself. Closing returns the visitor exactly where they were: s
 
 ## Khagola's code
 
-- The sky and panjika code is copied from Khagola into `src/khagola/`, at a recorded commit, by a script. **Never edit a file there.** A test compares each file with its recorded hash and fails if one was changed.
+- Not taken yet: M1 needs none of it. When a milestone needs it, the sky and panjika code is copied from Khagola into `src/khagola/`, at a recorded commit, by a script. **Never edit a file there.** A test compares each file with its recorded hash and fails if one was changed.
 - A fault in it is fixed in Khagola first, by its own thread, and then taken over here.
 - What only this site needs (the Ganga festivals, the Kumbh) lives outside that folder.
 - Surya Siddhanta by default, with the switch to Drik Siddhanta. The choice lasts until changed or the page is left. Every new computed text must be true by both.
 
 ## Stack
 
-- TypeScript, Vite and WebGL 1 through Khagola's small `gl.ts`. A static site on GitHub Pages. No backend, no accounts.
-- Today the workflow publishes `public/` as it is. M1 changes it to run all checks, build, and publish `dist/`, and removes the demo page in the same change.
+- TypeScript, Vite and WebGL 1 through our own small painter (`src/land/painter.ts`), because Khagola's `gl.ts` has no depth. A static site on GitHub Pages. No backend, no accounts.
+- `npm run check` (types, lint, unit tests and records), `npm run test:ui` (builds, then browser tests of the built site). The workflow runs both and publishes `dist/`.
+- `scripts/land.py` makes the land and river files. How the journey is shown along the way (hour, distance, turn) is in `src/journey/way.ts`.
+- Screenshots: a card that is wholly opaque over the river made Chromium's software drawing lose the picture. Keep it slightly clear.
 - Records are data files checked against one schema by a test.
 - Every text the visitor sees goes through one translation function and has its Bengali, written as people in West Bengal speak, not word for word. A test fails without it. English at `/`, Bengali at `/bn/`.
 

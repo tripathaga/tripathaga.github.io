@@ -1,0 +1,71 @@
+{
+  "id": "gomukh",
+  "kind": "place",
+  "km": 0,
+  "name": { "en": "Gomukh", "bn": "গোমুখ" },
+  "line": { "en": "Here she comes out from under the ice.", "bn": "এখানে বরফের তলা থেকে গঙ্গা বেরিয়ে আসেন।" },
+  "story": {
+    "en": [
+      "Gomukh means the cow’s mouth. The ice ends here in a wall, and from a low arch at its foot the young river runs out, grey and cold. Up here she is called Bhagirathi.",
+      "In 1817 an army surveyor, J. A. Hodgson, came to find where she begins. A Brahmin of Gangotri came with him. He looked at the icicles hanging over the arch and said that they must be Mahadeva’s hair.",
+      "Hodgson measured the stream with a chain. It was 27 feet wide, and at its deepest it came up to the knee."
+    ],
+    "bn": [
+      "গোমুখ মানে গরুর মুখ। হিমবাহ এখানে একটা দেওয়ালের মতো শেষ হয়েছে। তার নিচে একটা নিচু খিলান, সেখান থেকে ছোট্ট নদীটি বেরিয়ে আসে, ঘোলাটে আর কনকনে ঠান্ডা। এখানে তাঁর নাম ভাগীরথী।",
+      "১৮১৭ সালে জে. এ. হজসন নামে সেনাবাহিনীর এক জরিপকার দেখতে এসেছিলেন, গঙ্গার শুরু কোথায়। সঙ্গে ছিলেন গঙ্গোত্রীর এক ব্রাহ্মণ। খিলানের উপর থেকে ঝুলে থাকা বরফের ঝুরি দেখে তিনি বলেছিলেন, এ নিশ্চয়ই মহাদেবের জটা।",
+      "হজসন শিকল ফেলে স্রোতটা মেপেছিলেন। চওড়ায় ২৭ ফুট, আর সবচেয়ে গভীর জায়গায় হাঁটুজল।"
+    ]
+  },
+  "withoutHer": "It is where she comes into the light.",
+  "place": { "world": "earth", "lat": 30.9257, "lon": 79.0818 },
+  "time": { "stretch": "always" },
+  "people": ["ganga", "shiva"],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "On 31 May 1817 she came out “from under a very low arch at the foot of the grand snow bed”. Hodgson put the wall of ice above it at a little under 300 feet.",
+        "bn": "১৮১৭ সালের ৩১ মে গঙ্গা বেরোচ্ছিলেন বিশাল বরফস্তূপের নিচে খুব নিচু একটা খিলানের তলা দিয়ে। উপরের বরফের দেওয়ালটা হজসনের আন্দাজে ৩০০ ফুটের একটু কম।"
+      },
+      "source": {
+        "id": "hodgson-1822",
+        "ref": { "en": "J. A. Hodgson, survey of the Ganges and Jumna, Asiatic Researches XIV, Calcutta 1822, pages 117 and 118", "bn": "জে. এ. হজসন, গঙ্গা ও যমুনার জরিপ, এশিয়াটিক রিসার্চেস, ১৪শ খণ্ড, কলকাতা ১৮২২, পৃষ্ঠা ১১৭ ও ১১৮" },
+        "url": "https://archive.org/details/asiaticresearche141822cal/page/n124"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "The icicles must be Mahadeva’s hair, from which, as the Brahmin understood it, the Shastra says that she flows. We know his words only from Hodgson, who did not write down his name.",
+        "bn": "বরফের ঝুরিগুলো মহাদেবের জটা। ব্রাহ্মণটি জানতেন, শাস্ত্রে আছে গঙ্গা ওই জটা থেকেই বয়ে আসেন। তাঁর কথা আমরা জানি শুধু হজসনের লেখা থেকে। হজসন তাঁর নাম লিখে যাননি।"
+      },
+      "source": {
+        "id": "hodgson-1822",
+        "ref": { "en": "The same, page 118", "bn": "ওই, পৃষ্ঠা ১১৮" },
+        "url": "https://archive.org/details/asiaticresearche141822cal/page/n125"
+      }
+    },
+    {
+      "kind": "shastra",
+      "verse": "तथेति राज्ञाभिहितं सर्वलोकहितः शिवः ।\nदधारावहितो गङ्गां पादपूतजलां हरेः ॥ ९ ॥",
+      "says": {
+        "en": "Shiva, who wishes every world well, said yes to the king and with full care held Ganga, whose water is pure from Hari’s foot. This verse does not mention his hair.",
+        "bn": "সব লোকের মঙ্গল চান যে শিব, তিনি রাজার কথায় রাজি হলেন আর সাবধানে গঙ্গাকে ধারণ করলেন, হরির চরণে যাঁর জল পবিত্র। এই শ্লোকে জটার কথা নেই।"
+      },
+      "source": {
+        "id": "bhagavata-1940",
+        "ref": { "en": "Bhagavatam 9.9.9, numbered as in the Nirnaya Sagar Press edition, Bombay 1940", "bn": "ভাগবত ৯.৯.৯, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৯৪০) ক্রম অনুযায়ী" },
+        "url": "https://archive.org/details/shrimad-bhagavata-maha-purana-bhavartha-dipika-by-shridhar-swami-by-vyasa-edited/page/n863"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Who first saw this place is not known. The ice has not stood still since these visits, and how far it has drawn back is not told here yet.",
+    "bn": "এই জায়গা প্রথম কে দেখেছিলেন, জানা নেই। তারপর থেকে বরফ এক জায়গায় দাঁড়িয়ে নেই। কতটা পিছিয়েছে, সে কথা এখানে এখনও বলা হয়নি।"
+  },
+  "ours": {
+    "en": "The hour before dawn is our choice. So is the grey-white of the ice, which we coloured by a map.",
+    "bn": "ভোরের আগের এই সময়টা আমাদের বেছে নেওয়া। মানচিত্র দেখে বরফের সাদাটে-ধূসর রংটাও আমরা দিয়েছি।"
+  },
+  "media": ["gomukh-bourne"]
+}

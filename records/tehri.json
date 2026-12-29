@@ -1,0 +1,67 @@
+{
+  "id": "tehri",
+  "kind": "event",
+  "km": 163,
+  "name": { "en": "The lake at Tehri", "bn": "টিহরির হ্রদ" },
+  "line": { "en": "Since the dam at Tehri, she waits here.", "bn": "টিহরির বাঁধ হওয়ার পর থেকে গঙ্গা এখানে থমকে থাকেন।" },
+  "story": {
+    "en": [
+      "A town stood here, where the Bhagirathi and the Bhilangana met. In 1815 it was a small village. Then the Raja of Garhwal came to live in it, and it grew: temples, rest houses for pilgrims, a high school, a busy market in an old river bed.",
+      "Later a dam was built below it, against long protest. In October 2005 its last tunnel was shut. The water rose over the town and over the villages around it, and thousands of families had to go.",
+      "The land you see was measured after that, between the end of 2010 and the start of 2015. So the lake is in it, and the old valley is not."
+    ],
+    "bn": [
+      "ভাগীরথী আর ভিলাঙ্গনা যেখানে মিলত, সেখানে একটা শহর ছিল। ১৮১৫ সালে সেটা ছিল ছোট একটা গ্রাম। তারপর গাড়োয়ালের রাজা এসে থাকতে শুরু করলেন, আর শহর বাড়ল: মন্দির, যাত্রীদের ধর্মশালা, হাই স্কুল, নদীর পুরনো খাতে জমজমাট বাজার।",
+      "পরে শহরের নিচের দিকে বাঁধ তৈরি হল, বহু দিনের প্রতিবাদ সত্ত্বেও। ২০০৫ সালের অক্টোবরে শেষ সুড়ঙ্গটা বন্ধ করা হয়। জল উঠে শহর আর আশপাশের গ্রাম ডুবিয়ে দিল। হাজার হাজার পরিবারকে চলে যেতে হল।",
+      "যে জমি আপনি দেখছেন, তার মাপ নেওয়া হয়েছে এর পরে, ২০১০-এর শেষ থেকে ২০১৫-র গোড়ার মধ্যে। তাই এতে হ্রদটা আছে, পুরনো উপত্যকাটা নেই।"
+    ]
+  },
+  "withoutHer": "It is her water that was stopped, and it covered those who lived beside her.",
+  "place": { "world": "earth", "lat": 30.3778, "lon": 78.4805 },
+  "time": { "stretch": "years", "from": "2005-10", "sure": "month" },
+  "people": ["ganga"],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "Tehri, capital of its state, stood at the meeting of the two rivers. It was “a small village” when Raja Sudarshan Sah settled there in 1815, and had 3,387 people in 1901.",
+        "bn": "টিহরি ছিল টিহরি রাজ্যের রাজধানী, দুই নদীর সঙ্গমে। ১৮১৫ সালে রাজা সুদর্শন শাহ যখন সেখানে থাকতে এলেন, তখন সেটা ছোট গ্রাম। ১৯০১ সালে লোক ছিল ৩,৩৮৭ জন।"
+      },
+      "source": {
+        "id": "garhwal-1910",
+        "ref": { "en": "British Garhwal: a Gazetteer, 1910, pages 215 and 216", "bn": "ব্রিটিশ গাড়োয়াল গেজেটিয়ার, ১৯১০, পৃষ্ঠা ২১৫ ও ২১৬" },
+        "url": "https://archive.org/details/in.ernet.dli.2015.48008/page/n225"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "After Tunnel 2 was shut in October 2005, the town and nearby villages went under completely. The magazine counts almost 5,300 town families and 9,250 village families displaced, and says that promises made to them were not kept.",
+        "bn": "২০০৫ সালের অক্টোবরে ২ নম্বর সুড়ঙ্গ বন্ধ হওয়ার পর শহর আর কাছের গ্রামগুলো পুরো ডুবে যায়। পত্রিকাটির হিসাবে শহরের প্রায় ৫,৩০০ আর গ্রামের ৯,২৫০ পরিবার ঘরছাড়া হয়। তাদের দেওয়া কথা রাখা হয়নি, এ কথাও সেখানে আছে।"
+      },
+      "source": {
+        "id": "himal-tehri",
+        "ref": { "en": "“The waters have risen in Tehri”, Himal Southasian. Read on 29 December 2026", "bn": "“দ্য ওয়াটার্স হ্যাভ রাইজেন ইন টিহরি”, হিমাল সাউথএশিয়ান। পড়া হয়েছে ২৯ ডিসেম্বর ২০২৬" },
+        "url": "https://www.himalmag.com/the-waters-have-risen-in-tehri/"
+      }
+    },
+    {
+      "kind": "computed",
+      "says": {
+        "en": "In the land data the lake lies level at 814 metres above the sea. Its real level goes up and down with the season.",
+        "bn": "জমির মাপে হ্রদের জল সমুদ্রতল থেকে ৮১৪ মিটার উঁচুতে, একেবারে সমান। আসল জল ঋতু অনুযায়ী ওঠে-নামে।"
+      },
+      "source": {
+        "id": "copernicus",
+        "ref": { "en": "Our reading of Copernicus DEM GLO-30", "bn": "কোপার্নিকাস ডিইএম জিএলও-৩০ থেকে আমাদের হিসাব" },
+        "url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "The count of families is the magazine’s. We have not yet set it beside the official papers. The names of the drowned villages are not here yet.",
+    "bn": "পরিবারের সংখ্যাটা পত্রিকার দেওয়া। সরকারি কাগজের সঙ্গে আমরা এখনও মিলিয়ে দেখিনি। ডুবে যাওয়া গ্রামগুলোর নামও এখনও এখানে নেই।"
+  },
+  "ours": { "en": "The colour of the water and the hour are ours.", "bn": "জলের রং আর দিনের সময়টা আমাদের বেছে নেওয়া।" },
+  "media": []
+}

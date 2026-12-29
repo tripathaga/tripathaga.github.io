@@ -1,6 +1,6 @@
 # Sources
 
-Last updated 2026-12-29. This is the state of the planning stage: **nothing here is cleared for the site yet.**
+Last updated 2026-12-29. **Only what stands under [On the site](#on-the-site) is cleared.** The rest is the state of the planning stage.
 
 | Status | Meaning |
 |---|---|
@@ -10,6 +10,28 @@ Last updated 2026-12-29. This is the state of the planning stage: **nothing here
 | Lead | From the owner's brief or from general knowledge. Not looked up |
 
 Before a record is published, each claim in it must be Verified. For Sanskrit that means the verse in the original with its edition, since verse and chapter numbers move by a few between editions.
+
+## On the site
+
+A test reads this table. A record, picture or sound may use only an id that is marked Verified here. All were read on 2026-12-29.
+
+| Id | What it is, and what was read | Terms | Status |
+|---|---|---|---|
+| `bhagavata-1940` | Shrimad Bhagavata with Shridhara's commentary, Nirnaya Sagar Press, Bombay 1940, [Internet Archive](https://archive.org/details/shrimad-bhagavata-maha-purana-bhavartha-dipika-by-shridhar-swami-by-vyasa-edited). Page images n863 (9.9.1 to 9.9.11) and n548 (5.17.3 to 5.17.11) | The verses are old. Our own words for the meaning | Verified on the page image |
+| `hodgson-1822` | J. A. Hodgson, survey of the heads of the Ganges and Jumna, Asiatic Researches XIV, Calcutta 1822, [pages 117 and 118](https://archive.org/details/asiaticresearche141822cal/page/n124). The year 1817 is from the scanned text of the same article | Author and book long out of copyright | Verified on the page image |
+| `garhwal-1910` | British Garhwal: a Gazetteer, 1910, pages 147, 214, 215 and 216, [Internet Archive](https://archive.org/details/in.ernet.dli.2015.48008/page/n224) | Published 1910 by the government. Two short phrases quoted | Verified on the page image |
+| `cautley-1860` | P. T. Cautley, Report on the Ganges Canal Works, volume I, London 1860, [page 124](https://archive.org/details/india.history.resource.41564/page/n143) | Author died in 1871 | Verified on the page image |
+| `saharanpur-1909` | Saharanpur: a Gazetteer, 1909, [page 64](https://archive.org/details/in.ernet.dli.2015.48115/page/n74): famine of 1837, sanction in 1841, opening on 8 April 1854, repairs until 6 November | Published 1909 by the government. One phrase quoted | Verified on the page image |
+| `himal-tehri` | [The waters have risen in Tehri](https://www.himalmag.com/the-waters-have-risen-in-tehri/), Himal Southasian. The article itself | Copyright. Facts only, in our words | Verified. Its counts of families were not set beside official papers |
+| `lhi-canal` | [Ganga Canal: Offering Deliverance](https://www.livehistoryindia.com/story/eras/ganga-canal-offering-deliverance), Live History India. The article itself | Copyright. Facts only, in our words | Verified that it says so. It names no document, so the promise of a gap is marked Tradition |
+| `copernicus` | Copernicus DEM GLO-30, version of the open tiles on Amazon S3. [Licence](https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf) read whole. Measured between December 2010 and January 2015 ([product handbook 5.0](https://dataspace.copernicus.eu/sites/default/files/media/files/2024-06/geo1988-copernicusdem-spe-002_producthandbook_i5.0.pdf)) | Free, may be changed and shared with its notice, which stands in `public/land/licence.txt` and in the credits | Verified |
+| `openstreetmap` | The river, canals and ice: relations and ways from the OpenStreetMap API | Open Database License 1.0, with credit. The file has its own folder and licence, `public/land/river/` | Verified |
+| `gomukh-bourne` | Samuel Bourne, photograph of Gomukh, [J. Paul Getty Museum 84.XO.1126.38](https://www.getty.edu/art/collection/object/108Y70). Under the print: "24 Octr/65". The V&A dates Bourne's tour of the Himalaya to July to December 1866. Both are shown | CC0 on the museum's page | Verified |
+| `rishikesh-bank` | J. F. Cavro, her bank near Rishikesh, 12 June 2008, 30.131 N 78.331 E, [Internet Archive aporee_56016_64041](https://archive.org/details/aporee_56016_64041). 45 seconds taken, made louder, ends joined | Public Domain Mark in the item's own data | Verified: maker, place, date and licence. **Nobody has listened to it yet.** Its spectrum has steady tones near 1 kHz, perhaps a voice or a flute |
+
+Letters: Anek and Tiro, SIL Open Font License 1.1. Code: fflate, MIT. The licence texts came with the packages and stand in `public/licences.txt`.
+
+Looked for and not found: a promise of a gap for her, in the scanned text of all three volumes of Cautley's report.
 
 ## The name
 
@@ -142,8 +164,8 @@ Two traps:
 
 | Data | Terms | Verdict | Status |
 |---|---|---|---|
-| **Copernicus DEM GLO-30** (land height, 30 m) | [Licence](https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf): free, worldwide, may be adapted and shared. The credit must say that it was produced using Copernicus WorldDEM-30, name DLR (2010-2014) and Airbus (2014-2018), the EU and ESA, and say that they carry no liability. No hint of endorsement | **Chosen.** Copy the exact notice from the licence in M1 | Read online. Download Tested |
-| **OpenStreetMap** (river line) | [ODbL](https://www.openstreetmap.org/copyright): free with credit. Data built on it must be shared under the same licence | **Chosen for the river line**, in a file of its own with its licence beside it, so that the duty covers that file and not our records | Read online |
+| **Copernicus DEM GLO-30** (land height, 30 m) | [Licence](https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf): free, worldwide, may be adapted and shared. The credit must say that it was produced using Copernicus WorldDEM-30, name DLR (2010-2014) and Airbus (2014-2018), the EU and ESA, and say that they carry no liability. No hint of endorsement | **Chosen.** The notice is copied | Verified |
+| **OpenStreetMap** (river line) | [ODbL](https://www.openstreetmap.org/copyright): free with credit. Data built on it must be shared under the same licence | **Chosen for the river line**, in a file of its own with its licence beside it, so that the duty covers that file and not our records | Verified |
 | HydroRIVERS / HydroSHEDS | [Terms](https://data.hydrosheds.org/file/technical-documentation/HydroSHEDS_TechDoc_v1_4.pdf): free to build into a product, but never to be handed on as data by itself, and only under terms as strict | **Not used.** A public repository hands the file on | Read online |
 | Natural Earth rivers | Public domain for the parts whose terms were read. Drawn for [1:10 million](https://www.naturalearthdata.com/?p=466) | Too coarse to float down. Possible for the small overview | Read online |
 
@@ -158,10 +180,10 @@ What the land data really shows, from four tiles that we downloaded:
 
 | Need | Found | Status |
 |---|---|---|
-| M1 photo, Gomukh or Devprayag | None with a licence that we have read. Wikimedia Commons is the place to look | **Open** |
-| M1 sound, the young river | General river recordings on Freesound. None yet from her own upper course with a licence that we have read | **Open** |
-| Anek Latin, Anek Bangla, Anek Devanagari (text) | [Open Font License](https://fontsource.org/fonts/anek-bangla/about) | Read online |
-| Tiro Devanagari Sanskrit and Tiro Bangla (names and verses), as in Khagola | Open Font License, as used there | Lead |
+| M1 photo | Bourne's photograph of Gomukh, see [On the site](#on-the-site). Wikimedia Commons answered our cloud with "too many requests", so its files were not used | Done |
+| M1 sound | Her bank near Rishikesh, see [On the site](#on-the-site). None found from above Devprayag | Done |
+| Anek Latin, Anek Bangla, Anek Devanagari (text) | Open Font License, its text read in the package | Verified |
+| Tiro Devanagari Sanskrit and Tiro Bangla (names and verses), as in Khagola | Open Font License, its text read in the package | Verified |
 | Khagola's own code | The owner's. Neither repository has a licence file | See question 9 in the plan |
 
 A recording from another river is never presented as Ganga.
@@ -318,6 +340,11 @@ No event and no hero, so these need a different kind of source: a gazetteer, a f
 
 ## Not verified at this stage
 
-- No verse, licence or document above has been read on a page image. All of "Read online" came through a tool that summarises a page.
+- Except for what stands under "On the site", no verse, licence or document has been read on a page image. All of "Read online" came through a tool that summarises a page.
 - No printed panjika was compared with the festival times.
-- No picture or sound has been cleared.
+- Nobody has listened to the sound.
+
+## Leads kept for later
+
+- M5: the Rijksmuseum has a free photograph by Bourne of Satichaura Ghat at Kanpur ([200408410](https://id.rijksmuseum.nl/200408410)).
+- Haridwar: the Saharanpur Gazetteer (scan n264) tells of 430 people crushed there in 1820.

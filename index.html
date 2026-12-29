@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; media-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#12262e" />
+    <meta name="description" content="A journey down Ganga, from the ice at Gomukh to the plain at Haridwar, over the real land, with what is told of her and where it is told." />
+    <title>Tripathaga</title>
+    <link rel="canonical" href="https://tripathaga.github.io/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Tripathaga" />
+    <meta property="og:url" content="https://tripathaga.github.io/" />
+    <meta property="og:title" content="Tripathaga: a journey down Ganga" />
+    <meta property="og:description" content="She who goes by three paths." />
+    <link rel="alternate" hreflang="en" href="https://tripathaga.github.io/" />
+    <link rel="alternate" hreflang="bn" href="https://tripathaga.github.io/bn/" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/src/style.css" />
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+  <body class="opening">
+    <main>
+      <h1 class="unseen">Tripathaga: a journey down Ganga</h1>
+      <canvas id="view" tabindex="0" role="application" aria-label="The river. Press the down arrow to go down the river, the up arrow to go back, left and right to look around, plus and minus to come closer, and Enter to read about the place you are at."></canvas>
+      <div id="scene" aria-hidden="true" hidden></div>
+      <div id="border" aria-hidden="true"></div>
+
+      <header>
+        <p id="world" role="status"><span id="world-name">The land as measured</span></p>
+        <a id="language" href="/bn/" lang="bn" hreflang="bn">বাংলা</a>
+        <button id="menu-button" class="round" type="button" aria-haspopup="dialog" aria-label="All places, and about this site"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg></button>
+      </header>
+
+      <section id="here" aria-live="polite" hidden>
+        <button id="here-name" type="button" aria-haspopup="dialog"><span id="here-title"></span></button>
+        <p id="here-line"></p>
+        <p id="here-more" aria-hidden="true">Tap the name to read more</p>
+      </section>
+
+      <p id="next" aria-hidden="true" hidden></p>
+
+      <p id="hint" hidden><svg viewBox="0 0 24 48" aria-hidden="true"><path d="M12 4v36M5 32l7 9 7-9" /></svg><span>Move down the river</span></p>
+
+      <div id="way" role="slider" tabindex="0" aria-orientation="vertical" aria-label="The whole river so far, from Gomukh to Haridwar" hidden></div>
+
+      <button id="sound" type="button" aria-pressed="false" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v2M6 17c1.600-1.800 1.800-3.600 1.800-6a4.200 4.200 0 0 1 8.400 0c0 2.400.2 4.200 1.800 6zM10 19.500a2 2 0 0 0 4 0" /><path class="off" d="M4 4l16 16" /></svg><span id="sound-word">Sound is off</span></button>
+      <p id="credit" hidden><button id="credit-button" type="button">Land: Copernicus. River: © OpenStreetMap</button></p>
+
+      <article id="card" role="dialog" aria-labelledby="card-title" hidden></article>
+    </main>
+
+    <div id="opening">
+      <p class="mark" lang="sa" aria-hidden="true">त्रिपथगा</p>
+      <p class="name">Tripathaga</p>
+      <p class="line">She who goes by three paths.</p>
+      <p id="loading" role="status">The land is on its way.</p>
+    </div>
+
+    <dialog id="menu" aria-labelledby="menu-title"></dialog>
+    <noscript><p class="plain-note">This journey needs JavaScript to run. Nothing is sent or stored.</p></noscript>
+  </body>
+</html>

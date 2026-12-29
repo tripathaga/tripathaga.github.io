@@ -1,0 +1,70 @@
+{
+  "id": "haridwar",
+  "kind": "place",
+  "km": 296.29,
+  "name": { "en": "Haridwar", "bn": "হরিদ্বার" },
+  "line": { "en": "Here she leaves the hills.", "bn": "এখানে গঙ্গা পাহাড় ছেড়ে সমতলে নামেন।" },
+  "story": {
+    "en": [
+      "The last hills step aside and the plain opens. Beside the town runs a branch of the river. From it the people of Haridwar and Kankhal used to lead a small channel, to keep water at the bathing steps, to drink, to turn the mills and to water the gardens.",
+      "After the famine of 1837, Proby Cautley of the East India Company’s army planned a great canal to carry her water to the fields. It begins at that same branch. He wrote himself that the priests and the people had settled the place. The canal opened on 8 April 1854.",
+      "It is told that the priests feared the dam would imprison her, and that Cautley promised a gap in it, so that she could flow on."
+    ],
+    "bn": [
+      "শেষ পাহাড়গুলো সরে যায়, সামনে খুলে যায় সমতল। শহরের পাশ দিয়ে নদীর একটি শাখা বয়। হরিদ্বার আর কনখলের মানুষ সেখান থেকে ছোট একটা নালা কেটে আনতেন: স্নানের ঘাটে জল রাখতে, খাওয়ার জন্য, জাঁতা ঘোরাতে, বাগানে সেচ দিতে।",
+      "১৮৩৭ সালের দুর্ভিক্ষের পর ইস্ট ইন্ডিয়া কোম্পানির সেনাবাহিনীর প্রোবি কটলি এক বিরাট খালের পরিকল্পনা করেন, গঙ্গার জল মাঠে নিয়ে যাওয়ার জন্য। খালের শুরু ওই শাখা থেকেই। তিনি নিজেই লিখেছেন, জায়গাটা ঠিক করে দিয়েছিলেন পুরোহিতেরা আর সাধারণ মানুষ। খাল চালু হয় ১৮৫৪ সালের ৮ এপ্রিল।",
+      "লোকে বলে, পুরোহিতদের ভয় ছিল বাঁধ দিলে গঙ্গা বন্দি হবেন। কটলি নাকি কথা দিয়েছিলেন, বাঁধে একটা ফাঁক থাকবে, যাতে গঙ্গা বয়ে যেতে পারেন।"
+    ]
+  },
+  "withoutHer": "The town, its steps and the canal are there for her water.",
+  "place": { "world": "earth", "lat": 29.9566, "lon": 78.1709 },
+  "time": { "stretch": "years", "from": "1854-04-08", "sure": "day" },
+  "people": ["ganga"],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "“The head works of the Ganges Canal, therefore, were, in limine, determined by the priests and the people”: that is, from the outset. The priests wanted water kept at their bathing places.",
+        "bn": "কটলি লিখেছেন, গঙ্গা খালের মুখ কোথায় হবে, গোড়াতেই তা ঠিক করে দিয়েছিলেন পুরোহিতেরা আর সাধারণ মানুষ। পুরোহিতেরা চাইতেন, স্নানের ঘাটে যেন জল থাকে।"
+      },
+      "source": {
+        "id": "cautley-1860",
+        "ref": { "en": "P. T. Cautley, Report on the Ganges Canal Works, volume I, London 1860, page 124", "bn": "পি. টি. কটলি, রিপোর্ট অন দ্য গ্যাঞ্জেস ক্যানাল ওয়ার্কস, ১ম খণ্ড, লন্ডন ১৮৬০, পৃষ্ঠা ১২৪" },
+        "url": "https://archive.org/details/india.history.resource.41564/page/n143"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The famine of 1837 brought the plan forward, and it was sanctioned in 1841. The canal “was opened on the 8th of April 1854”, then closed again for repairs that ended on 6 November.",
+        "bn": "১৮৩৭ সালের দুর্ভিক্ষের পর পরিকল্পনাটা আবার ওঠে, মঞ্জুর হয় ১৮৪১ সালে। খাল খোলে ১৮৫৪ সালের ৮ এপ্রিল। তারপর মেরামতের জন্য আবার বন্ধ হয়, কাজ শেষ হয় ৬ নভেম্বর।"
+      },
+      "source": {
+        "id": "saharanpur-1909",
+        "ref": { "en": "Saharanpur: a Gazetteer, 1909, page 64", "bn": "সাহারানপুর গেজেটিয়ার, ১৯০৯, পৃষ্ঠা ৬৪" },
+        "url": "https://archive.org/details/in.ernet.dli.2015.48115/page/n74"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "The priests felt that the dam would imprison her, and Cautley assured them of a gap through which she could flow unchecked. We know this only from a recent telling that names no document.",
+        "bn": "পুরোহিতদের মনে হয়েছিল, বাঁধ গঙ্গাকে বন্দি করবে। কটলি কথা দেন, একটা ফাঁক থাকবে, সেখান দিয়ে গঙ্গা অবাধে বইবেন। এটা আমরা পেয়েছি শুধু হালের একটি লেখায়, সেখানে কোনও দলিলের নাম নেই।"
+      },
+      "source": {
+        "id": "lhi-canal",
+        "ref": { "en": "“Ganga Canal: Offering Deliverance”, Live History India. Read on 29 December 2026", "bn": "“গঙ্গা ক্যানাল: অফারিং ডেলিভারেন্স”, লাইভ হিস্ট্রি ইন্ডিয়া। পড়া হয়েছে ২৯ ডিসেম্বর ২০২৬" },
+        "url": "https://www.livehistoryindia.com/story/eras/ganga-canal-offering-deliverance"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "We searched the text of Cautley’s three volumes for that promise and did not find it. An older paper may still turn up. What was agreed here in 1916 comes later in the journey.",
+    "bn": "কটলির তিন খণ্ডের লেখায় ওই কথা দেওয়ার উল্লেখ খুঁজেছি, পাইনি। পুরনো কোনও কাগজ হয়তো পরে মিলবে। ১৯১৬ সালে এখানে যা ঠিক হয়েছিল, সে কথা যাত্রায় পরে আসবে।"
+  },
+  "ours": {
+    "en": "The evening is our choice. The plots on the plain are only a pattern. The river, the canal and the hills are where the maps put them today.",
+    "bn": "সন্ধ্যাটা আমাদের বেছে নেওয়া। সমতলের খেতগুলো শুধু নকশা। নদী, খাল আর পাহাড় আছে আজকের মানচিত্র যেখানে দেখায়, সেখানেই।"
+  },
+  "media": []
+}

@@ -1,0 +1,21 @@
+{
+  "gomukh-bourne": {
+    "type": "photo",
+    "file": "/media/gomukh-bourne.webp",
+    "width": 1165,
+    "height": 940,
+    "alt": { "en": "An old brown photograph: a wall of dirty ice with a dark low arch at its foot, water running out among boulders, and two small figures standing on the rocks.", "bn": "পুরনো বাদামি ফটো: ময়লা বরফের দেওয়াল, তার পায়ের কাছে অন্ধকার নিচু খিলান, পাথরের ফাঁক দিয়ে জল বেরোচ্ছে, আর পাথরের উপর দাঁড়িয়ে দুটি ছোট মানুষ।" },
+    "label": { "en": "Gomukh, 24 October 1865 or autumn 1866. Photograph by Samuel Bourne", "bn": "গোমুখ, ২৪ অক্টোবর ১৮৬৫ অথবা ১৮৬৬ সালের শরৎ। ফটো: স্যামুয়েল বোর্ন" },
+    "note": { "en": "The note under the print says 24 October 1865. Another museum dates Bourne’s Himalayan journey to July to December 1866. We show both.", "bn": "ছবির নিচে হাতে লেখা আছে ২৪ অক্টোবর ১৮৬৫। আর একটি জাদুঘরের মতে বোর্ন হিমালয়ে গিয়েছিলেন ১৮৬৬ সালের জুলাই থেকে ডিসেম্বরে। আমরা দুটোই জানালাম।" },
+    "credit": { "en": "J. Paul Getty Museum, 84.XO.1126.38. Free to use (CC0), Getty’s Open Content Program. Cropped to the print.", "bn": "জে. পল গেটি মিউজিয়াম, ৮৪.এক্সও.১১২৬.৩৮। অবাধে ব্যবহারযোগ্য (সিসি০), গেটির ওপেন কনটেন্ট প্রোগ্রাম। শুধু ছবিটুকু কেটে নেওয়া।" },
+    "url": "https://www.getty.edu/art/collection/object/108Y70"
+  },
+  "rishikesh-bank": {
+    "type": "sound",
+    "file": "/media/rishikesh-bank.mp3",
+    "label": { "en": "Her bank near Rishikesh, 12 June 2008. Recorded by J. F. Cavro", "bn": "হৃষীকেশের কাছে গঙ্গার পাড়, ১২ জুন ২০০৮। রেকর্ড করেছেন জে. এফ. কাভরো" },
+    "note": { "en": "One recording, from one place, plays all the way down.", "bn": "একটাই রেকর্ড, একটাই জায়গার, সারা পথ বাজে।" },
+    "credit": { "en": "Radio aporee, Internet Archive aporee_56016_64041. Marked as public domain. We took 45 seconds, made them louder and joined the ends.", "bn": "রেডিও আপোরি, ইন্টারনেট আর্কাইভ aporee_56016_64041। পাবলিক ডোমেইন বলে চিহ্নিত। ৪৫ সেকেন্ড নিয়ে আওয়াজ বাড়িয়ে দুই মাথা জুড়েছি।" },
+    "url": "https://archive.org/details/aporee_56016_64041"
+  }
+}

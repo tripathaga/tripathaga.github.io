@@ -1,11 +1,11 @@
 # Plan
 
-Last updated 2026-12-29. **Status: accepted by the owner on 2026-12-29, with the recommended defaults. M1 may start. Nothing is built yet.**
+Last updated 2026-12-29. **Status: accepted by the owner on 2026-12-29, with the recommended defaults. M1 is built and published. It waits for the owner's verdict on their phone.**
 
 | Milestone | What you can open on your phone | Status |
 |---|---|---|
 | M0. Plan and sources | These documents | Done |
-| M1. Gomukh to Haridwar | One finger down the real river: 3 places, one drawn scene, one sound, one photo | Go given, not started |
+| M1. Gomukh to Haridwar | One finger down the real river: 3 places, one drawn scene, one sound, one photo | Published 2026-12-29. **Waits for your verdict** ([record](#m1-record)) |
 | M2. The whole journey | From Vamana's toe to Gangasagar and below | Not started |
 | M3. The time slider | Three stretches of time, the changing land, Kali's sky | Not started |
 | M4. The scriptures along her | Ramayana, Mahabharata, Bhagavatam, the Puranas' tirthas, and the saints | Not started |
@@ -206,11 +206,11 @@ Sizes are for what travels to the phone, compressed. **Measured** means that we 
 | Must be ready first | Is it? |
 |---|---|
 | Land heights with clear terms | **Yes.** Copernicus GLO-30, downloaded and measured |
-| The river's line | Terms are clear (OpenStreetMap). The file is **not fetched** yet |
-| Bhagavatam 9.9.11 and the canal's opening, Verified | **No.** Read online only. The first work of M1 |
-| One photo | **No.** None with a licence that we have read |
-| One sound of her upper course | **No** |
-| Build, checks and publishing | Copied in kind from Khagola, which passes |
+| The river's line | **Yes** |
+| Bhagavatam 9.9.11 and the canal's opening, Verified | **Yes**, on page images |
+| One photo | **Yes.** Gomukh by Samuel Bourne, 1865 or 1866 |
+| One sound of her upper course | **Yes.** Her bank near Rishikesh, 2008 |
+| Build, checks and publishing | **Yes** |
 
 If the photo or the sound cannot be found with a clear licence, M1 ships without it and says so.
 
@@ -218,8 +218,7 @@ If the photo or the sound cannot be found with a clear licence, M1 ships without
 |---|---|
 | First screen: words, first letters | under 60 KB |
 | Code to start moving | under 120 KB |
-| Land near the river, about 120 m apart, within 5 km | 160 KB, **measured** |
-| Land further off, about 490 m apart, within 30 km | 50 KB, **measured** |
+| Land: every 100 m within 3 km of her, every 400 m within 26 km | 260 KB, **measured** |
 | The scene | under 150 KB |
 | Photo, only on tap | under 250 KB |
 | Sound, only on tap | under 400 KB |
@@ -230,6 +229,37 @@ If the photo or the sound cannot be found with a clear licence, M1 ships without
 - *Too slow on the F16.* We draw less far land, then fewer points, then lower sharpness while moving, in that order. **Measure of smooth:** on your phone, over the whole way down, at least 9 of 10 frames come within 33 thousandths of a second. A hidden page, opened by an address, shows this on the phone and sends nothing.
 - *Smooth but dull.* 120 m may look soft in the gorges, where you are close. The data allows 30 m in a narrow strip, at more weight. Compare both on your phone.
 - *Still not good.* Then a **drawn map**: the same river as one long scroll painting that moves under the finger, with hills in layers. All records, readings and time stay as they are, because only the drawing changes. We decide this at the end of M1, not later.
+
+### M1 record
+
+Built on 2026-12-29. Measured, as it travels to the phone: first screen 38 KB in English and 30 KB in Bengali, code 24 and 27 KB, everything before any tap 403 and 504 KB, the scene under 10 KB, photo 177 KB, sound 316 KB.
+
+**What differs from the plan above**
+
+- Tehri's lake became a full record, as an event between the places.
+- The photo is of Gomukh, not of Devprayag.
+- One recording plays all the way. It does not change with the water, and there is no conch and no sound of wheels.
+- The scene stands at km 33 to 43, below Gangotri. The place is ours.
+- **Khagola's code is not taken yet.** Nothing in M1 needs a sky engine, and its `gl.ts` has no depth, which a land of hills needs. We wrote our own small painter. `khagola:take` comes with the first milestone that needs the engine (M3).
+- Changing the language begins the journey again. To keep the place we would have to put it into the address without a tap on Share, which the privacy rule forbids. **Question for the owner:** may the language link carry the place? Recommended: yes.
+
+**Verified, by running it**
+
+- Every verse and book page used, on page images. The two web articles, read directly. All licences ([SOURCES.md](SOURCES.md#on-the-site)).
+- Type check, lint, unit tests and the record check. Browser tests of the built site in Chromium at 360x800, 800x360 and 1440x900: one finger, the three depths and the way back, keyboard, 44 px targets, no sideways scroll, no WebGL, no connection, reduced motion, both languages.
+- Privacy on the built site: no request to another site, no cookie or storage, no question for location, camera, microphone or motion, a strict policy with nothing refused, the place in the address only after Share.
+- The sizes above, by a test.
+- Along the whole way, the eye is above the land and the river is in the middle of the picture.
+
+**Not verified**
+
+- **Whether it is smooth on a Galaxy F16.** Our machine draws without a graphics card and cannot tell. `#smooth` shows it on the phone.
+- How it feels under a real thumb, and in real Chrome with its moving address bar.
+- **The sound: nobody has listened to it.** There may be a voice or a flute in it.
+- The Bengali has not been read by anyone but us.
+- Safari and Firefox. A real screen reader.
+- The number of families moved at Tehri, against official papers.
+- Whether the lake and the canals in OpenStreetMap are complete.
 
 ### M2. The whole journey
 
@@ -357,7 +387,7 @@ The owner accepted the plan on 2026-12-29 without changing a default, so the def
 
 ## Network access for M1
 
-On 2026-12-29 the owner moved the project to a cloud environment with unrestricted network access. It applies to threads started after that, so M1 is built in a new thread. **Verified:** the setting. **Not verified:** that OpenStreetMap, Wikimedia Commons, Freesound and the Internet Archive answer from there. That is the first step of M1, before any code.
+On 2026-12-29 the owner moved the project to a cloud environment with unrestricted network access. It applies to threads started after that, so M1 is built in a new thread. **Tested from M1's thread on 2026-12-29:** OpenStreetMap's own API, the Internet Archive, Freesound, the Getty, Copernicus on Amazon and npm answer. overpass-api.de breaks the connection. Wikimedia's files answer "too many requests", and we do not go around that.
 
 ## M0 record
 
