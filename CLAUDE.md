@@ -2,7 +2,7 @@
 
 Read this first, then `docs/PLAN.md` for status and open questions, and `docs/SOURCES.md` before touching any fact, number, picture or sound.
 
-**Status: planning. No site code until the owner gives their go for M1.**
+**Status: the plan is accepted, and M1 has the owner's go (2026-12-29).** Later milestones each wait for their own.
 
 ## What it is
 

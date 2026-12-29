@@ -1,11 +1,11 @@
 # Plan
 
-Last updated 2026-12-29. **Status: waiting for the owner's go. Nothing is built.**
+Last updated 2026-12-29. **Status: accepted by the owner on 2026-12-29, with the recommended defaults. M1 may start. Nothing is built yet.**
 
 | Milestone | What you can open on your phone | Status |
 |---|---|---|
-| M0. Plan and sources | These documents | Written, waiting for your OK |
-| M1. Gomukh to Haridwar | One finger down the real river: 3 places, one drawn scene, one sound, one photo | Not started |
+| M0. Plan and sources | These documents | Done |
+| M1. Gomukh to Haridwar | One finger down the real river: 3 places, one drawn scene, one sound, one photo | Go given, not started |
 | M2. The whole journey | From Vamana's toe to Gangasagar and below | Not started |
 | M3. The time slider | Three stretches of time, the changing land, Kali's sky | Not started |
 | M4. The scriptures along her | Ramayana, Mahabharata, Bhagavatam, the Puranas' tirthas, and the saints | Not started |
@@ -340,7 +340,7 @@ Also in two parts:
 
 ## Open questions
 
-Where a question has a default, "go" means yes to all the defaults.
+The owner accepted the plan on 2026-12-29 without changing a default, so the defaults hold until they say otherwise. Question 4 is still open: they have not said whether they have photos or recordings of their own.
 
 | # | Question | Recommended default | Needed by |
 |---|---|---|---|
