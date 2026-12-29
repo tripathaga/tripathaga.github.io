@@ -1,0 +1,110 @@
+# Tripathaga: rules for every session
+
+Read this first, then `docs/PLAN.md` for status and open questions, and `docs/SOURCES.md` before touching any fact, number, picture or sound.
+
+**Status: planning. No site code until the owner gives their go for M1.**
+
+## What it is
+
+A free public website: a journey down Ganga through the places and times of Bharata. Tripathaga is her own name, "she who goes by three paths" (Valmiki Ramayana, Bala Kanda 44.6). The site follows the three: above, on earth, below.
+
+It tells **her life, and our life around her** (owner, 2026-12-29): what happened to her, and what people have lived, believed, built, sung and suffered along her as she flows. No single person or event is its centre.
+
+It is a journey, not a map with cards. One finger moves the visitor down the river, and she carries them. It is the sister of [Khagola](https://github.com/khagola-sky/khagola-sky.github.io), the owner's sky site: same care, its own look. Khagola may be read and copied from. Never change it from this project.
+
+## How to work
+
+- One thread and one milestone at a time. Stop after each one, and start the next only on the owner's OK.
+- Work on a sub-branch, finish and check it there, then merge it to `main` and push. No pull requests. Never force-push.
+- Pushing to `main` publishes the site and there is no review after it, so everything in "Definition of done" that applies must pass before the merge.
+- If something is unclear, ask, and give a recommended default with each question.
+- When a milestone is merged, update its status in `docs/PLAN.md`. There and in the report, list separately what was **verified** (and how) and what was **not verified**.
+- No hype in the site, the docs or commit messages. No invented verses, dates, numbers or sources.
+- The owner is not a programmer or an astronomer. Say in plain words what changed and what they should look at.
+
+## The one rule about content
+
+Everything is one kind of record: what happened, where, when, and what supports it. Rivers, tirthas, epics, lilas, festivals and history are all records.
+
+1. **Records, not code.** Adding a scripture, a saint or a town means adding records. If a record needs new code, the record format is wrong: fix the format for all of them, or ask.
+2. **Does she matter to it?** "What happened to Ganga, on her, or because of her?" If she could be removed and nothing changes, leave it out. Read it generously: the everyday life that exists because she flows there belongs, as well as the great events. Each record says in one sentence why it would not be the same without her.
+3. **Four kinds, always marked** by a word and a shape, never by colour alone:
+   - **Shastra**: the text says so.
+   - **Tradition**: handed down.
+   - **History**: supported by documents.
+   - **Computed**: worked out by our engine.
+4. **The kind belongs to each claim, not to the whole record.** The text may tell the event (Shastra) while only tradition ties it to a present-day town (Tradition). Say both.
+5. Nobody is ranked. Where sources differ, show the difference and do not choose for the visitor.
+6. Tell colonial history plainly: who did what to whom, without slogans and without softening. The same goes for what Indian rulers, landlords, priests and governments did, and for her condition today.
+7. The texts' world and the measured world are never blended. Passing from one to the other is always shown.
+8. If a scene shows more than its source says, its card says which part is ours.
+
+## Time
+
+- **Before Kali:** the order the texts give. Never a year.
+- **Kali yuga to today:** real years. Say once, without arguing, that historians date the war differently.
+- **Ahead:** computed by the engine, for a named place.
+- "See the sky of that day" is offered only where a document gives the day. The record check decides this from the kind and the precision of the date, so nobody can switch it on by hand.
+- Never print a computed Kumbh, or any computed festival, as an official date. Say who announces the official one.
+- On festival times: "For vrata and puja, follow your own panjika."
+
+## Reading, in three depths, only on tap
+
+1. One line in the scene.
+2. A tap: the story in short, as told to a friend.
+3. Another tap: the verse or document, its exact reference, where sources differ, and what is not known.
+
+No panel opens by itself. Closing returns the visitor exactly where they were: same place on the river, same view, same moment.
+
+## Sources and rights
+
+- Our own words plus the exact reference. The Sanskrit or Bengali verse may be shown. Say which edition the numbering follows, because editions differ.
+- Copyrighted translations, the BBT's among them, may be read and linked. Never copy a sentence.
+- Quote only what is free to quote, and record why it is in `docs/SOURCES.md`.
+- A lead is not a source. A record goes on the site only when its status in `docs/SOURCES.md` is **Verified**.
+- Change a fact in `docs/SOURCES.md` first, then in the record.
+
+## Pictures and sound
+
+- Only where they show what words cannot. The journey is complete without any of them.
+- We host every file. Each has its maker, licence, source page and date read in `docs/SOURCES.md`, and its credit on the site. If the licence is unclear, leave it out.
+- Real photos and clips carry place, date and maker on screen. Drawn scenes are in our own style. Never let a drawn or AI-made picture pass for a photo.
+- Sound is off until tapped. While anything can sound, one mute button is in view.
+- Nothing loads until it is needed.
+
+## Khagola's code
+
+- The sky and panjika code is copied from Khagola into `src/khagola/`, at a recorded commit, by a script. **Never edit a file there.** A test compares each file with its recorded hash and fails if one was changed.
+- A fault in it is fixed in Khagola first, by its own thread, and then taken over here.
+- What only this site needs (the Ganga festivals, the Kumbh) lives outside that folder.
+- Surya Siddhanta by default, with the switch to Drik Siddhanta. The choice lasts until changed or the page is left. Every new computed text must be true by both.
+
+## Stack
+
+- TypeScript, Vite and WebGL 1 through Khagola's small `gl.ts`. A static site on GitHub Pages. No backend, no accounts.
+- Today the workflow publishes `public/` as it is. M1 changes it to run all checks, build, and publish `dist/`, and removes the demo page in the same change.
+- Records are data files checked against one schema by a test.
+- Every text the visitor sees goes through one translation function and has its Bengali, written as people in West Bengal speak, not word for word. A test fails without it. English at `/`, Bengali at `/bn/`.
+
+## Privacy (hard requirements)
+
+1. No analytics, trackers, cookies, remote fonts or requests to any other site. Links to sources open only on a tap.
+2. **The site never asks for location, camera, microphone or motion.** Every sky is that of a place on the river. If the owner ever wants location, Khagola's rules for it apply in full.
+3. Nothing the visitor does is stored or sent. The place on the river may stand in the address after `#`, so that it can be shared, but only when the visitor taps Share.
+4. A strict Content-Security-Policy in the page: files from this site only, no inline scripts or styles, no `data:` addresses. Code may fetch land, records and sound from this site only. Test on the built site.
+5. The privacy note says that GitHub, as host, can see visitors' IP addresses.
+6. Automated tests prove 1 to 4.
+
+## Mobile, equal to laptop
+
+- Design at 360 px wide first. Everything works with one thumb. No hover-only features. Touch targets at least 44 px. Respect safe areas, dvh units and both orientations. No horizontal scroll.
+- Target phone: Samsung Galaxy F16 in Chrome (MediaTek Dimensity 6300, Mali-G57 MC2, 1080x2340). The laptops have only integrated graphics. Aim for 30 frames a second or better.
+- Draw only when something moves. Stop when the tab is hidden. Cap the pixel ratio at 2.
+- Everything also works by keyboard and is readable by a screen reader. A plain list of all places and records serves visitors without WebGL.
+- With reduced motion set, she does not carry the visitor by herself, and arrivals change without movement.
+- Every change to the look needs screenshots at 360x800, 800x360 and 1440x900. Emulation is not a phone: say so, and give the owner a short checklist for theirs.
+- Keep within the download sizes in `docs/PLAN.md`. A test holds the limit for the first screen.
+
+## Definition of done
+
+Type check, lint, unit tests, record check, production build, browser tests and mobile screenshots all pass; every new record, picture and sound is Verified in `docs/SOURCES.md`; `docs/PLAN.md` is updated; and the report says plainly what remains unproven.

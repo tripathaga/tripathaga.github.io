@@ -1,0 +1,323 @@
+# Sources
+
+Last updated 2026-12-29. This is the state of the planning stage: **nothing here is cleared for the site yet.**
+
+| Status | Meaning |
+|---|---|
+| Verified | We read the verse, document or licence itself, in the original or on a page image, and recorded the edition and page |
+| Read online | We read a web page of the text, or a page about it, through a tool that summarises pages. Good enough to plan with, not to publish |
+| Tested | We ran it ourselves |
+| Lead | From the owner's brief or from general knowledge. Not looked up |
+
+Before a record is published, each claim in it must be Verified. For Sanskrit that means the verse in the original with its edition, since verse and chapter numbers move by a few between editions.
+
+## The name
+
+| Claim | Source | Status |
+|---|---|---|
+| Tripathaga is her name, because she purifies (or fills) three paths | Bala Kanda 44.6: *gaṃgā tripathagā nāma divyā bhāgīrathī iti ca / trīn patho bhāvayanti iti tasmat tripathagā smṛtā* ([e-text](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga44/balaroman44.htm)) | Read online |
+| Sita calls her Tripathaga while crossing | Ayodhya Kanda 52.86 ([e-text](https://sanskritdocuments.org/sites/valmikiramayan/ayodhya/sarga52/ayodhyaroman52.htm)) | Read online |
+
+The verse says "three paths". Which three is told by the story around it: heaven, earth and the netherworld. The verb *bhāvayantī* is translated in more than one way, so the card must not lean on "purifies" alone.
+
+## Scripture, checked against the brief
+
+| Claim in the brief | What was found | Status |
+|---|---|---|
+| Bhagavatam 5.17.1, Vamana's toe | The nail of the left big toe pierces the shell and the water enters ([page](https://vedabase.io/en/library/sb/5/17/1/)) | Read online |
+| 5.17.2 to 5.17.9, Dhruva, seven rishis, Moon, Meru, four streams | Agrees verse by verse: Dhruva 2, rishis 3, Moon and Meru 4, the division 5, Sita 6, Chakshu 7, Bhadra 8, **Alakananda 9** ([chapter](https://vedabase.io/en/library/sb/5/17/)) | Read online |
+| 9.9.1-15, the descent | Agrees. Shiva agrees in 9, Bhagiratha's chariot leads in 11, Sagara's sons are raised in 12 ([chapter](https://vedabase.io/en/library/sb/9/9/)) | Read online |
+| Bala Kanda 35-44 | Agrees for 43 (Shiva's hair, Bindu lake, seven streams, the chariot, Jahnu, the netherworld) and 44 (the name) | 43 and 44 read online, the rest Lead |
+| 1.19.17, Parikshit on her southern bank | Agrees, facing north on kusha grass ([page](https://vedabase.io/en/library/sb/1/19/17)) | Read online |
+| 9.22.40, Hastinapura taken, the king to Kaushambi | The king moves to Kaushambi, but the Sanskrit says only *nadyā*, **"by the river". Ganga is not named** ([page](https://vedabase.io/en/library/sb/9/22/40/)) | Read online |
+
+For the last one, Vishnu Purana 4.21 is said to name Ganga in the same story. That is a Lead. Until it is read, the card says "the river".
+
+### Differences between the texts that the journey meets early
+
+- **Where she comes from.** In Bhagavatam 5.17.1 water from outside the shell enters. In 8.21.4 the water of Brahma's pot, having washed the same foot, becomes her ([page](https://vedabase.io/en/library/sb/8/21/4/)). The two verses are shown side by side at depth 3.
+- **Which stream comes to Bharata.** Bhagavatam 5.17.9 names the Alakananda. Pilgrims and maps begin at Gomukh, on the Bhagirathi. The two meet at Devprayag. See question 1 in the plan.
+- **The seven streams.** Bala Kanda 43 has seven from Bindu lake, where Bhagavatam 5.17 has four from Meru.
+
+## History, checked against the brief
+
+| Claim | What was found | Status |
+|---|---|---|
+| Rashmoni, born 1793 at Kona | Kona and 1793 agree. The day does not: [Banglapedia](https://en.banglapedia.org/index.php/Rasmoni,_Rani) has 26 September, [Wikipedia](https://en.wikipedia.org/wiki/Rani_Rashmoni) 28 September | Read online |
+| The chains | See below | Read online |
+| Dakshineswar, Snana Yatra, 31 May 1855 | Saradananda gives the day and says it was a Thursday ([page](https://www.ramakrishnavivekananda.info/sriramakrishna_thegreatmaster/2_4_kali_temple.htm)). Our calendar agrees that it was a Thursday | Read online, weekday Tested |
+| Ganges Canal, 8 April 1854, and the gap | Both told in [Live History India](https://www.livehistoryindia.com/story/eras/ganga-canal-offering-deliverance). Cautley's own report of 1860 is the document to find | Read online |
+| The 1916 agreement | Conference at Haridwar, 18-19 December 1916. The [Ganga Sabha](https://shrigangasabha.org/our-history/) cites clause 32: her flow never to be stopped, and nothing decided without the Hindu community. [Press](https://www.business-standard.com/article/current-affairs/nda-revives-a-1916-pact-for-dams-on-the-ganga-116012101272_1.html) gives 1,000 cusecs past the ghats. The Sabha is a party to the story, so the text of the agreement itself is needed | Read online |
+| Her main flow moved to the Padma in the 15th-16th century | Eaton puts it in the [sixteenth century](https://publishing.cdlib.org/ucpressebooks/public/book/the-rise-of-islam-and-the-bengal-frontier-1204-1760.html). A [modelling study](https://dspace.library.uu.nl/handle/1874/302495) says the shift took under three centuries and that its causes are unclear. So the slider shows a slow change, not a day | Read online |
+| Ramprasad Sen's dates differ | Banglapedia: [c. 1720 to 1781](https://en.banglapedia.org/index.php/Ramprasad_Sen), and says his death is told as a folk story. Others: Lead | Read online |
+| Krishna Raya temple, Kanchrapara | Rebuilt by Nimai Mullick in 1786, by [one devotional site](https://thegaudiyatreasuresofbengal.com/2018/01/12/krishna-raya-temple-residence-sivananda-sen-kumarhatta-halisahar/), which also says that the river probably took Shivananda Sena's house. No inscription read | Read online |
+| Ishvara Puri at Halisahar | Told in a commentary on [Chaitanya Bhagavata 1.9.170](https://www.wisdomlib.org/hinduism/book/chaitanya-bhagavata/d/doc1097033.html). The verse on Mahaprabhu taking the earth of the place is still to be found | Read online |
+| Chaitanya at Kumarahatta, then Kanchanapalli | Chaitanya Charitamrita, Madhya 16.205 names only [Kumarahatta](https://vedabase.io/en/library/cc/madhya/16/205/). Kanchanapalli is in the commentary | Read online |
+| Kanchrapara workshop, 1863 | The year agrees on a [railway enthusiasts' page](https://irfca.org/members/sites/mrinal/kanchrapara.html), which names a railway that came later as its founder. An official railway document is needed | Read online |
+| Plassey, 23 June 1757 | Lead | Lead |
+| Farakka | The India-Bangladesh water treaty of 1996 [ended on 12 December 2026 without renewal](https://currentaffairs.adda247.com/india-bangladesh-ganga-water-treaty-expires-after-30-years/), as reported that day. Check again before publishing | Read online |
+
+### Rashmoni's chains
+
+The oldest account found so far is a footnote in Swami Saradananda's *Sri Sri Ramakrishna Lilaprasanga*, read in English ([page](https://www.ramakrishnavivekananda.info/sriramakrishna_thegreatmaster/2_4_kali_temple.htm)). It says that the Government taxed fishing, that she leased the fishing for a large sum, that chains were put across the river in many places, that Government vessels could hardly pass, and that the tax was dropped after she answered the protest.
+
+- It was written in the early 20th century (Lead), some decades after she died in 1861. It does not give a year, a sum, or the places of the chains.
+- Later retellings add 10,000 rupees, ten kilometres and two named ghats. A recent [study of the temple](https://drbhaskardasgupta1.substack.com/p/two-arcs-and-an-embankment-geometry) calls the details hagiographical.
+- **Not found:** any paper of the 1840s or 1850s, such as a newspaper, a Board of Revenue proceeding or the lease.
+- **So for now the kind is Tradition, not History.** The scene may show what Saradananda says. The sum, the length and the ghats are left out or marked as later telling.
+
+Still to look for: the *Samachar Darpan* and other newspapers of the time, the Board of Revenue's proceedings in the West Bengal State Archives, and the early Bengali lives of her.
+
+## Computed
+
+All run on 2026-12-29 with Khagola's code at commit `5b3ba81`. Khagola's type check, lint and 332 unit tests passed on that commit. **Status of this section: Tested**, unless said.
+
+### The sky at Kali's beginning
+
+Degrees from the start of Mesha, one second after the epoch:
+
+| | Sun | Moon | Mars | Mercury | Jupiter | Venus | Saturn | Rahu | Ketu |
+|---|---|---|---|---|---|---|---|---|---|
+| Surya Siddhanta | 2.1 | 4.5 | 5.7 | -2.3 | 0.7 | 0.9 | -6.0 | 180.0 | 0.0 |
+| Drik Siddhanta | -8.9 | 2.0 | -12.3 | -23.8 | 4.1 | 3.8 | -36.9 | -166.2 | 13.8 |
+
+This agrees with the brief. By Drik, Saturn is 37° and Mercury 24° away, so the site says that by modern astronomy they were not together. The Drik numbers so far back rest on formulas made for times near ours (the precession in `drik.ts` has two terms), so show whole degrees only. **Not verified** against a long-range ephemeris.
+
+At the exact instant of the epoch the engine refuses the time, through rounding. One second later it works. Report this to Khagola's thread. Here, open one second later.
+
+### Days with documents
+
+| Day | Result |
+|---|---|
+| 31 May 1855, 6 am to 6 pm, Calcutta | Purnima throughout, both methods. Fits Snana Yatra |
+| 8 April 1854, noon, Haridwar | Shukla Ekadashi by Surya Siddhanta, Shukla Dashami by Drik |
+| 23 June 1757, noon, Plassey | Shukla Saptami, both methods |
+
+### Ganga's festivals
+
+India Standard Time. The tithi's beginning and end, or the moment the Sun enters Makara. Which civil day is kept follows further rules that we have not applied.
+
+| Year | Festival | Surya Siddhanta | Drik |
+|---|---|---|---|
+| 2027 | Makar Sankranti | 15 Jan 03:24 | 14 Jan 21:10 |
+| 2027 | Ganga Saptami | 12 May 04:27 to 13 May 02:00 | 12 May 01:24 to 23:13 |
+| 2027 | Ganga Dussehra | 13 Jun 05:59 to 14 Jun 04:43 | 13 Jun 02:44 to 14 Jun 02:12 |
+| 2027 | Kartik Purnima | 13 Nov 09:20 to 14 Nov 09:05 | 13 Nov 09:55 to 14 Nov 08:55 |
+| 2028 | Makar Sankranti | 15 Jan 09:37 | 15 Jan 03:23 |
+| 2028 | Ganga Saptami | 30 Apr 20:55 to 1 May 18:53 | 30 Apr 22:29 to 1 May 20:51 |
+| 2028 | Ganga Dussehra | 1 Jun 21:38 to 2 Jun 19:17 | 1 Jun 21:45 to 2 Jun 19:32 |
+| 2028 | Kartik Purnima | **1 Dec 06:27 to 2 Dec 07:10** | **1 Nov 13:08 to 2 Nov 14:47** |
+
+The Drik time of Ganga Dussehra 2027 is within a minute of a [published one](https://hindutone.com/festivals/ganga-dussehra-2027/) (2:43 am to 2:11 am).
+
+Two traps:
+
+1. **Ganga Dussehra in a year with two Jyeshthas.** Khagola's rule takes the natural month, which gave 23-24 June 2026. The festival was [kept on 25 May 2026](https://hindutone.com/festivals/ganga-dussehra-2026-date-muhurat-story-rituals-mantras-benefits/), in the extra month, and that is said to be its own rule. It matters next in 2037. The rule in an old book is **not found yet**: look in the *Nirnayasindhu* and *Dharmasindhu*, which Khagola has already used.
+2. **Kartik Purnima 2028 falls a month apart by the two methods**, because the Surya Siddhanta makes Kartik double that year. The engine marks both as doubtful. The site must show the doubt, not one bare date.
+
+### The Kumbh
+
+| Rule tried, 1890 to 2100 | Years it gives |
+|---|---|
+| Haridwar: Guru in Kumbha **at the moment the Sun enters Mesha** | 1891, 1903, 1915, 1927, 1938, 1950, 1962, 1974, 1986, 1998, 2010, 2021, 2033, 2045. Same by both methods |
+| Prayag: Guru in Vrishabha at the new moon after the Sun enters Makara | 1906, 1918, 1930, 1942, 1954, 1966, 1989, 2001, 2013, 2025, 2037, 2049. Same by both methods |
+| Prayag: Guru in Mesha as the Sun enters Makara | 1894, 1917, 1929, 1941, 1953, 1965, 1977, 2000, 2012, 2024, 2036, 2048 |
+
+- **Haridwar is settled by asking at the moment of the sankranti.** That removes 2009, when Guru entered Kumbha only on 19 April (Surya Siddhanta) or 2 May (Drik), after the Sun had entered Mesha. It gives all the years on [Wikipedia's list](https://en.wikipedia.org/wiki/Haridwar_Kumbh_Mela) from 1891 to 1938, and 1986, 2010 and 2021.
+- **Prayag has no single rule.** The Vrishabha rule gives 2001, 2013 and 2025 but no year between 1966 and 1989. The mela commonly dated to 1977 (Lead) fits only Guru in Mesha. Astrologers disagreed in their own time: melas are recorded for both [1941 and 1942, and both 1965 and 1966](https://en.wikipedia.org/wiki/Prayag_Kumbh_Mela), citing Maclean 2003.
+- **The state decides, not the sky.** Uttarakhand is holding a mela at Haridwar from January to April 2027 under the name [Kumbh 2027](https://kumbhmela.info/en/haridwar-kumbh-2027/updates/), six years after 2021. The usual sign for the half Kumbh, Guru in Simha with the Sun entering Mesha, comes in 2028.
+
+## Terms
+
+### Texts
+
+| Work | Terms | Use | Status |
+|---|---|---|---|
+| Mahabharata, tr. K. M. Ganguli, 1883-1896 | [Project Gutenberg](https://www.gutenberg.org/ebooks/7864): "Public domain in the USA". In India, copyright lasts 60 years after the author's death, so it should have ended long ago (Ganguli's year of death is a Lead) | May be quoted. Gutenberg's name and header are not taken over | Read online |
+| Ramayana, tr. R. T. H. Griffith (1826-1906) | [Project Gutenberg](https://gutenberg.org/ebooks/24869): "Public domain in the USA". 60 years after 1906 ended in 1966 | May be quoted. It is free verse and leaves passages out, so check against the Sanskrit | Read online |
+| BBT translations (vedabase.io) and other modern ones | Copyright | Read and link only | Rule from the owner |
+| Sanskrit e-texts | The verses are old. An e-text's own notes and layout may not be | Type the verse from a printed old edition, and use e-texts to compare | To check per site |
+
+### Land and river
+
+| Data | Terms | Verdict | Status |
+|---|---|---|---|
+| **Copernicus DEM GLO-30** (land height, 30 m) | [Licence](https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf): free, worldwide, may be adapted and shared. The credit must say that it was produced using Copernicus WorldDEM-30, name DLR (2010-2014) and Airbus (2014-2018), the EU and ESA, and say that they carry no liability. No hint of endorsement | **Chosen.** Copy the exact notice from the licence in M1 | Read online. Download Tested |
+| **OpenStreetMap** (river line) | [ODbL](https://www.openstreetmap.org/copyright): free with credit. Data built on it must be shared under the same licence | **Chosen for the river line**, in a file of its own with its licence beside it, so that the duty covers that file and not our records | Read online |
+| HydroRIVERS / HydroSHEDS | [Terms](https://data.hydrosheds.org/file/technical-documentation/HydroSHEDS_TechDoc_v1_4.pdf): free to build into a product, but never to be handed on as data by itself, and only under terms as strict | **Not used.** A public repository hands the file on | Read online |
+| Natural Earth rivers | Public domain for the parts whose terms were read. Drawn for [1:10 million](https://www.naturalearthdata.com/?p=466) | Too coarse to float down. Possible for the small overview | Read online |
+
+What the land data really shows, from four tiles that we downloaded:
+
+- From Gomukh to Haridwar it falls from about 4,000 m to about 290 m.
+- **It is today's land.** Around Tehri, a wide area is exactly level at 814 m: the lake behind the modern dam. For any earlier time, the valley under the lake is not in this data, and the scene must say so.
+- It measures the top of trees and buildings, not bare ground.
+- Tracing the river from the heights alone gave 239 km and cut across bends. So the river line must come from elsewhere.
+
+### Pictures, sounds, fonts
+
+| Need | Found | Status |
+|---|---|---|
+| M1 photo, Gomukh or Devprayag | None with a licence that we have read. Wikimedia Commons is the place to look | **Open** |
+| M1 sound, the young river | General river recordings on Freesound. None yet from her own upper course with a licence that we have read | **Open** |
+| Anek Latin, Anek Bangla, Anek Devanagari (text) | [Open Font License](https://fontsource.org/fonts/anek-bangla/about) | Read online |
+| Tiro Devanagari Sanskrit and Tiro Bangla (names and verses), as in Khagola | Open Font License, as used there | Lead |
+| Khagola's own code | The owner's. Neither repository has a licence file | See question 9 in the plan |
+
+A recording from another river is never presented as Ganga.
+
+## Catalogue of events
+
+Asked for by the owner on 2026-12-29: nearly all that is significant in scripture and in spiritual life, and what happened in her life and in ours around her. This is the list of candidates. Each must still pass "would it be the same without her?" and be Verified. References to the Mahabharata are to Ganguli's sections. **R** = Read online. **L** = Lead.
+
+### Above, the descent, and below
+
+| Event | Reference | |
+|---|---|---|
+| She is named among the rivers in the Rigveda | 10.75.5, also 6.45.31 | L |
+| Brahma washes Vamana's foot, and the water becomes her | Bhagavatam 8.21.4 | R |
+| The toe, Dhruva, the rishis, the Moon, Meru, the four streams | Bhagavatam 5.17.1-9 | R |
+| She bears Agni's seed, from which Kartikeya is born | Bala Kanda 37 | L |
+| Sagara's horse, his sons and Kapila | Bala Kanda 38-41; Bhagavatam 9.8; Vana Parva 106-109 | L |
+| Amshuman, Dilipa and Bhagiratha; Shiva's hair | Bhagavatam 9.9.1-10; Bala Kanda 42-43 | R |
+| Bhagiratha's chariot leads her | Bhagavatam 9.9.11; Bala Kanda 43 | R |
+| Jahnu drinks her and lets her go, so she is Jahnavi | Bala Kanda 43 (R); Bhagavatam 9.15.3 (L) | R |
+| Sagara's sons raised | Bhagavatam 9.9.12; Bala Kanda 43-44 | R |
+| "Of rivers I am Jahnavi" | Bhagavad Gita 10.31 | L |
+| Yudhishthira bathes in the heavenly Ganga | Svargarohana Parva 3 | L |
+| Ganga, Lakshmi and Sarasvati curse one another | Devi Bhagavata, book 9 | L |
+
+### Ramayana
+
+| Event | Place | Reference | |
+|---|---|---|---|
+| Rama and Lakshmana hear the roar where the Sarayu meets her | The confluence | Bala Kanda 23-24 | L |
+| Vishvamitra tells her story on her bank | Her bank, on the way to Mithila | Bala Kanda 35-44 | 43-44 R |
+| Guha; Rama, Sita and Lakshmana cross; Sita's prayer and vow | Shringaverapura | Ayodhya Kanda 50-52. Boarding 52.77, prayer 52.82 on, southern bank 52.92 | 52 R |
+| Bharadvaja's ashram | Prayag | Ayodhya Kanda 54 | L |
+| Bharata crosses with Guha's five hundred boats | Shringaverapura | Ayodhya Kanda 89 | R |
+| Lakshmana leaves Sita on the far bank | Tradition points to Bithur, among others | Uttara Kanda, about 46-48 | R |
+
+### Mahabharata
+
+| Event | Place | Reference | |
+|---|---|---|---|
+| Mahabhisha, the Vasus and Ganga's promise | Heaven, then earth | Adi Parva 96 | R |
+| Shantanu meets her; the seven children; Devavrata given back | Near Hastinapura | Adi Parva 97-100 | 100 R |
+| Bhima poisoned and thrown into her | Pramanakoti | Adi Parva 128 | L |
+| Drona's birth from Bharadvaja | Gangadvara | Adi Parva 131 | L |
+| Arjuna defeats the Gandharva Angaraparna on her bank at night | On the way to Panchala | Adi Parva 172 (named in section 2: R) | L |
+| Ulupi draws Arjuna into the water | Gangadvara | Adi Parva 216 | L |
+| The tirthas told by Pulastya: Prayag, Kanakhala, Shringaverapura, Ganga and the sea | Along her | Vana Parva 85 | R |
+| Lomasha tells the Pandavas of the descent | | Vana Parva 107-109 | L |
+| The basket with the child Karna reaches Champa | Aswa, Charmanvati, Yamuna, Ganga | Vana Parva 306 | R |
+| Ganga between Bhishma and Parashurama | Kurukshetra | Udyoga Parva, about 181-188 | L |
+| She sends the rishis as swans to the fallen Bhishma | Kurukshetra | Bhishma Parva, about 120 | L |
+| Water given to the dead of the war; Kunti names Karna as her son | Her bank | Stri Parva 27 | L |
+| The greatness of Ganga | | Anushasana Parva 26 | R |
+| She rises from the water and weeps for Bhishma | Her bank | Anushasana Parva 168 | R |
+| The dead of the war rise from the Bhagirathi for one night | Vyasa's ashram | Ashramavasika Parva 32 | R |
+| Dhritarashtra, Gandhari and Kunti die in a forest fire | Near Gangadvara | Ashramavasika Parva 37 | L |
+
+### Bhagavatam
+
+| Event | Place | Reference | |
+|---|---|---|---|
+| Parikshit sits down to die, and Shukadeva speaks | Southern bank | 1.19.17 on | R |
+| Dhritarashtra goes to where she divides into seven | Saptasrota | 1.13 | L |
+| Vidura questions Maitreya | Haridwar | 3.5.1 | R |
+| Daksha's sacrifice and Sati | Kanakhala, by other texts and tradition | 4.2-7 | L |
+| Bharata's horse sacrifices along her | | 9.20 | L |
+| Renuka sees the Gandharva king while fetching water | | 9.16.2-3 | L |
+| The river takes Hastinapura | Hastinapura | 9.22.40. She is not named | R |
+| Balarama drags Hastinapura towards her | Hastinapura | 10.68.41 | R |
+| Yudhishthira and Draupadi bathe after the Rajasuya | | 10.75.19 | R |
+| Balarama's pilgrimage | To the ocean | 10.79 | L |
+| Uddhava is sent to Badarikashrama, on the Alakananda | Badarinath | 11.29 | L |
+
+### Tirthas in the Puranas and in worship
+
+| Event or place | Reference | |
+|---|---|---|
+| Ganga comes to Kashi, with Asi and Varana set at its edges | Skanda Purana, Kashi Khanda 30 ([summary](https://www.greenmesg.org/bharatavarsha/scriptures/puranas/skanda_purana/kashi_khanda/kashi/advent_of_ganga.php)) | R |
+| Her thousand names | Kashi Khanda 29 | L |
+| Harishchandra at the burning ground | Markandeya Purana 7-8 | L |
+| The greatness of Prayag | Matsya Purana, from 103 | L |
+| Devprayag: Rama's penance, Raghunath temple. Inscriptions are reported from 1551 and 1664 | [Overview](https://en.wikipedia.org/wiki/Raghunath_Temple,_Devprayag) with books to follow up. It is also praised in the Tamil *Divya Prabandham* | R |
+| Gangotri and Mukhba, where her image spends the winter | | L |
+| Vindhyachal, Garhmukteshwar, Bithur, Sultanganj (Jahnu's rock), Tribeni, Kalighat on the Adi Ganga, Kapila's temple on Sagar | | L |
+| *Gangashtakam* and *Ganga Stotram*, ascribed to Shankara; *Ganga Lahari* of Jagannatha Pandita | | L |
+
+### Saints and teachers
+
+| Event | Place | Reference | |
+|---|---|---|---|
+| The Buddha crosses to the far bank while others look for boats | Pataligama, now Patna | Digha Nikaya 16 ([essay](https://dharma-records.buddhasasana.net/culture/the-ganges-by-ven-s-dhammika)) | R |
+| Advaita worships with her water and tulasi and calls the Lord down | Shantipur | Chaitanya Charitamrita, Adi 3.107, 6.34 | R |
+| Chaitanya's birth during an eclipse, with the town bathing in her | Navadvipa | Adi 13.92-102 | R |
+| The champion scholar and the verse on Ganga | Navadvipa | Adi 16.28 on | R |
+| Sannyasa at Katwa | Katwa | Madhya 3; Chaitanya Bhagavata | L |
+| He takes her for the Yamuna | Near Shantipur | Madhya 3.26-36 | R |
+| Rupa meets him | Ramakeli, then Prayag | Madhya 1.166, 1.241, 19.60 | R |
+| He bathes at Manikarnika | Kashi | Madhya 17.82 | R |
+| Ishvara Puri, Shivananda Sena, Shrivasa | Halisahar, Kanchrapara | Above | R |
+| Guru Nanak throws water to the west | Haridwar | Janamsakhis; [overview](https://en.wikipedia.org/wiki/Gurdwara_Gyan_Godri_Sahib), which also tells of a present dispute over the gurdwara's site | R |
+| Kabir on the steps where Ramananda came to bathe | Kashi, Panchaganga Ghat | Later hagiography | L |
+| Ravidas and the bracelet | Kashi | Later hagiography | L |
+| Tulsidas | Kashi, Assi Ghat | | L |
+| Trailanga Swami | Kashi | | L |
+| Ramprasad goes into her with the image of Kali | Halisahar | Told as a folk story, by Banglapedia | R |
+| Ramakrishna at Dakshineswar; Tota Puri walks into her and finds no depth | Dakshineswar | *Lilaprasanga* | L |
+| Sarada Devi beside her; Vivekananda and Belur Math | Belur | Mission publications | L |
+
+### Kings, Company and today
+
+| Event | Place | |
+|---|---|---|
+| Pataliputra between two rivers, described by Megasthenes | Patna | L |
+| Xuanzang at Prayag and Kannauj, 7th century | | L |
+| Her main flow moves to the Padma | Bengal | R |
+| Bandel, Chinsurah, Chandannagar, Serampore, Calcutta | Hooghly | L |
+| Plassey 1757; Buxar 1764 | | L |
+| Children given to the water at Sagar, and the Company's ban of 1802 ([page](https://hindubooks.org/temples/bengal/kapilmuni/page7.htm)) | Gangasagar | R |
+| Widow burning on her banks, Rammohun Roy, and the ban of 1829 | Hooghly | L |
+| Indentured workers shipped overseas from Calcutta | Garden Reach | L |
+| Opium from Patna carried down her | Patna to Calcutta | L |
+| Rashmoni's chains; Dakshineswar | Calcutta | R |
+| Ganges Canal, 1854; the agreement of 1916 | Haridwar | R |
+| Satichaura Ghat, and the killings by both sides, 1857 | Kanpur | L |
+| Railway workshop, 1863 | Kanchrapara | R |
+| The crush at the Kumbh of 3 February 1954, [about 800 killed](https://en.wikipedia.org/wiki/Prayag_Kumbh_Mela) | Prayag | R |
+| Farakka and the feeder canal; people who lost land to the river in Malda and Murshidabad | | L |
+| Tehri: the town under the lake, and those who were moved | Tehri | L |
+| Fasts to the death for her: Swami Nigamananda, 2011; G. D. Agrawal (Swami Sanand), 2018 | Haridwar | L |
+| The glacier shrinking back at Gomukh ([overview](https://en.wikipedia.org/wiki/Gomukh), citing surveys that differ) | Gomukh | R |
+| Her water today, by the Central Pollution Control Board's own numbers | Station by station | L |
+
+### Our life beside her
+
+No event and no hero, so these need a different kind of source: a gazetteer, a field study, a song collection, or a rite's own handbook. All are Leads.
+
+| Life | Where | |
+|---|---|---|
+| Ashes and bones given to the water; pinda for the dead | Haridwar, Kashi, Prayag, Sagar | L |
+| The registers of families kept by the priests of Haridwar | Haridwar | L |
+| Water carried home, and by kanwar pilgrims on foot in Shravan | Haridwar, Sultanganj | L |
+| The month of living on the sand at Magha | Prayag | L |
+| A child's first hair, wedding rites, the first bath after a birth | All along | L |
+| The evening aarti, and when it took its present form | Haridwar, Rishikesh, Kashi | L |
+| Dev Deepavali and Chhath | Kashi, Patna | L |
+| The pyres and the Dom community who tend them | Kashi | L |
+| Boatmen, their songs, and bhatiyali | Kashi, Bengal | L |
+| The hilsa, its fishers, and the years after Farakka | Bengal | L |
+| Melons and vegetables on the sandbanks in the dry months | Middle river | L |
+| Floods, silt, and villages that move | Bihar, Malda, Murshidabad | L |
+| The Ganga dolphin, the gharial, the turtles | Middle river | L |
+| Durga's image given to the water | Calcutta and all Bengal | L |
+| Songs and poems to her, from Vidyapati to the film songs. Many are still in copyright: name them, do not copy them | All along | L |
+
+## Not verified at this stage
+
+- No verse, licence or document above has been read on a page image. All of "Read online" came through a tool that summarises a page.
+- No printed panjika was compared with the festival times.
+- No picture or sound has been cleared.

@@ -1,0 +1,379 @@
+# Plan
+
+Last updated 2026-12-29. **Status: waiting for the owner's go. Nothing is built.**
+
+| Milestone | What you can open on your phone | Status |
+|---|---|---|
+| M0. Plan and sources | These documents | Written, waiting for your OK |
+| M1. Gomukh to Haridwar | One finger down the real river: 3 places, one drawn scene, one sound, one photo | Not started |
+| M2. The whole journey | From Vamana's toe to Gangasagar and below | Not started |
+| M3. The time slider | Three stretches of time, the changing land, Kali's sky | Not started |
+| M4. The scriptures along her | Ramayana, Mahabharata, Bhagavatam, the Puranas' tirthas, and the saints | Not started |
+| M5. Bengal to today | Saints, towns, traders, workers and the river now. It opens on Rashmoni's chains, one scene of many | Not started |
+| M6. Coming events | Her festivals and the sky over each place | Not started |
+
+Work stops after each. The next starts on your OK.
+
+## What it tells
+
+**Her life, and our life around her.** You said it on 2026-12-29: as she flows, many things happened in her life and in ours beside her. So the site has two strands, side by side all the way down:
+
+- **Her life:** she enters the world, falls, is caught, is led, is swallowed and let go, marries, gives up her children, weeps for a son, changes her bed, is dammed, dirtied and fought for, and reaches the sea.
+- **Our life beside her:** the first bath of a child, ashes given to the water, boats and nets, lamps at evening, fields after the flood, cities, songs, kings, saints, wars and work.
+
+No one person is the centre. Rashmoni is one event among many, as are Parikshit, Karna and Chaitanya.
+
+## What the checking changed
+
+Six things in the brief need a decision or a different wording. Details and links are in [SOURCES.md](SOURCES.md).
+
+1. **The chains are Tradition for now, not History.** The oldest account found is a footnote by Swami Saradananda, written decades after her death. It has the tax, the lease, the chains and the outcome, but no year, sum or places. No paper of her own time has been found.
+2. **Bhagavatam 9.22.40 says "by the river" and does not name Ganga.** The card must say so.
+3. **Bhagavatam 5.17.9 brings the Alakananda to Bharata, not the Bhagirathi from Gomukh.** See question 1.
+4. **The land data is today's.** The valley above Devprayag appears with the Tehri lake in it.
+5. **Haridwar's Kumbh years come out right if we ask where Guru is at the moment the Sun enters Mesha.** That drops 2009. **Prayag has no single rule** that gives every mela held. And Haridwar is holding a mela called Kumbh from January to April 2027, which the usual sign in the sky does not give.
+6. **Khagola's month rule gives the wrong day for Ganga Dussehra in a year with two Jyeshthas**, such as 2026. The festival has its own rule. We add it here.
+
+## The feel
+
+### Moving
+
+- **Up and down: along her.** The finger moves you with the river and against it. Let go, and she carries you on at a walking pace, slower as a place comes near, until you rest there. Touch anywhere and she stops.
+- **Sideways: look around.** The same finger. Two fingers bring you closer or higher.
+- **Tap a name** to read. **Tap the thin river line** at the screen's edge to jump: it is the whole river, small, with you on it.
+- She never carries you past a place by herself. Going on is always your touch.
+- With a keyboard: arrow keys, Enter and Escape. With reduced motion set, she does not carry you, and places change with a fade.
+
+### Quiet
+
+Between places nothing asks for attention. The light changes, the valley opens and closes, the water goes from white to green to brown. Long flat stretches pass faster than gorges, and the thin river line always shows the true distance.
+
+### Arriving
+
+The land opens, the light turns to that place's hour, the name and one line appear, then the name fades and the line stays small. If the event has an hour in its source, that is the hour. If not, it is an hour that we chose, and depth 3 says so.
+
+### The first two minutes, as M1 will be
+
+M1 begins at Gomukh, because the world above comes in M2.
+
+| Time | You see | You hear | You can touch |
+|---|---|---|---|
+| 0:00 | Dark blue. The word **त्रिपथगा**, and "Tripathaga" under it. This is in the page itself, before any code | Nothing | Language, top right |
+| 0:02 | One line: "She who goes by three paths." The dark turns into the hour before dawn, and a ridge shows | Nothing | A touch skips ahead |
+| 0:05 | The ice wall at Gomukh in grey light, and white water coming out from under it. The name **Gomukh** and one line: "Here she comes out from under the ice." | Nothing. A small bell-shaped button says "Sound is off" | Sound, look around, the name |
+| 0:10 | A short stroke of light runs down the water, once. Under it: "Move down the river" | If tapped: the river, close and cold | **The one gesture to learn** |
+| 0:15 | You push. The land begins to pass. The hint goes and never returns | The water grows with your pace | Go, stop, go back |
+| 0:20 | You let go. She carries you on. The first sun touches the highest snow while the valley is still blue | River | Anything stops her |
+| 0:35 | A quiet stretch. Rock walls, a bend, birch and pine as darker ground. No words | River, lower | Look up at the peaks |
+| 0:50 | Far ahead on the bank, small, a chariot in our drawn style. A coloured border grows at the screen's edges: you are entering a story | A conch, once, only if sound is on | |
+| 0:58 | **The one drawn scene.** Bhagiratha drives ahead. Where his wheels pass, the dry bed behind him fills. He looks back once, to see whether she is still following. One line: "He went ahead, and she followed." | Wheels, then water | Tap: the story. Again: Bhagavatam 9.9.11 |
+| 1:15 | The chariot goes on round the bend. The border folds away, and the measured land is back. A small sign shows it: "From the texts" becomes "The land as measured" | River | Go back and see it again |
+| 1:20 | A wide, still, blue-green lake where the valley should be. One line: "Since the dam at Tehri, she waits here." | The sound of moving water thins to nearly nothing | Tap for the story |
+| 1:40 | The gorge again. A second river comes in from the left, of another colour | Two waters | |
+| 1:45 | **Devprayag.** She slows and rests. Two colours run side by side, then mix. One line: "From here, people call her Ganga." | | Tap: the names, the two streams, what the Bhagavatam says |
+| 2:00 | You are still there. Nothing moves you on. The real photo can be opened from the card, with its place, date and maker | | Your choice |
+
+After this, the hills step back one after another, and at Haridwar the plain opens all at once. That opening is the end of M1.
+
+The Tehri line is not one of the three places. It is there because the real land shows a lake, and the site must not pass it by in silence.
+
+## The look
+
+Khagola is a palm-leaf book under a night sky. Tripathaga is a **painted scroll that unrolls like a river**. Bengal's patuas, the scroll painters, unroll a *jarano pat* frame by frame while they sing its story. A river and a scroll move the same way.
+
+- **The texts' world** is drawn as a scroll painting: flat colour, firm dark outline, large eyes, and a **painted border** around the screen.
+- **The measured world** has no border. It is real relief in real light, coloured softly by height, with no satellite picture.
+- So the border always tells you which world you are in. It is made of three lines, for the three paths. A word says it as well.
+- **Colours**, named after what the scroll painters used: lamp black `#1c1a24`, conch white `#f3ead8`, alta red `#a3271f`, deep river `#14576b`, night water `#12262e`, turmeric `#e9b44c`. Conch white on night water has a contrast of 13 to 1, alta red on conch white 6 to 1, and river on conch white 7 to 1.
+- **Letters:** Tiro for names and verses, which is what makes it Khagola's sister, and Anek for reading, which has Bengali, Devanagari and Latin made as one family. Khagola uses Mukta there.
+- **Cards** are a strip of scroll that slides up from below and covers at most half of a phone, so the river stays in sight. Khagola's red margin rule and leaf are not used.
+
+The four kinds, each with a word and a shape:
+
+| Kind | Shape | Word on the card |
+|---|---|---|
+| Shastra | An open book | "The text says" |
+| Tradition | A lamp passed from hand to hand | "Handed down" |
+| History | A seal | "By documents" |
+| Computed | A circle with a mark on its rim | "Worked out by us" |
+
+We draw in our own hand in the spirit of the pats. We do not copy a living patua's work. If you want real ones, a painter can be asked and paid.
+
+## The core: one record
+
+A record is a data file. This is its shape, by example.
+
+```yaml
+id: ganga-follows-bhagiratha
+name: { en: "She follows Bhagiratha", bn: "…" }
+line: { en: "He went ahead, and she followed.", bn: "…" }
+story: { en: "…", bn: "…" }            # depth 2
+withoutHer: "It is the story of her coming."  # one sentence, must be filled
+place: { world: earth, along: [gomukh, sea] }  # or a point, or a place in the texts' world
+time: { stretch: before-kali, after: shiva-bears-ganga, before: jahnu-drinks }
+people: [bhagiratha]
+claims:                                 # depth 3, each with its own kind
+  - kind: shastra
+    says: { en: "His chariot went ahead and she came behind.", bn: "…" }
+    source: { work: bhagavatam, ref: "9.9.11", edition: "…", status: verified }
+unknown: { en: "The verse does not say by which valleys.", bn: "…" }
+scene: { drawing: chariot, ours: { en: "His looking back is ours.", bn: "…" } }
+media: []
+```
+
+- **Place** can be a point, a stretch, a place in the texts' world, or "not known". The tie to a present-day town is a claim of its own, usually Tradition.
+- **Time** is one of: an order among other records (before Kali), a year or a span with how sure it is, an exact day, or a rule that comes back by year, season or hour. An order may stay open: two events that no text puts in sequence are shown side by side.
+- **The river's course, a city standing or gone, and a photo are also records.** So the slider only asks which records hold at this moment.
+- **The check refuses** a record without a source, without Bengali, without "withoutHer", with a year before Kali, or with a source that is not Verified. It works out by itself whether "See the sky of that day" may be offered.
+- **Scenes are the one part that is not only data.** A drawing is a file. Its movements come from a small fixed set: appear, travel, fill, open, close, gather, scatter. A scene that needs more is a decision for you, not a habit.
+
+### Events: nearly everything scriptural and spiritual
+
+You asked on 2026-12-29 for nearly all the scripturally and spiritually significant events, and for the life around her. [SOURCES.md](SOURCES.md#catalogue-of-events) now lists about 100 candidates, from the Rigveda to today, with the reference where there is one. It will grow.
+
+Not all of them can be large drawn scenes. That would take very long and would leave no quiet. So there are three sizes, and **all three have the full reading**:
+
+| Size | What happens on the river | How many |
+|---|---|---|
+| Great scene | The story plays in the land, as Rashmoni's chains do | About 20 |
+| Small scene | One drawn thing with a little life: a boat, a lamp, a figure on the steps | About 35 |
+| Name and line | The place speaks by its name, its light and one line | The rest |
+
+Proposed great scenes, in the order of the river:
+
+1. Vamana's toe
+2. Shiva's hair
+3. Bhagiratha's chariot
+4. Jahnu drinks her
+5. Ganga and Shantanu: the child she does not drown
+6. Balarama's plough and Hastinapura
+7. Vidura and Maitreya at Haridwar
+8. Parikshit's seven days
+9. Guha's boat, and Sita's prayer
+10. Bharata's five hundred boats
+11. Sita left on the far bank
+12. The Buddha on the far bank
+13. Karna's basket
+14. The night the dead rise from the water
+15. Ganga weeps for Bhishma
+16. Navadvipa under the eclipse, on the night of Chaitanya's birth
+17. Advaita's call with water and tulasi
+18. Ramprasad and the image
+19. Rashmoni's chains
+20. Sagara's sons rise
+
+Several events happen where the river once was, or at a place that no text names. Those scenes stand on the stretch that the text allows, and the card says that the spot is ours.
+
+**Everyday life is not an extra.** It fills the quiet stretches, mostly as small scenes: a boat being tarred, washing on the steps, melons planted on the sandbanks in the dry months, a pyre, a wedding party crossing, dolphins. They have no date and no hero. They appear by hour and season, so the river is never empty and never the same twice.
+
+**Left out by the rule:** what happened near her but would have been the same without her. Sarnath is the hard case: holy and close, but not on her. The default is to leave it out and to name it in one line where Kashi's record speaks of the Buddha.
+
+### Missing from the brief, and proposed
+
+- **The upper river:** Gangotri and Mukhba, Tehri under the lake, the Alakananda with Badarinath and the five prayags, Rishikesh.
+- **The middle river**, which had only Prayag and Kashi: Garhmukteshwar, Kannauj, Bithur, Kanpur, Vindhyachal, Chunar, Buxar, Patna, Sultanganj, Rajmahal.
+- **Others for whom she matters:** the Buddha's crossing, Guru Nanak at Haridwar, Kabir and Ravidas. Muslims along her, such as the boatmen and weavers of Kashi and Zafar Khan's shrine at Tribeni, need a good source first.
+- **Our life beside her:** birth, marriage and death rites, the evening lamps, Chhath, boatmen and their songs, fishermen and the hilsa, weavers, farmers on the sandbanks, those who tend the pyres, those who go down into the sewers, and the river's own animals.
+- **Bangladesh:** most of her water goes there as the Padma. The site follows the Bhagirathi to the sea, and at the parting says plainly where the rest goes.
+- **Hard things to be told plainly:** the ban of 1802 on giving children to the water at Sagar, widow burning, 1857 at Kanpur, opium, the ships of indentured workers, the crush of 1954, the towns moved for dams, the men who fasted to death for her, and her water today.
+
+## Khagola's code: how the two copies stay in step
+
+**Proposal: a copy that nobody edits, with a lock file.**
+
+1. A script, `npm run khagola:take <commit>`, copies the wanted files from Khagola's public repository into `src/khagola/`, keeping their folders, and writes `khagola.lock.json` with the commit and a hash of each file.
+2. A test compares every file with its hash. If anyone edits one here, the build stops.
+3. Khagola's own tests and comparison data for these files are copied too and run here.
+4. At the start of each milestone, `npm run khagola:news` lists what changed there since. Taking it over is a decision with a line in this plan, never automatic, so that a change there cannot break this site by surprise.
+5. Faults are fixed in Khagola first, by its own thread, then taken.
+
+**What is copied:** `src/engine`, `src/panjika`, `src/modern`, and three files they or we lean on: `src/sky/frame.ts` (used by `panjika/risen.ts`), `src/data/real-stars.ts` (used by `modern/drik.ts`) and `src/sky/gl.ts` for drawing.
+
+**Why not another way:** a shared package would need publishing and versions in Khagola, which we may not change. A git submodule brings the whole site along and breaks easily.
+
+**Two notes for Khagola's thread**, neither urgent: the engine refuses the exact instant of Kali's beginning because of rounding, and its month rule does not cover Ganga Dussehra in an extra Jyeshtha, which it does not claim to.
+
+## Milestones
+
+Sizes are for what travels to the phone, compressed. **Measured** means that we made the file. The rest are limits that we set for ourselves, and a test will hold the first screen to its limit.
+
+### M1. Gomukh to Haridwar
+
+**You get:** the first two minutes above and on to Haridwar. Places: Gomukh, Devprayag, Haridwar. Scene: Bhagiratha's chariot. Haridwar's story is the canal of 1854 and the gap left for her. English and Bengali.
+
+**The test:** is it smooth, and do you want to keep going down the river?
+
+| Must be ready first | Is it? |
+|---|---|
+| Land heights with clear terms | **Yes.** Copernicus GLO-30, downloaded and measured |
+| The river's line | Terms are clear (OpenStreetMap). The file is **not fetched**: this work machine cannot reach the site |
+| Bhagavatam 9.9.11 and the canal's opening, Verified | **No.** Read online only. The first work of M1 |
+| One photo | **No.** None with a licence that we have read |
+| One sound of her upper course | **No** |
+| Build, checks and publishing | Copied in kind from Khagola, which passes |
+
+If the photo or the sound cannot be found with a clear licence, M1 ships without it and says so.
+
+| Part | Size |
+|---|---|
+| First screen: words, first letters | under 60 KB |
+| Code to start moving | under 120 KB |
+| Land near the river, about 120 m apart, within 5 km | 160 KB, **measured** |
+| Land further off, about 490 m apart, within 30 km | 50 KB, **measured** |
+| The scene | under 150 KB |
+| Photo, only on tap | under 250 KB |
+| Sound, only on tap | under 400 KB |
+| **Everything before any tap** | **under 600 KB** |
+
+**What could break**
+
+- *Too slow on the F16.* We draw less far land, then fewer points, then lower sharpness while moving, in that order. **Measure of smooth:** on your phone, over the whole way down, at least 9 of 10 frames come within 33 thousandths of a second. A hidden page, opened by an address, shows this on the phone and sends nothing.
+- *Smooth but dull.* 120 m may look soft in the gorges, where you are close. The data allows 30 m in a narrow strip, at more weight. Compare both on your phone.
+- *Still not good.* Then a **drawn map**: the same river as one long scroll painting that moves under the finger, with hills in layers. All records, readings and time stay as they are, because only the drawing changes. We decide this at the end of M1, not later.
+
+### M2. The whole journey
+
+**You get:** above (the toe, Dhruva, the rishis, the Moon, Meru, the four streams), the descent, the river to Gangasagar with its main places as name and line, and below. The everyday life of the banks begins here, in the quiet stretches. Beginning at the toe, at a place, or with a person.
+
+| Must be ready first | Is it? |
+|---|---|
+| M1 passed on your phone | No |
+| The verses of 5.17 and 9.9, Verified | No, read online |
+| Measures of the texts' world | **Yes, in Khagola's cosmos**, with sources. We take the measures, not the look |
+| Heights for the plains and the delta | The data is there. One delta tile was tried |
+| Shape of the river from Haridwar to the sea | Terms clear, not fetched |
+
+**What could break:** the plains are so flat that relief shows nothing. There the river, its width, its light, trees and towns must carry the view. The change from the texts' world to the land could confuse, so we try it on someone who has not read this plan. Memory on the phone: land behind you is let go.
+
+**Size:** each stretch loads as you come near, under 400 KB at a time. The whole river is an estimated 3 to 4 MB for one who travels all of it.
+
+### M3. The time slider
+
+**You get:** the three stretches, each looking different. Before Kali: beads on a thread, without numbers. Kali to today: a line with years, opening on Kali's sky. Ahead: a short line of coming days, filled in M6. The land changes: who is where, which cities stand, and the river's course.
+
+| Must be ready first | Is it? |
+|---|---|
+| Kali's sky | **Yes, tested** by both methods |
+| The old course in Bengal | **No.** No map with clear terms yet. Old printed maps, such as Rennell's of about 1780, are the lead |
+| Which city stood when | No, a source for each |
+
+**What could break:** a course for 1400 drawn as a sharp line would claim more than anyone knows. It is drawn soft and wide, and marked. Moving time and place together may be too much for a thumb, so the slider stays folded until tapped.
+
+**The order before Kali** differs between texts. We follow what each one says and never merge them into one count.
+
+**Size:** under 300 KB more.
+
+### M4. The scriptures along her
+
+With your wish for nearly everything, this is the largest milestone. It is split, and each part is one you can open:
+
+- **M4a.** Ramayana, and Ganga, Shantanu and Bhishma.
+- **M4b.** The rest of the Mahabharata and the Bhagavatam.
+- **M4c.** Tirthas of the Puranas, and the saints and teachers outside Bengal.
+
+Following a person begins here: Rama, the Pandavas, Bhishma, Parikshit.
+
+| Must be ready first | Is it? |
+|---|---|
+| The record format, proven by M1 to M3 | No |
+| Every verse Verified in an old printed edition | No. About half are read online, the rest are leads |
+| Free translations to quote | **Yes**, Ganguli and Griffith. Neither replaces the Sanskrit |
+
+**What could break:** numbering differs between editions, so each reference names its edition. Several places claim the same event (Valmiki's ashram, for one): all are listed, none is chosen. Bengali for so many texts needs a fluent reader, and you are the only one we have.
+
+**Size:** text of a stretch comes with the stretch, under 60 KB. A great scene is under 150 KB.
+
+### M5. Bengal to today
+
+Also in two parts:
+
+- **M5a.** Rashmoni's chains first. Then Navadvipa, Shantipur, Halisahar, Kanchrapara, Dakshineswar and Belur.
+- **M5b.** The European towns, Plassey, the canal and 1916 in full, 1857, the workshop, Farakka and her condition today.
+
+**The chains, without a word:** evening, small boats and nets. A steamer passes and the nets are pulled in empty. Lamps on the bank. A chain comes up out of the water, dripping, link by link, from one side to the other. A ship stops, then one behind it, then many, their smoke standing still. Small boats go in and out beneath the chain. A long quiet. Then the chain sinks, the ships move, and the nets are full. Only then the one line. What is ours in this: the hour, the look, the order of the ships.
+
+| Must be ready first | Is it? |
+|---|---|
+| An early source for the chains | **No.** Saradananda is the oldest so far. With nothing older, the scene is marked Tradition |
+| Text of the 1916 agreement | **No**, only others' accounts |
+| The founding of the workshop | **No**, only an enthusiasts' page |
+| Today's water | Official numbers exist. Not read. They need a date on the card and a yearly check |
+
+**What could break:** recent matters are disputed and change. The water treaty with Bangladesh ended on 12 December 2026. Each such card carries the day on which it was last checked.
+
+**Size:** as M4.
+
+### M6. Coming events, and the sky over each place
+
+**You get:** Ganga Dussehra, Ganga Saptami, Makar Sankranti, Kartik Purnima and the Kumbh, by Surya Siddhanta with the Drik switch, and the sky over the place at that hour.
+
+| Must be ready first | Is it? |
+|---|---|
+| The engine | **Yes, tested** |
+| Ganga Dussehra's own rule for an extra Jyeshtha | **No.** Known from practice, not yet from an old book |
+| Which civil day is kept | **No.** We give the tithi's beginning and end, and say that a panjika decides |
+
+**How the Kumbh is chosen**
+
+- *Haridwar:* Guru in Kumbha at the moment the Sun enters Mesha. It gives 2010, 2021 and 2033, and not 2009.
+- *Prayag:* Guru in Vrishabha at the new moon after the Sun enters Makara. It gives 2013, 2025 and 2037. The card adds that some count by Guru in Mesha, a year earlier, and that both were kept in 1941-42 and 1965-66.
+- *Melas already held* are History records with their own sources, never the engine's output.
+- *Words on the card:* "By this rule the sky points to 2033. The dates are announced by the mela's authorities and the akharas." No day is given as a bathing day.
+- *Half Kumbhs* are not computed, because they are held by counting six years.
+
+**What could break:** in 2028 the two methods put Kartik Purnima a month apart. The card shows both and says why.
+
+**Size:** engine under 40 KB. The library for Drik comes only when switched on.
+
+## Risks
+
+| Risk | What we do |
+|---|---|
+| Real land is not smooth on the phone | M1 is made to find out. The drawn map stands ready |
+| It becomes a map with cards after all | At each milestone, one question to you before any other: did you want to go on? |
+| One story crowds out the rest | At the end of each milestone, count the records by place, by kind and by strand, and show you the count |
+| Too many events, no quiet | Three sizes of scene, and at least one long quiet stretch between two great ones |
+| Verifying is slower than building | A milestone ships with fewer records, never with unchecked ones |
+| Drawn scenes look cheap or disrespectful | You see each great scene as a still before it moves. M1 has only one |
+| A retelling is wrong | Verse shown, reference exact, what is ours marked. Offer a way to report errors that needs no form: the repository's issues page |
+| Our copy of the engine falls behind | The lock file and the check at each milestone |
+
+## Open questions
+
+Where a question has a default, "go" means yes to all the defaults.
+
+| # | Question | Recommended default | Needed by |
+|---|---|---|---|
+| 1 | Bhagavatam names the Alakananda, but the journey starts at Gomukh. Which way does she come down from Meru? | Come down by the Alakananda as the text says, let Devprayag be where the two meet, and offer both as beginnings. The main way runs from Gomukh, as pilgrims go | M2 |
+| 2 | Is the painted scroll the right look? | Yes. M1 shows it in one scene, and you judge there | M1 |
+| 3 | Is the chariot the right first scene? | Yes. It is about following her, which is what M1 teaches the finger | M1 |
+| 4 | Do you have your own photos or recordings of her, from any place? | If yes, use them first: the rights are clear and they are yours. If no, search Wikimedia Commons and similar | M1 |
+| 5 | Which events are great scenes? | The 20 above | M4 |
+| 6 | Is Rashmoni's scene still first in M5 if only later accounts are found? | Yes, marked "Handed down", with the card saying what is missing | M5 |
+| 7 | How many years ahead for coming events? | Three years for festivals, and the next two Kumbhs at each place | M6 |
+| 8 | Hindi as well? | Not now. The records leave room for it | Later |
+| 9 | A licence for this public repository? Khagola has none either | None until you choose, but the river line's file must carry its own (ODbL) from M1 | M1 |
+| 10 | Who reads the Bengali and the retellings before they go out? | You for the Bengali. For the scriptures, someone you trust, before M4 | M4 |
+
+## Before M1 can finish: one thing only you can do
+
+The machine that builds this may reach only some sites. It can reach Khagola, the land heights and the code packages. It cannot reach OpenStreetMap, Wikimedia Commons, Freesound or the Internet Archive, so the river line, the photo, the sound and the scans of old books cannot be fetched. In the project's settings, under the cloud environment, network access has to be widened, or these added: `overpass-api.de`, `commons.wikimedia.org`, `upload.wikimedia.org`, `freesound.org`, `archive.org`.
+
+## M0 record
+
+**Verified, by running it**
+
+- Khagola at commit `5b3ba81`: type check, lint and 332 unit tests pass. Its browser tests were not run.
+- Kali's sky, 31 May 1855 and the Kumbh years of the brief come out as you gave them.
+- Kumbh rules tried for every year from 1890 to 2100, and four festivals for 2025 to 2038, both by both methods.
+- Land heights for Gomukh to Haridwar downloaded, and the two land sizes in M1 measured.
+- The contrast of the main colours.
+
+**Not verified**
+
+- Every verse and document: read through web pages and summaries, none in the original or on a page image.
+- The leads in the catalogue, marked L there.
+- Whether real land runs smoothly on a Galaxy F16. Only M1 can show it.
+- All sizes not marked "measured", and the total for the whole river.
+- Any picture or sound, and its licence.
+- The festival days against a printed panjika.
