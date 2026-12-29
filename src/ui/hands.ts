@@ -14,6 +14,8 @@ interface Wishes { wake: () => void; tap: (x: number, y: number) => void; read: 
 export class Hands {
   /** The keys that are down: 1 down the river, -1 back. */
   key = 0;
+  /** How long one picture takes now, in thousandths of a second. The fingers are told of no oftener than that. */
+  frame = 16;
   private readonly fingers = new Map<number, Finger>();
   private from: Finger = { x: 0, y: 0 };
   private way: 'none' | 'river' | 'look' | 'two' = 'none';
@@ -77,12 +79,13 @@ export class Hands {
   private up(e: PointerEvent): void {
     if (!this.fingers.delete(e.pointerId) || this.fingers.size > 0) return;
     let speed = 0;
-    // The speed of the last sixth of a second. On a slow phone few movements are told, so the one before counts too.
-    while (this.trail[1] && e.timeStamp - this.trail[1].at > 160) this.trail.shift();
-    const [first] = this.trail;
-    if (this.way === 'river' && first && e.type === 'pointerup') {
-      const seconds = Math.max(0.016, (e.timeStamp - first.at) / 1000);
-      speed = (((e.clientY - first.y) * EACH) / seconds) * this.sign;
+    // The speed of the last sixth of a second before the finger's last movement, unless it rested before it was lifted.
+    const last = this.trail.at(-1)!;
+    while (this.trail.length > 2 && last.at - this.trail[1]!.at > 160) this.trail.shift();
+    const first = this.trail[0]!;
+    const rested = e.timeStamp - last.at > Math.max(160, this.frame * 2.5);
+    if (this.way === 'river' && !rested && e.type === 'pointerup') {
+      speed = (((last.y - first.y) * EACH) / Math.max(0.016, (last.at - first.at) / 1000)) * this.sign;
     }
     this.travel.release(speed);
     if (this.way === 'none' && e.type === 'pointerup') this.wishes.tap(e.clientX, e.clientY);

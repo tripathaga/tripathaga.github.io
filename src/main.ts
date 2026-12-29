@@ -134,6 +134,7 @@ function journey(heights: ArrayBuffer, file: RiverFile): void {
     // At rest only the water moves, and half as many pictures do for it. After a while it rests too.
     if (!moving && !dirty && last && now - last < 31) { asked = requestAnimationFrame(frame); return; }
     const ms = last ? now - last : 16;
+    hands.frame = ms;
     const seconds = Math.min(0.1, ms / 1000);
     if (moving && movedBefore && last) { measure(ms); smooth?.add(ms, now, { triangles: painter.triangles, ratio }); }
     movedBefore = moving;

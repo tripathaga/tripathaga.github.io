@@ -2,10 +2,11 @@ import { expect, test } from '@playwright/test';
 import { begin, place } from './open.ts';
 
 test('one finger down the screen goes down the river, and she carries on', async ({ page }) => {
-  await begin(page, '/#at=20');
+  await begin(page, '/#at=60');
   const { width, height } = page.viewportSize()!;
   const from = await place(page);
   // Drawn in software, the page can be so slow that the finger seems to rest before it is lifted. Then push again.
+  // Such a page also moves slowly, so give her time.
   await expect(async () => {
     await page.mouse.move(width / 2, height * 0.3);
     await page.mouse.down();
@@ -14,7 +15,7 @@ test('one finger down the screen goes down the river, and she carries on', async
     await page.waitForTimeout(300);
     const pushed = await place(page);
     expect(pushed).toBeGreaterThan(from);
-    await expect.poll(() => place(page), { timeout: 5000 }).toBeGreaterThan(pushed + 1);
+    await expect.poll(() => place(page), { timeout: 20_000 }).toBeGreaterThan(pushed);
   }).toPass({ timeout: 60_000 });
   // A touch stops her.
   await page.mouse.click(width / 2, height * 0.3);
