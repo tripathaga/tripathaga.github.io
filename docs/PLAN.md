@@ -206,7 +206,7 @@ Sizes are for what travels to the phone, compressed. **Measured** means that we 
 | Must be ready first | Is it? |
 |---|---|
 | Land heights with clear terms | **Yes.** Copernicus GLO-30, downloaded and measured |
-| The river's line | Terms are clear (OpenStreetMap). The file is **not fetched**: this work machine cannot reach the site |
+| The river's line | Terms are clear (OpenStreetMap). The file is **not fetched** yet |
 | Bhagavatam 9.9.11 and the canal's opening, Verified | **No.** Read online only. The first work of M1 |
 | One photo | **No.** None with a licence that we have read |
 | One sound of her upper course | **No** |
@@ -355,9 +355,9 @@ Where a question has a default, "go" means yes to all the defaults.
 | 9 | A licence for this public repository? Khagola has none either | None until you choose, but the river line's file must carry its own (ODbL) from M1 | M1 |
 | 10 | Who reads the Bengali and the retellings before they go out? | You for the Bengali. For the scriptures, someone you trust, before M4 | M4 |
 
-## Before M1 can finish: one thing only you can do
+## Network access for M1
 
-The machine that builds this may reach only some sites. It can reach Khagola, the land heights and the code packages. It cannot reach OpenStreetMap, Wikimedia Commons, Freesound or the Internet Archive, so the river line, the photo, the sound and the scans of old books cannot be fetched. In the project's settings, under the cloud environment, network access has to be widened, or these added: `overpass-api.de`, `commons.wikimedia.org`, `upload.wikimedia.org`, `freesound.org`, `archive.org`.
+On 2026-12-29 the owner moved the project to a cloud environment with unrestricted network access. It applies to threads started after that, so M1 is built in a new thread. **Verified:** the setting. **Not verified:** that OpenStreetMap, Wikimedia Commons, Freesound and the Internet Archive answer from there. That is the first step of M1, before any code.
 
 ## M0 record
 
