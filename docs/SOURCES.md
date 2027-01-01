@@ -422,6 +422,18 @@ No event and no hero, so these need a different kind of source: a gazetteer, a f
 | Sati's body and the places where it fell, Kalighat among them | Calcutta and beyond | L |
 | Songs and poems to her, from Vidyapati to the film songs. Many are still in copyright: name them, do not copy them | All along | L |
 
+### Five stories of Bengal, sorted by their tie to her
+
+Read on 2027-01-01 to sort them (see "Bengal in the film" in [PLAN.md](PLAN.md)). **All are still Leads.** The web pages were read through a tool that summarises, so no wording from them may be quoted yet.
+
+| Story | What was found | Still to check |
+|---|---|---|
+| The Padma in Bangladesh | 33,885 hectares lost to her between 1973 and 2026, 5,112 gained as sandbars ([bdnews24](https://bdnews24.com/bangladesh/mdn5s98nt1)) | Her boatmen, fish and songs: nothing read yet |
+| Sati and Kalighat | Brihaddharma Purana, abridged English by Syama Charan Banerji, 1915: the body falls in pieces ([35](https://www.wisdomlib.org/hinduism/book/brihaddharma-purana-abridged/d/doc376104.html)), Sati is born as Ganga and Uma ([36](https://www.wisdomlib.org/hinduism/book/brihaddharma-purana-abridged/d/doc376105.html)), Shiva has her again in Ganga ([48](https://www.wisdomlib.org/hinduism/book/brihaddharma-purana-abridged/d/doc376117.html)). The chapter numbers are those of the abridgement. The list of holy seats in [Devi Bhagavata 7.30](https://www.wisdomlib.org/hinduism/book/devi-bhagavata-purana/d/doc57287.html) does not name Kalighat; that her toes fell there is tradition (`mitra-debdebi`) | The Sanskrit, on page images. An older source for Kalighat |
+| Gaur | Port, canals and moat on her, her move to the west, politics as the main cause of the fall, the plague of 1575 ([Banglapedia](https://en.banglapedia.org/index.php/Gaur,_City)) | A second source |
+| Lakshmi | The quarrel, and Lakshmi as the river Padmavati ([Devi Bhagavata 9.6](https://www.wisdomlib.org/hinduism/book/devi-bhagavata-purana/d/doc57319.html)). [Banglapedia](https://en.banglapedia.org/index.php/Laksmi_Puja) names no river in the puja | The Sanskrit. That this Padmavati is today's Padma is our own link: Krittibas uses the name for the Padma, but no text read so far joins the two |
+| Rama's autumn puja | `krittibas-1959`, Lankakanda: on the shore of the sea, and the image is given away on the tenth day. Her name was not found in that passage | The machine-read text was searched, not every page image |
+
 ## Not verified at this stage
 
 - Except for what stands under "On the site", no verse, licence or document has been read on a page image. All of "Read online" came through a tool that summarises a page.

@@ -336,6 +336,18 @@ On 2027-01-01 the owner wrote: "also Durga Puja, Kali Puja, Sri Ram Krishna, Ben
 
 An order proposed to the owner on 2027-01-01. They said yes to Chaitanya at Nabadwip next and Ramakrishna at Dakshineswar after him, and asked for Rani Rashmoni there; the rest is not yet answered: Kali Puja with Ramprasad; Nabadwip, Katwa and Halisahar with Chaitanya; Dakshineswar and Belur with Rashmoni, Ramakrishna and Sarada; the river's own people (Behula, boatmen, hilsa, lost land); the hard history of the Hooghly (Plassey, the European towns, widow burning, the ships of workers); Ganga Sagar.
 
+**Five stories that had no place yet.** The owner asked on 2027-01-01 to sort them by how closely they are tied to Ganga, and said yes to this order and these places the same day ("Cool goes to plan"). The test was: take Ganga away, and what is left of the story? This is the closest first. It is not a go to build them; each stretch still starts on the owner's word.
+
+| | Story | Her tie to it | Where it goes |
+|---|---|---|---|
+| 1 | The Padma's life in Bangladesh | She is Ganga, her main stream. The film shows the parting, not her life after it | A full story, in the stretch of the river's own people |
+| 2 | The goddess Sati, and how Kalighat became holy | The Brihaddharma Purana has Sati born again as both Ganga and Uma, and Shiva finds her again in Ganga. Kalighat stands on Ganga's old bed | A full story, just before Ganga Sagar |
+| 3 | Gaur | The old capital lived off her, and she moved away. That is one cause of its fall; politics was the main one, and plague emptied it in 1575 | One scene, near where she parts |
+| 4 | Lakshmi Puja | None found in the puja itself. In the Devi Bhagavata one quarrel sends Ganga, Sarasvati and Lakshmi to earth as rivers, Lakshmi as Padmavati | The quarrel, told inside the Padma's story. No scene of the puja |
+| 5 | Rama's autumn puja | None found. In Krittibas he does it by the sea | One line in Durga Puja, no scene |
+
+What was read, and what must still be checked before any of it is made, is in [SOURCES.md](SOURCES.md#five-stories-of-bengal-sorted-by-their-tie-to-her).
+
 Except for Durga Puja and Kali Puja, none of these has been checked against a source yet. Where a story does not belong to Ganga herself but to another water, as may be so with Behula, the film has to say so.
 
 ### Corrections after F3
