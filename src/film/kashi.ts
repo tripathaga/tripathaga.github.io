@@ -101,7 +101,8 @@ const DUSK = colours('#1a2250', '#4a3c70', '#a85a68', '#f09a5c', '#f09a5c'), NIG
 const LIT = 613.4;
 /** Today from evening into night. First the fires that do not go out, then the night of the lamps. */
 export function tonight(p: Painter, m: Moving): void {
-  const { s, time, look, answer } = m, night = ease(600, 614, s), up = ease(625, 634.5, s), moon = ease(612, 634, s);
+  // Drawn on its own clock, before the old stories were given more time.
+  const s = m.s - 109.6, { time, look, answer } = m, night = ease(600, 614, s), up = ease(625, 634.5, s), moon = ease(612, 634, s);
   const gone = (s - 598) * 0.42 + time * 0.012, glad = answer('lamps');
   const v: View = { x: 195 - look * 60, level: mix(440, 366, up), high: mix(206, 560, up), aside: mix(-60, 0, ease(606, 617, s)) + Math.sin(s * 0.3) * 18 };
   p.sky(DUSK.map((c, i) => blend(c, NIGHT[i]!, night)), [0.18, 0.34, 0.48]);

@@ -1,11 +1,11 @@
 {
   "id": "fires-of-manikarnika",
   "kind": "place",
-  "at": 606.5,
-  "from": 598.5,
+  "at": 716.1,
+  "from": 708.1,
   "said": [
-    604.8,
-    609
+    714.4,
+    718.6
   ],
   "name": {
     "en": "The fires of Manikarnika",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        600.2,
-        604.4
+        709.8,
+        714.0
       ],
       "line": {
         "en": "Today, still in Kali yuga. At Manikarnika the dead are burned day and night.",
@@ -28,8 +28,8 @@
     },
     {
       "said": [
-        609.4,
-        613.8
+        719.0,
+        723.4
       ],
       "line": {
         "en": "The Doms tend the fires. Everyone needs them, yet many still keep away from them.",

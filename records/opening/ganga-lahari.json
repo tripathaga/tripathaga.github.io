@@ -1,48 +1,88 @@
 {
   "id": "ganga-lahari",
   "kind": "event",
-  "at": 589,
-  "from": 577.1,
+  "at": 694,
+  "from": 656.1,
   "said": [
-    587.8,
-    592.4
+    687.4,
+    692.2
   ],
   "name": {
     "en": "The poet for whom she climbed",
     "bn": "যে কবির জন্য তিনি উঠে এলেন"
   },
   "line": {
-    "en": "He sings to Ganga as a child to its mother. With each verse she climbs one step.",
-    "bn": "মায়ের কাছে শিশু যেমন, তেমনি তিনি গঙ্গাকে গান শোনান। প্রতি শ্লোকে জল ওঠে এক ধাপ।"
+    "en": "He sings to Ganga. With each verse, her water climbs one step.",
+    "bn": "তিনি গঙ্গাকে গান শোনান। প্রতি শ্লোকে জল ওঠে এক ধাপ।"
   },
   "lines": [
     {
       "said": [
-        578.8,
-        583
+        658.4,
+        662.4
       ],
       "line": {
-        "en": "Kali yuga, about 350 years ago. High on the steps sit the poet Jagannatha and Lavangi.",
-        "bn": "কলি যুগ, প্রায় ৩৫০ বছর আগে। ঘাটের উঁচু ধাপে বসে কবি জগন্নাথ আর লবঙ্গী।"
+        "en": "Kali yuga, about 350 years ago. This is the court of the emperor Shah Jahan.",
+        "bn": "কলি যুগ, প্রায় ৩৫০ বছর আগে। এটা সম্রাট শাহজাহানের সভা।"
       }
     },
     {
       "said": [
-        583.4,
-        587.4
+        662.8,
+        667.2
       ],
       "line": {
-        "en": "She is Muslim, he is a Brahman. For their marriage he has been cast out.",
-        "bn": "লবঙ্গী মুসলমান, জগন্নাথ ব্রাহ্মণ। বিয়ে করেছেন বলে তাঁকে সমাজের বাইরে করা হয়েছে।"
+        "en": "The poet Jagannatha is honoured here. They call him Panditaraja, king of scholars.",
+        "bn": "কবি জগন্নাথের এখানে খুব আদর। লোকে তাঁকে বলে পণ্ডিতরাজ।"
       }
     },
     {
       "said": [
-        592.8,
-        597
+        670,
+        674.4
       ],
       "line": {
-        "en": "So people tell it: with the last verse she came to them, and took them both.",
+        "en": "He loves Lavangi, and marries her. She is Muslim, and he is a Brahman.",
+        "bn": "তিনি ভালোবেসে বিয়ে করেন লবঙ্গীকে। লবঙ্গী মুসলমান, তিনি ব্রাহ্মণ।"
+      }
+    },
+    {
+      "said": [
+        674.8,
+        679.4
+      ],
+      "line": {
+        "en": "For that, people tell, the learned men of Kashi cast him out.",
+        "bn": "লোকে বলে, সেইজন্য কাশীর পণ্ডিতেরা তাঁকে সমাজের বাইরে করে দেন।"
+      }
+    },
+    {
+      "said": [
+        682.4,
+        686.8
+      ],
+      "line": {
+        "en": "So the two sit down high above the river, and he turns to her.",
+        "bn": "দুজনে তাই এসে বসলেন নদীর অনেক উপরের ধাপে। কবি মুখ ফেরালেন গঙ্গার দিকে।"
+      }
+    },
+    {
+      "said": [
+        692.8,
+        698
+      ],
+      "line": {
+        "en": "“I am a child, come to its mother. Do what is right.” That is in his poem, and the poem is real.",
+        "bn": "“আমি শিশু, মায়ের কাছে এসেছি। যা উচিত, তাই করো।” কবিতাটা সত্যি আছে, তাতে এ কথাও আছে।"
+      }
+    },
+    {
+      "said": [
+        699,
+        704.4
+      ],
+      "line": {
+        "en": "So people tell it: with the last verse she reached them, and took them both.",
         "bn": "লোকে এমনই বলে: শেষ শ্লোকে তিনি কাছে এলেন, আর দুজনকেই কোলে নিলেন।"
       }
     }
@@ -70,6 +110,63 @@
       "says": {
         "en": "The tale gives her this name. No document that we read speaks of her.",
         "bn": "গল্পে তাঁর এই নাম। আমাদের পড়া কোনও দলিলে তাঁর কথা নেই।"
+      }
+    },
+    {
+      "id": "shahjahan",
+      "kind": "history",
+      "name": {
+        "en": "Shah Jahan",
+        "bn": "শাহজাহান"
+      },
+      "says": {
+        "en": "Emperor in Jagannatha’s time. His son, prince Dara, was the poet’s patron.",
+        "bn": "জগন্নাথের কালের সম্রাট। তাঁর ছেলে যুবরাজ দারা ছিলেন কবির পৃষ্ঠপোষক।"
+      }
+    },
+    {
+      "id": "courtiers",
+      "name": {
+        "en": "Men of the court",
+        "bn": "সভার লোকজন"
+      },
+      "says": {
+        "en": "We drew them. Who stood there that day, no book that we read says.",
+        "bn": "এঁদের আমরা এঁকেছি। সেদিন কে কে ছিলেন, আমাদের পড়া বইয়ে নেই।"
+      }
+    },
+    {
+      "id": "hall",
+      "name": {
+        "en": "The white hall",
+        "bn": "সাদা সভাঘর"
+      },
+      "says": {
+        "en": "White stone with flowers set into it. The hall is our drawing.",
+        "bn": "সাদা পাথরে বসানো ফুল। সভাঘরটা আমাদের আঁকা।"
+      }
+    },
+    {
+      "id": "pandits",
+      "kind": "tradition",
+      "name": {
+        "en": "The learned men of Kashi",
+        "bn": "কাশীর পণ্ডিতেরা"
+      },
+      "says": {
+        "en": "In the tale they stand there at the end, and are ashamed.",
+        "bn": "গল্পের শেষে তাঁরা দাঁড়িয়ে থাকেন, আর লজ্জা পান।"
+      }
+    },
+    {
+      "id": "doors",
+      "name": {
+        "en": "The doors",
+        "bn": "দরজা"
+      },
+      "says": {
+        "en": "One after another is shut. The lane is our drawing.",
+        "bn": "একটার পর একটা বন্ধ হয়ে যায়। গলিটা আমাদের আঁকা।"
       }
     },
     {
@@ -192,8 +289,8 @@
     "bn": "লবঙ্গী সত্যিই ছিলেন কি না, আর জগন্নাথ কীভাবে মারা যান। এ নিয়ে বইয়ে বইয়ে মিল নেই, কোন ঘাট তা নিয়েও না। আমরা একে বলি তাঁর করুণার গল্প হিসেবে। মরবে বলে কেউ যেন নদীতে না নামে।"
   },
   "ours": {
-    "en": "The gate, the houses, the Moon, their faces, and Ganga standing in her water behind them.",
-    "bn": "তোরণ, বাড়িঘর, চাঁদ, দুজনের চেহারা, আর তাঁদের পিছনে জলের মধ্যে গঙ্গার দাঁড়ানো, সব আমাদের আঁকা।"
+    "en": "The white hall and the lane with its doors, the gate, the houses, the Moon, their faces, and Ganga standing in her water behind them.",
+    "bn": "সাদা সভাঘর, গলি আর তার দরজা, তোরণ, বাড়িঘর, চাঁদ, দুজনের চেহারা, আর তাঁদের পিছনে জলের মধ্যে গঙ্গার দাঁড়ানো, সব আমাদের আঁকা।"
   },
   "media": [],
   "age": {

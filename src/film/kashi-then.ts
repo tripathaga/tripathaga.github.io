@@ -3,11 +3,19 @@ import { ease, hash } from './brush.ts';
 import { blend, rgb, type Rgb } from './gl.ts';
 import type { Painter } from './painter.ts';
 import { TREES } from './plates2.ts';
+import { VOICES } from './plates6.ts';
 import { wrap } from './plain.ts';
 import { colours, horizon, level, Row, waves, type View } from './prayag.ts';
 import { touchable, type Moving } from './things.ts';
 
 /** Three stories of Kashi: a king who keeps his word, a boy on the dark steps, and a poet for whom she climbs. `s` is the second of the whole film. */
+
+/** These scenes were drawn on a clock of their own. Each pair says which second of the film is which second there, so a story can be given more time where it needs it. */
+type Clock = readonly (readonly [number, number])[];
+const read = (clock: Clock, s: number): number => { const later = clock.findIndex(([x]) => x > s), k = later < 0 ? clock.length - 1 : Math.max(1, later), [a, b] = [clock[k - 1]!, clock[k]!]; return a[1] + ((b[1] - a[1]) * (s - a[0])) / (b[0] - a[0]); };
+const BURNING: Clock = [[573, 531.1], [577.5, 533.4], [580.5, 536], [585.5, 540.6], [589.5, 543.4], [592, 545.2], [597, 549.5], [599, 551], [606.1, 555], [609, 557]];
+const STEPS: Clock = [[622, 556.6], [625.5, 558.6], [634, 566.3], [636.4, 568.4], [638.6, 570.2], [649, 570.2], [654.6, 575.6], [658, 578]];
+const VERSES: Clock = [[680, 576.6], [687.6, 582.4], [700.6, 591.8], [705.4, 595.5], [709, 599.5], [712, 602]];
 
 /** Flames over some wood, and the smoke that goes up from it. */
 function fire(p: Painter, x: number, y: number, k: number, time: number, seed: number, alpha: number, leap = 1): void {
@@ -18,7 +26,7 @@ function fire(p: Painter, x: number, y: number, k: number, time: number, seed: n
 const ASH = colours('#0c1030', '#2a2450', '#6a3c58', '#b0604e', '#b0604e'), HEAVEN = colours('#5a86c0', '#b8b4cc', '#f8cf9c', '#ffebb8', '#ffebb8');
 /** Treta yuga. The king who gave everything away keeps the burning ground. His queen brings their son. Then heaven opens. */
 export function burning(p: Painter, m: Moving): void {
-  const { s, time, look, answer } = m, open = ease(545.2, 549.5, s), rise = ease(547.5, 550.5, s), near = ease(533, 546, s) * (1 - ease(545.5, 553, s));
+  const s = read(BURNING, m.s), { time, look, answer } = m, open = ease(545.2, 549.5, s), rise = ease(547.5, 550.5, s), near = ease(533, 546, s) * (1 - ease(545.5, 553, s));
   const v: View = { x: 195 - look * 60, level: 452, high: 250, aside: mix(-90, 0, ease(531, 541, s)) + Math.sin(s * 0.4) * 14 };
   p.near(195, 560, 1 + 0.2 * near, near);
   p.sky(ASH.map((c, i) => blend(c, HEAVEN[i]!, open)), [0.2, 0.38, 0.535]);
@@ -37,11 +45,14 @@ export function burning(p: Painter, m: Moving): void {
   for (let i = 0; i < 5; i++) row.put([-760, 700, -1180, 1240, 420][i]!, 2.1 + hash(i, 5) * 0.5, 130, (q) => { p.plate('wood', { x: q.x, y: q.y, sx: q.size, sy: q.size }, { fog: fog(2.4) }); });
   for (let i = 0; i < 8; i++) { const side = i % 2 ? 1 : -1; row.put(side * (1050 + (i >> 1) * 330), 2.75, 200, (q) => { p.plate('broad', { x: q.x, y: q.y, sx: 1, sy: 1 }, { part: [i % TREES, TREES], size: 330 * q.size, fog: [haze, 0.6] }); }); }
   // He stands at his fire. She comes from the other side, and sits down with the boy.
-  const come = ease(536, 540.6, s), turn = ease(541.5, 544.5, s), kx = mix(-108, -88, turn);
+  const come = ease(536, 540.6, s), turn = ease(541.5, 544.5, s), arrive = ease(573.5, 578.5, m.s), kx = mix(mix(-250, -108, arrive), -88, turn), stoop = arrive * (1 - ease(583, 584.5, m.s));
+  // Until she comes he tends the fire, and sparks go up from it.
+  const stir = stoop * (0.5 + 0.5 * Math.sin(m.s * 2.4));
   row.put(20, 1.5, 120, (q) => { const k = 1.12 * q.size; p.plate('pyre', { x: q.x, y: q.y, sx: k, sy: k }, { fog: [haze, 0.1] }); fire(p, q.x, q.y, k * 0.8, time, 50, 1 - open, 1 + answer('fires') * 0.6);
+    for (let i = 0; i < 18; i++) { const u = (hash(i, 60) + time * 0.5) % 1; p.glow(q.x + Math.sin(u * 7 + i) * 30 * u * k + (hash(i, 61) - 0.5) * 40 * k, q.y - (30 + u * 260) * k, 4.5 * k, '#ffc070', (0.3 + 0.7 * stir) * (1 - u) * (1 - open)); }
     // Where the fire was, flowers.
     for (let i = 0; i < 16; i++) p.glow(q.x + (hash(i, 30) - 0.5) * 130 * k, q.y - (8 + hash(i, 31) * 30) * k, 15 * k, ['#ff9a8a', '#fff6e0', '#ffc24a'][i % 3]!, open * 0.9); });
-  row.put(kx, 1.16, 90, (q) => { const k = 1.34 * q.size; p.oval(q.x, q.y, 46 * k, 8 * k, rgb('#140a18'), 0.4); p.glow(q.x, q.y - 120 * k, 170 * k, '#ffe6a8', open * 0.35, 1, undefined, 0); p.plate('harishchandra', { x: q.x, y: q.y, sx: k, sy: k * (1 + Math.sin(time * 1.3) * 0.004) }); touchable('harishchandra', q.x, q.y - 120 * k, 54 * k); });
+  row.put(kx, 1.16, 90, (q) => { const k = 1.34 * q.size; p.oval(q.x, q.y, 46 * k, 8 * k, rgb('#140a18'), 0.4); p.glow(q.x, q.y - 120 * k, 170 * k, '#ffe6a8', open * 0.35, 1, undefined, 0); p.plate('harishchandra', { x: q.x + stir * 5 * k, y: q.y - (arrive > 0 && arrive < 1 ? Math.abs(Math.sin(m.s * 3.4)) * 5 * k : 0), sx: k, sy: k * (1 + Math.sin(time * 1.3) * 0.004) }); touchable('harishchandra', q.x, q.y - 120 * k, 54 * k); });
   row.put(mix(430, 84, come), 1.13, 110, (q) => { const k = 1.3 * q.size, walk = come > 0 && come < 1 ? Math.abs(Math.sin(s * 4.4)) * 5 : 0; p.oval(q.x, q.y, 70 * k, 9 * k, rgb('#140a18'), 0.4); const sit = ease(0.8, 1, come);
     p.plate('walkers', { x: q.x, y: q.y - walk, sx: -1, sy: 1 }, { part: [1, 4], size: 196 * k, alpha: 1 - sit });
     p.plate('queen', { x: q.x, y: q.y, sx: -k, sy: k }, { alpha: sit * (rise < 1 ? 1 : 0) }); p.plate('queenGlad', { x: q.x, y: q.y, sx: -k, sy: k }, { alpha: rise });
@@ -49,6 +60,8 @@ export function burning(p: Painter, m: Moving): void {
   // The boy stands up, young and well.
   if (rise > 0) row.put(4, 1.06, 60, (q) => { const k = 1.25 * q.size, hop = Math.abs(Math.sin(time * 4)) * 12 * ease(549.5, 551, s); p.glow(q.x, q.y - 70 * k, 130 * k, '#fff2c0', 0.5 * rise, 1, undefined, 0); p.plate('rohita', { x: q.x, y: q.y - hop, sx: k, sy: k * mix(0.6, 1, rise) }, { alpha: rise }); touchable('rohita', q.x, q.y - 70 * k, 50 * k); });
   row.draw();
+  // They know each other.
+  const know = ease(587.6, 589, m.s) * (1 - ease(592, 594, m.s)); p.glow(200, 560, 210, '#ffe0a8', 0.5 * know, 0.8, undefined, 0);
   if (open > 0) {
     const y = mix(150, 352, open) + Math.sin(time * 0.9) * 5;
     for (let i = 0; i < 9; i++) { const a = -2.7 + (i / 8) * 2.26, l = 420, c = (k: number) => [...rgb('#fff0b8'), k]; p.light([195 + Math.cos(a) * 60, y - 90, ...c(0.1 * open), 195 - Math.cos(a) * l - 50, y - Math.sin(a) * l, ...c(0), 195 - Math.cos(a) * l + 90, y - Math.sin(a) * l, ...c(0)]); }
@@ -63,11 +76,13 @@ export function burning(p: Painter, m: Moving): void {
 const BLACK = colours('#03050f', '#070c20', '#101a38', '#1a2444', '#1a2444'), PALE = colours('#25386a', '#6a6a9c', '#d89a94', '#ffd0a0', '#ffd0a0');
 /** About five hundred years ago, before it is light. A boy lies on the steps where the teacher comes down to bathe. */
 export function steps(p: Painter, m: Moving): void {
-  const { s, time, look, answer } = m, dawn = ease(568.5, 577, s), N = 6, W = 50, H = 31, X0 = 20 - look * 30, Y0 = 428;
+  const s = read(STEPS, m.s), { time, look, answer } = m, dawn = ease(635, 651, m.s), clasp = ease(643.1, 643.8, m.s) * (1 - ease(648, 648.6, m.s)), N = 6, W = 50, H = 31, X0 = 20 - look * 30, Y0 = 428;
   const top = (k: number) => Y0 + k * H, edge = (k: number) => X0 + k * W;
   const u = Math.min(5, ease(558.5, 562, s) * 2 + ease(561.5, 566.6, s) * 3), k0 = Math.floor(u), part = ease(0.35, 1, u - k0), at = k0 + part;
   const met = ease(566.3, 567, s), sits = ease(568.6, 570.6, s), spun = ease(570.2, 576, s), near = ease(561, 566, s) * (1 - ease(569.5, 575, s));
   p.near(236, 560, 1 + 0.34 * near, near);
+  // The eye goes a little to the left, to those who come down the steps.
+  p.camera.x += 74 * ease(636.6, 640, m.s) * (1 - ease(646, 651, m.s));
   p.sky(BLACK.map((c, i) => blend(c, PALE[i]!, dawn)), [0.25, 0.5, 0.72]);
   const n = Math.round(60 * Math.min(2, p.wide / 195));
   for (let i = 0; i < n; i++) p.glow(195 + (hash(i, 1) - 0.5) * p.wide * 2.1 - look * 10, hash(i, 2) * 600, 1.6 + hash(i, 3) * 2, '#e8eeff', (1 - dawn) * (0.25 + 0.75 * Math.sin(time * (0.8 + hash(i, 4)) + i) ** 2));
@@ -96,13 +111,16 @@ export function steps(p: Painter, m: Moving): void {
   for (let i = 0; i < 7; i++) p.glow(lampX + 40 + Math.sin(time * 2 + i) * 6, wy + 12 + i * 14, 40 - i * 3, '#ffb060', 0.32 * glow * ease(561, 566, s) * (1 - i / 8), 0.24, undefined, 0);
   // The boy lies on the fifth step. Then he sits, with his hands together.
   const bx = edge(5) - W * 0.5 + 6, by = top(5);
-  p.plate('kabirLies', { x: bx, y: by + 1, sx: 0.92, sy: 0.92 * (1 + Math.sin(time * 1.5) * 0.015) }, { alpha: 1 - ease(0.3, 0.9, sits), fog: [rgb('#0c0e26'), 0.55 * (1 - ease(560, 565, s))] });
-  if (sits > 0) { p.glow(bx, by - 60, 150, '#ffe2a0', 0.4 * sits * (1 + answer('kabir')), 1, undefined, 0); p.plate('kabirSits', { x: bx, y: by + 1, sx: 0.94, sy: 0.94 }, { alpha: ease(0.1, 0.7, sits) }); }
+  p.plate('kabirLies', { x: bx, y: by + 1, sx: 0.92, sy: 0.92 * (1 + Math.sin(time * 1.5) * 0.015) }, { alpha: 1 - ease(0.3, 0.9, sits), fog: [rgb('#0c0e26'), 0.4 * (1 - ease(560, 565, s))] });
+  if (sits > 0) { p.glow(bx, by - 60, 150, '#ffe2a0', 0.4 * sits * (1 + answer('kabir')), 1, undefined, 0); p.plate('kabirSits', { x: bx, y: by + 1, sx: 0.94, sy: 0.94 }, { alpha: ease(0.1, 0.7, sits) * (1 - clasp) }); }
   touchable('kabir', bx, by - 34, 50);
   // Ramananda comes down, one step at a time, and stands still when his foot meets somebody.
-  const back = ease(567, 569, s), rx = edge(at) - W * 0.5 - 6 - back * 40, ry = top(at) - Math.sin(part * 3.14) * 9 * (u < 5 ? 1 : 0) - back * H * 0.9;
-  const ramX = rx, ramY = ry; p.plate('ramananda', { x: ramX, y: ramY, sx: 0.98, sy: 0.98 }, { fog: [blend(rgb('#0c0e26'), rgb('#c08a80'), dawn), 0.2 * (1 - near)] });
-  const lx = ramX + 68, ly = ramY - 148; p.glow(lx, ly, 190, '#ffb050', 0.42 * glow, 1, undefined, 0); p.glow(lx, ly - 3, 11 + Math.sin(time * 11) * 0.8, '#fff2c0', 1, 1.7); touchable('ramananda', ramX, ramY - 120, 56);
+  const back = ease(567, 569, s) * (1 - ease(641.4, 643.4, m.s)) + ease(647.8, 650, m.s), rx = edge(at) - W * 0.5 - 6 - back * 40, ry = top(at) - Math.sin(part * 3.14) * 9 * (u < 5 ? 1 : 0) - back * H * 0.9;
+  const ramX = rx, ramY = ry; p.plate('ramananda', { x: ramX, y: ramY, sx: 0.98, sy: 0.98 }, { alpha: 1 - clasp, fog: [blend(rgb('#0c0e26'), rgb('#c08a80'), dawn), 0.2 * (1 - near)] });
+  // By the first light people have come, of both faiths, and none of them likes it. He takes the boy in his arms.
+  const crowd = ease(637.6, 640.6, m.s) * (1 - ease(645.5, 649, m.s)); if (crowd > 0) for (let i = 0; i < 6; i++) { const k = 1 - Math.floor(i / 2) * 2 + (i % 2), x = edge(k) - W * 0.5 - (1 - crowd) * 210, talk = Math.max(0, Math.sin(time * 3 + i * 1.9)) * 3; if (x > 195 - p.wide - 60) p.plate('talkers', { x, y: top(Math.max(flat, k)) - talk - Math.abs(Math.sin(m.s * 4 + i)) * 4 * Math.sin(crowd * 3.14), sx: 1, sy: 1 }, { part: [[0, 2, 1, 3, 4, 5][i]!, VOICES], size: 186, alpha: Math.min(1, crowd * 3), fog: [blend(rgb('#141430'), rgb('#a87a80'), dawn), 0.2] }); if (i % 2 === 0) touchable('dismayed', x, top(k) - 100, 46); }
+  if (clasp > 0) { const cx = bx - 16, cy = by + 1; p.glow(cx + 10, cy - 130, 260, '#ffe6b0', 0.55 * clasp, 1, undefined, 0); p.plate('embrace', { x: cx, y: cy, sx: 0.98, sy: 0.98 * (1 + Math.sin(time * 1.3) * 0.005) }, { alpha: clasp }); touchable('ramananda', cx, cy - 120, 50); }
+  const lx = ramX + 68, ly = ramY - 148; p.glow(lx, ly, 190, '#ffb050', 0.42 * glow * (1 - clasp), 1, undefined, 0); p.glow(lx, ly - 3, 11 + Math.sin(time * 11) * 0.8, '#fff2c0', 1 - clasp, 1.7); touchable('ramananda', ramX, ramY - 120, 56);
   // The name goes out from where they touched.
   const said = Math.max(met * (1 - ease(573, 576, s)), answer('name')); if (said > 0) for (let i = 0; i < 5; i++) { const q = (i / 5 + time * 0.2) % 1; p.ring(bx, by - 30, 14 + q * 300, 2.2, '#ffe2a0', said * (1 - q) * 0.4); }
   if (met > 0) { p.glow(bx, by - 20, 120, '#fff0c0', (met - ease(567.2, 569, s)) * 0.8, 1, undefined, 0); touchable('name', bx + 70, by - 110, 40); }
@@ -119,7 +137,7 @@ export function steps(p: Painter, m: Moving): void {
 const MAUVE = colours('#101436', '#3a2c60', '#90507a', '#e88a78', '#e88a78'), STAR = colours('#060a22', '#131a48', '#2c3270', '#5a5490', '#5a5490');
 /** About three hundred and fifty years ago. The poet sings to her from the highest step, and with each verse she climbs one. */
 export function verses(p: Painter, m: Moving): void {
-  const { s, time, look, answer } = m, night = ease(577, 590, s), N = 13, TOP = 430, H = 20;
+  const s = read(VERSES, m.s), { time, look, answer } = m, night = ease(577, 590, s), N = 13, TOP = 430, H = 20;
   // Each verse is one step, and between two of them she waits.
   const t = Math.min(N, Math.max(0, (s - 582.4) / 0.72)), step = Math.floor(t), climb = Math.min(N, step + ease(0.25, 0.9, t - step)), takes = ease(591.4, 595.5, s), on = ease(595, 599, s);
   const near = ease(578, 590, s), ly = TOP + N * H - climb * H + 4 - takes * 26;

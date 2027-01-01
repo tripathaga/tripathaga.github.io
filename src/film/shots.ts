@@ -44,7 +44,8 @@ export const NEEDS: readonly PlateName[] = ['foot', 'shell', 'crack', 'vimana', 
   'altar', 'jahnu', 'handOld', 'peaks', 'deodar', 'sangam', 'sage', 'woman', 'handNew', 'broad', 'boat', 'low', 'grove', 'maitreya', 'vidura', 'deer', 'town', 'steps', 'gates', 'folk', 'today', 'priest',
   'dolphin', 'gharial', 'hut', 'melons', 'reeds', 'king', 'kingSpeaks', 'devi', 'archer', 'youth', 'city', 'balarama', 'mound', 'forest', 'ferry', 'sita', 'palms',
   'fort', 'trunk', 'walkers', 'ashram', 'pushpaka', 'swan', 'harsha', 'harshaPlain', 'diadem', 'hall', 'heap', 'monkey', 'tents', 'bathers', 'pours',
-  'houses', 'parasol', 'harishchandra', 'queen', 'queenGlad', 'rohita', 'gods', 'ramananda', 'kabirLies', 'kabirSits', 'poet', 'pyre', 'wood', 'tends', 'gateway'];
+  'houses', 'parasol', 'harishchandra', 'queen', 'queenGlad', 'rohita', 'gods', 'ramananda', 'kabirLies', 'kabirSits', 'poet', 'pyre', 'wood', 'tends', 'gateway',
+  'bay', 'raja', 'rajaPlain', 'asks', 'mother', 'buyer', 'keeper', 'loom', 'talkers', 'embrace', 'arch', 'emperor', 'courtiers', 'reciter', 'pair', 'doors'];
 
 /** Going to another time: from where, how far on, and whether it is back. The film itself already stands where it goes. */
 export interface Trip { from: number; t: number; back: boolean }
@@ -103,7 +104,8 @@ const WAY: readonly { to: number; over: number; draw: (p: Painter, m: Moving) =>
   { to: 209.8, over: 0, draw: leaves }, { to: 238.6, over: 1.4, draw: plain }, { to: 302, over: 0, draw: shantanu }, { to: 343.5, over: 1.2, draw: hastina },
   { to: 356.6, over: 1.1, draw: ferry }, { to: 367.4, over: 1.4, draw: prays }, { to: 378.2, over: 1.5, draw: crossed }, { to: 389.4, over: 1.4, draw: nowadays },
   { to: 408.9, over: 1.2, draw: then('meeting') }, { to: 428, over: 1.4, draw: then('walk') }, { to: 447.9, over: 1.2, draw: then('flight') }, { to: 469.1, over: 1.2, draw: then('gives') }, { to: 487, over: 1.6, draw: then('tents') }, { to: 507.2, over: 1.6, draw: then('bathe') },
-  { to: 531.1, over: 1.2, draw: then('kashi') }, { to: 556.1, over: 1.2, draw: then('burning') }, { to: 577.1, over: 1.2, draw: then('steps') }, { to: 598.5, over: 1.2, draw: then('verses') }, { to: Infinity, over: 0, draw: then('tonight') },
+  { to: 531.1, over: 1.2, draw: then('kashi') }, { to: 546.8, over: 1.3, draw: then('gift') }, { to: 559.2, over: 1.3, draw: then('exile') }, { to: 573.6, over: 1.3, draw: then('parting') }, { to: 606.1, over: 1.2, draw: then('burning') },
+  { to: 622.6, over: 1.3, draw: then('loom') }, { to: 656.1, over: 1.2, draw: then('steps') }, { to: 669, over: 1.3, draw: then('court') }, { to: 681.4, over: 1.3, draw: then('lane') }, { to: 708.1, over: 1.2, draw: then('verses') }, { to: Infinity, over: 0, draw: then('tonight') },
 ];
 
 /** One scene, with a camera of its own. What is seen from near is also touched there. */

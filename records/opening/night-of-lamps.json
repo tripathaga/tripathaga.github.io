@@ -1,11 +1,11 @@
 {
   "id": "night-of-lamps",
   "kind": "event",
-  "at": 627,
-  "from": 615.4,
+  "at": 736.6,
+  "from": 725.0,
   "said": [
-    620.6,
-    625.2
+    730.2,
+    734.8
   ],
   "name": {
     "en": "The night of the lamps",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        615.8,
-        620.2
+        725.4,
+        729.8
       ],
       "line": {
         "en": "Once a year, at the full Moon of the month of Kartik, every ghat is lit.",
@@ -28,8 +28,8 @@
     },
     {
       "said": [
-        625.6,
-        630
+        735.2,
+        739.6
       ],
       "line": {
         "en": "People set lamps on her water too, and she carries them away.",
@@ -38,8 +38,8 @@
     },
     {
       "said": [
-        630.6,
-        635.4
+        740.2,
+        745.0
       ],
       "line": {
         "en": "Burning ground and festival, one bank, one river. And she goes on, towards the sea.",

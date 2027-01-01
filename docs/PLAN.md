@@ -10,7 +10,7 @@ Last updated 2027-01-01. **Status: on 2026-12-29 the owner chose a film that the
 | F2. The film: from the chariot to Haridwar | Jahnu drinks her, Devprayag, the hands that lift you, and Haridwar with four times that a finger on the sky turns | Published and **approved 2027-01-01** ([record](#f2-record)) |
 | F3. The film: down the plain | A lamp from Haridwar, the wide river, Shantanu and Ganga, Hastinapura with three times, and Sita's crossing | Published, corrected and **approved 2027-01-01** ([record](#f3-record)) |
 | F4. The film: Prayag | The brown and the green water meet, Rama hears them, he and Sita fly home, King Harsha gives everything away, the city of tents, and the bath at dawn | Published and **approved 2027-01-01** ([record](#f4-record)) |
-| F5. The film: Kashi | The curve of ghats at dawn, King Harishchandra at the burning ground, Kabir on the dark steps, the poet for whom she climbed, the fires of Manikarnika, and the night of the lamps | Published 2027-01-01, waits for the owner's word ([record](#f5-record)) |
+| F5. The film: Kashi | The curve of ghats at dawn, King Harishchandra at the burning ground, Kabir on the dark steps, the poet for whom she climbed, the fires of Manikarnika, and the night of the lamps | Published 2027-01-01. The owner: "The stories feel rushed. The first 3. The modern world is OK". The three old stories were then given two to three times their length, and wait for the owner's word ([record](#f5-record)) |
 | F6 and on. The rest of the film | From Kashi to the sea, in the same style, one stretch per thread | Go given 2027-01-01. Starts after the word on F5 |
 | M2. The whole journey | From Vamana's toe to Gangasagar and below | Not started |
 | M3. The time slider | Three stretches of time, the changing land, Kali's sky | Not started |
@@ -67,11 +67,11 @@ What the owner asked for on 2026-12-29, in their words: "a whole ass movie", wit
 | A city of tents | 469 to 487 | Every winter, in the month of Magha, people come to live here and bathe each day. | Allahabad gazetteer, Press Information Bureau 2025, Newslaundry |
 | Where three meet | 487 to 507 | A third river joins them here, people say, and nobody sees her: Sarasvati. | The district's page, as tradition |
 | Kashi | 507 to 531 | Here she turns round and flows north, back towards the mountains. | Kashi Khanda 30.1 to 30.16, Benares gazetteer, the district's page |
-| The king who kept his word | 531 to 556 | Then the gods come down. Flowers fall, and the boy stands up, alive. | Markandeya Purana 7.1, 8.4, 8.24, 8.103 to 8.114, 8.171 to 8.183 and 8.237 to 8.247 |
-| Kabir on the dark steps | 556 to 577 | The teacher's foot touches him. "Ram, Ram!" he cries. That word is what the boy came for. | Westcott 1907, as tradition, Benares gazetteer |
-| The poet for whom she climbed | 577 to 598 | He sings to Ganga as a child to its mother. With each verse she climbs one step. | Ganga Lahari 24, its editor of 1956, as tradition, Krishnamachariar 1937 |
-| The fires of Manikarnika | 598 to 615 | Whoever dies in Kashi goes free, says the old book of this city. | Kashi Khanda 30.10 to 30.14, Benares gazetteer, The National 2022 |
-| The night of the lamps | 615 to 636 | In 2026 there were about 11 lakh lamps, 1.1 million. The night is called Dev Deepavali. | Akashvani News 2026 |
+| The king who kept his word | 531 to 606 | Then the gods come down. Flowers fall, and the boy stands up, alive. | Markandeya Purana 7.1 and 7.27 to 7.55, 8.3 to 8.114, 8.171 to 8.197 and 8.229 to 8.247 |
+| Kabir on the dark steps | 606 to 656 | The teacher's foot touches him. "Ram, Ram!" he cries. That word is what Kabir came for. | Westcott 1907, as tradition, Benares gazetteer |
+| The poet for whom she climbed | 656 to 708 | He sings to Ganga. With each verse, her water climbs one step. | Ganga Lahari 24, its editor of 1956, as tradition, Krishnamachariar 1937 |
+| The fires of Manikarnika | 708 to 725 | Whoever dies in Kashi goes free, says the old book of this city. | Kashi Khanda 30.10 to 30.14, Benares gazetteer, The National 2022 |
+| The night of the lamps | 725 to 746 | In 2026 there were about 11 lakh lamps, 1.1 million. The night is called Dev Deepavali. | Akashvani News 2026 |
 
 **How it is made.** There are no picture files. The phone paints every drawing itself from our code (`src/film/plates.ts`), and then only moves them. The film is a function of one number, the second it is at, so a finger can move it either way. The moments are records in `records/opening/`, in the same format as all others, with seconds of film where the river has kilometres.
 
@@ -187,6 +187,16 @@ The stretch was chosen by us: Kashi alone, from the turn to the north at dawn to
 - The Kashi Khanda was read in a Hindi translation, not in Sanskrit, so none of its verses is shown.
 - That the burning ground of Harishchandra lay on her bank: the chapter does not name her, and the record says so. On which ghat Kabir lay, and whether Lavangi lived: nobody knows, and the records say so.
 - How many ghats there are: 88 by the district, 84 by Akashvani. Both are given.
+
+**The stories were too short.** On 2027-01-01 the owner said: "The stories feel rushed. The first 3. The modern world is OK". The three old stories had 21 to 25 seconds each, and two of them began in the middle. Each now begins at its beginning, and has the time for it:
+
+- King Harishchandra, 25 to 75 seconds: new are the gift of his kingdom, the walk to Kashi, and how the queen, the boy and at last he himself are sold. The night at the burning ground has twice its time.
+- Kabir, 21 to 50 seconds: new are his loom, the people who mock him, and those of both faiths who come to ask, until Ramananda takes him in his arms.
+- The poet, 21 to 52 seconds: new are the court of Shah Jahan, and the lane where the doors shut before the two. The verses and the climbing water have more time.
+
+Today's Kashi has not changed, it only comes later. The film is now 746 seconds. What follows from it: an old story needs about 50 to 75 seconds, with who it is and why it happens at its start. The other old stories of the film were not measured against this.
+
+Verified: the new pages of the Markandeya Purana and of Westcott on page images. No sudden changes, by the same measure as above, and by strips of frames at 390x844 and 720x405. Loudness by recording seconds 528 to 746 without a loudspeaker: the highest peak is 0.62 of 1. Drawing calls in the new scenes: 56 to 163 in one picture on the phone size. Not verified: whether the pace now feels right, how smooth it is on the Galaxy F16, how it sounds, and the new Bengali, which no one but its writer has read.
 
 **Left out for now**, and to be told: Chaitanya at Kashi, Tulsidas, Ravidas, Trailanga Swami, Dashashvamedha, who built the ghats (Ahilyabai and others), the temples broken and built again and the mosque at Panchaganga, 1781 and Chet Singh, the weavers, Sarnath, and the state of her water here. They can come as more times of this place.
 
