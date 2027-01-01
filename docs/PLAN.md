@@ -54,8 +54,8 @@ What the owner asked for on 2026-12-29, in their words: "a whole ass movie", wit
 | The eighth | 269 to 283 | The eighth time he cries: do not kill him! | Adi Parva 98.16 to 98.19, 99.46 |
 | Given back | 283 to 298 | He is their son, Bhishma. She gives him back to the king. | Adi Parva 100.23 to 100.34 |
 | Hastinapura: Balarama's plough | 298 to 315 | He drags the city towards Ganga. It reels like a boat. | Bhagavatam 10.68.41 to 10.68.54 |
-| Hastinapura: the river came | 315 to 327 | Long after, the river took the city away. | Bhagavatam 9.22.40, Lal's excavation report |
-| Hastinapura: today | 327 to 343 | Today a mound is left of it. She has moved away. | Meerut gazetteer, Lal's report |
+| Hastinapura: the river came | 315 to 327 | Early in Kali yuga, the age we still live in, the river took the city. | Bhagavatam 9.22.40, Lal's excavation report |
+| Hastinapura: today | 327 to 343 | Today, still in Kali yuga, a mound is left of it. She has moved away. | Meerut gazetteer, Lal's report |
 | Sita asks her | 343 to 376 | In the middle of the river Sita asks Ganga: bring us home. | Ayodhya Kanda 52.80 to 52.86 |
 | The crossing today | 376 to 388 | People say that Rama crossed here. A platform marks the spot. | The district's page, as tradition |
 
@@ -158,9 +158,10 @@ Asked for by the owner on 2027-01-01, for the whole film: softer changes between
 
 **Yugas.** The owner, 2027-01-01: Hastinapura, the Ramayana and the present are different yugas. "One can choose a yuga and the story will smoothly go there and restart again and then come back to present", and "not manually". Built the same day, and waiting for the owner's word:
 
-- Today is home. At Haridwar, Hastinapura and Shringaverapura the film arrives today, and a small moon stands for each time: the end of Dvapara, Kali in 1854 and today; Dvapara, Kali and today; Treta and today.
+- Today is home. At Haridwar, Hastinapura and Shringaverapura the film arrives today, and a small moon stands for each time. Under it stand its yuga and which part of it, because today is Kali yuga too (owner, 2027-01-01): Dvapara in its last days, Kali in 1854, Kali today; Dvapara, Kali in its early days, Kali today; Treta, Kali today.
 - One tap, and days and nights fly by over the picture while it melts into that time. The story plays from its beginning. When it is over the film comes back to today by itself. The same tap starts the story again.
 - Who chooses nothing is taken through the times in order, in the same way. This was our recommended answer to the one open question, not yet confirmed by the owner.
+- The phone's screen does not go dark while the film is open (owner, 2027-01-01), by the browser's own wake lock. It asks nothing. Ten minutes after the last touch or movement it lets go, and a phone that saves its battery may refuse.
 - Dragging the sky to change the time is gone. A sideways finger looks around there, as everywhere.
 - The film is 388 seconds long now. After Sita's prayer it returns to today's Shringverpur, a new moment.
 - Which yuga each story belongs to was read on page images of the Bhagavatam: 9.10.52 (Rama, Treta), 1.4.14 with 9.22.21 (Shantanu, Dvapara), 12.2.33 with 3.4.33 to 3.4.36 (Vidura, when Dvapara has just ended). The stories before Haridwar carry no yuga, because we have not read one for them.

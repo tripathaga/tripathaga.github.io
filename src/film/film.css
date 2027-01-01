@@ -51,10 +51,11 @@ body:not(.title) #hint { top: 12%; bottom: auto; text-shadow: 0 1px 10px #000; }
 #times .lit { fill: #fff4d6; stroke: none; }
 #times [aria-current] svg { transform: scale(1.3); filter: drop-shadow(0 0 7px #ffe9b0) drop-shadow(0 0 3px rgb(20 16 40 / .7)); }
 #times span { font: 400 16px/1.2 Tiro, Georgia, serif; white-space: nowrap; text-shadow: 0 1px 8px #1c1230, 0 0 3px #1c1230; }
+#times small { display: block; font-size: 14px; text-align: center; }
 #times [aria-current] span { color: var(--gold); }
 #times { transition: opacity .5s; }
 body:not(.choose):not(.awake) #times, .called #times { opacity: 0; pointer-events: none; }
-body:has(#times:not([hidden])) #tip, body:not(.title):has(#times:not([hidden])) #hint { top: calc(var(--top) + 122px); }
+body:has(#times:not([hidden])) #tip, body:not(.title):has(#times:not([hidden])) #hint { top: calc(var(--top) + 138px); }
 #steps { top: var(--top); left: var(--left); min-height: 48px; padding: 0 8px; font-size: 15px; text-decoration: underline; text-underline-offset: 4px; }
 #hint svg { width: 20px; animation: down 2.4s infinite ease-in-out; }
 @keyframes come { from { opacity: 0; } }

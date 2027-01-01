@@ -22,19 +22,23 @@
         381.4
       ],
       "line": {
-        "en": "Back to today. The village here is called Shringverpur.",
-        "bn": "আবার আজকের দিনে। এই গ্রামের নাম শৃঙ্গবেরপুর।"
+        "en": "Back to today, in Kali yuga. The village here is called Shringverpur.",
+        "bn": "আবার আজকের দিনে, কলি যুগে। এই গ্রামের নাম শৃঙ্গবেরপুর।"
       }
     }
   ],
   "age": {
     "name": {
-      "en": "Today",
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "today",
       "bn": "আজ"
     },
     "go": {
-      "en": "And back to today.",
-      "bn": "আবার আজকের দিনে।"
+      "en": "And back to today. It is still Kali yuga.",
+      "bn": "আবার আজকের দিনে। এখনও কলি যুগ।"
     }
   },
   "things": [

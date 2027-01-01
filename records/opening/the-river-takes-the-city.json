@@ -12,8 +12,8 @@
     "bn": "নদী শহর নিল"
   },
   "line": {
-    "en": "Long after, in Kali, our own age, the river took the city.",
-    "bn": "অনেক কাল পরে, আমাদের এই কলিযুগে, নদী শহরটাকে নিয়ে গেল।"
+    "en": "Early in Kali yuga, the age we still live in, the river took the city.",
+    "bn": "কলি যুগের শুরুর দিকে নদী শহরটাকে নিয়ে গেল। আমরা আজও সেই যুগেই।"
   },
   "things": [
     {
@@ -143,6 +143,21 @@
         },
         "url": "https://archive.org/details/sidc-shrimad-bhagavata-mahapurana-shridhari-tika-shridh/page/n1471"
       }
+    },
+    {
+      "kind": "shastra",
+      "says": {
+        "en": "Nemichakra is the sixth king after Parikshit, who ruled when Krishna had gone: Janamejaya, Shatanika, Sahasranika, Ashvamedhaja, Asimakrishna, Nemichakra. Many more kings follow him before the line ends in Kali. So we say: early in Kali.",
+        "bn": "কৃষ্ণ চলে যাওয়ার পর রাজা ছিলেন পরীক্ষিৎ। তাঁর পর ষষ্ঠ রাজা নেমিচক্র: জনমেজয়, শতানীক, সহস্রানীক, অশ্বমেধজ, অসীমকৃষ্ণ, নেমিচক্র। তাঁর পরেও অনেক রাজা, তারপর কলিতেই বংশ শেষ। তাই আমরা বলেছি, কলির শুরুর দিকে।"
+      },
+      "source": {
+        "id": "bhagavata-1950",
+        "ref": {
+          "en": "Bhagavatam 9.22.36 to 9.22.45, numbered as in the Nirnaya Sagar Press edition, Bombay 1950",
+          "bn": "ভাগবত ৯.২২.৩৬ থেকে ৯.২২.৪৫, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৯৫০) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/sidc-shrimad-bhagavata-mahapurana-shridhari-tika-shridh/page/n902"
+      }
     }
   ],
   "unknown": {
@@ -159,9 +174,13 @@
       "en": "Kali yuga",
       "bn": "কলি যুগ"
     },
+    "when": {
+      "en": "its early days",
+      "bn": "শুরুর দিক"
+    },
     "go": {
-      "en": "On to Kali yuga, the fourth age.",
-      "bn": "এবার কলিতে, চতুর্থ যুগে।"
+      "en": "On to the early days of Kali yuga, the fourth age.",
+      "bn": "এবার চতুর্থ যুগ কলির শুরুর দিকে।"
     }
   }
 }

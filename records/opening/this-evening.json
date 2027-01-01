@@ -4,8 +4,8 @@
   "at": 188.5,
   "from": 182.5,
   "said": [
-    185.5,
-    192
+    186,
+    192.4
   ],
   "name": {
     "en": "The evening lamps",
@@ -110,12 +110,28 @@
   "media": [],
   "age": {
     "name": {
-      "en": "Today",
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "today",
       "bn": "আজ"
     },
     "go": {
-      "en": "And back to today.",
-      "bn": "আবার আজকের দিনে।"
+      "en": "And back to today. It is still Kali yuga.",
+      "bn": "আবার আজকের দিনে। এখনও কলি যুগ।"
     }
-  }
+  },
+  "lines": [
+    {
+      "said": [
+        182.6,
+        185.8
+      ],
+      "line": {
+        "en": "Today. It is still Kali yuga.",
+        "bn": "আজকের দিন। এখনও কলি যুগ।"
+      }
+    }
+  ]
 }

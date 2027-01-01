@@ -153,8 +153,12 @@
   "media": [],
   "age": {
     "name": {
-      "en": "Kali, 1854",
-      "bn": "কলি, ১৮৫৪"
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "1854",
+      "bn": "১৮৫৪"
     },
     "go": {
       "en": "To 1854, in Kali, the fourth age. We live in it too.",
