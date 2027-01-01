@@ -2,7 +2,7 @@
 
 Read this first, then `docs/PLAN.md` for status and open questions, and `docs/SOURCES.md` before touching any fact, number, picture or sound.
 
-**Status: the opening of the film (F1, the home page) is published and approved (owner, 2027-01-01: "its good now bro", "this vibe only"). F2, from the chariot to Haridwar, is published and waits for the owner's word. The film is the whole site.** The older journey over the measured land (M1) was removed that day on the owner's word. It can be read at commit `2319337`, with its five records, its land files and the photo of Gomukh. What comes next is in `docs/PLAN.md`.
+**Status: the opening of the film (F1, the home page) is published and approved (owner, 2027-01-01: "its good now bro", "this vibe only"). F2, from the chariot to Haridwar, is published and approved (owner, 2027-01-01: "Man I love thissss"). The film is the whole site.** The older journey over the measured land (M1) was removed that day on the owner's word. It can be read at commit `2319337`, with its five records, its land files and the photo of Gomukh. What comes next is in `docs/PLAN.md`.
 
 ## What it is
 
