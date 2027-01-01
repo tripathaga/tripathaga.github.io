@@ -232,6 +232,22 @@
         },
         "url": "https://archive.org/details/in.ernet.dli.2015.47985/page/n309"
       }
+    },
+    {
+      "kind": "shastra",
+      "verse": "त्रेतायां वर्तमानायां कालः कृतसमोऽभवत् ।\nरामे राजनि धर्मज्ञे सर्वभूतसुखावहे ॥ ५२ ॥",
+      "says": {
+        "en": "It was Treta, but while Rama was king the time became like Krita, the first and best age.",
+        "bn": "তখন ত্রেতা চলছে, কিন্তু রাম রাজা হওয়ায় সময়টা হয়ে উঠল কৃতযুগের মতো, চার যুগের প্রথম আর সেরা যুগ।"
+      },
+      "source": {
+        "id": "bhagavata-1950",
+        "ref": {
+          "en": "Bhagavatam 9.10.52, numbered as in the Nirnaya Sagar Press edition, Bombay 1950",
+          "bn": "ভাগবত ৯.১০.৫২, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৯৫০) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/sidc-shrimad-bhagavata-mahapurana-shridhari-tika-shridh/page/n870"
+      }
     }
   ],
   "unknown": {
@@ -242,5 +258,15 @@
     "en": "The night at the end, with her three paths in one picture. The line on the picture is our short form of Sita’s long prayer. In the text she also promises gifts of cows, cloth, drink and food with meat.",
     "bn": "শেষের রাত, আর এক ছবিতে তাঁর তিন পথ আমাদের কল্পনা। ছবির লাইনটা সীতার লম্বা প্রার্থনার ছোট রূপ। মূল বইয়ে তিনি গরু, কাপড়, সুরা আর মাংস-ভাত দেওয়ার কথাও বলেছেন।"
   },
-  "media": []
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Treta yuga",
+      "bn": "ত্রেতা যুগ"
+    },
+    "go": {
+      "en": "Back to Treta yuga, the second age.",
+      "bn": "ফিরে চলা ত্রেতায়, দ্বিতীয় যুগে।"
+    }
+  }
 }

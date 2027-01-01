@@ -1,18 +1,24 @@
-/** A place that is shown at several times: from which second of the film to which, where one time turns into the next, and where each rests when the visitor comes back to it. */
-export interface Place { from: number; to: number; wipes: readonly (readonly [number, number])[]; rests: readonly number[] }
-export const HARIDWAR: Place = { from: 158, to: 206, wipes: [[169, 172], [181, 184], [194, 198]], rests: [162, 177.5, 185, 203] };
-export const HASTINAPURA: Place = { from: 302, to: 340, wipes: [[314, 317], [326, 329]], rests: [308, 321, 333] };
-export const PLACES: readonly Place[] = [HARIDWAR, HASTINAPURA];
+/** One time of a place: from which second of the film to which, and where the film goes when somebody chooses it. Its name is in the record `id`. */
+export interface Age { id: string; from: number; to: number; start: number }
+/** A place that is shown at several times. From `opens` to `closes` the visitor can choose one. The last time is today: the film comes there from today, and goes back to it. At each of `wipes` one time turns into the next. */
+export interface Place { from: number; opens: number; closes: number; wipes: readonly (readonly [number, number])[]; ages: readonly Age[] }
+export const HARIDWAR: Place = { from: 158, opens: 150, closes: 206, wipes: [[169, 172], [181, 184], [194, 198]], ages: [
+  { id: 'vidura-asks-maitreya', from: 156.5, to: 169, start: 158.8 }, { id: 'the-canal', from: 170.5, to: 181, start: 172.2 }, { id: 'this-evening', from: 182.5, to: 206, start: 184.2 }] };
+export const HASTINAPURA: Place = { from: 302, opens: 231, closes: 340.6, wipes: [[314, 317], [326, 329]], ages: [
+  { id: 'never-ask', from: 238.6, to: 314, start: 240.2 }, { id: 'the-river-takes-the-city', from: 315.5, to: 326, start: 317.2 }, { id: 'the-mound-today', from: 327.5, to: 340.6, start: 329.2 }] };
+const SHRINGAVERAPURA: Place = { from: 343.5, opens: 341, closes: 388, wipes: [], ages: [
+  { id: 'sita-asks', from: 343.5, to: 376.5, start: 345 }, { id: 'shringverpur-today', from: 376.6, to: 388, start: 380.6 }] };
+export const PLACES: readonly Place[] = [HARIDWAR, HASTINAPURA, SHRINGAVERAPURA];
+/** Where the film goes to another time by itself, so many days and nights fly by. */
+export const RUNS: readonly { from: number; to: number; back: boolean }[] = [{ from: 153.4, to: 158.6, back: true }, { from: 236, to: 241, back: true }, { from: 340.6, to: 345, back: true }, { from: 375.8, to: 380.4, back: false }];
 
-/** The place with several times where the film is now. There the sky can be drawn aside. */
-export const placeAt = (s: number): Place | undefined => PLACES.find((x) => s >= x.from && s <= x.to);
-/** Which time of its place is in the picture at that second. In the middle of a change, the one that is coming. */
-export const timeAt = (s: number): number => placeAt(s)?.wipes.filter(([a, b]) => s >= (a + b) / 2).length ?? -1;
-
-/** Where the film stands when the sky is drawn aside by `by` of its width: forward when positive. Nothing when there is no time on that side. */
-export function drawn(from: number, by: number): { s: number; much: number; from: number; lands: number; time: number } | null {
-  const now = timeAt(from), wipe = placeAt(from)?.wipes[by > 0 ? now : now - 1];
-  if (!wipe) return null;
-  const [a, b] = wipe, much = Math.min(1, Math.abs(by));
-  return by > 0 ? { s: a + much * (b - a), much, from: a, lands: b, time: now + 1 } : { s: b - much * (b - a), much, from: b, lands: a, time: now - 1 };
-}
+/** The place with several times where the film is now. There a time can be chosen. */
+export const placeAt = (s: number): Place | undefined => PLACES.find((x) => s >= x.opens && s <= x.closes);
+/** Which time of its place the film is in. Before the first of them it is still today. */
+export const timeAt = (s: number): number => { const ages = placeAt(s)?.ages; return !ages ? -1 : s < ages[0]!.from ? ages.length - 1 : ages.findLastIndex((x) => s >= x.from); };
+/** Whoever has chosen a time sees its story to the end, and is then brought back to today, unless the film comes there next by itself. */
+export const backAt = (s: number, place: Place, chosen: number): 'stay' | 'back' | 'over' => {
+  const { from, to } = place.ages[chosen]!;
+  if (chosen >= place.ages.length - 2 || s < from - 3 || s > to + 4) return 'over';
+  return s >= to ? 'back' : 'stay';
+};

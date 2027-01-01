@@ -7,17 +7,13 @@
     318.5,
     325
   ],
-  "moon": {
-    "en": "When the river came",
-    "bn": "নদী যেদিন এল"
-  },
   "name": {
     "en": "The river came",
     "bn": "নদী শহর নিল"
   },
   "line": {
-    "en": "Long after, the river took the city away.",
-    "bn": "অনেক কাল পরে নদী শহরটাকে নিয়ে গেল।"
+    "en": "Long after, in Kali, our own age, the river took the city.",
+    "bn": "অনেক কাল পরে, আমাদের এই কলিযুগে, নদী শহরটাকে নিয়ে গেল।"
   },
   "things": [
     {
@@ -131,6 +127,22 @@
         },
         "url": "https://archive.org/details/in.ernet.dli.2015.206941/page/n32"
       }
+    },
+    {
+      "kind": "shastra",
+      "verse": "यस्मिन्कृष्णो दिवं यातस्तस्मिन्नेव तदाहनि ।\nप्रतिपन्नं कलियुगमिति प्राहुः पुराविदः ॥ ३३ ॥",
+      "says": {
+        "en": "On the very day when Krishna went to heaven, Kali yuga set in. So say those who know the old times.",
+        "bn": "যেদিন কৃষ্ণ স্বর্গে গেলেন, ঠিক সেই দিনই কলিযুগ শুরু হল। পুরাকালের কথা যাঁরা জানেন, তাঁরা এ কথা বলেন।"
+      },
+      "source": {
+        "id": "bhagavata-1950",
+        "ref": {
+          "en": "Bhagavatam 12.2.33, numbered as in the Nirnaya Sagar Press edition, Bombay 1950",
+          "bn": "ভাগবত ১২.২.৩৩, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৯৫০) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/sidc-shrimad-bhagavata-mahapurana-shridhari-tika-shridh/page/n1471"
+      }
     }
   ],
   "unknown": {
@@ -141,5 +153,15 @@
     "en": "That it happened in one night, the rain, the lamps in the boats, and how the walls fall. The palace too is ours, not something that was dug up.",
     "bn": "এক রাতে সব ঘটা, বৃষ্টি, নৌকোর আলো, দেওয়াল ভেঙে পড়া আমাদের কল্পনা। প্রাসাদটাও আমাদের আঁকা, মাটি খুঁড়ে পাওয়া নয়।"
   },
-  "media": []
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "go": {
+      "en": "On to Kali yuga, the fourth age.",
+      "bn": "এবার কলিতে, চতুর্থ যুগে।"
+    }
+  }
 }

@@ -57,6 +57,7 @@ What the owner asked for on 2026-12-29, in their words: "a whole ass movie", wit
 | Hastinapura: the river came | 315 to 327 | Long after, the river took the city away. | Bhagavatam 9.22.40, Lal's excavation report |
 | Hastinapura: today | 327 to 343 | Today a mound is left of it. She has moved away. | Meerut gazetteer, Lal's report |
 | Sita asks her | 343 to 376 | In the middle of the river Sita asks Ganga: bring us home. | Ayodhya Kanda 52.80 to 52.86 |
+| The crossing today | 376 to 388 | People say that Rama crossed here. A platform marks the spot. | The district's page, as tradition |
 
 **How it is made.** There are no picture files. The phone paints every drawing itself from our code (`src/film/plates.ts`), and then only moves them. The film is a function of one number, the second it is at, so a finger can move it either way. The moments are records in `records/opening/`, in the same format as all others, with seconds of film where the river has kilometres.
 
@@ -155,7 +156,15 @@ Asked for by the owner on 2027-01-01, for the whole film: softer changes between
 
 **A journey through places and through time, both.** The owner said so again on 2027-01-01, for the stretches to come. A story is tied to its place where the place is known. Where the place is only handed down or guessed, it is shown there and says so. Where nobody knows the place, it still has its scene, without one (`place: unknown` in its record, as for Jahnu and Shantanu).
 
-**Yugas.** Said by the owner on 2027-01-01: Hastinapura, the Ramayana and the present are different yugas. The visitor does not drag time by hand there. They choose a yuga, the film goes there smoothly, tells that story from its beginning, and comes back to the present. How we understand it was sent to the owner, with one question: whether the film should go into the story by itself when nobody chooses. Not built yet.
+**Yugas.** The owner, 2027-01-01: Hastinapura, the Ramayana and the present are different yugas. "One can choose a yuga and the story will smoothly go there and restart again and then come back to present", and "not manually". Built the same day, and waiting for the owner's word:
+
+- Today is home. At Haridwar, Hastinapura and Shringaverapura the film arrives today, and a small moon stands for each time: the end of Dvapara, Kali in 1854 and today; Dvapara, Kali and today; Treta and today.
+- One tap, and days and nights fly by over the picture while it melts into that time. The story plays from its beginning. When it is over the film comes back to today by itself. The same tap starts the story again.
+- Who chooses nothing is taken through the times in order, in the same way. This was our recommended answer to the one open question, not yet confirmed by the owner.
+- Dragging the sky to change the time is gone. A sideways finger looks around there, as everywhere.
+- The film is 388 seconds long now. After Sita's prayer it returns to today's Shringverpur, a new moment.
+- Which yuga each story belongs to was read on page images of the Bhagavatam: 9.10.52 (Rama, Treta), 1.4.14 with 9.22.21 (Shantanu, Dvapara), 12.2.33 with 3.4.33 to 3.4.36 (Vidura, when Dvapara has just ended). The stories before Haridwar carry no yuga, because we have not read one for them.
+- Not verified: how it feels and runs on the owner's phone, and the platform at Shringverpur, which we know from the district's page in words only.
 
 No one person is the centre. Rashmoni is one event among many, as are Parikshit, Karna and Chaitanya.
 

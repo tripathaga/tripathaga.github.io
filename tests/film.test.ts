@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { Reel } from '../src/film/reel.ts';
-import { drawn, PLACES, timeAt } from '../src/film/times.ts';
+import { backAt, HARIDWAR, HASTINAPURA, PLACES, RUNS, timeAt } from '../src/film/times.ts';
 
 describe('the film', () => {
   const roll = (r: Reel, seconds: number) => { for (let n = 0; n < seconds * 60; n++) r.tick(1 / 60); };
@@ -36,14 +36,21 @@ describe('the film', () => {
     expect(r.look).toBeCloseTo(0.8); expect(r.s).toBeGreaterThan(15.2);
     r.rest(); r.looking = false; roll(r, 9); expect(r.look).toBe(0); expect(r.moving).toBe(false);
   });
-  it('the sky of a place with several times is drawn to the next time and back', () => {
-    expect(timeAt(164)).toBe(0); expect(timeAt(176)).toBe(1); expect(timeAt(203)).toBe(3);
-    expect(drawn(100, 0.5)).toBeNull(); expect(drawn(164, -0.5)).toBeNull(); expect(drawn(203, 0.5)).toBeNull();
-    expect(drawn(164, 0.5)).toMatchObject({ s: 170.5, from: 169, lands: 172, time: 1 });
-    expect(drawn(188, -2)).toMatchObject({ s: 181, from: 184, lands: 181, time: 1 });
-    expect(timeAt(250)).toBe(-1); expect(drawn(250, 0.5)).toBeNull();
-    expect(timeAt(321)).toBe(1); expect(drawn(321, 0.5)).toMatchObject({ from: 326, lands: 329, time: 2 }); expect(drawn(333, 0.5)).toBeNull();
-    for (const { rests } of PLACES) rests.forEach((s, i) => { expect(timeAt(s)).toBe(i); });
+  it('a place has several times; before the first story and after the last it is today', () => {
+    expect([152, 164, 176, 190, 203].map(timeAt)).toEqual([2, 0, 1, 2, 2]);
+    expect([233, 250, 321, 333].map(timeAt)).toEqual([2, 0, 1, 2]);
+    expect([342, 360, 384].map(timeAt)).toEqual([1, 0, 1]);
+    expect(timeAt(100)).toBe(-1); expect(timeAt(215)).toBe(-1);
+    for (const place of PLACES) place.ages.forEach((x, i) => {
+      expect(timeAt(x.start)).toBe(i); expect(x.start).toBeLessThan(x.to);
+      // While time runs two pictures are kept at once, so the film may not be melting there by itself.
+      for (const r of RUNS) expect(x.start > r.from && x.start < r.to - 1.6).toBe(false);
+    });
+  });
+  it('a chosen story is told to its end, and then it is today again', () => {
+    expect(backAt(162, HARIDWAR, 0)).toBe('stay'); expect(backAt(169.1, HARIDWAR, 0)).toBe('back');
+    expect(backAt(140, HARIDWAR, 0)).toBe('over'); expect(backAt(181.5, HARIDWAR, 1)).toBe('over');
+    expect(backAt(300, HASTINAPURA, 0)).toBe('stay'); expect(backAt(314.1, HASTINAPURA, 0)).toBe('back');
   });
   it('as still pictures nobody is carried', () => { const r = new Reel(5, 72, true); r.release(5, true); r.carry(); r.glide(3); roll(r, 3); expect(r.s).toBe(5); });
 });

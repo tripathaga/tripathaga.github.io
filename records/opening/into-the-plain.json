@@ -4,8 +4,8 @@
   "at": 150.5,
   "from": 145,
   "said": [
-    149.5,
-    154.5
+    147.6,
+    151.8
   ],
   "name": {
     "en": "Out of the hills",
@@ -75,5 +75,17 @@
     "en": "The trees, the boats and the birds. The land is drawn, not measured. Today’s dams are not in the film yet.",
     "bn": "গাছ, নৌকা আর পাখি। জমিটা আঁকা, মেপে করা নয়। আজকের বাঁধগুলো ছবিতে এখনও নেই।"
   },
-  "media": []
+  "media": [],
+  "lines": [
+    {
+      "said": [
+        152.2,
+        156.4
+      ],
+      "line": {
+        "en": "The old books count four ages, called yugas. We go back.",
+        "bn": "পুরনো বইয়ে আছে চার যুগের কথা। আমরা পিছনে ফিরছি।"
+      }
+    }
+  ]
 }

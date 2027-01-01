@@ -70,13 +70,13 @@ test('everything works by keyboard', async ({ page }) => {
   await expect(page.locator('#view')).toBeFocused();
   await page.locator('#whole').focus();
   await page.keyboard.press('Enter');
-  await expect(page.locator('#menu .moments li')).toHaveCount(25);
+  await expect(page.locator('#menu .moments li')).toHaveCount(26);
   await page.getByRole('button', { name: 'Gomukh' }).click();
   await expect.poll(() => second(page)).toBeCloseTo(57.3, 0);
 });
 
 for (const address of ['/', '/bn/']) test(`fits the screen, with room for a thumb: ${address}`, async ({ page }) => {
-  await film(page, `${address}#sita-asks`);
+  await film(page, `${address}#shringverpur-today`);
   const small = (within: string) => page.evaluate((where) => [...document.querySelectorAll<HTMLElement>(`${where} button, ${where} a[id], ${where} .moments a`)].filter((e) => e.checkVisibility()).map((e) => [e.id || e.textContent, e.getBoundingClientRect()] as const).filter(([, r]) => r.width < 44 || r.height < 44).map(([id, r]) => `${id} ${r.width}x${r.height}`), within);
   const wide = () => page.evaluate(() => document.documentElement.scrollWidth <= innerWidth && [...document.querySelectorAll('#paper, #menu')].every((e) => e.scrollWidth <= e.clientWidth));
   await page.locator('#view').focus();
@@ -124,6 +124,13 @@ for (const address of ['/', '/bn/']) test(`no words lie over others, at the begi
     await page.waitForTimeout(300);
     expect(await over(), `after ${until}`).toEqual([]);
   }
+  await page.locator('#view').focus();
+  await page.keyboard.press('ArrowRight');
+  await expect.poll(() => second(page), { timeout: 20_000 }).toBe(384);
+  await page.keyboard.press('ArrowRight');
+  await expect(page.locator('#end')).toBeVisible();
+  await page.waitForTimeout(600);
+  expect(await over(), 'at the end').toEqual([]);
 });
 
 /** What belongs to the film whatever the screen: once, on the phone. */
@@ -203,7 +210,7 @@ test.describe('once', () => {
       HTMLCanvasElement.prototype.getContext = function (this: HTMLCanvasElement, kind: string) { return kind === '2d' ? get.call(this, kind) : null; } as typeof get;
     });
     await page.goto('/');
-    await expect(page.locator('#menu .moments li')).toHaveCount(25);
+    await expect(page.locator('#menu .moments li')).toHaveCount(26);
     await page.locator('#menu .moments button').nth(4).click();
     await expect(reading(page)).toContainText('as vast as the Himalaya');
   });
@@ -226,7 +233,7 @@ test.describe('once', () => {
   };
   for (const reducedMotion of ['no-preference', 'reduce'] as const) for (const [part, moments] of Object.entries({
     'to Haridwar': ['past-dhruva-and-the-moon', 'in-shivas-hair', 'she-follows', 'jahnu-drinks', 'devprayag', 'this-evening'],
-    'down the plain': ['down-the-plain', 'the-seven', 'given-back', 'balaramas-plough', 'the-river-takes-the-city', 'sita-asks'],
+    'down the plain': ['down-the-plain', 'the-seven', 'given-back', 'balaramas-plough', 'the-river-takes-the-city', 'sita-asks', 'shringverpur-today'],
   })) test(`it is a film: the picture moves while she carries, ${part} (${reducedMotion})`, async ({ page }) => {
     await page.emulateMedia({ reducedMotion });
     for (const moment of moments) {
@@ -306,51 +313,35 @@ test.describe('once', () => {
     await page.mouse.up();
   });
 
-  test('at Haridwar the sky is drawn aside, and the time changes; a moon does the same', async ({ page }) => {
-    await film(page, '/#vidura-asks-maitreya');
-    const moons = page.locator('#times div:not([hidden]) button'), now = page.locator('#times [aria-current]');
-    await expect(moons).toHaveCount(4);
-    await expect(now).toHaveAccessibleName('In the Bhagavatam');
-    const draw = async (from: number, to: number) => {
-      await page.mouse.move(from, 250);
-      await page.mouse.down();
-      for (let i = 1; i <= 6; i++) await page.mouse.move(from + ((to - from) * i) / 6, 252);
-      await page.mouse.up();
-    };
-    // Too little: it falls back.
-    await draw(200, 165);
-    await expect.poll(() => second(page), { timeout: 15_000 }).toBeCloseTo(164, 0);
-    await draw(290, 30);
-    await expect(now).toHaveAccessibleName('8 April 1854');
-    await expect.poll(() => second(page), { timeout: 15_000 }).toBeGreaterThan(172);
-    await draw(60, 320);
-    await expect(now).toHaveAccessibleName('In the Bhagavatam');
-    await expect.poll(() => second(page), { timeout: 15_000 }).toBeCloseTo(162, 0);
-    await moons.nth(1).click();
-    await expect(now).toHaveAccessibleName('8 April 1854');
-    await moons.nth(3).click();
-    await expect(now).toHaveAccessibleName('All of them, together');
-    await expect.poll(() => second(page), { timeout: 15_000 }).toBeCloseTo(202, 0);
+  const ages = (page: Page) => ({ all: page.locator('#times div:not([hidden]) button'), now: page.locator('#times [aria-current]') });
+  test('a yuga is chosen with one tap: time runs there, and the film goes on from the beginning of its story', async ({ page }) => {
+    await film(page, '/#this-evening');
+    const { all, now } = ages(page);
+    await expect(all).toHaveText(['End of Dvapara', 'Kali, 1854', 'Today']);
+    await expect(now).toHaveText('Today');
+    await all.nth(0).click();
+    await expect(page.locator('#said')).toHaveText('Back, to the last days of Dvapara, the third age.');
+    await expect(now).toHaveText('End of Dvapara');
+    await expect.poll(() => second(page), { timeout: 30_000 }).toBeGreaterThan(159.3);
+    expect(await second(page)).toBeLessThan(168);
   });
 
-  test('Hastinapura has three times of its own, and between the places there are no moons', async ({ page }) => {
+  test('when the chosen story is over, the film comes back to today by itself', async ({ page }) => {
     await film(page, '/#never-ask');
+    const { all, now } = ages(page);
+    await expect(now).toHaveText('Dvapara yuga');
+    await all.nth(0).click();
+    await expect.poll(() => second(page), { timeout: 30_000 }).toBeGreaterThan(240.5);
+    // To the end of the story, by the wheel.
+    await page.mouse.move(150, 400);
+    for (let i = 0; i < 80 && (await second(page)) < 312; i++) { await page.mouse.wheel(0, 900); await page.waitForTimeout(60); }
+    await expect(now).toHaveText('Today', { timeout: 40_000 });
+    await expect.poll(() => second(page), { timeout: 20_000 }).toBeGreaterThan(328.9);
+  });
+
+  test('between the places no time can be chosen', async ({ page }) => {
+    await film(page, '/#devprayag');
     await expect(page.locator('#times')).toBeHidden();
-    await page.goto('about:blank');
-    await film(page, '/#balaramas-plough');
-    const moons = page.locator('#times div:not([hidden]) button'), now = page.locator('#times [aria-current]');
-    await expect(moons).toHaveCount(3);
-    await expect(now).toHaveAccessibleName('Balarama’s day');
-    await page.mouse.move(290, 250);
-    await page.mouse.down();
-    for (let i = 1; i <= 6; i++) await page.mouse.move(290 - 43 * i, 252);
-    await page.mouse.up();
-    await expect(now).toHaveAccessibleName('When the river came');
-    await expect.poll(() => second(page), { timeout: 15_000 }).toBeGreaterThan(317);
-    await moons.nth(2).click();
-    await expect(now).toHaveAccessibleName('Today');
-    await moons.nth(0).click();
-    await expect(now).toHaveAccessibleName('Balarama’s day');
   });
 
   test('the film comes back after the phone has taken its drawing away', async ({ page }) => {

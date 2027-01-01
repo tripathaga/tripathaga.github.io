@@ -84,3 +84,34 @@ export function crossed(p: Painter, { s, time, look, answer }: Moving): void {
   p.glow(x - 26, y - 44, 6, '#ffe0a0', 1);
   touchable('ferry', x, y - 16, 50); touchable('ways', 224 + a, 300, 80);
 }
+
+/** The same bank today: a platform where, people say, Rama went into the boat, and boats that still cross. */
+const TODAY = ['#6fa4c8', '#a9cbd8', '#e4e4cc', '#f6e6bc', '#f6e6bc'].map(rgb);
+export function nowadays(p: Painter, m: Moving): void {
+  const { s, time, look, answer } = m, w = p.wide + 30, g = -look * 34, near = ease(379, 388, s), c = (x: string, a = 1) => [...rgb(x), a];
+  p.near(195, 600, 1 + 0.12 * near, near);
+  p.sky(TODAY, [0.24, 0.44, 0.58]);
+  p.glow(96 - look * 10, 300, 300, '#fff4d0', 0.5); p.glow(96 - look * 10, 300, 34, '#fffbe8', 1);
+  for (let i = 0; i < 7; i++) bird(p, 195 - w + ((i * 61 + time * 9) % (2 * w)), 210 + Math.sin(i * 2.1) * 34, 7, time * 5 + i, '#56646a', 0.8);
+  shore(p, g * 0.5, [rgb('#e6e2c4'), 0.42]);
+  pool(p, m, 1, 1, 560);
+  // The bank, and on it the platform with its three courses of stone.
+  const px = 268 + g, out: number[] = [];
+  for (let i = 0; i <= 40; i++) { const x = mix(40 + g, 195 + w + 40, i / 40), h = (1 - (1 - i / 40) ** 4) ** 0.5; out.push(x, 640 - 34 * h + Math.sin(x * 0.04) * 1.6, ...c('#d8c08c'), x, 642 + 26 * h + Math.sin(x * 0.06) * 2, ...c('#8a6a44')); }
+  p.strip('spit', out);
+  p.glow(px, 560, 150, '#fff2cc', 0.4 + 0.5 * answer('platform'));
+  for (const [half, top, low, light, dark] of [[86, 612, 628, '#d9c9ae', '#9c8468'], [74, 597, 613, '#e6d8bf', '#ab9376'], [62, 582, 598, '#f1e6d0', '#baa386']] as const) p.strip('stone', [px - half, top, ...c(light), px + half, top, ...c(light), px - half, low, ...c(dark), px + half, low, ...c(dark)]);
+  p.strip('floor', [px - 52, 575, ...c('#fbf3e0'), px + 52, 575, ...c('#fbf3e0'), px - 62, 583, ...c('#efe2c8'), px + 62, 583, ...c('#efe2c8')]);
+  const folk = (x: number, y: number, part: number, size: number, flip = 1) => { p.plate('today', { x: x + g, y, sx: flip, sy: 1 + Math.sin(time * 1.3 + part) * 0.006 }, { part: [part, 8], size }); };
+  folk(162, 630, 1, 66); folk(134, 636, 6, 66); folk(372, 626, 4, 66, -1);
+  if (p.wide > 300) { folk(430, 620, 3, 66, -1); folk(478, 624, 7, 68); folk(540, 620, 5, 66, -1); }
+  // A lamp or two stand on the stone.
+  for (const dx of [-30, 0, 26]) { p.glow(px + dx, 574, 13, '#ffb65a', 0.7); p.glow(px + dx, 574, 3.4, '#fff6cf', 1, 1.8); }
+  touchable('platform', px, 580, 66);
+  // Today's boat comes across.
+  const bx = mix(-60, 150, ease(376, 392, s)) + g * 1.4, by = 716 + Math.sin(time * 1.5) * 3 + answer('boat') * Math.sin(time * 6) * 5;
+  p.glow(bx, by + 8, 150, '#ffffff', 0.25, 0.25, undefined, 0);
+  p.plate('boat', { x: bx, y: by, sx: 1.15, sy: 1.15 }); p.plate('boat', { x: bx, y: by + 10, sx: 1.15, sy: -0.5 }, { alpha: 0.2 });
+  for (let i = 0; i < 6; i++) { const v = (i / 6 + time * 0.18) % 1; p.line([[bx - 70 - v * 120, by + 8 + v * 16], [bx - 44 - v * 90, by + 7 + v * 14]], 1.8, '#ffffff', 0.5 * (1 - v)); }
+  touchable('boat', bx, by - 20, 56);
+}

@@ -7,10 +7,6 @@
     174.2,
     180
   ],
-  "moon": {
-    "en": "8 April 1854",
-    "bn": "৮ এপ্রিল ১৮৫৪"
-  },
   "name": {
     "en": "The canal opens",
     "bn": "খাল খুলল"
@@ -154,5 +150,15 @@
     "en": "The gates stand below the town, not at the steps as we drew them. Their shape, the crowd and the noon are ours too. We do not claim that there was a ceremony here.",
     "bn": "খালের মুখ আসলে শহরের নিচের দিকে, আমরা এঁকেছি ঘাটের পাশে। তার চেহারা, ভিড় আর দুপুরবেলাটাও আমাদের। সেদিন এখানে কোনও অনুষ্ঠান হয়েছিল, এমন দাবি আমরা করছি না।"
   },
-  "media": []
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Kali, 1854",
+      "bn": "কলি, ১৮৫৪"
+    },
+    "go": {
+      "en": "To 1854, in Kali, the fourth age. We live in it too.",
+      "bn": "১৮৫৪ সালে, চতুর্থ যুগ কলিতে। আমরাও এই যুগে।"
+    }
+  }
 }

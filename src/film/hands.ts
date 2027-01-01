@@ -16,11 +16,6 @@ interface Wishes {
   read: () => void;
   /** To the next moment or the one before, for visitors who asked for less movement. */
   step: (way: 1 | -1) => void;
-  /** A finger goes sideways from there. Says whether it has hold of the sky, which then goes with it. */
-  grasp: (y: number) => boolean;
-  /** The sky is drawn by that much of the screen's width, to the left when positive. */
-  draw: (by: number) => void;
-  drop: () => void;
   /** A mouse moves over the picture, or a finger has let it go. */
   stir: () => void;
 }
@@ -40,8 +35,6 @@ export class Hands {
   private fromX = 0;
   /** The finger goes sideways: it turns the eye, and the film goes on as it did. */
   private aside = false;
-  /** It has hold of the sky of a place that has several times. */
-  private sky = false;
   private before = { speed: 0, carried: false };
   private pulled = false;
   private trail: { at: number; y: number }[] = [];
@@ -65,7 +58,7 @@ export class Hands {
     this.finger = e.pointerId;
     this.from = this.y = e.clientY;
     this.fromX = this.x = e.clientX;
-    this.pulled = this.aside = this.sky = false;
+    this.pulled = this.aside = false;
     this.before = { speed: this.reel.speed, carried: this.reel.carried };
     this.trail = [{ at: e.timeStamp, y: e.clientY }];
     this.moved = this.reel.moving;
@@ -80,13 +73,11 @@ export class Hands {
     if (!this.pulled) {
       if (Math.max(across, down) < TAP) return;
       this.pulled = true;
-      if (across > down * 1.3 && this.wishes.grasp(this.from)) this.sky = true;
-      else if (across > down * 1.3) {
+      if (across > down * 1.3) {
         this.aside = this.reel.looking = true;
         this.reel.release(this.before.speed, this.before.carried);
       } else if (this.sign === 0) this.sign = this.reel.s < 0.3 && e.clientY < this.from ? -1 : 1;
     }
-    if (this.sky) { this.wishes.draw((this.fromX - e.clientX) / this.view.clientWidth); this.wishes.trace(e.clientX, e.clientY, false); this.wishes.wake(); return; }
     const dy = e.clientY - this.y;
     // What the finger holds goes with it.
     this.reel.turn(((this.x - e.clientX) / this.view.clientWidth) * 2);
@@ -104,7 +95,6 @@ export class Hands {
     if (e.pointerId !== this.finger) return;
     this.finger = -1;
     this.reel.looking = false;
-    if (this.sky) { this.reel.release(0, false); this.wishes.drop(); this.wishes.stir(); this.wishes.wake(); return; }
     if (this.aside) { this.wishes.stir(); this.wishes.wake(); return; }
     if (!this.pulled) {
       this.reel.release(0, false);

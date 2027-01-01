@@ -7,10 +7,6 @@
     185.5,
     192
   ],
-  "moon": {
-    "en": "This evening",
-    "bn": "আজ সন্ধ্যায়"
-  },
   "name": {
     "en": "The evening lamps",
     "bn": "সন্ধ্যার আরতি"
@@ -111,5 +107,15 @@
     "en": "The row of priests, the shape of the lamps, and the small lamps on the water.",
     "bn": "পুরোহিতদের সারি, প্রদীপের চেহারা, আর জলে ভাসা ছোট প্রদীপগুলো।"
   },
-  "media": []
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Today",
+      "bn": "আজ"
+    },
+    "go": {
+      "en": "And back to today.",
+      "bn": "আবার আজকের দিনে।"
+    }
+  }
 }

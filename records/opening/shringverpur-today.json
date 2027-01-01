@@ -1,0 +1,131 @@
+{
+  "id": "shringverpur-today",
+  "kind": "place",
+  "name": {
+    "en": "The crossing today",
+    "bn": "সেই ঘাট, আজ"
+  },
+  "at": 384,
+  "from": 376.6,
+  "said": [
+    381.8,
+    387.4
+  ],
+  "line": {
+    "en": "People say that Rama crossed here. A platform marks the spot.",
+    "bn": "লোকে বলে, রাম এখানেই গঙ্গা পার হন। জায়গাটায় একটা বেদি আছে।"
+  },
+  "lines": [
+    {
+      "said": [
+        377,
+        381.4
+      ],
+      "line": {
+        "en": "Back to today. The village here is called Shringverpur.",
+        "bn": "আবার আজকের দিনে। এই গ্রামের নাম শৃঙ্গবেরপুর।"
+      }
+    }
+  ],
+  "age": {
+    "name": {
+      "en": "Today",
+      "bn": "আজ"
+    },
+    "go": {
+      "en": "And back to today.",
+      "bn": "আবার আজকের দিনে।"
+    }
+  },
+  "things": [
+    {
+      "id": "platform",
+      "name": {
+        "en": "The platform",
+        "bn": "বেদি"
+      },
+      "says": {
+        "en": "It marks the place where, people say, Guha washed Rama’s feet.",
+        "bn": "লোকে বলে, এখানেই গুহ রামের পা ধুইয়ে দিয়েছিলেন। সেই জায়গার চিহ্ন এটা।"
+      },
+      "kind": "tradition"
+    },
+    {
+      "id": "boat",
+      "name": {
+        "en": "A boat across",
+        "bn": "খেয়া নৌকো"
+      },
+      "says": {
+        "en": "For those who cross her today. We drew it.",
+        "bn": "আজ যাঁরা গঙ্গা পার হন, তাঁদের জন্য। এটা আমাদের আঁকা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "The village is called Shringverpur, or Singraur. It lies about 45 km from Prayagraj.",
+      "People tell that Rama crossed Ganga here, and that Guha, the king of the Nishadas, washed his feet first. A platform marks the place.",
+      "The old town itself is mostly gone. The river took the greater part of it."
+    ],
+    "bn": [
+      "গ্রামের নাম শৃঙ্গবেরপুর, কেউ বলেন সিংরৌর। প্রয়াগরাজ থেকে মোটামুটি ৪৫ কিমি।",
+      "লোকে বলে, রাম এখানেই গঙ্গা পার হয়েছিলেন, আর তার আগে নিষাদরাজ গুহ তাঁর পা ধুইয়ে দিয়েছিলেন। সেই জায়গায় একটা বেদি আছে।",
+      "পুরনো শহরটা প্রায় নেই। বেশিটাই নদী ভেঙে নিয়েছে।"
+    ]
+  },
+  "withoutHer": "The place is remembered only because Ganga was crossed here, and the river itself took most of the old town.",
+  "place": {
+    "world": "earth",
+    "lat": 25.5833,
+    "lon": 81.65
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "Guha",
+    "Rama"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "The district’s own page says: by local folklore Rama crossed the river here, and a platform marks the place where the king of the Nishadas washed his feet. It gives 45 km from Prayagraj.",
+        "bn": "জেলার নিজস্ব পাতায় আছে: লোককথায় রাম এখানেই নদী পার হন, আর যেখানে নিষাদরাজ তাঁর পা ধুইয়ে দিয়েছিলেন, সেখানে একটা বেদি আছে। প্রয়াগরাজ থেকে দূরত্ব ৪৫ কিমি।"
+      },
+      "source": {
+        "id": "prayagraj-places",
+        "ref": {
+          "en": "District Prayagraj, Government of Uttar Pradesh, “Places of Interest”",
+          "bn": "প্রয়াগরাজ জেলা, উত্তরপ্রদেশ সরকার, “Places of Interest”"
+        },
+        "url": "https://prayagraj.nic.in/places-of-interest/"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The gazetteer of 1911 says that the river has destroyed the greater part of the old town.",
+        "bn": "১৯১১ সালের গেজেটিয়ারে আছে, নদী পুরনো শহরের বেশিটাই ভেঙে নিয়েছে।"
+      },
+      "source": {
+        "id": "allahabad-1911",
+        "ref": {
+          "en": "Allahabad: a Gazetteer, 1911, pages 299 and 300",
+          "bn": "এলাহাবাদ গেজেটিয়ার, ১৯১১, পৃষ্ঠা ২৯৯ ও ৩০০"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.47985/page/n309"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Whether this is the very place that Valmiki means. We have not seen a photo of the platform that we may show.",
+    "bn": "বাল্মীকি ঠিক এই জায়গার কথাই বলেছেন কি না। বেদিটার এমন ছবি পাইনি, যা দেখানোর অনুমতি আছে।"
+  },
+  "ours": {
+    "en": "The shape of the platform, the people, the lamps, the boat and the light.",
+    "bn": "বেদির চেহারা, মানুষ, প্রদীপ, নৌকো আর আলো আমাদের আঁকা।"
+  },
+  "media": []
+}
