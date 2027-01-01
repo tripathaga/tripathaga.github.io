@@ -26,8 +26,9 @@ export interface Picture { texture: WebGLTexture; x: number; y: number; w: numbe
 
 const HEAD = `precision highp float;
 uniform vec4 uAt; uniform vec3 uView; // half the width, half the height, pixels for each unit
+uniform vec3 uCamera; // moved by, and how much larger
 vec2 place(vec2 p) { return p * uAt.zw + uAt.xy; }
-vec4 screen(vec2 p) { return vec4((p.x - 195.0) / uView.x, 1.0 - p.y / uView.y, 0.0, 1.0); }
+vec4 screen(vec2 p) { p = (p - vec2(195.0, 422.0)) * uCamera.z + vec2(195.0, 422.0) + uCamera.xy; return vec4((p.x - 195.0) / uView.x, 1.0 - p.y / uView.y, 0.0, 1.0); }
 `;
 
 export class Program {

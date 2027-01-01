@@ -1,0 +1,152 @@
+{
+  "id": "given-back",
+  "kind": "event",
+  "at": 293.6,
+  "from": 283,
+  "said": [
+    290.4,
+    296.6
+  ],
+  "name": {
+    "en": "Given back",
+    "bn": "ফিরিয়ে দেওয়া"
+  },
+  "line": {
+    "en": "She gave him back, grown.",
+    "bn": "বড় করে ছেলেকে ফিরিয়ে দিলেন।"
+  },
+  "things": [
+    {
+      "id": "arrows",
+      "kind": "shastra",
+      "name": {
+        "en": "A wall of arrows",
+        "bn": "তিরের বাঁধ"
+      },
+      "says": {
+        "en": "A boy had stopped the whole of Ganga with them.",
+        "bn": "এক কিশোর তির দিয়ে গোটা গঙ্গা আটকে দিয়েছিল।"
+      }
+    },
+    {
+      "id": "son",
+      "kind": "shastra",
+      "name": {
+        "en": "Devavrata",
+        "bn": "দেবব্রত"
+      },
+      "says": {
+        "en": "The eighth son. She brought him up.",
+        "bn": "সেই অষ্টম ছেলে। মা নিজে বড় করেছেন।"
+      }
+    },
+    {
+      "id": "devi",
+      "kind": "shastra",
+      "name": {
+        "en": "Ganga",
+        "bn": "গঙ্গা"
+      },
+      "says": {
+        "en": "She led the boy by his right hand.",
+        "bn": "ছেলের ডান হাত ধরে তাকে নিয়ে এলেন।"
+      }
+    },
+    {
+      "id": "king",
+      "kind": "shastra",
+      "name": {
+        "en": "King Shantanu",
+        "bn": "রাজা শান্তনু"
+      },
+      "says": {
+        "en": "He had seen that there was little water in her, and wondered why.",
+        "bn": "দেখেছিলেন, গঙ্গায় জল কম। ভাবছিলেন, কেন।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Years later the king came to her again, and found hardly any water. He went to see why.",
+      "A boy was practising with his bow. He had stopped the whole river with arrows.",
+      "Then she came, holding the boy by his right hand. “This is your eighth son,” she said. “I have brought him up. Take him home.”"
+    ],
+    "bn": [
+      "অনেক বছর পরে রাজা আবার গঙ্গার ধারে এলেন। দেখলেন, জল নেই বললেই চলে। কেন, খুঁজতে গেলেন।",
+      "এক কিশোর ধনুক অভ্যাস করছে। তির দিয়ে সে গোটা নদী আটকে দিয়েছে।",
+      "তখন গঙ্গা এলেন, ছেলের ডান হাত ধরে। বললেন, “এ তোমার অষ্টম ছেলে। আমি বড় করেছি। ঘরে নিয়ে যাও।”"
+    ]
+  },
+  "withoutHer": "The boy stops her water, and she brings him back.",
+  "place": {
+    "world": "unknown"
+  },
+  "time": {
+    "stretch": "before-kali",
+    "after": "the-eighth"
+  },
+  "people": [
+    "ganga",
+    "shantanu",
+    "bhishma"
+  ],
+  "claims": [
+    {
+      "kind": "shastra",
+      "verse": "भागीरथीमल्पजलां शान्तनुर्दृष्टवान्नृपः",
+      "says": {
+        "en": "The king saw Bhagirathi with little water.",
+        "bn": "রাজা দেখলেন, ভাগীরথীতে জল অল্প।"
+      },
+      "source": {
+        "id": "mahabharata-1929",
+        "ref": {
+          "en": "Mahabharata, Adi Parva 100.23, numbered as in the edition with Nilakantha’s commentary, 1929",
+          "bn": "মহাভারত, আদিপর্ব ১০০.২৩, নীলকণ্ঠের টীকা সহ সংস্করণের (১৯২৯) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.406634/page/n204"
+      }
+    },
+    {
+      "kind": "shastra",
+      "verse": "दिव्यमस्त्रं विकुर्वाणं यथा देवं पुरंदरम् ।\nकृत्स्नां गङ्गां समावृत्य शरैस्तीक्ष्णैरवस्थितम् ॥ २६ ॥",
+      "says": {
+        "en": "He saw him wielding a divine weapon like Indra himself, standing there, having blocked the whole of Ganga with sharp arrows.",
+        "bn": "দেখলেন, সে ইন্দ্রের মতো দিব্য অস্ত্র চালাচ্ছে, ধারালো তিরে গোটা গঙ্গা আটকে দাঁড়িয়ে আছে।"
+      },
+      "source": {
+        "id": "mahabharata-1929",
+        "ref": {
+          "en": "Mahabharata, Adi Parva 100.26, numbered as in the edition with Nilakantha’s commentary, 1929",
+          "bn": "মহাভারত, আদিপর্ব ১০০.২৬, নীলকণ্ঠের টীকা সহ সংস্করণের (১৯২৯) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.406634/page/n207"
+      }
+    },
+    {
+      "kind": "shastra",
+      "verse": "दर्शयामास तं गङ्गा बिभ्रती रूपमुत्तमम् ।\nगृहीत्वा दक्षिणे पाणौ तं कुमारमलंकृतम् ॥ ३१ ॥",
+      "says": {
+        "en": "Ganga showed herself to him in her best form, holding the adorned boy by his right hand.",
+        "bn": "গঙ্গা শ্রেষ্ঠ রূপ ধরে দেখা দিলেন, সাজানো কিশোরটিকে ডান হাতে ধরে।"
+      },
+      "source": {
+        "id": "mahabharata-1929",
+        "ref": {
+          "en": "Mahabharata, Adi Parva 100.31, numbered as in the edition with Nilakantha’s commentary, 1929",
+          "bn": "মহাভারত, আদিপর্ব ১০০.৩১, নীলকণ্ঠের টীকা সহ সংস্করণের (১৯২৯) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.406634/page/n207"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How old he was is not said here. How high she stood behind the arrows is not said either.",
+    "bn": "তখন তার বয়স কত, এখানে বলা নেই। তিরের পিছনে জল কত উঁচু হয়েছিল, তা-ও না।"
+  },
+  "ours": {
+    "en": "The bare bed, the water standing behind the arrows, and that it all happens in one place.",
+    "bn": "শুকনো নদীখাত, তিরের পিছনে আটকে থাকা জল, আর সব এক জায়গায় ঘটা আমাদের আঁকা।"
+  },
+  "media": []
+}

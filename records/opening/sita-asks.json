@@ -1,0 +1,214 @@
+{
+  "id": "sita-asks",
+  "kind": "event",
+  "at": 361.5,
+  "from": 343.5,
+  "said": [
+    357.8,
+    364.6
+  ],
+  "name": {
+    "en": "Sita asks her",
+    "bn": "সীতার প্রার্থনা"
+  },
+  "line": {
+    "en": "In the middle of the river she asked: bring us home.",
+    "bn": "মাঝগঙ্গায় বললেন, আমাদের ঘরে ফিরিয়ো।"
+  },
+  "things": [
+    {
+      "id": "sita",
+      "kind": "shastra",
+      "name": {
+        "en": "Sita",
+        "bn": "সীতা"
+      },
+      "says": {
+        "en": "She folds her hands, and calls her Tripathaga.",
+        "bn": "হাত জোড় করে ডাকলেন, “ত্রিপথগা।”"
+      }
+    },
+    {
+      "id": "ferry",
+      "kind": "shastra",
+      "name": {
+        "en": "The boat",
+        "bn": "নৌকো"
+      },
+      "says": {
+        "en": "Rama, Sita and Lakshmana, on the way into the forest for fourteen years.",
+        "bn": "রাম, সীতা, লক্ষ্মণ। চোদ্দো বছরের বনবাসে চলেছেন।"
+      }
+    },
+    {
+      "id": "guha",
+      "kind": "shastra",
+      "name": {
+        "en": "Guha and his people",
+        "bn": "গুহ আর তাঁর লোকেরা"
+      },
+      "says": {
+        "en": "The king of the Nishadas. He is Rama’s friend.",
+        "bn": "নিষাদদের রাজা, রামের বন্ধু।"
+      }
+    },
+    {
+      "id": "dolphin",
+      "kind": "shastra",
+      "name": {
+        "en": "River dolphin",
+        "bn": "শুশুক"
+      },
+      "says": {
+        "en": "Valmiki already counts them among those who live in her.",
+        "bn": "বাল্মীকিও এদের কথা লিখেছেন, গঙ্গার জলে যারা থাকে তাদের মধ্যে।"
+      }
+    },
+    {
+      "id": "ways",
+      "name": {
+        "en": "Her three paths",
+        "bn": "তিন পথ"
+      },
+      "says": {
+        "en": "Above, on the earth, and below. We drew them so.",
+        "bn": "উপরে, পৃথিবীতে, নিচে। এভাবে আমরা এঁকেছি।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Rama has to live in the forest for fourteen years, and Sita and Lakshmana go with him. At Shringaverapura they take leave of his friend Guha, king of the Nishadas, and get into a boat.",
+      "In the middle of the river Sita folds her hands. Guard him, Ganga, she says. When fourteen years are over, we will come back, and I will worship you with joy.",
+      "And she calls her by her old name: Tripathaga, she who goes by three paths."
+    ],
+    "bn": [
+      "রামকে চোদ্দো বছর বনে থাকতে হবে। সঙ্গে চলেছেন সীতা আর লক্ষ্মণ। শৃঙ্গবেরপুরে বন্ধু গুহ, নিষাদদের রাজা, তাঁর কাছে বিদায় নিয়ে তাঁরা নৌকোয় উঠলেন।",
+      "মাঝনদীতে সীতা হাত জোড় করলেন। বললেন, গঙ্গা, এঁকে রক্ষা কোরো। চোদ্দো বছর পরে আমরা ফিরব, তখন আনন্দে তোমার পুজো করব।",
+      "আর ডাকলেন তাঁর পুরনো নামে: ত্রিপথগা, তিন পথে যিনি চলেন।"
+    ]
+  },
+  "withoutHer": "It is to her that Sita speaks, by her name.",
+  "place": {
+    "world": "earth",
+    "lat": 25.5833,
+    "lon": 81.65
+  },
+  "time": {
+    "stretch": "before-kali",
+    "before": "never-ask"
+  },
+  "people": [
+    "sita",
+    "rama",
+    "lakshmana",
+    "guha",
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "shastra",
+      "verse": "मध्यं तु समनुप्राप्य भागीरथ्यास्त्वनिन्दिता ।\nवैदेही प्राञ्जलिर्भूत्वा तां नदीमिदमब्रवीत् ॥ ८२ ॥",
+      "says": {
+        "en": "When they had reached the middle of Bhagirathi, blameless Vaidehi folded her hands and spoke to the river.",
+        "bn": "ভাগীরথীর মাঝখানে পৌঁছে অনিন্দিতা বৈদেহী হাত জোড় করে নদীকে বললেন।"
+      },
+      "source": {
+        "id": "ramayana-1888",
+        "ref": {
+          "en": "Valmiki Ramayana, Ayodhya Kanda 52.82, numbered as in the Nirnaya Sagar Press edition, Bombay 1888",
+          "bn": "বাল্মীকি রামায়ণ, অযোধ্যাকাণ্ড ৫২.৮২, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৮৮৮) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/tbad-ramayana-purva-khanda-part-1-tilaka-rama-valmiki-k/page/n323"
+      }
+    },
+    {
+      "kind": "shastra",
+      "verse": "चतुर्दश हि वर्षाणि समग्राण्युष्य कानने ।\nभ्रात्रा सह मया चैव पुनः प्रत्यागमिष्यति ॥ ८४ ॥\nततस्त्वां देवि सुभगे क्षेमेण पुनरागता ।\nयक्ष्ये प्रमुदिता गङ्गे सर्वकामसमृद्धिनी ॥ ८५ ॥",
+      "says": {
+        "en": "May he live full fourteen years in the forest and come back again, with his brother and with me. Then, goddess, when I have come back safely, I will worship you with joy, Ganga.",
+        "bn": "পুরো চোদ্দো বছর বনে কাটিয়ে ইনি যেন ভাই আর আমার সঙ্গে আবার ফিরে আসেন। দেবী, ভালোয় ভালোয় ফিরে এসে আমি আনন্দে তোমার পুজো করব, গঙ্গা।"
+      },
+      "source": {
+        "id": "ramayana-1888",
+        "ref": {
+          "en": "Valmiki Ramayana, Ayodhya Kanda 52.84 and 52.85, numbered as in the Nirnaya Sagar Press edition, Bombay 1888",
+          "bn": "বাল্মীকি রামায়ণ, অযোধ্যাকাণ্ড ৫২.৮৪ ও ৫২.৮৫, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৮৮৮) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/tbad-ramayana-purva-khanda-part-1-tilaka-rama-valmiki-k/page/n323"
+      }
+    },
+    {
+      "kind": "shastra",
+      "verse": "त्वं हि त्रिपथगे देवि ब्रह्मलोकं समक्षसे ।\nभार्या चोदधिराजस्य लोकेऽस्मिन्संप्रदृश्यसे ॥ ८६ ॥",
+      "says": {
+        "en": "For you, goddess Tripathaga, look upon the world of Brahma, and in this world you are seen as the wife of the king of the ocean.",
+        "bn": "দেবী ত্রিপথগা, তুমি ব্রহ্মলোক দেখো, আবার এই পৃথিবীতে তোমাকে দেখি সাগররাজের স্ত্রী রূপে।"
+      },
+      "source": {
+        "id": "ramayana-1888",
+        "ref": {
+          "en": "Valmiki Ramayana, Ayodhya Kanda 52.86, numbered as in the Nirnaya Sagar Press edition, Bombay 1888",
+          "bn": "বাল্মীকি রামায়ণ, অযোধ্যাকাণ্ড ৫২.৮৬, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৮৮৮) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/tbad-ramayana-purva-khanda-part-1-tilaka-rama-valmiki-k/page/n323"
+      }
+    },
+    {
+      "kind": "shastra",
+      "verse": "शिंशुमारैश्च नक्रैश्च भुजंगैश्च समन्विताम् ।\nशंकरस्य जटाजूटाद्भ्रष्टां सागरतेजसा ॥ २५ ॥",
+      "says": {
+        "en": "Ganga is full of dolphins, crocodiles and snakes, fallen from the matted hair of Shankara.",
+        "bn": "গঙ্গায় শিশুমার, কুমির আর সাপ থাকে। তিনি নেমেছেন শঙ্করের জটা থেকে।"
+      },
+      "source": {
+        "id": "ramayana-1888",
+        "ref": {
+          "en": "Valmiki Ramayana, Ayodhya Kanda 50.25, numbered as in the Nirnaya Sagar Press edition, Bombay 1888",
+          "bn": "বাল্মীকি রামায়ণ, অযোধ্যাকাণ্ড ৫০.২৫, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৮৮৮) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/tbad-ramayana-purva-khanda-part-1-tilaka-rama-valmiki-k/page/n315"
+      }
+    },
+    {
+      "kind": "shastra",
+      "verse": "अनुज्ञाय सुमन्त्रं च सबलं चैव तं गुहम् ।\nआस्थाय नावं रामस्तु चोदयामास नाविकान् ॥ ८० ॥",
+      "says": {
+        "en": "Taking leave of Sumantra and of Guha with his people, Rama got into the boat and urged the boatmen on.",
+        "bn": "সুমন্ত্র আর দলবল সহ গুহর কাছে বিদায় নিয়ে রাম নৌকোয় উঠে মাঝিদের চালাতে বললেন।"
+      },
+      "source": {
+        "id": "ramayana-1888",
+        "ref": {
+          "en": "Valmiki Ramayana, Ayodhya Kanda 52.80, numbered as in the Nirnaya Sagar Press edition, Bombay 1888",
+          "bn": "বাল্মীকি রামায়ণ, অযোধ্যাকাণ্ড ৫২.৮০, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৮৮৮) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/tbad-ramayana-purva-khanda-part-1-tilaka-rama-valmiki-k/page/n323"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "Shringaverapura is taken to be Singraur, on the left bank of Ganga, 22 miles above Allahabad. The gazetteer of 1911 says that its name is said to come from Singrivirapura, and that the river has destroyed the greater part of the old town.",
+        "bn": "শৃঙ্গবেরপুর বলতে ধরা হয় সিংরৌর, এলাহাবাদ থেকে ২২ মাইল উজানে, গঙ্গার বাঁ পাড়ে। ১৯১১ সালের গেজেটিয়ারে আছে, লোকে বলে নামটা এসেছে শৃঙ্গীবীরপুর থেকে, আর নদী পুরনো শহরের বেশিটাই ভেঙে নিয়েছে।"
+      },
+      "source": {
+        "id": "allahabad-1911",
+        "ref": {
+          "en": "Allahabad: a Gazetteer, 1911, pages 299 and 300",
+          "bn": "এলাহাবাদ গেজেটিয়ার, ১৯১১, পৃষ্ঠা ২৯৯ ও ৩০০"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.47985/page/n309"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "“Shishumara” is usually taken to be the river dolphin. The verse does not describe it.",
+    "bn": "“শিশুমার” বলতে সাধারণত শুশুক বোঝা হয়। শ্লোকে তার বর্ণনা নেই।"
+  },
+  "ours": {
+    "en": "The night at the end, with her three paths in one picture. The line on the picture is our short form of Sita’s long prayer. In the text she also promises gifts of cows, cloth, drink and food with meat.",
+    "bn": "শেষের রাত, আর এক ছবিতে তাঁর তিন পথ আমাদের কল্পনা। ছবির লাইনটা সীতার লম্বা প্রার্থনার ছোট রূপ। মূল বইয়ে তিনি গরু, কাপড়, সুরা আর মাংস-ভাত দেওয়ার কথাও বলেছেন।"
+  },
+  "media": []
+}

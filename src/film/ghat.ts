@@ -5,7 +5,7 @@ import type { Painter } from './painter.ts';
 import { ARCHES, FLAGS, FOLK, STEPS, TREE_X } from './plates2.ts';
 import { bird, crossing } from './jahnu.ts';
 import { flag } from './ride.ts';
-import { WIPES } from './times.ts';
+import { HARIDWAR, type Place } from './times.ts';
 import { things, touchable, type Moving } from './things.ts';
 
 /** Haridwar. One place, and four times of it. `s` is the second of the whole film. */
@@ -15,23 +15,24 @@ const SKIES = [
   ['#141a3a', '#4a3560', '#c5614a', '#f6b562', '#f6b562'],
   ['#0c1030', '#2e2552', '#8a4560', '#e08a55', '#e0a060'],
 ].map((x) => x.map(rgb));
-const WATERS = [['#e9dcb4', '#6fa7a0', '#12505c'], ['#dcebe2', '#4f9dab', '#115064'], ['#e88a52', '#5a3a5c', '#141a3c'], ['#c9705a', '#3a2c5a', '#0c1030']].map((x) => x.map(rgb));
+const WATERS = [['#e9dcb4', '#6fa7a0', '#12505c'], ['#dcebe2', '#4f9dab', '#115064'], ['#e88a52', '#5a3a5c', '#141a3c'], ['#c9705a', '#3a2c5a', '#0c1030'], ['#54639a', '#24315f', '#0a1030']].map((x) => x.map(rgb));
 type Fog = readonly [Rgb, number];
 const NOON: Fog = [rgb('#f4dcb4'), 0.4], DUSK: Fog = [rgb('#3a1c3a'), 0.06], NIGHT: Fog = [rgb('#1c1438'), 0.34];
 
-export function ghat(p: Painter, m: Moving): void {
-  const k = WIPES.findIndex(([, b]) => m.s < b), now = k < 0 ? WIPES.length : k, wipe = WIPES[now], left = 195 - p.wide, right = 195 + p.wide;
-  if (!wipe || m.s <= wipe[0]) { show(p, m, now); return; }
-  // The line of light goes across, and behind it stands another time.
+/** Shows a place at the time where the film is. In a change a line of light goes across, and behind it stands the next time. */
+export function turning(p: Painter, m: Moving, { wipes }: Place, draw: (which: number) => void): void {
+  const k = wipes.findIndex(([, b]) => m.s < b), now = k < 0 ? wipes.length : k, wipe = wipes[now], left = 195 - p.wide, right = 195 + p.wide;
+  if (!wipe || m.s <= wipe[0]) { draw(now); return; }
   const u = (m.s - wipe[0]) / (wipe[1] - wipe[0]), x = mix(right + 24, left - 24, u);
-  p.clip(left, x); show(p, m, now);
+  p.clip(left, x); draw(now);
   const before = things.splice(0).filter((q) => q.x < x);
-  p.clip(x, right); show(p, m, now + 1);
+  p.clip(x, right); draw(now + 1);
   const after = things.splice(0).filter((q) => q.x > x);
   p.clip();
   things.push(...before, ...after);
   crossing(p, x, m.time);
 }
+export function ghat(p: Painter, m: Moving): void { turning(p, m, HARIDWAR, (which) => { show(p, m, which); }); }
 
 function show(p: Painter, m: Moving, which: number): void {
   p.sky(SKIES[which]!, [0.17, 0.34, 0.5]);
@@ -43,10 +44,10 @@ function show(p: Painter, m: Moving, which: number): void {
 /** Her face here: wide and slow, with the colours of that hour. */
 function water(p: Painter, which: number, alpha = 1, top = 590): void {
   const w = p.wide + 10, [far, mid, deep] = WATERS[which]!, c = (x: Rgb) => [...x, alpha];
-  p.strip('pool', ([[top, far], [660, mid], [800, deep], [1000, deep]] as const).flatMap(([y, x]) => [195 - w, y, ...c(x!), 195 + w, y, ...c(x!)]));
+  p.strip('pool', ([[top, far], [660, mid], [800, deep], [1700, deep]] as const).flatMap(([y, x]) => [195 - w, y, ...c(x!), 195 + w, y, ...c(x!)]));
 }
 export function pool(p: Painter, m: Moving, which: number, alpha: number, top: number): void { water(p, which, alpha, top); ripples(p, m, which, alpha); }
-const DASH = ['#fff6d8', '#f4fbf0', '#ffc27a', '#d9a0c8'];
+const DASH = ['#fff6d8', '#f4fbf0', '#ffc27a', '#d9a0c8', '#aebce6'];
 /** Small waves, near ones wide and far ones narrow, going by. */
 function ripples(p: Painter, { time, look }: Moving, which: number, alpha = 1): void {
   for (const light of [false, true]) {

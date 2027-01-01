@@ -1,6 +1,6 @@
 # Plan
 
-Last updated 2027-01-01. **Status: on 2026-12-29 the owner chose a film that the visitor moves, and on 2027-01-01 had its opening, F1, built, put live and approved it: "its good now bro", "this vibe only". The film is now the whole site. F2, from the chariot to Haridwar, was published and approved the same day: "Man I love thissss". Next comes F3.** Where [The film](#the-film) and an older part of this page differ, the film holds.
+Last updated 2027-01-01. **Status: on 2026-12-29 the owner chose a film that the visitor moves, and on 2027-01-01 had its opening, F1, built, put live and approved it: "its good now bro", "this vibe only". The film is now the whole site. F2, from the chariot to Haridwar, was published and approved the same day: "Man I love thissss". F3, down the plain to Sita's crossing, is published and waits for the owner's word.** Where [The film](#the-film) and an older part of this page differ, the film holds.
 
 | Milestone | What you can open on your phone | Status |
 |---|---|---|
@@ -8,7 +8,8 @@ Last updated 2027-01-01. **Status: on 2026-12-29 the owner chose a film that the
 | F1. The film: the opening | From the first thread of light and Vamana's toe to Bhagiratha's chariot, one shot, moved by your finger. It is the home page | Published 2027-01-01. Made again the same day after the first verdict. **Approved 2027-01-01** ([record](#f1-record)) |
 | M1. Gomukh to Haridwar | One finger down the real river: 3 places, one drawn scene, one sound, one photo | Published 2026-12-29, **removed 2027-01-01** on the owner's word, because the film takes its place ([record](#m1-record)). It can be read at commit `2319337` |
 | F2. The film: from the chariot to Haridwar | Jahnu drinks her, Devprayag, the hands that lift you, and Haridwar with four times that a finger on the sky turns | Published and **approved 2027-01-01** ([record](#f2-record)) |
-| F3 and on. The rest of the film | From Haridwar down the plain, in the same style | Next, in a thread of its own |
+| F3. The film: down the plain | A lamp from Haridwar, the wide river, Shantanu and Ganga, Hastinapura with three times, and Sita's crossing | Published 2027-01-01, **waits for the owner's word** ([record](#f3-record)) |
+| F4 and on. The rest of the film | From Prayag on, in the same style | Not started |
 | M2. The whole journey | From Vamana's toe to Gangasagar and below | Not started |
 | M3. The time slider | Three stretches of time, the changing land, Kali's sky | Not started |
 | M4. The scriptures along her | Ramayana, Mahabharata, Bhagavatam, the Puranas' tirthas, and the saints | Not started |
@@ -47,6 +48,15 @@ What the owner asked for on 2026-12-29, in their words: "a whole ass movie", wit
 | Haridwar: the canal opens, 8 April 1854 | 170 to 182 | Part of her was led away, to the fields. | Saharanpur gazetteer, Cautley |
 | Haridwar: this evening | 182 to 196 | Every evening they bring her light. | Uttarakhand Tourism Board |
 | Haridwar: all of them | 196 to 206 | All of them, together. | The three before |
+| Down the plain | 206 to 239 | Where she draws back, melons grow. | Farrukhabad and Bijnor gazetteers, Press Information Bureau 2026 |
+| Shantanu meets her | 239 to 254 | She said: never ask me why. | Adi Parva 98.3 to 98.8 |
+| Seven children | 254 to 269 | Seven times she gave a child to the water. | Adi Parva 98.13 and 99.43 |
+| The eighth | 269 to 283 | The eighth time, he spoke. | Adi Parva 98.16 to 98.19, 99.46 |
+| Given back | 283 to 298 | She gave him back, grown. | Adi Parva 100.23 to 100.34 |
+| Hastinapura: Balarama's plough | 298 to 315 | The city reeled like a boat. | Bhagavatam 10.68.41 to 10.68.54 |
+| Hastinapura: the river came | 315 to 327 | Then the river took it. | Bhagavatam 9.22.40, Lal's excavation report |
+| Hastinapura: today | 327 to 343 | The mound is still here. She has moved away. | Meerut gazetteer, Lal's report |
+| Sita asks her | 343 to 376 | In the middle of the river she asked: bring us home. | Ayodhya Kanda 52.80 to 52.86 |
 
 **How it is made.** There are no picture files. The phone paints every drawing itself from our code (`src/film/plates.ts`), and then only moves them. The film is a function of one number, the second it is at, so a finger can move it either way. The moments are records in `records/opening/`, in the same format as all others, with seconds of film where the river has kilometres.
 
@@ -102,6 +112,24 @@ The stretch was chosen by us: from the chariot to Haridwar, because there the hi
 - Where people gathered on the opening day of the canal. The film draws the gates beside the steps, and the record says that they stand further down.
 - That Malaviya began the aarti in 1916: the tourism board says so and names no document, so it is marked Tradition.
 - The places along her that are shown as Jahnu's were not looked into.
+
+### F3 record
+
+The stretch was chosen by us: from Haridwar down the plain to Shringaverapura, just above Prayag. It ends there because Sita, in the middle of the river, calls her by the name of this site, Tripathaga. The film is now 376 seconds. New: a camera that comes near and goes back, and a second place whose times can be turned, Hastinapura.
+
+**Verified, and how**
+
+- Every verse shown, and every page of the reports and gazetteers named in the records: on page images. The dolphin count: on the government's own page.
+- That the pictures move while she carries, in six new scenes, and that the sky and the moons of Hastinapura turn its times: by browser tests. All of the new way was also watched as strips of frames from the built site on the phone size, and the second half of it at 720x405. Single moments were looked at in the other sizes and in Bengali.
+
+**Not verified**
+
+- **How smooth it is on the Galaxy F16**, above all on the wide river by day, in the flood, and during a change of time.
+- **How it sounds.** Nobody has heard the new stretch: its loudness was not measured either. New are a deep note for Shantanu and for the plough, wind and roar in the flood, a bell for each new thing.
+- The new Bengali has been read by no one but its writer.
+- That the city of the texts is the mound of today. The report's own editor warns against calling it proved, and the record says so.
+- How many gharials live in her today, and how far from the mound she flows today: the sources are of 1908 and 1904.
+- The year 1929 of the Mahabharata edition is from the Archive's title, not from its title page.
 
 ## What it tells
 

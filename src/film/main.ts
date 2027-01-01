@@ -8,9 +8,10 @@ import { Hands } from './hands.ts';
 import { Painter } from './painter.ts';
 import { close, isReading, read, whenClosed } from './read.ts';
 import { Reel } from './reel.ts';
-import { LENGTH, NEEDS, shoot } from './shots.ts';
+import { LENGTH } from './length.ts';
+import { NEEDS, shoot } from './shots.ts';
 import { Sound } from './sound.ts';
-import { drawn, RESTS, THERE, timeAt } from './times.ts';
+import { drawn, HARIDWAR, type Place, placeAt, PLACES, timeAt } from './times.ts';
 import { things } from './things.ts';
 import { Touch } from './touch.ts';
 import { openWhole, wholeWay } from './whole.ts';
@@ -59,7 +60,7 @@ function film(first: Painter): void {
       stir();
     },
     read: () => { void read(sceneAt(reel.s).id); reel.rest(); },
-    grasp: (y) => { if (reel.s < THERE || isReading() || y > canvas.clientHeight * 0.5) return false; slide = null; held = reel.s; return true; },
+    grasp: (y) => { if (!placeAt(reel.s) || isReading() || y > canvas.clientHeight * 0.5) return false; slide = null; held = reel.s; return true; },
     draw: (by) => {
       // Two thirds of the screen draw the sky all the way.
       const d = drawn(held, by * 1.5);
@@ -70,7 +71,7 @@ function film(first: Painter): void {
     drop: () => {
       if (!pulled) { reel.jump(held); return; }
       const { much, from, lands, time } = pulled, to = held;
-      if (much > 0.25) { swiped = true; glideTo(lands, () => { if (time > timeAt(to)) reel.carry(); else reel.jump(RESTS[time]!); }); }
+      if (much > 0.25) { swiped = true; glideTo(lands, () => { if (time > timeAt(to)) reel.carry(); else reel.jump(placeAt(to)!.rests[time]!); }); }
       // Not far enough: it falls back, and the film is where it was.
       else glideTo(from, () => { reel.jump(to); });
       pulled = null;
@@ -204,27 +205,36 @@ function film(first: Painter): void {
   const start = reel.s, tip = find('tip');
   let [looked, moon] = [false, -1];
   // A place with several times has a small moon for each, over the picture.
-  const times = find('times'), timed = scenes.filter((x) => x.moon), moonName = make('span', {});
+  const times = find('times'), moonName = make('span', {});
   moonName.setAttribute('aria-hidden', 'true');
-  const moons = timed.map((x, i) => {
-    // From a thin crescent to the full Moon.
-    const w = [6.5, 0, -6.5, -10][i]!, b = make('button', { on: () => {
-      const way = i - timeAt(reel.s), d = drawn(reel.s, way);
-      if (way === 0) return;
-      swiped = true;
-      if (!d || Math.abs(way) > 1) { go(x.at); return; }
-      reel.jump(d.from);
-      glideTo(d.lands, () => { if (way > 0) reel.carry(); else reel.jump(RESTS[i]!); });
-    } }, draw('svg', { viewBox: '-14 -14 28 28', 'aria-hidden': 'true' }, draw('circle', { r: 10 }), draw('path', { d: `M0 -10A10 10 0 0 1 0 10A${Math.abs(w) || 0.01} 10 0 0 ${w > 0 ? 0 : 1} 0 -10Z`, class: 'lit' })));
-    b.setAttribute('aria-label', say(x.moon!));
-    return b;
-  });
-  times.append(make('div', {}, ...moons), moonName);
+  const moonsOf = (place: Place) => {
+    const timed = scenes.filter((x) => x.moon && x.at >= place.from && x.at <= place.to), last = timed.length - 1;
+    const row = timed.map((x, i) => {
+      // From a thin crescent to the full Moon.
+      const w = 6.5 - (16.5 * i) / last, b = make('button', { on: () => {
+        const way = i - timeAt(reel.s), d = drawn(reel.s, way);
+        if (way === 0) return;
+        swiped = true;
+        if (!d || Math.abs(way) > 1) { go(x.at); return; }
+        reel.jump(d.from);
+        glideTo(d.lands, () => { if (way > 0) reel.carry(); else reel.jump(place.rests[i]!); });
+      } }, draw('svg', { viewBox: '-14 -14 28 28', 'aria-hidden': 'true' }, draw('circle', { r: 10 }), draw('path', { d: `M0 -10A10 10 0 0 1 0 10A${Math.abs(w) || 0.01} 10 0 0 ${w > 0 ? 0 : 1} 0 -10Z`, class: 'lit' })));
+      b.setAttribute('aria-label', say(x.moon!));
+      return b;
+    });
+    const box = make('div', {}, ...row);
+    times.append(box);
+    return { place, timed, row, box };
+  };
+  const moons = PLACES.map(moonsOf);
+  times.append(moonName);
   function tell(): void {
     const { s } = reel;
-    const name = 1 - ease(1.2, 3.4, s);
+    // Her name stands at the beginning, and comes again when Sita has called her by it.
+    const name = Math.max(1 - ease(1.2, 3.4, s), ease(369.4, 371.4, s) * (1 - ease(374.2, 375.6, s)));
     title.style.opacity = String(name);
     title.hidden = name === 0;
+    title.classList.toggle('again', s > 10);
     body.classList.toggle('title', s < 1.5);
     const line = scenes.find((x) => x.said && s > x.said[0] && s < x.said[1]);
     said.hidden = !line;
@@ -243,15 +253,19 @@ function film(first: Painter): void {
     }
     if (Math.abs(s - start) > 0.3 || reel.held) hint.hidden = true;
     if (reel.look !== 0) looked = true;
-    const early = !reel.still && s > 14 && s < 21 && !(looked && touchedOne), there = s > 160 && s < 168 && !swiped;
+    const early = !reel.still && s > 14 && s < 21 && !(looked && touchedOne), there = s > HARIDWAR.from + 2 && s < HARIDWAR.from + 10 && !swiped;
     tip.hidden = !hint.hidden || (!early && !there);
     if (!tip.hidden) tip.textContent = there ? t('Draw the sky aside, and the time changes') : looked ? t('Touch what shines') : t('Drag sideways to look around. Touch what shines.');
-    const which = s < THERE - 0.5 ? -1 : timeAt(s);
+    const place = placeAt(s), which = place ? PLACES.indexOf(place) * 10 + timeAt(s) : -1;
     if (which !== moon) {
       moon = which;
-      times.hidden = which < 0;
-      moons.forEach((b, i) => { if (i === which) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
-      moonName.textContent = which < 0 ? '' : say(timed[which]!.moon!);
+      times.hidden = !place;
+      for (const x of moons) {
+        x.box.hidden = x.place !== place;
+        if (x.box.hidden) continue;
+        x.row.forEach((b, i) => { if (i === timeAt(s)) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
+        moonName.textContent = say(x.timed[timeAt(s)]!.moon!);
+      }
     }
     const over = s > LENGTH - 0.1;
     if (over === end.hidden) { end.hidden = !over; body.classList.toggle('ended', over); stir(); }

@@ -1,6 +1,6 @@
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { LENGTH } from '../src/film/shots.ts';
+import { LENGTH } from '../src/film/length.ts';
 import { faults, skyOfDay } from '../src/records/check.ts';
 import type { Medium, SceneRecord } from '../src/records/types.ts';
 

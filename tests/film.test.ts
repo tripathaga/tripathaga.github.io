@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { Reel } from '../src/film/reel.ts';
-import { drawn, RESTS, timeAt } from '../src/film/times.ts';
+import { drawn, PLACES, timeAt } from '../src/film/times.ts';
 
 describe('the film', () => {
   const roll = (r: Reel, seconds: number) => { for (let n = 0; n < seconds * 60; n++) r.tick(1 / 60); };
@@ -41,7 +41,9 @@ describe('the film', () => {
     expect(drawn(100, 0.5)).toBeNull(); expect(drawn(164, -0.5)).toBeNull(); expect(drawn(203, 0.5)).toBeNull();
     expect(drawn(164, 0.5)).toMatchObject({ s: 170.5, from: 169, lands: 172, time: 1 });
     expect(drawn(188, -2)).toMatchObject({ s: 181, from: 184, lands: 181, time: 1 });
-    RESTS.forEach((s, i) => { expect(timeAt(s)).toBe(i); });
+    expect(timeAt(250)).toBe(-1); expect(drawn(250, 0.5)).toBeNull();
+    expect(timeAt(321)).toBe(1); expect(drawn(321, 0.5)).toMatchObject({ from: 326, lands: 329, time: 2 }); expect(drawn(333, 0.5)).toBeNull();
+    for (const { rests } of PLACES) rests.forEach((s, i) => { expect(timeAt(s)).toBe(i); });
   });
   it('as still pictures nobody is carried', () => { const r = new Reel(5, 72, true); r.release(5, true); r.carry(); r.glide(3); roll(r, 3); expect(r.s).toBe(5); });
 });

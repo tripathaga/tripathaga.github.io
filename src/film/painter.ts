@@ -38,6 +38,8 @@ export class Painter {
   private paintedFor = 0;
   private sharpest = 1;
   triangles = 0;
+  /** The camera: how far the whole drawing is moved, and how much larger it is seen around the middle. Skies stay where they are. */
+  camera = { x: 0, y: 0, size: 1 };
 
   constructor(readonly canvas: HTMLCanvasElement) {
     const gl = canvas.getContext('webgl', { alpha: false, antialias: false, depth: false, stencil: false, powerPreference: 'high-performance' });
@@ -163,11 +165,13 @@ export class Painter {
 
   private start(program: Program, m: Mesh, at: At = HERE): Program {
     this.triangles += m.strip ? m.count - 2 : m.count / 3;
-    return program.use(m).set('uView', this.wide, this.high, this.sharp).place(at);
+    return program.use(m)
+      .set('uView', this.wide, this.high, this.sharp).set('uCamera', this.camera.x, this.camera.y, this.camera.size).place(at);
   }
 
   begin(): void {
     const { gl } = this;
+    this.camera = { x: 0, y: 0, size: 1 };
     this.triangles = 0;
     gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
   }
@@ -176,7 +180,7 @@ export class Painter {
     colours.forEach((c, i) => { all.set(c, i * 3); });
     this.p.sky.use(this.m.full).set('uStops', ...stops).setAll('uColour[0]', all).draw(this.m.full);
   }
-  plate(name: PlateName, at: At, o: { alpha?: number; add?: boolean; fog?: readonly [Rgb, number]; show?: readonly [number, number, number]; part?: readonly [number, number]; size?: number } = {}): void {
+  plate(name: PlateName, at: At, o: { alpha?: number; add?: boolean; fog?: readonly [Rgb, number]; show?: readonly [number, number, number]; part?: readonly [number, number]; size?: number; slice?: readonly [number, number] } = {}): void {
     const alpha = o.alpha ?? 1;
     if (alpha <= 0.003) return;
     const t = this.plate_(name), { gl } = this, [fog, much] = o.fog ?? NOFOG;
@@ -184,6 +188,7 @@ export class Painter {
     const program = this.start(this.p.plate, this.m.box, at);
     // One figure of several on the same plate stands on its feet, in the middle of its own place.
     if (o.part) { const [i, n] = o.part, tall = o.size ?? 100; const broad = (tall * t.w) / n / t.h; program.set('uBox', -broad / 2, -tall * 0.975, broad, tall).set('uCut', i / n + 0.002, 0, 1 / n - 0.004, 1); }
+    else if (o.slice) { const [i, n] = o.slice; program.set('uBox', t.x + (i * t.w) / n, t.y, t.w / n + 0.6, t.h).set('uCut', i / n, 0, 1 / n + 0.6 / t.w, 1); }
     else program.set('uBox', t.x, t.y, t.w, t.h).set('uCut', 0, 0, 1, 1);
     program.set('uFog', ...fog, much).set('uAlpha', alpha, o.add ? 0 : 1).set('uShow', ...(o.show ?? [0.5, 0.5, 99])).draw(this.m.box);
   }
@@ -280,6 +285,14 @@ export class Painter {
     gl.enable(gl.SCISSOR_TEST);
     gl.scissor(pixel(from), 0, Math.max(0, pixel(to) - pixel(from)), canvas.height);
   }
+  /** From here on nothing is drawn above this level, until `clip()` frees it again. */
+  under(y: number): void {
+    const { gl, canvas } = this;
+    gl.enable(gl.SCISSOR_TEST);
+    gl.scissor(0, 0, canvas.width, Math.round(Math.min(1, Math.max(0, 1 - y / (2 * this.high))) * canvas.height));
+  }
+  /** Goes near to one point of the drawing, until it stands in the middle of the picture. */
+  near(x: number, y: number, size: number, much = 1): void { this.camera = { x: (195 - x) * size * much, y: (422 - y) * size * much, size }; }
   /** A line through some points, as wide as asked. */
   line(points: readonly (readonly [number, number])[], width: number, colour: string, alpha = 1, add = false): void {
     if (alpha <= 0.003) return;

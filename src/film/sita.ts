@@ -1,0 +1,94 @@
+import { mix } from './numbers.ts';
+import { ease, hash } from './brush.ts';
+import { around, blend, rgb, type Rgb } from './gl.ts';
+import { path, type Painter } from './painter.ts';
+import { FOLK } from './plates2.ts';
+import { bird, face } from './jahnu.ts';
+import { pool } from './ghat.ts';
+import { touchable, type Moving } from './things.ts';
+
+/** The crossing at Shringaverapura: the boat, and what Sita asks in the middle of the river. `s` is the second of the whole film. */
+const MORNING = ['#7fa6b8', '#bcd0c4', '#f6dcae', '#fbe6c0', '#fbe6c0'].map(rgb), NEAR = ['#8a9cae', '#d9bfa0', '#f6cf94', '#fbe0ae', '#f0cf98'].map(rgb), STARS = ['#050920', '#0e1a40', '#2c3566', '#8a5a78', '#e09a6a'].map(rgb);
+const AT = 0.8, LEVEL = 664;
+
+export function sita(p: Painter, m: Moving): void {
+  const { s } = m;
+  if (s < 357) water(p, m); else close(p, m);
+  p.veil(rgb('#fff6dc'), Math.max(1 - ease(345, 347, s), ease(355.8, 357, s) * (1 - ease(357, 358.8, s))));
+  p.veil(rgb('#131a3c'), ease(366.4, 368, s));
+}
+
+/** Where the forest stands on the far side, as often as the width asks. */
+function shore(p: Painter, x: number, fog: readonly [Rgb, number], y = 0): void { p.plate('forest', { x, y, sx: 1, sy: 1 }, { fog }); }
+
+function water(p: Painter, m: Moving): void {
+  const { s, time, look, answer } = m, gone = ease(345.5, 354, s), x = mix(120, 214, ease(345, 356, s)) - look * 40, bob = Math.sin(time * 1.5) * 3 + answer('ferry') * Math.sin(time * 6) * 5, y = LEVEL + bob;
+  p.near(x - 20 * AT, y - 86 * AT, mix(1, 3, ease(353.4, 357, s)), ease(353.4, 356.6, s));
+  p.sky(MORNING, [0.24, 0.44, 0.58]);
+  p.glow(260 - look * 10, 250, 300, '#fff4d0', 0.32); p.glow(260 - look * 10, 250, 36, '#fffbe8', 1);
+  for (let i = 0; i < 6; i++) bird(p, 80 + i * 26 + time * 5 % 60, 190 + Math.abs(i - 3) * 9, 7, time * 5 + i, '#4a5458', 0.8);
+  shore(p, -look * 20 - (s - 350) * 3, [rgb('#f0deb6'), 0.3]);
+  pool(p, m, 0, 1, 560);
+  // Small waves far off, towards the forest.
+  for (let i = 0; i < 40 * (p.wide / 195); i++) { const v = hash(i, 11), w = p.wide + 20, qx = 195 - w + ((hash(i, 12) * 2 * w - (s - 345) * 14 * (0.4 + v) + time * 5 + 40 * w) % (2 * w)), qy = 566 + v * 54; p.line([[qx, qy], [qx + 14 + v * 30, qy]], 1 + v, i % 2 ? '#fff6d8' : '#4f8f90', 0.34); }
+  // The river's own people swim beside them.
+  const u = (time * 0.3) % 1.6;
+  if (u < 1) { const pose = u < 0.34 ? 0 : u < 0.7 ? 1 : 2; p.plate('dolphin', { x: 330 - look * 46 - u * 20, y: 640, sx: 1, sy: 0.9 }, { part: [pose, 4], size: 76, alpha: Math.min(1, u * 9, (1 - u) * 9), fog: [rgb('#e9dcb4'), 0.2] }); p.ring(330 - look * 46, 640, 20 + u * 50, 3, '#ffffff', 0.3 * (1 - u)); }
+  touchable('dolphin', 320 - look * 46, 632, 40);
+  p.glow(x, y + 10, 190, '#fff0c8', 0.3, 0.3, undefined, 0);
+  p.plate('ferry', { x, y, sx: AT, sy: AT * (1 + Math.sin(time * 1.5) * 0.004) });
+  // The oars, and the water that she lifts against the boat.
+  for (const k of [0, 1]) { const a = time * 2.1 + k * 0.5, hx = x + (70 + k * 38) * AT, hy = y - 32 * AT; p.line([[hx, hy], [hx - 46 + Math.cos(a) * 20, y + 26 + Math.sin(a) * 7]], 3, '#3a1c18'); p.line([[hx - 40 + Math.cos(a) * 18, y + 20 + Math.sin(a) * 6], [hx - 52 + Math.cos(a) * 22, y + 32 + Math.sin(a) * 8]], 7, '#5a2c24'); p.glow(hx - 48 + Math.cos(a) * 20, y + 30, 26, '#ffffff', 0.5 * Math.max(0, Math.sin(a)), 0.3, undefined, 0); }
+  const w = p.wide + 20;
+  p.strip('before', Array.from({ length: 41 }, (_, i) => { const qx = 195 - w + (i / 40) * 2 * w, qy = y + 14 + Math.sin(qx * 0.05 + time * 2) * 2.4; return [qx, qy, ...rgb('#4f8f90'), 0.55, qx, qy + 70, ...rgb('#1f5f68'), 0]; }).flat());
+  for (let i = 0; i < 9; i++) { const v = (i / 9 + time * 0.16) % 1; p.line([[x - 160 * AT - v * 190, y + 16 + v * 22], [x - 120 * AT - v * 150, y + 15 + v * 20]], 2, '#ffffff', 0.5 * (1 - v)); }
+  touchable('ferry', x + 90 * AT, y - 30, 56); touchable('sita', x - 22 * AT, y - 80, 36);
+  // Guha and his people stay on the bank.
+  const left = 195 - p.wide - 30, edge = mix(250, -460, gone) - look * 60, out: number[] = [];
+  if (edge > left - 200) {
+    for (let i = 0; i <= 22; i++) { const q = i / 22, qx = mix(left - 260, edge, q), h = (1 - q ** 3) ** 0.5; out.push(qx, 764 - 26 * h, ...rgb('#dcb880'), 1, qx, 756 + 130 * h, ...rgb('#7a5438'), 1); }
+    p.strip('spit', out);
+    for (let i = 0; i < 7; i++) p.plate('folk', { x: edge - 44 - i * 34, y: 772 + (i % 3) * 14, sx: 1, sy: 1 }, { part: [(i * 3 + 1) % FOLK, FOLK], size: i === 1 ? 132 : 112 });
+    touchable('guha', edge - 80, 720, 50);
+  }
+}
+
+/** Near to her: folded hands, and the light of the water on her face. */
+function close(p: Painter, m: Moving): void {
+  const { s, time, look, answer } = m, k = mix(1.02, 1.16, ease(357, 367, s));
+  p.sky(NEAR, [0.25, 0.45, 0.62]);
+  p.glow(195 - look * 12, 250, 380, '#ffe6b0', 0.85);
+  p.plate('forest', { x: -look * 18 - (s - 357) * 5, y: 60, sx: 1, sy: 1 }, { fog: [rgb('#f6d8a4'), 0.62] });
+  pool(p, m, 0, 1, 610);
+  const shut = ease(360, 361, s) * (1 - ease(365, 366, s));
+  face(p, 'sita', around(195, 300, k, -look * 28, 24 + Math.sin(time * 1.1) * 4), time, { open: mix(0.95, 0.06, shut) + answer('sita') * 0.5 });
+  // The river plays on her.
+  for (let i = 0; i < 16; i++) { const a = time * (0.7 + hash(i, 21) * 0.6) + i * 2; p.glow(195 - look * 28 + Math.sin(a) * 90 + (hash(i, 22) - 0.5) * 60, 420 + hash(i, 23) * 260 + Math.cos(a * 0.8) * 20, 34, '#fff2c4', 0.13 + 0.1 * Math.sin(a * 2), 0.28, undefined, 0); }
+  p.plate('palms', { x: 195 * 0.24 - look * 40, y: 860 * 0.24 + mix(230, 10, ease(358, 360.4, s)) + Math.sin(time * 1.1 + 0.6) * 5, sx: 0.76, sy: 0.76 });
+  for (let i = 0; i < 22; i++) { const v = (hash(i, 24) + time * 0.1) % 1; p.glow(195 + (hash(i, 25) - 0.5) * p.wide * 2 + Math.sin(time * 0.8 + i) * 18, 860 - v * 860, 3 + hash(i, 26) * 4, '#fff4cf', Math.sin(v * 3.14) * 0.8); }
+  touchable('sita', 195 - look * 28, 300, 90);
+}
+
+/** Her three ways at once: above, on the earth, and below. */
+export function crossed(p: Painter, { s, time, look, answer }: Moving): void {
+  const on = ease(368, 372.5, s), glad = answer('ways');
+  p.sky(STARS, [0.24, 0.44, 0.56]);
+  p.glow(195, 560, 300, '#ffa868', 0.5);
+  const n = Math.round(150 * Math.min(2.6, p.wide / 195));
+  for (let i = 0; i < n; i++) p.glow(195 + (hash(i, 31) - 0.5) * p.wide * 2.1 - look * 10, hash(i, 32) ** 1.2 * 500, 1.2 + hash(i, 33) * 1.8, '#eef2ff', 0.35 + 0.5 * Math.sin(time * (1 + hash(i, 34)) + i) ** 2);
+  const a = -look * 14, above = path([350 + a, -60, 130], [272 + a, 90, 92], [210 + a, 220, 66], [226 + a, 340, 40], [200 + a, 440, 18], [195 + a, 556, 3]);
+  p.her(above, { time: time * 0.8, alpha: 0.42 * on * (1 + glad * 0.4), come: on, curl: 22, part: 0.6, width: 0.6 });
+  const w = p.wide + 20, c = (x: string, al = 1) => [...rgb(x), al];
+  p.strip('pool', ([['#f0b080', 560], ['#7a5a80', 590], ['#23356a', 660], ['#0a1434', 800], ['#050a1e', 1000]] as const).flatMap(([x, y]) => [195 - w, y, ...c(x), 195 + w, y, ...c(x)]));
+  // The stars, and she among them, stand again in the water.
+  p.her(above.map(([x, y, r]) => [x + Math.sin(y * 0.03 + time) * 6, 1120 - y, r * 1.1] as const), { time: time * 0.8, alpha: 0.16 * on, come: 1, curl: 26, part: 0.4, width: 0.6 });
+  for (let i = 0; i < 64 * (p.wide / 195); i++) { const d = hash(i, 41) ** 1.4, y = 572 + d * 270, k = 0.3 + d * 1.6, x = 195 - w + ((hash(i, 42) * 2 * w + time * (5 + d * 22)) % (2 * w)); p.line([[x, y], [x + 26 * k, y + Math.sin(time + i)]], 1.4 * k, i % 3 ? '#c8d4ff' : '#ffc890', 0.14 + 0.3 * Math.max(0, Math.sin(time * 1.4 + i * 2))); }
+  const dark: readonly [Rgb, number] = [blend(rgb('#131a3c'), rgb('#5a3a5c'), 0.3), 0.86];
+  for (let i = 0; i < 26; i++) { const side = i % 2 ? 1 : -1, x = 195 + a + side * (76 + Math.floor(i / 2) * 42 + hash(i, 43) * 24); if (Math.abs(x - 195) < p.wide + 90) p.plate('broad', { x, y: 568 + Math.floor(i / 2) * 1.4, sx: side * (1 + Math.sin(time + i) * 0.01), sy: 1 }, { part: [i % 4, 4], size: 56 + Math.floor(i / 2) * 15, fog: dark }); }
+  // The boat goes on.
+  const x = mix(150, 236, ease(366, 380, s)) - look * 24, y = 650 + Math.sin(time * 1.3) * 2;
+  p.glow(x, y - 6, 90, '#ffb870', 0.5); p.plate('ferry', { x, y, sx: 0.34, sy: 0.34 }, { fog: [rgb('#131a3c'), 0.5] }); p.plate('ferry', { x, y: y + 12, sx: 0.34, sy: -0.24 }, { fog: [rgb('#131a3c'), 0.7], alpha: 0.35 });
+  p.glow(x - 26, y - 44, 6, '#ffe0a0', 1);
+  touchable('ferry', x, y - 16, 50); touchable('ways', 224 + a, 300, 80);
+  p.veil(rgb('#131a3c'), 1 - ease(368, 369.6, s));
+}
