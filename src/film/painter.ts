@@ -129,7 +129,7 @@ export class Painter {
     this.high = tall / 2;
     this.wide = (this.high * canvas.width) / canvas.height;
     this.sharp = canvas.height / tall;
-    this.sharpest = Math.max(1, sharpest / tall);
+    this.sharpest = Math.max(0.5, sharpest / tall);
     if (Math.abs(this.wide - this.paintedFor) > 2) {
       for (const [name, picture] of this.plates) if (PLATES[name].box.length > 0 || this.sharpest > 2.2) { gl.deleteTexture(picture.texture); this.plates.delete(name); }
       this.paintedFor = this.wide;

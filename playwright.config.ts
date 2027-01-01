@@ -12,6 +12,8 @@ export default defineConfig({
   testMatch: '*.spec.ts',
   fullyParallel: true,
   timeout: 90_000,
+  // The film is drawn in software here, and on GitHub's machines a wide picture can take a second.
+  expect: { timeout: 25_000 },
   forbidOnly: !!process.env['CI'],
   reporter: 'list',
   use: { baseURL: 'http://localhost:4173' },
