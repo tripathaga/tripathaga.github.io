@@ -70,7 +70,7 @@ test('everything works by keyboard', async ({ page }) => {
   await expect(page.locator('#view')).toBeFocused();
   await page.locator('#whole').focus();
   await page.keyboard.press('Enter');
-  await expect(page.locator('#menu .moments li')).toHaveCount(8);
+  await expect(page.locator('#menu .moments li')).toHaveCount(7);
   await page.getByRole('button', { name: 'Gomukh' }).click();
   await expect.poll(() => second(page)).toBeCloseTo(57.3, 0);
 });
@@ -82,7 +82,6 @@ for (const address of ['/', '/bn/']) test(`fits the screen, with room for a thum
   await page.locator('#view').focus();
   await page.keyboard.press('ArrowRight');
   await expect(page.locator('#end')).toBeVisible();
-  await expect(page.locator('#onward')).toHaveAttribute('href', `${address}river/`);
   expect(await small('main')).toEqual([]);
   await page.locator('#again').click();
   await expect.poll(() => second(page)).toBe(0);
@@ -177,7 +176,7 @@ test.describe('once', () => {
       HTMLCanvasElement.prototype.getContext = function (this: HTMLCanvasElement, kind: string) { return kind === '2d' ? get.call(this, kind) : null; } as typeof get;
     });
     await page.goto('/');
-    await expect(page.locator('#menu .moments li')).toHaveCount(8);
+    await expect(page.locator('#menu .moments li')).toHaveCount(7);
     await page.locator('#menu .moments button').nth(4).click();
     await expect(reading(page)).toContainText('as vast as the Himalaya');
   });
@@ -297,9 +296,11 @@ test.describe('once', () => {
     expect(await latin()).toEqual([]);
   });
 
-  test('an old address of a place on the river still opens there', async ({ page }) => {
-    await page.goto('/#at=209.4');
-    await expect(page).toHaveURL(/\/river\/#at=209\.4$/);
-    await expect(page.locator('#here-title')).toHaveText('Devprayag', { timeout: 60_000 });
+  test('the address of the old site leads to the film', async ({ page }) => {
+    for (const [old, now] of [['/river/#at=209.4', '/'], ['/bn/river/', '/bn/']] as const) {
+      await page.goto(old);
+      await page.waitForURL((u) => u.pathname === now);
+      await page.waitForSelector('#bell:not([hidden])', { state: 'attached' });
+    }
   });
 });

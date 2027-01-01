@@ -1,7 +1,7 @@
 import { t } from '../text/t.ts';
 import { kindMark, make, outside } from './make.ts';
 
-/** What both the film and the measured river tell about the site. */
+/** What the site tells about itself. */
 export const p = (text: string) => make('p', {}, t(text));
 export const h = (text: string) => make('h3', {}, t(text));
 

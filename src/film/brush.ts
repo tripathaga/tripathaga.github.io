@@ -1,4 +1,4 @@
-import { clamp, mix } from '../land/numbers.ts';
+import { clamp, mix } from './numbers.ts';
 
 export type P = readonly [number, number];
 type Stops = readonly (readonly [number, string])[];

@@ -1,32 +1,5 @@
 Tripathaga uses the work of others. Their licences follow.
 
-== The shape of the land ==
-heights.bin was produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence
-and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
-
-The organisations in charge of the Copernicus programme by law or by delegation do not incur any
-liability for any use of the Copernicus WorldDEM-30.
-
-It was made by scripts/land.py: heights were taken every 100 m near the river and every 400 m
-further off, smoothed and rounded. Whoever passes it on must pass on these terms:
-https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf
-
-== The line of the river, the canals and the ice ==
-river.json: the lines of the rivers and canals and the edge of the glacier are
-(c) OpenStreetMap contributors, made available under the Open Database License (ODbL) 1.0.
-https://www.openstreetmap.org/copyright
-https://opendatacommons.org/licenses/odbl/1-0/
-
-You may copy, share and change this file if you credit OpenStreetMap and its contributors and
-share what you make from it under the same licence. It was made by scripts/land.py: lines were
-joined, simplified to about 12 m, and given heights from the Copernicus DEM.
-
-The heights of the water in it were produced using Copernicus WorldDEM-30. See ../licence.txt.
-
-== Photograph of Gomukh ==
-Samuel Bourne, J. Paul Getty Museum, 84.XO.1126.38. CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
-https://www.getty.edu/art/collection/object/108Y70
-
 == Sound of her bank near Rishikesh ==
 J. F. Cavro, radio aporee, 12 June 2008. Public Domain Mark 1.0: https://creativecommons.org/publicdomain/mark/1.0/
 https://archive.org/details/aporee_56016_64041
@@ -410,26 +383,3 @@ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
 DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
-
-== fflate ==
-MIT License
-
-Copyright (c) 2026 Arjun Barrett
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.

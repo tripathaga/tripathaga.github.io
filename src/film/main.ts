@@ -12,7 +12,7 @@ import { LENGTH, NEEDS, shoot } from './shots.ts';
 import { Sound } from './sound.ts';
 import { things } from './things.ts';
 import { Touch } from './touch.ts';
-import { openWhole, RIVER, wholeWay } from './whole.ts';
+import { openWhole, wholeWay } from './whole.ts';
 
 const find = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
 const canvas = find<HTMLCanvasElement>('view');
@@ -21,7 +21,6 @@ const calm = matchMedia('(prefers-reduced-motion: reduce)');
 const sceneAt = (s: number): Scene => scenes.findLast((x) => s >= x.from) ?? scenes[0]!;
 
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
-find<HTMLAnchorElement>('onward').href = RIVER;
 
 /** Without the film the list of her moments is the whole site. */
 function withoutFilm(): void {
@@ -260,10 +259,6 @@ function film(first: Painter): void {
   setTimeout(() => { if (reel.s === start) { hint.hidden = false; wake(); } }, 1800);
 }
 
-// An address shared from the measured river, before it moved to a page of its own.
-if (/^#at=[\d.]+$/.test(location.hash)) location.replace(RIVER + location.hash);
-else {
-  let painter: Painter | null = null;
-  try { painter = new Painter(canvas); } catch (e) { console.warn(e); }
-  if (painter) film(painter); else withoutFilm();
-}
+let painter: Painter | null = null;
+try { painter = new Painter(canvas); } catch (e) { console.warn(e); }
+if (painter) film(painter); else withoutFilm();

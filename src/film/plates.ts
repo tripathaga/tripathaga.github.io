@@ -1,4 +1,4 @@
-import { clamp, mix } from '../land/numbers.ts';
+import { clamp, mix } from './numbers.ts';
 import { Brush, dice, ease, fbm, hash, noise, person, through, type Body, type P, type Pose } from './brush.ts';
 
 /** A still part of the picture: where it lies, and how it is painted. `wide` is half the width of the visitor's picture. */

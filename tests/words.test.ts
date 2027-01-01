@@ -5,9 +5,9 @@ import { WORDS } from '../src/text/words-bn.ts';
 
 /** Names of keys and errors, which nobody reads. */
 const NOT_TEXT = /^(Arrow\w+|Home|End|PageDown|PageUp|Enter|Escape|AbortError|No shader|Arrow|L|M[-\d].*|No WebGL|\{\w+\}|Tiro.*)$/;
-const files = ['src/river.ts', ...['src/ui', 'src/film'].flatMap((d) => readdirSync(d).filter((f) => f.endsWith('.ts')).map((f) => `${d}/${f}`))];
+const files = [...['src/ui', 'src/film'].flatMap((d) => readdirSync(d).filter((f) => f.endsWith('.ts')).map((f) => `${d}/${f}`))];
 const inCode = files.flatMap((f) => readFileSync(f, 'utf8').split('\n').filter((l) => !/^\s*(\/\/|\/?\*)/.test(l)).flatMap((l) => [...l.matchAll(/'((?:[A-Z]|\{[a-z]+\})[^']*)'/g)].map((m) => m[1]!))).filter((s) => !NOT_TEXT.test(s));
-const texts = new Set([...['index.html', 'river/index.html'].flatMap((f) => textsOf(readFileSync(f, 'utf8'))), ...inCode]);
+const texts = new Set([...textsOf(readFileSync('index.html', 'utf8')), ...inCode]);
 
 it('every text has its Bengali', () => {
   expect(texts.size).toBeGreaterThan(50);

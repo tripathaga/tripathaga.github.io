@@ -1,0 +1,39 @@
+import { describe, expect, it } from 'vitest';
+import { Reel } from '../src/film/reel.ts';
+
+describe('the film', () => {
+  const roll = (r: Reel, seconds: number) => { for (let n = 0; n < seconds * 60; n++) r.tick(1 / 60); };
+  it('one pull is enough for the whole film', () => {
+    const r = new Reel(0, 72);
+    r.hold(); r.push(1); r.release(3, true);
+    roll(r, 80);
+    expect(r.s).toBe(72);
+    expect(r.moving).toBe(false);
+  });
+  it('after a pull back she waits', () => {
+    const r = new Reel(30, 72);
+    r.hold(); r.push(-3); r.release(-4, false);
+    roll(r, 20);
+    expect(r.s).toBeGreaterThan(22); expect(r.s).toBeLessThan(27);
+    expect(r.moving).toBe(false);
+  });
+  it('a finger stops it', () => { const r = new Reel(10, 72); r.carry(); roll(r, 2); r.hold(); const { s } = r; roll(r, 2); expect(r.s).toBe(s); });
+  it('in his hair a pull turns her round more than it brings her on', () => {
+    const [there, here] = [new Reel(30, 72), new Reel(45, 72)];
+    there.push(2); here.push(2);
+    expect(there.s - 30).toBeCloseTo(2); expect(there.spin).toBe(0);
+    expect(here.s - 45).toBeLessThan(1); expect(here.spin).toBeCloseTo(2);
+  });
+  it('the wheel glides, and never leaves the film', () => {
+    const r = new Reel(1, 72);
+    r.glide(-9); roll(r, 3); expect(r.s).toBe(0); expect(r.moving).toBe(false);
+    r.glide(2); r.tick(0.1); expect(r.s).toBeGreaterThan(0); expect(r.s).toBeLessThan(2); roll(r, 5); expect(r.s).toBeGreaterThan(5);
+  });
+  it('looking aside does not stop her, and the eye comes back by itself', () => {
+    const r = new Reel(15, 72);
+    r.carry(); r.looking = true; r.turn(0.8); roll(r, 1);
+    expect(r.look).toBeCloseTo(0.8); expect(r.s).toBeGreaterThan(15.2);
+    r.rest(); r.looking = false; roll(r, 9); expect(r.look).toBe(0); expect(r.moving).toBe(false);
+  });
+  it('as still pictures nobody is carried', () => { const r = new Reel(5, 72, true); r.release(5, true); r.carry(); r.glide(3); roll(r, 3); expect(r.s).toBe(5); });
+});

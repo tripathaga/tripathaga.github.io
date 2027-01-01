@@ -8,7 +8,7 @@ export class Smooth {
 
   constructor() {
     this.place.id = 'smooth';
-    this.place.textContent = t('Move down the river');
+    this.place.textContent = t('Play the film');
     document.body.append(this.place);
   }
 

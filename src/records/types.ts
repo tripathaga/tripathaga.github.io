@@ -22,13 +22,6 @@ interface Named {
   name: Both;
   line: Both;
 }
-/** A record on the measured river. */
-export interface Card extends Named {
-  /** Where on the way the visitor meets it, in km from Gomukh. */
-  km: number;
-  scene?: { drawing: string; from: number; to: number };
-}
-
 /** A record in the film. */
 export interface Scene extends Named {
   /** When it is best seen, in seconds of the film. */
@@ -66,5 +59,4 @@ export interface Medium {
   url: string;
 }
 
-export type TheRecord = Card & Told;
 export type SceneRecord = Scene & Told;

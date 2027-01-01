@@ -13,7 +13,7 @@ Before a record is published, each claim in it must be Verified. For Sanskrit th
 
 ## On the site
 
-A test reads this table. A record, picture or sound may use only an id that is marked Verified here. All were read on 2026-12-29, except where another day is given.
+A test reads this table. A record, picture or sound may use only an id that is marked Verified here. Since 2027-01-01 only `bhagavata-1950`, `ramayana-1888`, `hodgson-1822` and `rishikesh-bank` are in use; the others served the older journey, now removed, and wait for the film to reach their places. All were read on 2026-12-29, except where another day is given.
 
 | Id | What it is, and what was read | Terms | Status |
 |---|---|---|---|
@@ -31,7 +31,7 @@ A test reads this table. A record, picture or sound may use only an id that is m
 | `gomukh-bourne` | Samuel Bourne, photograph of Gomukh, [J. Paul Getty Museum 84.XO.1126.38](https://www.getty.edu/art/collection/object/108Y70). Under the print: "24 Octr/65". The V&A dates Bourne's tour of the Himalaya to July to December 1866. Both are shown | CC0 on the museum's page | Verified |
 | `rishikesh-bank` | J. F. Cavro, her bank near Rishikesh, 12 June 2008, 30.131 N 78.331 E, [Internet Archive aporee_56016_64041](https://archive.org/details/aporee_56016_64041). 45 seconds taken, made louder, ends joined | Public Domain Mark in the item's own data | Verified: maker, place, date and licence. **Nobody has listened to it yet.** Its spectrum has steady tones near 1 kHz, perhaps a voice or a flute |
 
-Letters: Anek and Tiro, SIL Open Font License 1.1. Code: fflate, MIT. The licence texts came with the packages and stand in `public/licences.txt`.
+Letters: Anek and Tiro, SIL Open Font License 1.1. The licence texts came with the packages and stand in `public/licences.txt`.
 
 Looked for and not found: a promise of a gap for her, in the scanned text of all three volumes of Cautley's report.
 

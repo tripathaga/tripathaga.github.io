@@ -1,12 +1,10 @@
 import { media, scenes } from 'virtual:opening';
 import type { Scene } from '../records/types.ts';
-import { language, say, t } from '../text/t.ts';
+import { say, t } from '../text/t.ts';
 import { h, kinds, licences, p, privacy, send } from '../ui/about.ts';
 import { closeButton, draw, make, outside } from '../ui/make.ts';
 
 const menu = document.querySelector<HTMLDialogElement>('#menu')!;
-/** Where the measured land begins. */
-export const RIVER = language === 'bn' ? '/bn/river/' : '/river/';
 const STEP = 76;
 
 interface Wishes { pick: (scene: Scene) => void; share?: () => string }
@@ -17,7 +15,7 @@ export function wholeWay(wishes: Wishes, top: Node[] = []): void {
   title.id = 'menu-title';
   const x = (i: number) => 50 + 9 * Math.sin(i * 1.05 + 0.4);
   const list = make('ol', { class: 'moments' });
-  const all = scenes.length + 1;
+  const all = scenes.length;
   let d = `M50 0`, before: [number, number] = [50, 0];
   for (let i = 0; i < all; i++) {
     const here: [number, number] = [x(i), (i + 0.5) * STEP];
@@ -34,9 +32,6 @@ export function wholeWay(wishes: Wishes, top: Node[] = []): void {
     return item;
   };
   scenes.forEach((s, i) => { list.append(place(i, make('button', { on: () => { if (wishes.share) menu.close(); wishes.pick(s); } }, say(s.name)), s.id)); });
-  const on = make('a', {}, t('On over the real land'));
-  on.href = RIVER;
-  list.append(place(all - 1, on));
 
   const share: Node[] = [];
   if (wishes.share) {
@@ -49,7 +44,7 @@ export function wholeWay(wishes: Wishes, top: Node[] = []): void {
     ...top, make('div', { class: 'line' }, line, list), ...share,
     h('What this is'),
     p('This is how Ganga came down to us, as the Bhagavatam and the Ramayana tell it, drawn as one film. You move it: pull down and she takes you along, touch and she stops, pull up and it goes back.'),
-    p('It is the opening. From Gomukh to Haridwar you can already go on with her over the real land. The rest of the way, with all its people and times, is still being made.'),
+    p('It is the opening. The rest of the way, with all its people and times, is still being made.'),
     ...kinds(),
     h('What is drawn, and what is told'),
     p('Every picture here is drawn by us, and your phone paints it as you watch. What the texts say, and what is only our picture, stands with each moment: touch the screen, then the name below.'),

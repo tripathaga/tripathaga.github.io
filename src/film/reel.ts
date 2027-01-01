@@ -1,4 +1,4 @@
-import { clamp } from '../land/numbers.ts';
+import { clamp } from './numbers.ts';
 import { lost } from './shots.ts';
 
 /** How fast the film goes when nobody touches it: one second of film each second. */

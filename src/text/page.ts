@@ -28,7 +28,6 @@ export function bengaliPage(html: string, wordsUrl: string, fontUrl: string): st
     .replace('<html lang="en">', '<html lang="bn">')
     .replace(/((?:property="og:url" content|rel="canonical" href)="https:\/\/[^/"]+\/)/g, '$1bn/')
     .replace(/<a id="language"([^>]*) href="\/bn([^"]*)"[^>]*>[^<]*<\/a>/, '<a id="language"$1 href="$2" lang="en" hreflang="en">English</a>')
-    .replace('<a id="onward" href="/', '<a id="onward" href="/bn/')
     .replace(/<([a-z]+)([^>]*) lang="sa"([^>]*)>त्रिपथगा</g, '<$1$2$3>ত্রিপথগা<')
     .replace(/<link rel="preload"[^>]*(?:wordmark-deva|sanskrit-latin|anek-latin)[^>]*>\s*/g, '')
     .replace('<link rel="stylesheet"', `<link rel="preload" as="font" type="font/woff2" crossorigin href="${fontUrl}">\n    <link rel="stylesheet"`)

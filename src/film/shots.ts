@@ -1,4 +1,4 @@
-import { mix } from '../land/numbers.ts';
+import { mix } from './numbers.ts';
 import { ease, hash } from './brush.ts';
 import { around, blend, HERE, rgb, within, type At, type Rgb } from './gl.ts';
 import { between, path, type Painter } from './painter.ts';

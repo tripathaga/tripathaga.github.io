@@ -1,4 +1,4 @@
-import { mix } from '../land/numbers.ts';
+import { mix } from './numbers.ts';
 import { dice, fbm, noise, type P } from './brush.ts';
 import { HERE, mesh, Program, rgb, ribbon, texture, type At, type Mesh, type Picture, type Rgb } from './gl.ts';
 import { grain, paintPlate, PLATES, type PlateName } from './plates.ts';

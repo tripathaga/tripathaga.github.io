@@ -29,7 +29,6 @@
     "@fontsource/anek-bangla": "^6.0.0",
     "@fontsource/anek-latin": "^6.0.1",
     "@fontsource/tiro-bangla": "^6.0.1",
-    "@fontsource/tiro-devanagari-sanskrit": "^6.0.1",
-    "fflate": "^0.8.4"
+    "@fontsource/tiro-devanagari-sanskrit": "^6.0.1"
   }
 }

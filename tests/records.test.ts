@@ -2,11 +2,10 @@ import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { LENGTH } from '../src/film/shots.ts';
 import { faults, skyOfDay } from '../src/records/check.ts';
-import type { Medium, SceneRecord, TheRecord } from '../src/records/types.ts';
+import type { Medium, SceneRecord } from '../src/records/types.ts';
 
 const json = (file: string): unknown => JSON.parse(readFileSync(file, 'utf8'));
 const media = json('records/media.json') as Record<string, Medium>;
-const records = readdirSync('records').filter((f) => f.endsWith('.json') && f !== 'media.json').map((f) => ({ f, r: json(`records/${f}`) as TheRecord }));
 
 const scenes = readdirSync('records/opening').map((f) => ({ f, r: json(`records/opening/${f}`) as SceneRecord })).sort((a, b) => a.r.at - b.r.at);
 
@@ -14,15 +13,9 @@ const scenes = readdirSync('records/opening').map((f) => ({ f, r: json(`records/
 const verified = new Set([...readFileSync('docs/SOURCES.md', 'utf8').matchAll(/^\| `([a-z0-9-]+)` \|.*\| \**Verified\b.*\|$/gm)].map((m) => m[1]!));
 
 describe('records', () => {
-  it.each([...records, ...scenes])('$f is whole, in both languages, with Verified sources', ({ f, r }) => {
+  it.each(scenes)('$f is whole, in both languages, with Verified sources', ({ f, r }) => {
     expect(faults(r, verified, media)).toEqual([]);
     expect(f).toBe(`${r.id}.json`);
-  });
-
-  it('are met one after another, and the first and the last are places', () => {
-    const kms = records.map(({ r }) => r.km).sort((a, b) => a - b);
-    expect(new Set(kms).size).toBe(kms.length);
-    for (const km of [kms[0], kms.at(-1)]) expect(records.find(({ r }) => r.km === km)!.r.kind).toBe('place');
   });
 
   it('the moments of the film follow one another', () => {
@@ -35,11 +28,6 @@ describe('records', () => {
     });
   });
 
-  it('place km agree with the river file', () => {
-    const { km } = json('public/land/river/river.json') as { km: Record<string, number> };
-    for (const id of ['devprayag', 'haridwar']) expect(Math.abs(records.find(({ r }) => r.id === id)!.r.km - km[id]!)).toBeLessThan(0.5);
-  });
-
   it('pictures and sounds are Verified, credited, in both languages, on this site and within their sizes', () => {
     for (const [id, m] of Object.entries(media)) {
       expect(verified, id).toContain(id);
@@ -49,12 +37,12 @@ describe('records', () => {
     }
   });
 
-  it('no em dash in what the visitor reads', () => { for (const { r } of [...records, ...scenes]) expect(JSON.stringify(r)).not.toContain('—'); });
+  it('no em dash in what the visitor reads', () => { for (const { r } of scenes) expect(JSON.stringify(r)).not.toContain('—'); });
 });
 
 describe('the record check', () => {
-  const good = records[0]!.r;
-  const wrong = (change: Partial<TheRecord>) => faults({ ...good, ...change }, verified, media).join();
+  const good = scenes[0]!.r;
+  const wrong = (change: Partial<SceneRecord>) => faults({ ...good, ...change }, verified, media).join();
   it('finds what is missing', () => {
     expect(wrong({ name: { en: 'Gomukh', bn: 'Gomukh' } })).toContain('no Bengali');
     expect(wrong({ withoutHer: '' })).toContain('withoutHer');

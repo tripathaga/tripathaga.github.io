@@ -19,8 +19,8 @@ export default defineConfig({
   use: { baseURL: 'http://localhost:4173' },
   projects: [
     { name: 'phone', use: { ...chrome, viewport: { width: 360, height: 800 }, hasTouch: true, isMobile: true } },
-    { name: 'phone-sideways', use: { ...chrome, viewport: { width: 800, height: 360 }, hasTouch: true, isMobile: true }, testMatch: ['journey.spec.ts', 'film.spec.ts'] },
-    { name: 'laptop', use: { ...chrome, viewport: { width: 1440, height: 900 } }, testMatch: ['journey.spec.ts', 'film.spec.ts'] },
+    { name: 'phone-sideways', use: { ...chrome, viewport: { width: 800, height: 360 }, hasTouch: true, isMobile: true }, testMatch: 'film.spec.ts' },
+    { name: 'laptop', use: { ...chrome, viewport: { width: 1440, height: 900 } }, testMatch: 'film.spec.ts' },
   ],
   webServer: { command: 'npm run build && npm run preview', port: 4173, reuseExistingServer: false },
 });
