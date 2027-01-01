@@ -2,7 +2,7 @@
 
 Read this first, then `docs/PLAN.md` for status and open questions, and `docs/SOURCES.md` before touching any fact, number, picture or sound.
 
-**Status: the opening of the film (F1, the home page) is published and approved (owner, 2027-01-01: "its good now bro", "this vibe only"). The film is the whole site.** The older journey over the measured land (M1) was removed that day on the owner's word. It can be read at commit `2319337`, with its five records, its land files and the photo of Gomukh. What comes next is in `docs/PLAN.md`.
+**Status: the opening of the film (F1, the home page) is published and approved (owner, 2027-01-01: "its good now bro", "this vibe only"). F2, from the chariot to Haridwar, is published and waits for the owner's word. The film is the whole site.** The older journey over the measured land (M1) was removed that day on the owner's word. It can be read at commit `2319337`, with its five records, its land files and the photo of Gomukh. What comes next is in `docs/PLAN.md`.
 
 ## What it is
 
@@ -83,7 +83,7 @@ No panel opens by itself. Closing returns the visitor exactly where they were: s
 
 - TypeScript, Vite and WebGL 1 through our own small painter (`src/film/painter.ts`). A static site on GitHub Pages. No backend, no accounts.
 - `npm run check` (types, lint, unit tests and records), `npm run test:ui` (builds, then browser tests of the built site). The workflow runs both and publishes `dist/`.
-- The film: `src/film/`. `shots.ts` is the whole film as a function of the second it is at, `fall.ts` its fall through the sky in depth, `things.ts` and `touch.ts` what answers a finger (each thing's words are in its record, under `things`), `plates.ts` paints the drawings on the phone, `painter.ts` and `shaders.ts` show them, `reel.ts` and `hands.ts` move it. Its moments are records in `records/opening/`. No cuts, no picture files, at most one line of words at a time.
+- The film: `src/film/`. `shots.ts` is the whole film as a function of the second it is at, `fall.ts` its fall through the sky in depth, `jahnu.ts` (Jahnu, and the hands that lift her), `ride.ts` (gorge, Devprayag, plain) and `ghat.ts` (Haridwar) the way after the chariot, `times.ts` the times of a place and the sky that turns them, `things.ts` and `touch.ts` what answers a finger (each thing's words are in its record, under `things`), `plates.ts` and `plates2.ts` paint the drawings on the phone, `painter.ts` and `shaders.ts` show them, `reel.ts` and `hands.ts` move it. Its moments are records in `records/opening/`. A record with `moon` is one time of a place, and gets a moon over the picture. No cuts, no picture files, at most one line of words at a time.
 - Screenshots: a card that is wholly opaque over the river made Chromium's software drawing lose the picture. Keep it slightly clear.
 - Records are data files checked against one schema by a test.
 - Every text the visitor sees goes through one translation function and has its Bengali, written as people in West Bengal speak, not word for word. A test fails without it. English at `/`, Bengali at `/bn/`. `/river/` and `/bn/river/` only lead old links to the film.

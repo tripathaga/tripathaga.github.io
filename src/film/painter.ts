@@ -229,9 +229,10 @@ export class Painter {
     if (alpha <= 0.003) return;
     this.start(this.p.cave, this.m.cave).set('uMouth', x, y, size, ice).set('uColour', ...colour, alpha).draw(this.m.cave);
   }
-  hair(x: number, y: number, size: number, o: { ice: number; going: number; twist: number; turn: number; straight: number; alpha: number; floor: number; part: number }): void {
+  hair(x: number, y: number, size: number, o: { ice: number; going: number; twist: number; turn: number; straight: number; alpha: number; floor: number; part: number; warm?: readonly [Rgb, number] }): void {
     if (o.alpha <= 0.003) return;
-    this.start(this.p.hair, this.m.hair).set('uMouth', x, y, size, o.straight).set('uField', o.going, o.twist, o.turn, o.straight).set('uLook', o.ice, o.alpha, o.floor).draw(this.m.hair, o.part);
+    const [warm, much] = o.warm ?? NOFOG;
+    this.start(this.p.hair, this.m.hair).set('uWarm', ...warm, much).set('uMouth', x, y, size, o.straight).set('uField', o.going, o.twist, o.turn, o.straight).set('uLook', o.ice, o.alpha, o.floor).draw(this.m.hair, o.part);
   }
   coil(x: number, y: number, o: { twist: number; turn: number; spread: number; straight: number; from: number; to: number; alpha: number; time: number }): void {
     if (o.alpha <= 0.003) return;
@@ -270,6 +271,31 @@ export class Painter {
     set(this.start(this.p.ripple, this.m.ripple)).draw(this.m.ripple);
     set(this.start(this.p.spray, this.m.spray));
     gl.drawArrays(gl.POINTS, 0, this.m.spray.count);
+  }
+  /** From here on only what lies between these two upright lines is drawn, until `clip()` frees it again. */
+  clip(from?: number, to?: number): void {
+    const { gl, canvas } = this;
+    if (from === undefined || to === undefined) { gl.disable(gl.SCISSOR_TEST); return; }
+    const pixel = (x: number) => Math.round(Math.min(1, Math.max(0, (x - 195 + this.wide) / (2 * this.wide))) * canvas.width);
+    gl.enable(gl.SCISSOR_TEST);
+    gl.scissor(pixel(from), 0, Math.max(0, pixel(to) - pixel(from)), canvas.height);
+  }
+  /** A line through some points, as wide as asked. */
+  line(points: readonly (readonly [number, number])[], width: number, colour: string, alpha = 1, add = false): void {
+    if (alpha <= 0.003) return;
+    const c = rgb(colour), out: number[] = [];
+    points.forEach(([x, y], i) => {
+      const a = points[Math.max(0, i - 1)]!, b = points[Math.min(points.length - 1, i + 1)]!, l = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1, n = width / 2 / l;
+      const [ox, oy] = [-(b[1] - a[1]) * n, (b[0] - a[0]) * n];
+      out.push(x + ox, y + oy, ...c, 1, x - ox, y - oy, ...c, 1);
+    });
+    if (add) this.light(out, alpha); else this.strip('line', out, alpha);
+  }
+  /** A filled oval. */
+  oval(x: number, y: number, rx: number, ry: number, colour: Rgb, alpha = 1): void {
+    const out: number[] = [];
+    for (let i = 0; i <= 24; i++) { const u = -Math.cos((i / 24) * Math.PI), h = Math.sqrt(1 - u * u) * ry; out.push(x + u * rx, y - h, ...colour, 1, x + u * rx, y + h, ...colour, 1); }
+    this.strip('oval', out, alpha);
   }
   veil(colour: Rgb, alpha: number): void {
     if (alpha <= 0.003) return;

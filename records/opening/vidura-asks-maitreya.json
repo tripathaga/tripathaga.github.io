@@ -1,0 +1,127 @@
+{
+  "id": "vidura-asks-maitreya",
+  "kind": "event",
+  "at": 164,
+  "from": 156.5,
+  "said": [
+    162.5,
+    168.5
+  ],
+  "moon": {
+    "en": "In the Bhagavatam",
+    "bn": "ভাগবতের কালে"
+  },
+  "name": {
+    "en": "Vidura asks Maitreya",
+    "bn": "বিদুরের প্রশ্ন"
+  },
+  "line": {
+    "en": "We work to be happy. Why are we not?",
+    "bn": "সুখের জন্যই তো এত খাটি। তবু সুখ কই?"
+  },
+  "things": [
+    {
+      "id": "vidura",
+      "kind": "shastra",
+      "name": {
+        "en": "Vidura",
+        "bn": "বিদুর"
+      },
+      "says": {
+        "en": "He came up to the sage, and asked.",
+        "bn": "ঋষির কাছে এসে প্রশ্ন করলেন।"
+      }
+    },
+    {
+      "id": "maitreya",
+      "kind": "shastra",
+      "name": {
+        "en": "Maitreya",
+        "bn": "মৈত্রেয়"
+      },
+      "says": {
+        "en": "He was sitting at Ganga’s gate. His understanding had no bottom.",
+        "bn": "বসে ছিলেন গঙ্গার দ্বারে। তাঁর জ্ঞানের তল নেই।"
+      }
+    },
+    {
+      "id": "deer",
+      "name": {
+        "en": "Deer",
+        "bn": "হরিণ"
+      },
+      "says": {
+        "en": "They come down to drink. We drew them.",
+        "bn": "জল খেতে এসেছে। আমরা এঁকেছি।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "At the gate of Ganga sat the sage Maitreya. Vidura, one of the Kurus, came up to him.",
+      "His first question was this: everybody works to be happy, and the work brings neither happiness nor an end to pain. What should we do?",
+      "It is still a good question to ask beside a river."
+    ],
+    "bn": [
+      "গঙ্গার দ্বারে বসে ছিলেন ঋষি মৈত্রেয়। কুরুবংশের বিদুর তাঁর কাছে এলেন।",
+      "তাঁর প্রথম প্রশ্ন: সবাই সুখের জন্য খাটে, কিন্তু তাতে না মেলে সুখ, না কাটে দুঃখ। তাহলে কী করা উচিত?",
+      "নদীর ধারে বসে আজও এই প্রশ্নটা করা যায়।"
+    ]
+  },
+  "withoutHer": "The text sets their meeting at her gate.",
+  "place": {
+    "world": "earth",
+    "lat": 29.9566,
+    "lon": 78.1709
+  },
+  "time": {
+    "stretch": "before-kali",
+    "after": "jahnavi"
+  },
+  "people": [
+    "vidura",
+    "maitreya"
+  ],
+  "claims": [
+    {
+      "kind": "shastra",
+      "verse": "द्वारि द्युनद्या ऋषभः कुरूणां\nमैत्रेयमासीनमगाधबोधम् ।\nक्षत्तोपसृत्याच्युतभावशुद्धः\nपप्रच्छ सौशील्यगुणाभितृप्तः ॥ १ ॥\nसुखाय कर्माणि करोति लोको\nन तैः सुखं वाऽन्यदुपारमं वा ।\nविन्देत भूयस्तत एव दुःखं\nयदत्र युक्तं भगवान्वदेन्नः ॥ २ ॥",
+      "says": {
+        "en": "At the gate of the river of heaven the best of the Kurus came up to Maitreya, who was sitting there, of unfathomed understanding, and asked him. People do their work for happiness. By it they find neither happiness nor relief from the other thing, but only more pain. Tell us, lord, what is right here.",
+        "bn": "স্বর্গনদীর দ্বারে বসে ছিলেন অগাধ জ্ঞানী মৈত্রেয়। কুরুশ্রেষ্ঠ বিদুর তাঁর কাছে গিয়ে জিজ্ঞাসা করলেন: লোকে কাজ করে সুখের জন্য। তাতে সুখও পায় না, দুঃখেরও শেষ হয় না, বরং আরও দুঃখ আসে। এখানে কোনটা ঠিক, আমাদের বলুন।"
+      },
+      "source": {
+        "id": "bhagavata-1950",
+        "ref": {
+          "en": "Bhagavatam 3.5.1 and 3.5.2, numbered as in the Nirnaya Sagar Press edition, Bombay 1950",
+          "bn": "ভাগবত ৩.৫.১ ও ৩.৫.২, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৯৫০) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/sidc-shrimad-bhagavata-mahapurana-shridhari-tika-shridh/page/n213"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "The verse says only “at the gate of the river of heaven”. That this gate is Haridwar is the word of Shridhara, the old commentator.",
+        "bn": "শ্লোকে আছে শুধু “স্বর্গনদীর দ্বারে”। সেই দ্বার যে হরিদ্বার, তা বলেছেন প্রাচীন টীকাকার শ্রীধর।"
+      },
+      "source": {
+        "id": "bhagavata-1950",
+        "ref": {
+          "en": "Shridhara’s commentary on Bhagavatam 3.5.1, in the same edition",
+          "bn": "ভাগবত ৩.৫.১-এর উপর শ্রীধরের টীকা, ওই একই সংস্করণে"
+        },
+        "url": "https://archive.org/details/sidc-shrimad-bhagavata-mahapurana-shridhari-tika-shridh/page/n213"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "The day and the exact spot are not told.",
+    "bn": "কোন দিন, ঠিক কোন জায়গায়, বলা নেই।"
+  },
+  "ours": {
+    "en": "The tree, the deer, the morning, and how the two men look. The line on the picture is our short form of the question.",
+    "bn": "গাছ, হরিণ, সকালবেলা, আর দুজনের চেহারা আমাদের আঁকা। ছবির উপরের লাইনটা প্রশ্নটার ছোট রূপ, আমাদের ভাষায়।"
+  },
+  "media": []
+}

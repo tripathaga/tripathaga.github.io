@@ -170,7 +170,7 @@ export const HAIR = {
   inputs: [['aStrand', 4], ['aKind', 2], ['aGo', 1], ['aSide', 1]] as const,
   v: `${LINE_V}${NOISE}${MOUTH}
 attribute vec4 aStrand; attribute vec2 aKind; attribute float aGo; attribute float aSide; // where out, angle, length, seed; shade, fineness
-uniform vec4 uField; uniform vec3 uLook; varying vec4 vColour; // going in, twist, turn, straightness; ice, alpha, floor
+uniform vec4 uField; uniform vec3 uLook; uniform vec4 uWarm; varying vec4 vColour; // going in, twist, turn, straightness; ice, alpha, floor; another colour, and how much of it
 const float INNER = 2.1; const float SPAN = 5.1;
 vec2 strand(float l) {
   float a = aStrand.y - uField.y * (l - 5.3) + uField.z, r = exp(l);
@@ -194,6 +194,7 @@ void main() {
   vec3 cold = mix(vec3(0.145, 0.314, 0.43), mix(vec3(0.44, 0.69, 0.8), vec3(0.93, 0.98, 1.0), smoothstep(0.55, 0.95, ice)), smoothstep(0.1, 0.6, ice));
   cold *= 0.7 + 0.35 * fract(aStrand.w * 5.7); hair *= 1.18;
   vec3 c = mix(hair, cold, smoothstep(0.02, 0.3, ice));
+  c = mix(c, uWarm.rgb * dot(c, vec3(0.9)), uWarm.a);
   float alpha = mix(aKind.y > 0.5 ? 0.4 : 0.78, 0.8, ice) * uLook.y;
   alpha *= smoothstep(0.0, 0.06, out_) * (1.0 - smoothstep(0.97, 1.0, out_)) * smoothstep(0.985, 1.05, r / max(edge, 0.001));
   alpha *= 1.0 - uLook.z * smoothstep(0.3, 0.5, sin(a));

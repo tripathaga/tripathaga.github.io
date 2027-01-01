@@ -10,6 +10,7 @@ import { close, isReading, read, whenClosed } from './read.ts';
 import { Reel } from './reel.ts';
 import { LENGTH, NEEDS, shoot } from './shots.ts';
 import { Sound } from './sound.ts';
+import { drawn, RESTS, THERE, timeAt } from './times.ts';
 import { things } from './things.ts';
 import { Touch } from './touch.ts';
 import { openWhole, wholeWay } from './whole.ts';
@@ -58,12 +59,37 @@ function film(first: Painter): void {
       stir();
     },
     read: () => { void read(sceneAt(reel.s).id); reel.rest(); },
+    grasp: (y) => { if (reel.s < THERE || isReading() || y > canvas.clientHeight * 0.5) return false; slide = null; held = reel.s; return true; },
+    draw: (by) => {
+      // Two thirds of the screen draw the sky all the way.
+      const d = drawn(held, by * 1.5);
+      reel.s = d ? d.s : held;
+      pulled = d;
+      wake();
+    },
+    drop: () => {
+      if (!pulled) { reel.jump(held); return; }
+      const { much, from, lands, time } = pulled, to = held;
+      if (much > 0.25) { swiped = true; glideTo(lands, () => { if (time > timeAt(to)) reel.carry(); else reel.jump(RESTS[time]!); }); }
+      // Not far enough: it falls back, and the film is where it was.
+      else glideTo(from, () => { reel.jump(to); });
+      pulled = null;
+    },
     step: (way) => {
       const next = way > 0 ? points.find((x) => x > reel.s + 0.5) : points.findLast((x) => x < reel.s - 0.5);
       if (next !== undefined) go(next);
     },
   });
 
+  /** The sky of a place with several times, held by a finger: where the film stood before, and how far it is drawn. */
+  let [held, pulled, slide, swiped]: [number, ReturnType<typeof drawn>, { from: number; to: number; t: number; then: () => void } | null, boolean] = [0, null, null, false];
+  /** Runs the film quickly to a second close by, as the sky does when it is let go. */
+  function glideTo(to: number, then: () => void): void {
+    clearTimeout(after);
+    reel.rest();
+    if (reel.still) { reel.s = to; then(); } else slide = { from: reel.s, to, t: 0, then };
+    wake();
+  }
   const touch = new Touch();
   /** From the glass of the screen into the picture. */
   const inPicture = (x: number, y: number): [number, number] => {
@@ -74,7 +100,8 @@ function film(first: Painter): void {
   const answers = new Map<string, number>(), word = find<HTMLButtonElement>('answer');
   let [answered, after, gone] = ['', 0, 0];
   function answer(id: string, goOn = false): void {
-    const scene = scenes.find((x) => x.things?.some((y) => y.id === id)), thing = scene?.things?.find((y) => y.id === id);
+    // One and the same may stand in several moments: the present one speaks.
+    const scene = [sceneAt(reel.s), ...scenes].find((x) => x.things?.some((y) => y.id === id)), thing = scene?.things?.find((y) => y.id === id);
     if (!scene || !thing) return;
     answered = id;
     answers.set(id, 1);
@@ -139,7 +166,7 @@ function film(first: Painter): void {
   function frame(now: number): void {
     asked = 0;
     if (document.hidden) return;
-    const moving = reel.moving || hands.key !== 0 || touch.alive || answers.size > 0;
+    const moving = reel.moving || hands.key !== 0 || touch.alive || answers.size > 0 || slide !== null;
     // At rest only water, stars and dust move, and half as many pictures do for it. After a while they rest too.
     if (!moving && !dirty && last && now - last < 31) { asked = requestAnimationFrame(frame); return; }
     const ms = last ? now - last : 16, seconds = Math.min(0.1, ms / 1000);
@@ -151,12 +178,21 @@ function film(first: Painter): void {
     if (!reel.still) clock += seconds;
     for (const [id, much] of answers) { const left = much - seconds / 2.4; if (left > 0) answers.set(id, left); else answers.delete(id); }
     if (hands.key) reel.push(hands.key * 4.5 * seconds);
+    if (slide) {
+      if (reel.moving) slide = null;
+      else {
+        slide.t = Math.min(1, slide.t + seconds / 0.7);
+        reel.s = slide.from + (slide.to - slide.from) * ease(0, 1, slide.t);
+        touched = now;
+        if (slide.t === 1) { const { then } = slide; slide = null; then(); }
+      }
+    }
     if (reel.tick(seconds) || hands.key) touched = now;
     shoot(painter, { s: reel.s, time: clock, spin: reel.spin, rich, look: reel.look, answer: (id) => answers.get(id) ?? 0 });
     touch.draw(painter, seconds);
     sound.at(reel.s, reel.speed);
     tell();
-    if (reel.moving || answers.size > 0 || touch.alive || now - touched < (reel.still ? 300 : 90_000)) asked = requestAnimationFrame(frame);
+    if (reel.moving || answers.size > 0 || touch.alive || slide || now - touched < (reel.still ? 300 : 90_000)) asked = requestAnimationFrame(frame);
   }
 
   // The words over the picture, and the place on her line.
@@ -166,7 +202,24 @@ function film(first: Painter): void {
   find('whole').append(draw('svg', { viewBox: '0 0 20 400', 'aria-hidden': 'true' }, draw('path', { d: wave(7, 400), class: 'bed' }), draw('path', { d: wave(7, 400) }), light));
   let now: Scene | null = null;
   const start = reel.s, tip = find('tip');
-  let looked = false;
+  let [looked, moon] = [false, -1];
+  // A place with several times has a small moon for each, over the picture.
+  const times = find('times'), timed = scenes.filter((x) => x.moon), moonName = make('span', {});
+  moonName.setAttribute('aria-hidden', 'true');
+  const moons = timed.map((x, i) => {
+    // From a thin crescent to the full Moon.
+    const w = [6.5, 0, -6.5, -10][i]!, b = make('button', { on: () => {
+      const way = i - timeAt(reel.s), d = drawn(reel.s, way);
+      if (way === 0) return;
+      swiped = true;
+      if (!d || Math.abs(way) > 1) { go(x.at); return; }
+      reel.jump(d.from);
+      glideTo(d.lands, () => { if (way > 0) reel.carry(); else reel.jump(RESTS[i]!); });
+    } }, draw('svg', { viewBox: '-14 -14 28 28', 'aria-hidden': 'true' }, draw('circle', { r: 10 }), draw('path', { d: `M0 -10A10 10 0 0 1 0 10A${Math.abs(w) || 0.01} 10 0 0 ${w > 0 ? 0 : 1} 0 -10Z`, class: 'lit' })));
+    b.setAttribute('aria-label', say(x.moon!));
+    return b;
+  });
+  times.append(make('div', {}, ...moons), moonName);
   function tell(): void {
     const { s } = reel;
     const name = 1 - ease(1.2, 3.4, s);
@@ -190,8 +243,16 @@ function film(first: Painter): void {
     }
     if (Math.abs(s - start) > 0.3 || reel.held) hint.hidden = true;
     if (reel.look !== 0) looked = true;
-    tip.hidden = reel.still || s < 14 || s > 21 || (looked && touchedOne);
-    if (!tip.hidden) tip.textContent = looked ? t('Touch what shines') : t('Drag sideways to look around. Touch what shines.');
+    const early = !reel.still && s > 14 && s < 21 && !(looked && touchedOne), there = s > 160 && s < 168 && !swiped;
+    tip.hidden = !hint.hidden || (!early && !there);
+    if (!tip.hidden) tip.textContent = there ? t('Draw the sky aside, and the time changes') : looked ? t('Touch what shines') : t('Drag sideways to look around. Touch what shines.');
+    const which = s < THERE - 0.5 ? -1 : timeAt(s);
+    if (which !== moon) {
+      moon = which;
+      times.hidden = which < 0;
+      moons.forEach((b, i) => { if (i === which) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
+      moonName.textContent = which < 0 ? '' : say(timed[which]!.moon!);
+    }
     const over = s > LENGTH - 0.1;
     if (over === end.hidden) { end.hidden = !over; body.classList.toggle('ended', over); stir(); }
   }
@@ -202,6 +263,7 @@ function film(first: Painter): void {
     close();
     clearTimeout(after);
     word.hidden = true;
+    slide = null;
     reel.rest();
     clearTimeout(going);
     canvas.classList.add('gone');

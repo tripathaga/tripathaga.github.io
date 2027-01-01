@@ -1,0 +1,95 @@
+{
+  "id": "jahnavi",
+  "kind": "event",
+  "at": 105.2,
+  "from": 102,
+  "said": [
+    103.8,
+    108.2
+  ],
+  "name": {
+    "en": "Jahnavi",
+    "bn": "জাহ্নবী"
+  },
+  "line": {
+    "en": "Jahnavi: Jahnu’s daughter.",
+    "bn": "জাহ্নবী: জহ্নুর মেয়ে।"
+  },
+  "things": [
+    {
+      "id": "jahnu",
+      "kind": "shastra",
+      "name": {
+        "en": "Jahnu, content",
+        "bn": "জহ্নু, এবার প্রসন্ন"
+      },
+      "says": {
+        "en": "He let her go through his ears, and she became his daughter.",
+        "bn": "কান দিয়ে তিনি গঙ্গাকে ছেড়ে দিলেন। গঙ্গা হলেন তাঁর মেয়ে।"
+      }
+    },
+    {
+      "id": "gods",
+      "kind": "shastra",
+      "name": {
+        "en": "The gods",
+        "bn": "দেবতারা"
+      },
+      "says": {
+        "en": "They honoured Jahnu and gave her to him as a daughter.",
+        "bn": "তাঁরা জহ্নুর পূজা করলেন, গঙ্গাকে তাঁর মেয়ে করে দিলেন।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "The gods and rishis honoured Jahnu, and made Ganga his daughter. That pleased him. He let her out again, through his ears.",
+      "So she has one more name, Jahnavi: Jahnu’s daughter.",
+      "And once more she went after Bhagiratha’s chariot."
+    ],
+    "bn": [
+      "দেবতা আর ঋষিরা জহ্নুর পূজা করলেন, গঙ্গাকে করে দিলেন তাঁর মেয়ে। জহ্নু খুশি হলেন। কান দিয়ে গঙ্গাকে আবার বের করে দিলেন।",
+      "সেই থেকে গঙ্গার আর এক নাম জাহ্নবী, জহ্নুর মেয়ে।",
+      "গঙ্গা আবার চললেন ভগীরথের রথের পিছনে।"
+    ]
+  },
+  "withoutHer": "It is how she got one of her names.",
+  "place": {
+    "world": "unknown"
+  },
+  "time": {
+    "stretch": "before-kali",
+    "after": "jahnu-drinks"
+  },
+  "people": [
+    "ganga",
+    "jahnu"
+  ],
+  "claims": [
+    {
+      "kind": "shastra",
+      "verse": "पूजयन्ति महात्मानं जह्नुं पुरुषसत्तमम् ।\nगङ्गां चापि नयन्ति स्म दुहितृत्वे महात्मनः ॥ ३७ ॥\nततस्तुष्टो महातेजाः श्रोत्राभ्यामसृजत्प्रभुः ।\nतस्माज्जह्नुसुता गङ्गा प्रोच्यते जाह्नवीति च ॥ ३८ ॥\nजगाम च पुनर्गङ्गा भगीरथरथानुगा । …",
+      "says": {
+        "en": "They worship great-souled Jahnu, best of men, and bring Ganga to be his daughter. Then the lord of great splendour, pleased, released her from his two ears. Therefore Ganga is called Jahnu’s daughter, and Jahnavi. And again Ganga went on behind Bhagiratha’s chariot.",
+        "bn": "তাঁরা পুরুষশ্রেষ্ঠ মহাত্মা জহ্নুর পূজা করলেন, আর গঙ্গাকে তাঁর মেয়ে করে দিলেন। তেজস্বী জহ্নু তুষ্ট হয়ে দুই কান দিয়ে গঙ্গাকে মুক্তি দিলেন। তাই গঙ্গাকে বলে জহ্নুর মেয়ে, জাহ্নবী। গঙ্গা আবার চললেন ভগীরথের রথের পিছনে।"
+      },
+      "source": {
+        "id": "ramayana-1888",
+        "ref": {
+          "en": "Valmiki Ramayana, Bala Kanda 43.37 to 43.39, numbered as in the Nirnaya Sagar Press edition, Bombay 1888. In 43.38 the page prints गन्ता, a slip that we read as गङ्गा",
+          "bn": "বাল্মীকি রামায়ণ, বালকাণ্ড ৪৩.৩৭ থেকে ৪৩.৩৯, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৮৮৮) ক্রম অনুযায়ী। ৪৩.৩৮-এ পাতায় ছাপা আছে गन्ता, ছাপার ভুল ধরে আমরা পড়েছি गङ्गा"
+        },
+        "url": "https://archive.org/details/tbad-ramayana-purva-khanda-part-1-tilaka-rama-valmiki-k/page/n126"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How long she was inside him, these verses do not say.",
+    "bn": "কত দিন তিনি জহ্নুর ভিতরে ছিলেন, এই শ্লোকগুলোয় নেই।"
+  },
+  "ours": {
+    "en": "The gods’ chariots, the flowers they throw, and how the two streams fall. The text has the gods, the two ears and the name.",
+    "bn": "দেবতাদের রথ, তাঁদের ছড়ানো ফুল, আর দুই ধারা যেভাবে পড়ছে, তা আমাদের আঁকা। শাস্ত্রে আছে দেবতাদের কথা, দুই কান, আর নামটা।"
+  },
+  "media": []
+}

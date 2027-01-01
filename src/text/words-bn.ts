@@ -9,10 +9,12 @@ export const WORDS: Readonly<Record<string, string>> = {
   'This journey needs JavaScript to run. Nothing is sent or stored.': 'এই যাত্রা চলতে জাভাস্ক্রিপ্ট লাগে। কিছুই পাঠানো হয় না, জমিয়েও রাখা হয় না।',
 
   // The film.
-  'How Ganga came down: a drawn film that your finger moves, from Vamana’s toe through Shiva’s hair to Gomukh and Bhagiratha’s chariot. Every moment says where it is told.': 'গঙ্গা কীভাবে নেমে এলেন: আঁকা ছবির একটা সিনেমা, চলে আপনার আঙুলে। বামনের পা থেকে শিবের জটা হয়ে গোমুখ, তারপর ভগীরথের রথের পিছনে। কোন কথা কোথায় আছে, সব জায়গায় বলা আছে।',
-  'The film of how she came down. Hold the down arrow to go on and the up arrow to go back. Left and right go to the moment before and the next. Space stops and starts her. A and D look aside. T touches something in the picture. Enter reads about the moment you are at.': 'গঙ্গার নেমে আসার ছবি। নিচের তিরচিহ্ন ধরে রাখলে এগোয়, উপরেরটায় পিছোয়। বাঁ আর ডান তিরচিহ্নে আগের বা পরের মুহূর্ত। স্পেস টিপলে থামে, আবার চলে। A আর D টিপলে পাশে তাকানো যায়। T টিপলে ছবির কিছু একটা ছোঁয়া হয়। যেখানে আছেন সেখানকার কথা পড়তে এন্টার টিপুন।',
+  'How Ganga came down: a drawn film that your finger moves, from Vamana’s toe through Shiva’s hair and Gomukh, down to the evening lamps of Haridwar. Every moment says where it is told.': 'গঙ্গা কীভাবে নেমে এলেন: আঁকা ছবি, চলে আপনার আঙুলের টানে। বামনের পায়ের আঙুল থেকে শিবের জটা আর গোমুখ হয়ে হরিদ্বারের সন্ধ্যার প্রদীপ পর্যন্ত। কোথায় কী লেখা আছে, প্রতিটি মুহূর্তের সঙ্গে বলা আছে।',
+  'The film of how she came down and where she goes. Hold the down arrow to go on and the up arrow to go back. Left and right go to the moment before and the next. Space stops and starts her. A and D look aside. T touches something in the picture. Enter reads about the moment you are at.': 'গঙ্গার নেমে আসা আর পথ চলার ছবি। নিচের তিরচিহ্ন ধরে রাখলে এগোয়, উপরেরটায় পিছোয়। বাঁ আর ডান তিরচিহ্নে আগের বা পরের মুহূর্ত। স্পেস টিপলে থামে, আবার চলে। A আর D টিপলে পাশে তাকানো যায়। T টিপলে ছবির কিছু একটা ছোঁয়া হয়। যেখানে আছেন সেখানকার কথা পড়তে এন্টার টিপুন।',
   'Drag sideways to look around. Touch what shines.': 'পাশে টেনে চারপাশ দেখুন। যা জ্বলছে, ছুঁয়ে দেখুন।',
   'For the smoothest film, switch off battery saver and “Remove animations” on your device.': 'ছবিটা সবচেয়ে ভালো চলবে ফোনের ব্যাটারি সেভার আর “অ্যানিমেশন সরান” বন্ধ রাখলে।',
+  'The times of this place': 'এই জায়গার নানা কাল',
+  'Draw the sky aside, and the time changes': 'আকাশটা পাশে টানুন, কাল বদলে যাবে',
   'Touch what shines': 'যা জ্বলছে, ছুঁয়ে দেখুন',
   'Show still pictures instead': 'বরং স্থির ছবি দেখান',
   'Let the pictures move': 'ছবি চলতে দিন',
@@ -27,12 +29,12 @@ export const WORDS: Readonly<Record<string, string>> = {
   'Back to her': 'গঙ্গার কাছে ফিরুন',
   'Read the verse': 'শ্লোকটা পড়ুন',
   'This browser cannot draw the film. Here is everything there is to read.': 'এই ব্রাউজারে ছবিটা আঁকা যাচ্ছে না। পড়ার যা আছে, সব এখানে।',
-  'This is how Ganga came down to us, as the Bhagavatam and the Ramayana tell it, drawn as one film. You move it: pull down and she takes you along, touch and she stops, pull up and it goes back.': 'গঙ্গা কীভাবে আমাদের কাছে নেমে এলেন, ভাগবত আর রামায়ণে যেমন আছে, তারই একটা আঁকা সিনেমা। চালাবেন আপনি: নিচে টানলে গঙ্গা আপনাকে নিয়ে চলবেন, ছুঁলে থামবেন, উপরে টানলে ছবি পিছিয়ে যাবে।',
-  'It is the opening. The rest of the way, with all its people and times, is still being made.': 'এটা শুরুর অংশ। বাকি পথ, তার সব মানুষ আর সব কালের কথা, এখনও তৈরি হচ্ছে।',
+  'This is how Ganga came down to us and where she goes, drawn as one film. You move it: pull down and she takes you along, touch and she stops, pull up and it goes back. Where one place is shown at several times, draw the sky aside or touch a moon.': 'গঙ্গা কীভাবে আমাদের কাছে এলেন আর কোথায় চলেছেন, একটাই আঁকা ছবিতে। ছবিটা চলে আপনার হাতে: নিচে টানলে গঙ্গা আপনাকে নিয়ে চলেন, ছুঁলে থামেন, উপরে ঠেললে ছবি পিছনে ফেরে। যেখানে একই জায়গার নানা কাল আছে, সেখানে আকাশটা পাশে টানুন, বা একটা চাঁদ ছুঁয়ে দেখুন।',
+  'So far it goes from heaven to Haridwar. The rest of the way to the sea, with all its people and times, is still being made.': 'এখন পর্যন্ত ছবিটা স্বর্গ থেকে হরিদ্বার। সাগর পর্যন্ত বাকি পথ, তার সব মানুষ আর সব কালের কথা, এখনও তৈরি হচ্ছে।',
   'What is drawn, and what is told': 'কতটা আঁকা, কতটা শাস্ত্রের কথা',
   'Every picture here is drawn by us, and your phone paints it as you watch. What the texts say, and what is only our picture, stands with each moment: touch the screen, then the name below.': 'সব ছবি আমাদের আঁকা, আপনি দেখতে দেখতেই আপনার ফোন সেগুলো এঁকে চলে। কোনটা শাস্ত্রের কথা আর কোনটা শুধু আমাদের কল্পনা, প্রতিটি মুহূর্তের সঙ্গেই লেখা আছে: পর্দা ছুঁয়ে দিন, তারপর নিচের নামটা।',
-  'The verses are read from old printed pages in the Internet Archive. Each has a link to its page.': 'শ্লোকগুলো ইন্টারনেট আর্কাইভে রাখা পুরনো ছাপা বইয়ের পাতা থেকে মিলিয়ে নেওয়া। প্রতিটির সঙ্গে সেই পাতার লিঙ্ক আছে।',
-  'We made the sounds, except one: the river you hear in the valley is real.': 'শব্দগুলো আমাদের তৈরি, একটা বাদে: উপত্যকায় যে নদীর শব্দ শুনছেন, সেটা আসল।',
+  'The verses and the old reports are read from scanned pages in the Internet Archive. Each has a link to its page.': 'শ্লোক আর পুরনো প্রতিবেদনগুলো ইন্টারনেট আর্কাইভে রাখা বইয়ের পাতার ছবি থেকে পড়া। প্রত্যেকটার সঙ্গে সেই পাতার লিঙ্ক আছে।',
+  'We made the sounds, except one: the river you hear from the valley on is real.': 'শব্দগুলো আমাদের তৈরি, একটা বাদে: উপত্যকা থেকে যে নদীর শব্দ শুনছেন, সেটা সত্যি নদীর।',
 
   // On the way.
 

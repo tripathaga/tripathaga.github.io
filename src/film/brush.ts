@@ -119,9 +119,12 @@ const BODY = {
   woman: 'M-.13 0C-.14-.2-.12-.38-.085-.5C-.1-.6-.115-.7-.1-.77C-.085-.82-.05-.825-.035-.835L-.03-.86C-.075-.885-.075-.985 0-.995C.07-.985.075-.9.04-.865L.04-.835C.075-.825.105-.8.115-.75C.13-.66.115-.6.1-.52C.13-.36.15-.2.17 0Z',
   veil: 'M-.15 0C-.15-.25-.15-.45-.13-.6C-.13-.72-.105-.8-.075-.85C-.075-.96-.035-1 .005-1C.06-1 .085-.94.08-.86C.12-.78.135-.65.135-.5C.15-.3.17-.15.18 0Z',
   man: 'M-.115 0L-.125-.05C-.125-.25-.115-.38-.1-.48C-.11-.6-.13-.7-.12-.76C-.1-.815-.055-.82-.034-.835L-.03-.865C-.065-.89-.066-.985 0-.99C.066-.985.065-.89.03-.865L.034-.835C.06-.82.11-.815.125-.76C.13-.7.11-.6.1-.48C.12-.38.14-.22.13-.05L.125 0L.05 0L.02-.2L-.03 0Z',
+  trousers: 'M-.1 0L-.1-.3L-.095-.5C-.115-.6-.125-.7-.12-.77C-.1-.82-.05-.825-.034-.838L-.03-.865C-.066-.89-.07-.99 0-.995C.07-.99.066-.89.03-.865L.034-.838C.055-.825.105-.82.12-.77C.125-.7.115-.6.095-.5L.1-.3L.1 0L.035 0L.012-.4L-.012-.4L-.035 0Z',
+  bend: 'M-.1 0C-.12-.2-.13-.35-.1-.46C-.08-.56 0-.64.12-.655C.17-.7.25-.7.27-.64C.285-.58.25-.54.2-.54C.12-.52.08-.47.07-.4C.1-.25.1-.1.1 0Z',
+  sit: 'M-.24 0C-.27-.05-.2-.12-.1-.13C-.12-.25-.125-.35-.1-.41C-.07-.445-.04-.45-.03-.46C-.065-.49-.065-.585 0-.59C.065-.585.065-.49.03-.46C.04-.45.07-.445.1-.41C.125-.35.12-.25.1-.13C.2-.12.27-.05.24 0Z',
 };
 export type Body = keyof typeof BODY;
-export interface Pose { arms?: 'pray' | 'up' | 'offer' | 'reins'; top?: 'knot' | 'bun'; beard?: boolean; rim?: string; shift?: P; flip?: boolean }
+export interface Pose { arms?: 'pray' | 'up' | 'offer' | 'reins' | 'phone' | 'pot' | 'staff' | 'down' | 'dip' | 'teach'; top?: 'knot' | 'bun' | 'turban' | 'hat'; beard?: boolean; rim?: string; shift?: P; flip?: boolean }
 
 export function person(brush: Brush, x: number, y: number, h: number, body: Body, colour: string, o: Pose = {}): void {
   const { g } = brush;
@@ -136,13 +139,29 @@ export function person(brush: Brush, x: number, y: number, h: number, body: Body
     }
     if (o.arms === 'pray') arm(0.03, [0, -0.64], [0, -0.72]);
     if (o.arms === 'offer') { arm(0.04, [-0.08, -0.74], [0.06, -0.62], [0.24, -0.68]); arm(0.04, [0.08, -0.74], [0.14, -0.6], [0.25, -0.68]); }
-    if (o.top) { g.beginPath(); if (o.top === 'knot') g.ellipse(0, -1.02, 0.035, 0.045, 0, 0, 7); else g.ellipse(-0.06, -0.92, 0.04, 0.045, 0, 0, 7); g.fill(); }
-    if (o.beard) { g.beginPath(); g.moveTo(-0.05, -0.9); g.quadraticCurveTo(0, -0.72, 0.05, -0.9); g.fill(); }
+    if (o.arms === 'phone') { arm(0.038, [0.1, -0.75], [0.19, -0.82], [0.17, -0.98]); arm(0.04, [-0.1, -0.75], [-0.15, -0.58], [-0.1, -0.45]); }
+    if (o.arms === 'pot') { arm(0.038, [0.1, -0.76], [0.18, -0.88], [0.08, -1.03]); g.beginPath(); g.ellipse(0, -1.08, 0.1, 0.08, 0, 0, 7); g.ellipse(0, -1.17, 0.05, 0.02, 0, 0, 7); g.fill(); }
+    if (o.arms === 'down') for (const s of [-1, 1]) arm(0.04, [s * 0.1, -0.75], [s * 0.14, -0.58], [s * 0.12, -0.42]);
+    if (o.arms === 'dip') arm(0.04, [0.15, -0.6], [0.2, -0.4], [0.24, -0.2]);
+    if (o.arms === 'staff') { arm(0.04, [0.1, -0.75], [0.17, -0.62], [0.2, -0.66]); arm(0.016, [0.2, 0], [0.21, -1.05]); }
+    if (o.arms === 'teach') { arm(0.035, [0.1, -0.38], [0.17, -0.28], [0.19, -0.42]); arm(0.035, [-0.1, -0.38], [-0.16, -0.24], [-0.06, -0.15]); }
+    // Who sits has the head lower.
+    const up = body === 'sit' ? 0.4 : 0;
+    if (o.top) {
+      g.beginPath();
+      if (o.top === 'knot') g.ellipse(0, -1.02 + up, 0.035, 0.045, 0, 0, 7);
+      else if (o.top === 'bun') g.ellipse(-0.06, -0.92 + up, 0.04, 0.045, 0, 0, 7);
+      else if (o.top === 'turban') g.ellipse(0, -0.985 + up, 0.095, 0.055, -0.1, 0, 7);
+      else { g.ellipse(0, -0.965, 0.12, 0.022, 0, 0, 7); g.ellipse(0, -0.99, 0.065, 0.055, 0, 0, 7); }
+      g.fill();
+    }
+    if (o.beard) { g.beginPath(); g.moveTo(-0.05, -0.9 + up); g.quadraticCurveTo(0, -0.72 + up, 0.05, -0.9 + up); g.fill(); }
   };
   g.save();
   g.translate(x, y);
   g.scale(h * (o.flip ? -1 : 1) * (body === 'man' ? 0.88 : 1), h);
   if (o.rim) { const [dx, dy] = o.shift ?? [-0.018, -0.008]; g.save(); g.translate(dx, dy); g.globalAlpha = 0.9; draw(o.rim); g.restore(); }
   draw(colour);
+  if (o.arms === 'phone') { g.fillStyle = '#cfeaff'; g.fillRect(0.13, -1.07, 0.075, 0.1); }
   g.restore();
 }

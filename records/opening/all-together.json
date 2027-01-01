@@ -1,0 +1,165 @@
+{
+  "id": "all-together",
+  "kind": "place",
+  "at": 202,
+  "from": 196,
+  "said": [
+    199,
+    205
+  ],
+  "moon": {
+    "en": "All of them, together",
+    "bn": "সবাই একসঙ্গে"
+  },
+  "name": {
+    "en": "All of them, together",
+    "bn": "সবাই একসঙ্গে"
+  },
+  "line": {
+    "en": "All of them, together.",
+    "bn": "সবাই একসঙ্গে।"
+  },
+  "things": [
+    {
+      "id": "empty",
+      "name": {
+        "en": "A free place",
+        "bn": "একটা খালি জায়গা"
+      },
+      "says": {
+        "en": "Nobody stands here. We drew it for you.",
+        "bn": "এখানে কেউ দাঁড়িয়ে নেই। আমরা এঁকেছি আপনার জন্য।"
+      }
+    },
+    {
+      "id": "vidura",
+      "kind": "shastra",
+      "name": {
+        "en": "Vidura",
+        "bn": "বিদুর"
+      },
+      "says": {
+        "en": "Still asking.",
+        "bn": "এখনও প্রশ্ন করছেন।"
+      }
+    },
+    {
+      "id": "maitreya",
+      "kind": "shastra",
+      "name": {
+        "en": "Maitreya",
+        "bn": "মৈত্রেয়"
+      },
+      "says": {
+        "en": "Still answering.",
+        "bn": "এখনও উত্তর দিচ্ছেন।"
+      }
+    },
+    {
+      "id": "aarti",
+      "kind": "history",
+      "name": {
+        "en": "The lamps of this evening",
+        "bn": "আজ সন্ধ্যার প্রদীপ"
+      },
+      "says": {
+        "en": "For her, and tonight for everyone who ever stood here.",
+        "bn": "গঙ্গার জন্য, আর আজ যাঁরা কোনও দিন এখানে দাঁড়িয়েছেন, সবার জন্য।"
+      }
+    },
+    {
+      "id": "diya",
+      "name": {
+        "en": "A small lamp",
+        "bn": "ছোট একটা প্রদীপ"
+      },
+      "says": {
+        "en": "Somebody gave it to the water, and she took it along. We drew it.",
+        "bn": "কেউ জলে ভাসিয়ে দিলেন, গঙ্গা নিয়ে চললেন। এটা আমাদের আঁকা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "They never met. Between Vidura and the people with their telephones lie ages. But they came to the same water, and stood on the same bank.",
+      "Here they stand side by side for once: those of the text, those of 1854 and those of this evening.",
+      "By the water there is a place free."
+    ],
+    "bn": [
+      "এঁদের কোনও দিন দেখা হয়নি। বিদুর আর ফোন হাতে দাঁড়ানো মানুষগুলোর মাঝখানে কত যুগ। তবু সবাই এসেছেন একই জলের কাছে, দাঁড়িয়েছেন একই পাড়ে।",
+      "এখানে একবার সবাই পাশাপাশি: শাস্ত্রের মানুষ, ১৮৫৪-র মানুষ, আজ সন্ধ্যার মানুষ।",
+      "জলের ধারে একটা জায়গা খালি আছে।"
+    ]
+  },
+  "withoutHer": "She is the one thing that all of them came for.",
+  "place": {
+    "world": "earth",
+    "lat": 29.9566,
+    "lon": 78.1709
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "ganga",
+    "vidura",
+    "maitreya"
+  ],
+  "claims": [
+    {
+      "kind": "shastra",
+      "verse": "द्वारि द्युनद्या ऋषभः कुरूणां\nमैत्रेयमासीनमगाधबोधम् ।\nक्षत्तोपसृत्याच्युतभावशुद्धः\nपप्रच्छ सौशील्यगुणाभितृप्तः ॥ १ ॥",
+      "says": {
+        "en": "Vidura came to Maitreya, who was sitting at the gate of the river of heaven, and asked.",
+        "bn": "স্বর্গনদীর দ্বারে বসে থাকা মৈত্রেয়র কাছে এসে বিদুর প্রশ্ন করলেন।"
+      },
+      "source": {
+        "id": "bhagavata-1950",
+        "ref": {
+          "en": "Bhagavatam 3.5.1 and 3.5.2, numbered as in the Nirnaya Sagar Press edition, Bombay 1950",
+          "bn": "ভাগবত ৩.৫.১ ও ৩.৫.২, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৯৫০) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/sidc-shrimad-bhagavata-mahapurana-shridhari-tika-shridh/page/n213"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The canal was opened on 8 April 1854.",
+        "bn": "খাল খোলে ১৮৫৪ সালের ৮ এপ্রিল।"
+      },
+      "source": {
+        "id": "saharanpur-1909",
+        "ref": {
+          "en": "Saharanpur: a Gazetteer, 1909, page 64",
+          "bn": "সাহারানপুর গেজেটিয়ার, ১৯০৯, পৃষ্ঠা ৬৪"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.48115/page/n74"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The aarti is held there every day at sunrise and at sunset.",
+        "bn": "সেখানে রোজ সূর্যোদয়ে আর সূর্যাস্তে আরতি হয়।"
+      },
+      "source": {
+        "id": "utsav-aarti",
+        "ref": {
+          "en": "Haridwar Ganga Aarti, on the Government of India’s Utsav site, from the Uttarakhand Tourism Board. Read on 1 January 2027",
+          "bn": "হরিদ্বার গঙ্গা আরতি, ভারত সরকারের উৎসব সাইটে, উত্তরাখণ্ড পর্যটন পর্ষদের দেওয়া। পড়া হয়েছে ১ জানুয়ারি ২০২৭"
+        },
+        "url": "https://utsav.gov.in/view-darshan/haridwar-ganga-aarti"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How many people have stood here, nobody has counted.",
+    "bn": "এখানে কত মানুষ দাঁড়িয়েছেন, কেউ গোনেনি।"
+  },
+  "ours": {
+    "en": "That they are here at one time. It never happened. What belongs to each of them is told at their own evening, noon and morning.",
+    "bn": "সবাই যে এক সময়ে এখানে, সেটা আমাদের কল্পনা। এমন কোনও দিন হয়নি। কার কী কথা, তা আছে তাঁর নিজের সকাল, দুপুর বা সন্ধ্যায়।"
+  },
+  "media": []
+}

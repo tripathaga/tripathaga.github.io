@@ -1,0 +1,115 @@
+{
+  "id": "this-evening",
+  "kind": "event",
+  "at": 188.5,
+  "from": 182.5,
+  "said": [
+    185.5,
+    192
+  ],
+  "moon": {
+    "en": "This evening",
+    "bn": "আজ সন্ধ্যায়"
+  },
+  "name": {
+    "en": "The evening lamps",
+    "bn": "সন্ধ্যার আরতি"
+  },
+  "line": {
+    "en": "Every evening they bring her light.",
+    "bn": "রোজ সন্ধ্যায় তাঁর সামনে আলো জ্বলে।"
+  },
+  "things": [
+    {
+      "id": "aarti",
+      "kind": "history",
+      "name": {
+        "en": "The lamps of the aarti",
+        "bn": "আরতির প্রদীপ"
+      },
+      "says": {
+        "en": "Every day as the sun goes down, with bells, conches and song.",
+        "bn": "রোজ সূর্য ডোবার সময়, ঘণ্টা, শাঁখ আর গানের সঙ্গে।"
+      }
+    },
+    {
+      "id": "diya",
+      "name": {
+        "en": "A small lamp",
+        "bn": "ছোট একটা প্রদীপ"
+      },
+      "says": {
+        "en": "Somebody gave it to the water, and she took it along. We drew it.",
+        "bn": "কেউ জলে ভাসিয়ে দিলেন, গঙ্গা নিয়ে চললেন। এটা আমাদের আঁকা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "At Har Ki Pauri they sing to her twice a day, when the sun comes up and when it goes down. Priests swing great lamps, bells and conches sound, and people stand close together on both banks.",
+      "It is said that Pandit Madan Mohan Malaviya began it, in 1916.",
+      "If it is evening in India as you read this, they are doing it now."
+    ],
+    "bn": [
+      "হর কি পৌড়ীতে দিনে দুবার গঙ্গার আরতি হয়, সূর্য ওঠার সময় আর ডোবার সময়। পুরোহিতেরা বড় বড় প্রদীপ ঘোরান, ঘণ্টা বাজে, শাঁখ বাজে, দুই পাড়ে মানুষ গায়ে গায়ে দাঁড়িয়ে থাকেন।",
+      "শোনা যায়, ১৯১৬ সালে পণ্ডিত মদনমোহন মালব্য এটা শুরু করেছিলেন।",
+      "এখন যদি সন্ধ্যা হয়ে থাকে, তবে ঠিক এই সময়েই আরতি চলছে।"
+    ]
+  },
+  "withoutHer": "The lamps are for her.",
+  "place": {
+    "world": "earth",
+    "lat": 29.9566,
+    "lon": 78.1709
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1916",
+    "sure": "year"
+  },
+  "people": [
+    "ganga",
+    "malaviya"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "The aarti is held at Har Ki Pauri at sunrise and at sunset, with lamps, bells, conches and hymns. Large crowds gather on both banks. The Ganga Sabha arranges it.",
+        "bn": "হর কি পৌড়ীতে সূর্যোদয়ে আর সূর্যাস্তে আরতি হয়, প্রদীপ, ঘণ্টা, শাঁখ আর স্তোত্র দিয়ে। দুই পাড়ে বহু মানুষ জড়ো হন। ব্যবস্থা করে গঙ্গা সভা।"
+      },
+      "source": {
+        "id": "utsav-aarti",
+        "ref": {
+          "en": "Haridwar Ganga Aarti, on the Government of India’s Utsav site, from the Uttarakhand Tourism Board. Read on 1 January 2027",
+          "bn": "হরিদ্বার গঙ্গা আরতি, ভারত সরকারের উৎসব সাইটে, উত্তরাখণ্ড পর্যটন পর্ষদের দেওয়া। পড়া হয়েছে ১ জানুয়ারি ২০২৭"
+        },
+        "url": "https://utsav.gov.in/view-darshan/haridwar-ganga-aarti"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "Pandit Madan Mohan Malaviya began it in 1916. The same page says so, and names no document.",
+        "bn": "১৯১৬ সালে পণ্ডিত মদনমোহন মালব্য এটা শুরু করেন। ওই পাতাতেই এ কথা আছে, কোনও দলিলের নাম নেই।"
+      },
+      "source": {
+        "id": "utsav-aarti",
+        "ref": {
+          "en": "Haridwar Ganga Aarti, on the Government of India’s Utsav site, from the Uttarakhand Tourism Board. Read on 1 January 2027",
+          "bn": "হরিদ্বার গঙ্গা আরতি, ভারত সরকারের উৎসব সাইটে, উত্তরাখণ্ড পর্যটন পর্ষদের দেওয়া। পড়া হয়েছে ১ জানুয়ারি ২০২৭"
+        },
+        "url": "https://utsav.gov.in/view-darshan/haridwar-ganga-aarti"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "We have not yet seen a paper of 1916 about the first aarti. The time changes with the sun. Ask there before you go.",
+    "bn": "১৯১৬ সালের প্রথম আরতি নিয়ে সে সময়ের কোনও কাগজ আমরা এখনও দেখিনি। সূর্যের সঙ্গে সময় বদলায়, যাওয়ার আগে সেখানে জেনে নেবেন।"
+  },
+  "ours": {
+    "en": "The row of priests, the shape of the lamps, and the small lamps on the water.",
+    "bn": "পুরোহিতদের সারি, প্রদীপের চেহারা, আর জলে ভাসা ছোট প্রদীপগুলো।"
+  },
+  "media": []
+}

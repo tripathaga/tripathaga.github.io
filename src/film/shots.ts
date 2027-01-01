@@ -4,17 +4,21 @@ import { around, blend, HERE, rgb, within, type At, type Rgb } from './gl.ts';
 import { between, path, type Painter } from './painter.ts';
 import { clouds, fall, fallenAt, FALLS } from './fall.ts';
 import { CROWD, LOOK, MAN, TOE, type PlateName } from './plates.ts';
+import { altar, jahnu, lifted } from './jahnu.ts';
+import { ride } from './ride.ts';
+import { ghat } from './ghat.ts';
+import { THERE } from './times.ts';
 import { things, touchable, type Moving } from './things.ts';
 
 /**
  * The film as one shot, without a cut. Its length is counted in seconds, as if nobody touched it, but the visitor's finger moves it.
  * Everything below depends only on `s`, where the film is, and `time`, which makes water shimmer and stars twinkle while it rests.
  */
-export const LENGTH = 77.5;
+export const LENGTH = 206;
 /** The fall takes this much longer than the same stretch would without it, so everything after it is counted from here. */
 export const SHIFT = 5.5;
-/** In his hair the finger turns her round and round, and hardly brings her on. */
-export const lost = (s: number): number => ease(36, 37.5, s - SHIFT) * (1 - ease(43, 45, s - SHIFT));
+/** In his hair the finger turns her round and round, and hardly brings her on. So it is again inside Jahnu, for a shorter while. */
+export const lost = (s: number): number => Math.max(ease(36, 37.5, s - SHIFT) * (1 - ease(43, 45, s - SHIFT)), 0.7 * ease(94.5, 95.5, s) * (1 - ease(98, 99, s)));
 
 const THREAD = path([150, -60, 2], [148, 60, 4], [152, 200, 8], [147, 330, 6], [150, 474, 0.6]);
 const POUR = path([150, 474, 8], [152, 556, 40], [176, 650, 76], [186, 750, 120], [176, 910, 190]);
@@ -32,12 +36,23 @@ const DAWN: readonly Rgb[] = ['#48618c', '#8a7f92', '#c99a96', '#fbd49a', '#fbd9
 const WHITE: Rgb = rgb('#fdf3e2'), HAZE: Rgb = rgb('#eebf98');
 
 /** Which plates each part needs, so that they are painted before they are seen. */
-export const NEEDS: readonly PlateName[] = ['foot', 'shell', 'crack', 'vimana', 'moon', 'land', 'man', 'shadow', 'crescent', 'outside', 'rocks', 'far', 'crowd', 'chariot', 'horse'];
+export const NEEDS: readonly PlateName[] = ['foot', 'shell', 'crack', 'vimana', 'moon', 'land', 'man', 'shadow', 'crescent', 'outside', 'rocks', 'far', 'crowd', 'chariot', 'horse',
+  'altar', 'jahnu', 'handOld', 'peaks', 'deodar', 'sangam', 'sage', 'woman', 'handNew', 'broad', 'boat', 'low', 'grove', 'maitreya', 'vidura', 'deer', 'town', 'steps', 'gates', 'folk', 'today', 'priest'];
 
 export function shoot(p: Painter, m: Moving): void {
   p.begin();
   things.length = 0;
   const film = m.s;
+  // The way after the chariot is counted in seconds of the whole film.
+  if (film >= 86.4) {
+    if (film < 109) jahnu(p, m);
+    else if (film < 129.6 || (film >= 144.9 && film < THERE)) ride(p, m);
+    else if (film >= THERE) ghat(p, m);
+    if (film >= 128.3 && film < 144.9) lifted(p, m);
+    glints(p, m.time);
+    p.finish(mix(0.4, 0.3, ease(106, 109, film)) + 0.06 * ease(182, 185, film), 0.15);
+    return;
+  }
   const falling = film > FALLS.from && film < FALLS.to;
   if (falling) fall(p, m);
   m = { ...m, s: film < FALLS.to ? Math.min(film, 13.4) : film - SHIFT };
@@ -268,8 +283,8 @@ function light(p: Painter, { s, time, look }: Moving): void {
 const EYE = 240, LEVEL = 500, VX = 206;
 /** A dry valley. He drives ahead, she fills it behind him, and people come to see. */
 function valley(p: Painter, { s, time, look, answer }: Moving): void {
-  const t = s - 55.2, gone = t * 2, sway = Math.sin(t * 0.62) * 30, rest = ease(68, LENGTH - SHIFT, s);
-  const bob = Math.sin(time * 1.1) * 2.5 + Math.sin(t * 2.1) * 2;
+  const t = s - 55.2, gone = t * 2, sway = Math.sin(t * 0.62) * 30, rest = ease(68, 72, s), coming = (84.4 - s - SHIFT) * 2 + 1.2, drown = ease(77.8, 80.7, s);
+  const bob = Math.sin(time * 1.1) * 2.5 + Math.sin(t * 2.1) * 2 + Math.sin(time * 30) * 3 * drown;
   p.sky(DAWN, [0.3, 0.5, 0.72]);
   const back: At = { x: sway * 0.5 - look * LOOK * 0.5, y: bob * 0.4 - 6, sx: 1, sy: 1 }, sun = mix(0.55, 0.8, rest);
   p.glow(206, 350, 300, '#ffd38c', sun, 1, back);
@@ -316,18 +331,27 @@ function valley(p: Painter, { s, time, look, answer }: Moving): void {
       p.plate('crowd', { x, y: foot - hop / z + Math.sin(time * (1.3 + hash(i, 15)) + i) * 0.8 / z, sx: -side, sy: 1 }, { part: [Math.floor(hash(i, 16) * CROWD) % CROWD, CROWD], size: tall, fog: [HAZE, Math.min(0.6, Math.max(0, (z - 2) / 12))], alpha: Math.min(1, (WAY - z) * 0.8) * Math.min(1, (z - 0.55) * 6) });
     } });
   }
-  const ahead = mix(mix(1.5, 1.86, ease(57, 61, s)), 4.2, rest);
+  // He has driven past the place of a sacrifice. She does not.
+  const ahead = mix(mix(mix(1.5, 1.86, ease(57, 61, s)), 4.2, rest), 12, ease(71.5, 77, s));
+  if (coming > 0.5 && coming < 14) row.push({ z: coming, draw: (z) => {
+    const at: At = { x: vx + 24 / z, y: level + EYE / z, sx: 1.3 / z, sy: 1.3 / z }, lit = 1 + answer('altar') * 0.06;
+    altar(p, { ...at, sx: at.sx * lit, sy: at.sy * lit }, time, drown);
+    if (z < 9) touchable('altar', at.x, at.y - 80 * at.sy, 90 * at.sx + 20);
+  } });
   const joy = answer('people'), leap = answer('horses');
   row.push({ z: ahead, draw: (z) => {
-    const at: At = { x: vx + Math.sin(t * 0.8) * 10 / z, y: level + EYE / z, sx: 2.05 / z, sy: 2.05 / z };
+    const at: At = { x: vx + (Math.sin(t * 0.8) * 10 - 300 * ease(69, 73, s)) / z, y: level + EYE / z, sx: 2.05 / z, sy: 2.05 / z };
     drive(p, at, gone + time * 0.35, time, leap);
-    touchable('horses', at.x, at.y - 50 * at.sy, 60 * at.sx + 20);
+    if (z < 8) touchable('horses', at.x, at.y - 50 * at.sy, 60 * at.sx + 20);
   } });
   row.sort((a, b) => b.z - a.z);
   for (const { z, draw } of row) draw(z);
 
   // And behind him, she.
-  p.wave(time + t * 0.35, mix(900, 716, ease(56.4, 60, s)) + bob * 1.6, 196 + sway * 0.8 - look * 30, mix(0.55, 1, Math.min(1, t / 6)) * (1 - rest * 0.5));
+  const rise = ease(73, 78, s) * 40 + ease(77.4, 80.9, s) ** 1.8 * 830;
+  p.wave(time + t * 0.35, mix(900, 716, ease(56.4, 60, s)) + bob * 1.6 - rise, 196 + sway * 0.8 - look * 30, mix(0.55, 1, Math.min(1, t / 6)) * (1 - rest * 0.5 + drown));
+  // Where she meets the fire, steam.
+  for (let i = 0; i < 9; i++) { const w = (hash(i, 171) + time * 0.5) % 1; p.glow(196 + (hash(i, 172) - 0.5) * 360, 690 - rise - w * 190, 60 + w * 90, '#fff2e2', 0.5 * (1 - w) * ease(76.6, 78.4, s), 0.8, HERE, 0); }
   p.glow(196, 760, 260, '#ffe2b0', 0.1, 0.4);
 }
 

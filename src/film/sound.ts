@@ -13,22 +13,27 @@ const at = (curve: Curve, s: number): number => {
 };
 
 /** How high each thing rings, in turns a second. Sa, and the notes that go well with it. */
-const RINGS: Readonly<Record<string, number>> = { thread: 440, foot: 220, dhruva: 660, rishis: 880, vimanas: 550, moon: 330, bhagiratha: 275, caught: 440, crescent: 990, ice: 1320, horses: 247, people: 495 };
+const RINGS: Readonly<Record<string, number>> = { thread: 440, foot: 220, dhruva: 660, rishis: 880, vimanas: 550, moon: 330, bhagiratha: 275, caught: 440, crescent: 990, ice: 1320, horses: 247, people: 495,
+  altar: 294, jahnu: 196, inside: 440, gods: 880, bridge: 330, town: 392, waters: 294, hands: 440, sage: 330, woman: 495, boat: 247, deer: 660, vidura: 330, maitreya: 220, gates: 196, steps: 294, aarti: 587, diya: 880, empty: 440 };
 
 /** Her voices, made here from noise and a few low notes. */
 const VOICES = {
   /** One deep note in the dark, fullest where the toe touches. */
-  note: [[0, 0.1], [4, 0.14], [8.2, 0.34], [10, 0.5], [12, 0.16], [25.5, 0.07], [31.5, 0.03], [39.5, 0.08], [42.5, 0.2], [49.5, 0.16], [55.5, 0.04], [61.5, 0]],
+  note: [[0, 0.1], [4, 0.14], [8.2, 0.34], [10, 0.5], [12, 0.16], [25.5, 0.07], [31.5, 0.03], [39.5, 0.08], [42.5, 0.2], [49.5, 0.16], [55.5, 0.04], [61.5, 0], [86, 0], [89, 0.3], [93, 0.3], [95, 0.14], [100, 0.1], [103, 0.24], [108, 0], [129, 0], [132, 0.16], [141, 0.16], [145, 0], [157, 0], [162, 0.1], [170, 0], [194, 0.05], [200, 0.3], [206, 0.3]],
   /** Thin water falling a long way off. */
   fall: [[8.4, 0], [10, 0.2], [13, 0.34], [17, 0.42], [26, 0.4], [29.2, 0.12], [29.5, 0.07], [33.5, 0.05], [39, 0.3], [41, 0.05], [42.5, 0]],
   /** The dry wind where he stands. */
-  wind: [[25.5, 0], [31.5, 0.34], [36.5, 0.28], [40, 0.1], [42.5, 0]],
+  wind: [[25.5, 0], [31.5, 0.34], [36.5, 0.28], [40, 0.1], [42.5, 0], [108, 0], [112, 0.16], [124, 0.12], [128, 0], [158, 0], [161, 0.07], [169, 0.07], [171, 0]],
   /** Water heard from inside. */
-  within: [[39.5, 0], [42.5, 0.5], [49.5, 0.5], [52.5, 0.6], [56.5, 0.3], [59.5, 0]],
+  within: [[39.5, 0], [42.5, 0.5], [49.5, 0.5], [52.5, 0.6], [56.5, 0.3], [59.5, 0], [84.6, 0], [86, 0.4], [87.5, 0.1], [92, 0], [94, 0.36], [100, 0.34], [102, 0], [143.5, 0], [145, 0.4], [147, 0]],
   /** The ice opens: a roar. */
-  roar: [[51, 0], [54.5, 0.14], [57.5, 0.42], [60.1, 0.5], [62.5, 0.24], [68.5, 0.16], [77.5, 0.08]],
+  roar: [[51, 0], [54.5, 0.14], [57.5, 0.42], [60.1, 0.5], [62.5, 0.24], [68.5, 0.16], [77.5, 0.08], [81, 0.16], [84.5, 0.38], [87, 0.28], [89, 0.04], [93.5, 0], [101.5, 0], [103.5, 0.34], [108, 0.16], [126, 0.12], [129, 0.02], [143, 0.03], [144.5, 0.3], [147, 0.05], [152, 0], [173, 0], [177, 0.16], [181, 0.12], [184, 0]],
+  /** Inside Jahnu: his heart. */
+  heart: [[92.5, 0], [94.5, 0.6], [99.5, 0.6], [101.5, 0]],
+  /** The bells of the evening. */
+  bells: [[181, 0], [185, 0.34], [194, 0.34], [200, 0.2], [206, 0.16]],
 } as const satisfies Record<string, Curve>;
-const RIVER: Curve = [[59, 0], [62.5, 0.5], [71.5, 0.75], [77.5, 0.8]];
+const RIVER: Curve = [[59, 0], [62.5, 0.5], [71.5, 0.75], [84, 0.8], [86.5, 0], [103, 0], [106, 0.5], [112, 0.75], [128, 0.75], [130, 0.1], [142, 0.1], [147, 0.6], [155, 0.4], [206, 0.3]];
 
 export interface Voices { set: (s: number, speed: number, when: number) => void; out: GainNode }
 
@@ -61,7 +66,7 @@ export function voices(ctx: BaseAudioContext): Voices {
     o.start();
   };
 
-  const level = { note: gain(0), fall: gain(0), wind: gain(0), within: gain(0), roar: gain(0) };
+  const level = { note: gain(0), fall: gain(0), wind: gain(0), within: gain(0), roar: gain(0), heart: gain(0), bells: gain(0) };
   for (const g of Object.values(level)) g.connect(out);
 
   // A phone cannot sound the lowest of these, so the note has higher ones above it.
@@ -85,6 +90,23 @@ export function voices(ctx: BaseAudioContext): Voices {
   const body = filter('lowpass', 900, 0.4);
   hiss(0.8, body, gain(0.9)).connect(level.roar);
   hiss(0.37, filter('lowpass', 190), gain(2)).connect(level.roar);
+
+  /** A sound that comes again and again, worked out once. */
+  const again = (seconds: number, sound: (t: number) => number): AudioBufferSourceNode => {
+    const made = ctx.createBuffer(1, Math.round(ctx.sampleRate * seconds), ctx.sampleRate), d = made.getChannelData(0);
+    // What is still sounding at the end sounds on into the beginning.
+    for (let i = 0; i < d.length * 2; i++) d[i % d.length]! += sound(i / ctx.sampleRate);
+    const source = ctx.createBufferSource();
+    source.buffer = made;
+    source.loop = true;
+    source.start();
+    return source;
+  };
+  // As fast as the picture beats. A phone hears the higher part of it.
+  const thump = (t: number, f: number) => (t < 0 ? 0 : (Math.sin(6.2832 * f * t) + 0.5 * Math.sin(6.2832 * f * 2 * t)) * Math.exp(-t * 15) * Math.min(1, t * 200));
+  again(6.2832 / 5.4, (t) => thump(t, 62) * 0.8 + thump(t - 0.2, 78) * 0.5).connect(level.heart);
+  const bell = (t: number, f: number) => (t < 0 ? 0 : [[1, 0.5, 2], [2.02, 0.3, 3], [2.74, 0.22, 4.5], [5.1, 0.1, 9]].reduce((a, [n, loud, short]) => a + Math.sin(6.2832 * f * n! * t) * loud! * Math.exp(-t * short!), 0) * Math.min(1, t * 400));
+  again(3.2, (t) => [0, 0.4, 0.8, 1.2, 1.6, 2, 2.4, 2.8].reduce((a, from, i) => a + bell(t - from, i % 2 ? 784 : 587) * 0.16, 0) + bell(t - 0.1, 294) * 0.3).connect(level.bells);
 
   return {
     out,

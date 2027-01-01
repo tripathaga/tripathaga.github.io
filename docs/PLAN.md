@@ -1,13 +1,14 @@
 # Plan
 
-Last updated 2027-01-01. **Status: on 2026-12-29 the owner chose a film that the visitor moves, and on 2027-01-01 had its opening, F1, built, put live and approved it: "its good now bro", "this vibe only". The film is now the whole site. Next comes F2.** Where [The film](#the-film) and an older part of this page differ, the film holds.
+Last updated 2027-01-01. **Status: on 2026-12-29 the owner chose a film that the visitor moves, and on 2027-01-01 had its opening, F1, built, put live and approved it: "its good now bro", "this vibe only". The film is now the whole site. F2, from the chariot to Haridwar, was published the same day and waits for the owner's word.** Where [The film](#the-film) and an older part of this page differ, the film holds.
 
 | Milestone | What you can open on your phone | Status |
 |---|---|---|
 | M0. Plan and sources | These documents | Done |
 | F1. The film: the opening | From the first thread of light and Vamana's toe to Bhagiratha's chariot, one shot, moved by your finger. It is the home page | Published 2027-01-01. Made again the same day after the first verdict. **Approved 2027-01-01** ([record](#f1-record)) |
 | M1. Gomukh to Haridwar | One finger down the real river: 3 places, one drawn scene, one sound, one photo | Published 2026-12-29, **removed 2027-01-01** on the owner's word, because the film takes its place ([record](#m1-record)). It can be read at commit `2319337` |
-| F2 and on. The rest of the film | The next stretch of the river, with its times. On past the chariot, in the same style | Next, in a thread of its own |
+| F2. The film: from the chariot to Haridwar | Jahnu drinks her, Devprayag, the hands that lift you, and Haridwar with four times that a finger on the sky turns | Published 2027-01-01, waits for the owner's word ([record](#f2-record)) |
+| F3 and on. The rest of the film | From Haridwar down the plain, in the same style | Not started |
 | M2. The whole journey | From Vamana's toe to Gangasagar and below | Not started |
 | M3. The time slider | Three stretches of time, the changing land, Kali's sky | Not started |
 | M4. The scriptures along her | Ramayana, Mahabharata, Bhagavatam, the Puranas' tirthas, and the saints | Not started |
@@ -26,7 +27,7 @@ What the owner asked for on 2026-12-29, in their words: "a whole ass movie", wit
 - **Almost no words.** At most one line at a time, and most moments have none. A touch brings four quiet things for three seconds: her line (the whole way), the bell (sound), the name of the moment, the other language.
 - **Reading** stays in three depths: the picture, a slip of paper, the verse in the dark. "Back to her" returns to the same moment.
 - **The texts' world has no painted border here.** The whole film is drawn. It shows no measured land.
-- **The times of a place** (small moons at the top in the mockups) come with the first place that has more than one time. The opening has none.
+- **The times of a place** (small moons at the top in the mockups) come with the first place that has more than one time: Haridwar. There a finger drawn sideways over the upper half of the picture draws a line of light across it, and behind the line stands another time. A moon does the same. Forward she carries on, back she rests.
 
 | Moment | Seconds | Line on the picture | Source |
 |---|---|---|---|
@@ -36,7 +37,16 @@ What the owner asked for on 2026-12-29, in their words: "a whole ass movie", wit
 | Bhagiratha asks | 29 to 40 | He asked for her. | Bala Kanda 42.12 to 43.3 |
 | In Shiva's hair | 40 to 52 | | Bala Kanda 43.5 to 43.9 |
 | Gomukh | 52 to 61 | She is in the world. | Bala Kanda 43.10, and the Brahmin of Gangotri in Hodgson |
-| She follows Bhagiratha | 61 to 77 | He went ahead, and she followed. | Bala Kanda 43.14 to 43.27 |
+| She follows Bhagiratha | 61 to 78 | He went ahead, and she followed. | Bala Kanda 43.14 to 43.27 |
+| Jahnu drinks her | 78 to 102 | He drank her, every drop. | Bala Kanda 43.34 to 43.36 |
+| Jahnavi | 102 to 110 | Jahnavi: Jahnu's daughter. | Bala Kanda 43.37 to 43.39 |
+| Devprayag | 110 to 129 | From here, people call her Ganga. | British Garhwal gazetteer, Bhagavatam 5.17.9 |
+| In our hands | 129 to 145 | "Ganga." | Bala Kanda 43.26 and 43.27 |
+| Out of the hills | 145 to 156 | Here she leaves the hills. | Saharanpur gazetteer |
+| Haridwar: Vidura asks Maitreya | 156 to 170 | We work to be happy. Why are we not? | Bhagavatam 3.5.1 and 3.5.2 |
+| Haridwar: the canal opens, 8 April 1854 | 170 to 182 | Part of her was led away, to the fields. | Saharanpur gazetteer, Cautley |
+| Haridwar: this evening | 182 to 196 | Every evening they bring her light. | Uttarakhand Tourism Board |
+| Haridwar: all of them | 196 to 206 | All of them, together. | The three before |
 
 **How it is made.** There are no picture files. The phone paints every drawing itself from our code (`src/film/plates.ts`), and then only moves them. The film is a function of one number, the second it is at, so a finger can move it either way. The moments are records in `records/opening/`, in the same format as all others, with seconds of film where the river has kilometres.
 
@@ -71,6 +81,27 @@ What the owner asked for on 2026-12-29, in their words: "a whole ass movie", wit
 - Our reading of the Sanskrit has not been checked by a scholar.
 
 **Different from the mockups:** you see Bhagiratha from behind, because you ride on the wave that follows him.
+
+### F2 record
+
+The stretch was chosen by us: from the chariot to Haridwar, because there the hills end and there is the first place whose times can meet. The film is now 206 seconds. The opening is as it was, except that after second 73 the chariot drives on instead of coming to rest.
+
+**Verified, and how**
+
+- Bala Kanda 43.34 to 43.39, Bhagavatam 3.5.1 and 3.5.2 with Shridhara's note that the gate is Haridwar, and pages 253 to 255 of the Saharanpur gazetteer (the gorge, the 430 dead of 1820, the steps): on page images. The rest had been read for the older journey.
+- That the pictures move while she carries, in six scenes: by the test that compares pictures 0.9 seconds apart. All of the new way was also watched as strips of frames from the built site.
+- Drawing the sky aside, forward, back and too little, and the moons: by a browser test on the phone size, and the sums by unit tests. Everything else from F1 is still tested.
+- Looked at at 360x800, 800x360 and 720x450, in parts also in Bengali.
+- All drawings together take 84 MB of graphics memory on a phone of the F16's size and are painted in under 0.1 second on the test machine.
+
+**Not verified**
+
+- **How smooth it is on the Galaxy F16**, above all inside Jahnu, which draws as much as Shiva's hair, and during a change of time, when two pictures are drawn.
+- **How it sounds.** New: a heartbeat inside Jahnu, bells at evening, and a bell for each new thing. Nobody has heard them. An offline recording at ten moments stays below distortion.
+- The new Bengali has been read by no one but its writer.
+- Where people gathered on the opening day of the canal. The film draws the gates beside the steps, and the record says that they stand further down.
+- That Malaviya began the aarti in 1916: the tourism board says so and names no document, so it is marked Tradition.
+- The places along her that are shown as Jahnu's were not looked into.
 
 ## What it tells
 
