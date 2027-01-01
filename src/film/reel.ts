@@ -3,7 +3,8 @@ import { lost } from './shots.ts';
 
 /** How fast the film goes when nobody touches it: one second of film each second. */
 const CARRY = 1;
-const FASTEST = 14;
+/** A hard flick may hurry the film, but not past a whole scene. */
+const FASTEST = 6;
 
 /** Where the film is, and what moves it. Knows nothing of the screen, so it can be tested alone. */
 export class Reel {
