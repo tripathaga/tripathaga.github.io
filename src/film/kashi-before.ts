@@ -13,7 +13,7 @@ import { touchable, type Moving } from './things.ts';
 /** Where the three old stories of Kashi begin: a king gives his kingdom away and walks to the city, a boy sits at his loom, a poet stands before an emperor. `s` is the second of the whole film. */
 
 /** Halls are seen through one arch after another, each further off, with more of them to both sides. */
-function arches(p: Painter, row: Row, name: 'bay' | 'arch', wide: number, big: number, haze: Rgb, least: number, each: (q: Seen, k: number, z: number) => void): void {
+export function arches(p: Painter, row: Row, name: 'bay' | 'arch', wide: number, big: number, haze: Rgb, least: number, each: (q: Seen, k: number, z: number) => void): void {
   for (const z of [6.6, 4.7, 3.3, 2.3]) for (let i = -4; i <= 4; i++) row.put(i * wide * big, z, wide * big, (q) => { const k = big * q.size; p.plate(name, { x: q.x, y: q.y, sx: k, sy: k }, { fog: [haze, Math.min(0.8, least + (z - 2.3) * 0.11)] }); each(q, k, z); });
 }
 const MORNING = colours('#7fa6c8', '#c4cfd0', '#f6d9a8', '#ffe9b8', '#ffe9b8'), EMPTY = colours('#4a5878', '#8a8496', '#c8a090', '#e8c0a0', '#e8c0a0');

@@ -12,11 +12,14 @@ const PRAYAG: Place = { from: 408.9, opens: 392, closes: 506, wipes: [], ages: [
   { id: 'the-sound-of-two-waters', from: 408.9, to: 445.3, start: 410.6 }, { id: 'harsha-gives', from: 447.9, to: 466.5, start: 449.6 }, { id: 'city-of-tents', from: 469.1, to: 506, start: 470.8 }] };
 const KASHI: Place = { from: 531.1, opens: 509, closes: 745.6, wipes: [], ages: [
   { id: 'harishchandra', from: 531.1, to: 603.6, start: 533.8 }, { id: 'kabir-on-the-steps', from: 606.1, to: 653.6, start: 608.8 }, { id: 'ganga-lahari', from: 656.1, to: 705.6, start: 658.8 }, { id: 'fires-of-manikarnika', from: 708.1, to: 745.6, start: 710.8 }] };
-export const PLACES: readonly Place[] = [HARIDWAR, HASTINAPURA, SHRINGAVERAPURA, PRAYAG, KASHI];
+const PATNA: Place = { from: 766.1, opens: 747.3, closes: 986, wipes: [], ages: [
+  { id: 'gotamas-ferry', from: 766.1, to: 827.6, start: 768.8 }, { id: 'the-tree-goes', from: 830.1, to: 898.6, start: 832.8 }, { id: 'opium-boats', from: 901.1, to: 937.6, start: 903.8 }, { id: 'chhath', from: 940.1, to: 986, start: 942.8 }] };
+export const PLACES: readonly Place[] = [HARIDWAR, HASTINAPURA, SHRINGAVERAPURA, PRAYAG, KASHI, PATNA];
 /** Where the film goes to another time by itself, so many days and nights fly by. */
 export const RUNS: readonly { from: number; to: number; back: boolean }[] = [{ from: 153.4, to: 158.6, back: true }, { from: 236, to: 241, back: true }, { from: 340.6, to: 345, back: true }, { from: 375.8, to: 380.4, back: false },
   { from: 406.4, to: 411.4, back: true }, { from: 445.4, to: 450.4, back: false }, { from: 466.6, to: 471.6, back: false },
-  { from: 528.6, to: 533.6, back: true }, { from: 603.6, to: 608.6, back: false }, { from: 653.6, to: 658.6, back: false }, { from: 705.6, to: 710.6, back: false }];
+  { from: 528.6, to: 533.6, back: true }, { from: 603.6, to: 608.6, back: false }, { from: 653.6, to: 658.6, back: false }, { from: 705.6, to: 710.6, back: false },
+  { from: 763.6, to: 768.6, back: true }, { from: 827.6, to: 832.6, back: false }, { from: 898.6, to: 903.6, back: false }, { from: 937.6, to: 942.6, back: false }];
 
 /** The place with several times where the film is now. There a time can be chosen. */
 export const placeAt = (s: number): Place | undefined => PLACES.find((x) => s >= x.opens && s <= x.closes);

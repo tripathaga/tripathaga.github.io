@@ -1,0 +1,359 @@
+{
+  "id": "the-tree-goes",
+  "kind": "event",
+  "at": 835,
+  "from": 830.1,
+  "said": [
+    862.8,
+    867
+  ],
+  "name": {
+    "en": "A king sends his daughter and a tree",
+    "bn": "রাজা পাঠালেন মেয়েকে আর একটি গাছ"
+  },
+  "line": {
+    "en": "She is to take a branch of the tree under which the Buddha awoke.",
+    "bn": "সঙ্গে যাবে সেই গাছের একটা ডাল, যার তলায় বুদ্ধ জ্ঞান পেয়েছিলেন।"
+  },
+  "lines": [
+    {
+      "said": [
+        832.4,
+        837
+      ],
+      "line": {
+        "en": "Kali yuga, about 2,250 years ago. The village is now a great city with a wall of wood: Pataliputra.",
+        "bn": "কলি যুগ, প্রায় ২,২৫০ বছর আগে। সেই গ্রাম এখন বিরাট শহর, কাঠের প্রাচীরে ঘেরা: পাটলিপুত্র।"
+      }
+    },
+    {
+      "said": [
+        837.6,
+        842.6
+      ],
+      "line": {
+        "en": "Ashoka is king here. He won a war in Kalinga, and the suffering of it filled him with remorse.",
+        "bn": "এখানে রাজা অশোক। কলিঙ্গ যুদ্ধে তিনি জিতেছিলেন, কিন্তু সেই কষ্ট দেখে মন ভরে গেল অনুতাপে।"
+      }
+    },
+    {
+      "said": [
+        847,
+        851.4
+      ],
+      "line": {
+        "en": "His daughter Sanghamitta has become a nun. Her brother, a monk, calls her to the island of Lanka.",
+        "bn": "তাঁর মেয়ে সংঘমিত্রা এখন ভিক্ষুণী। দাদা ভিক্ষু, তিনি ডাকছেন লঙ্কা দ্বীপে।"
+      }
+    },
+    {
+      "said": [
+        852,
+        856.2
+      ],
+      "line": {
+        "en": "“When I no longer see you,” says the king, “how shall I bear the grief?”",
+        "bn": "রাজা বললেন, “তোমাকে আর দেখতে না পেলে এ দুঃখ আমি সইব কী করে?”"
+      }
+    },
+    {
+      "said": [
+        856.8,
+        860.6
+      ],
+      "line": {
+        "en": "“My brother’s word weighs much,” she says. “I must go.”",
+        "bn": "তিনি বললেন, “দাদার কথার ওজন অনেক। আমাকে যেতেই হবে।”"
+      }
+    },
+    {
+      "said": [
+        867.6,
+        872.2
+      ],
+      "line": {
+        "en": "He draws a line on the bough. It parts by itself, and comes down into a golden vase.",
+        "bn": "রাজা ডালে একটা রেখা টানলেন। ডাল নিজেই আলাদা হয়ে নেমে এল সোনার পাত্রে।"
+      }
+    },
+    {
+      "said": [
+        875,
+        879.6
+      ],
+      "line": {
+        "en": "The tree and his daughter go by ship, down Ganga. The king goes to the sea by land.",
+        "bn": "গাছ আর মেয়ে চলল জাহাজে, গঙ্গা বেয়ে। রাজা সমুদ্রে গেলেন স্থলপথে।"
+      }
+    },
+    {
+      "said": [
+        880.2,
+        884.6
+      ],
+      "line": {
+        "en": "Eleven nuns go with her. On the island other women want to become nuns too.",
+        "bn": "সঙ্গে যান এগারো জন ভিক্ষুণী। দ্বীপের মেয়েরাও ভিক্ষুণী হতে চান।"
+      }
+    },
+    {
+      "said": [
+        888,
+        892.4
+      ],
+      "line": {
+        "en": "At the sea he goes into the water up to his neck, and sets the tree on the ship.",
+        "bn": "সমুদ্রে তিনি নামলেন গলা জলে, গাছটি তুলে দিলেন জাহাজে।"
+      }
+    },
+    {
+      "said": [
+        893.2,
+        898.4
+      ],
+      "line": {
+        "en": "Then he stood with folded hands and wept. In Lanka the city of Anuradhapura grew up around that tree.",
+        "bn": "তারপর হাত জোড় করে দাঁড়িয়ে কাঁদলেন। লঙ্কায় সেই গাছ ঘিরেই গড়ে উঠল অনুরাধাপুর শহর।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "ashoka",
+      "kind": "history",
+      "name": {
+        "en": "Ashoka",
+        "bn": "অশোক"
+      },
+      "says": {
+        "en": "King of the Maurya line. He ruled from Pataliputra, about 272 to 231 BCE.",
+        "bn": "মৌর্য বংশের রাজা। পাটলিপুত্র থেকে রাজত্ব করতেন, আনুমানিক খ্রিস্টপূর্ব ২৭২ থেকে ২৩১।"
+      }
+    },
+    {
+      "id": "sanghamitta",
+      "kind": "tradition",
+      "name": {
+        "en": "Sanghamitta",
+        "bn": "সংঘমিত্রা"
+      },
+      "says": {
+        "en": "The king’s daughter, and a nun. Her brother Mahinda had gone to Lanka before her.",
+        "bn": "রাজার মেয়ে, ভিক্ষুণী। দাদা মহিন্দ তাঁর আগেই লঙ্কায় গেছেন।"
+      }
+    },
+    {
+      "id": "monks",
+      "name": {
+        "en": "Those who go with them",
+        "bn": "সঙ্গীরা"
+      },
+      "says": {
+        "en": "The chronicle tells of many monks who came to see the tree. We drew a few.",
+        "bn": "ইতিবৃত্তে আছে, গাছের কাছে এসেছিলেন বহু ভিক্ষু। আমরা এঁকেছি কয়েকজনকে।"
+      }
+    },
+    {
+      "id": "towers",
+      "kind": "history",
+      "name": {
+        "en": "The wall of wood",
+        "bn": "কাঠের প্রাচীর"
+      },
+      "says": {
+        "en": "A Greek envoy counted 570 towers and 64 gates. Diggers have found thick posts of wood.",
+        "bn": "এক গ্রিক দূতের হিসেবে ৫৭০টা বুরুজ, ৬৪টা ফটক। মাটি খুঁড়ে মোটা কাঠের খুঁটি পাওয়া গেছে।"
+      }
+    },
+    {
+      "id": "tree",
+      "kind": "tradition",
+      "name": {
+        "en": "The great tree",
+        "bn": "মহাবোধি"
+      },
+      "says": {
+        "en": "The pipal of Bodh Gaya, south of here. Under it the Buddha awoke to the truth.",
+        "bn": "বোধগয়ার অশ্বত্থ গাছ, এখান থেকে দক্ষিণে। এরই তলায় বুদ্ধ সত্যকে জেনেছিলেন।"
+      }
+    },
+    {
+      "id": "branch",
+      "kind": "tradition",
+      "name": {
+        "en": "The branch",
+        "bn": "ডালটি"
+      },
+      "says": {
+        "en": "No blade may touch it, so it parts by itself. That is how the chronicle tells it.",
+        "bn": "অস্ত্র ছোঁয়ানো যাবে না, তাই সে নিজেই আলাদা হয়। ইতিবৃত্তে এমনই আছে।"
+      }
+    },
+    {
+      "id": "ship",
+      "name": {
+        "en": "The ship",
+        "bn": "জাহাজ"
+      },
+      "says": {
+        "en": "It carries the tree down Ganga. Its form and the wheel on the sail are our drawing.",
+        "bn": "গঙ্গা বেয়ে গাছ নিয়ে চলেছে। জাহাজের গড়ন আর পালের চক্র আমাদের আঁকা।"
+      }
+    },
+    {
+      "id": "boats",
+      "name": {
+        "en": "Boats",
+        "bn": "নৌকো"
+      },
+      "says": {
+        "en": "People and loads have always gone by water here. We drew these boats.",
+        "bn": "এখানে মানুষ আর মাল চিরকাল জলপথেই গেছে। নৌকোগুলো আমাদের আঁকা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Two hundred years and more after the Buddha, Pataliputra was the capital of the Maurya kings. Ashoka ruled there. In a rock inscription he tells of his sorrow and remorse over the war in Kalinga. He turned to the Buddha’s teaching.",
+      "The chronicle of Lanka tells what came next. His son Mahinda, a monk, had carried the teaching to the island. Women there wished to become nuns, so he called for his sister Sanghamitta, and for a branch of the great tree. Her father did not want to lose her. She answered that her brother’s word weighed much.",
+      "No blade was to touch the tree. Ashoka drew a line on the bough with red colour, and the branch parted by itself and came down into a golden vase. It went on a ship down Ganga with Sanghamitta and eleven nuns. At the sea the king walked into the water up to his neck, set the tree on the ship, and looked after it, weeping. The city of Anuradhapura grew up around it."
+    ],
+    "bn": [
+      "বুদ্ধের দুশো বছরেরও বেশি পরে পাটলিপুত্র ছিল মৌর্য রাজাদের রাজধানী। সেখানে রাজা অশোক। কলিঙ্গ যুদ্ধ নিয়ে নিজের দুঃখ আর অনুতাপের কথা তিনি লিখে গেছেন শিলালিপিতে। তিনি বুদ্ধের পথ নিলেন।",
+      "এরপর কী হল, তা বলে লঙ্কার ইতিবৃত্ত মহাবংশ। ছেলে মহিন্দ ভিক্ষু হয়ে দ্বীপে নিয়ে গিয়েছিলেন বুদ্ধের কথা। সেখানকার মেয়েরা ভিক্ষুণী হতে চাইলেন। তাই তিনি ডাকলেন বোন সংঘমিত্রাকে, আর চাইলেন মহাবোধি গাছের একটা ডাল। বাবা মেয়েকে ছাড়তে চাননি। মেয়ে বললেন, দাদার কথার ওজন অনেক।",
+      "গাছে অস্ত্র ছোঁয়ানো চলবে না। অশোক লাল রঙে ডালে একটা রেখা টানলেন, আর ডাল নিজেই আলাদা হয়ে নেমে এল সোনার পাত্রে। সংঘমিত্রা আর এগারো জন ভিক্ষুণীর সঙ্গে সে গাছ চলল জাহাজে, গঙ্গা বেয়ে। সমুদ্রে রাজা গলা জলে নেমে গাছ তুলে দিলেন জাহাজে, আর যতক্ষণ দেখা যায় চেয়ে রইলেন, চোখে জল। সেই গাছ ঘিরে গড়ে উঠল অনুরাধাপুর।"
+    ]
+  },
+  "withoutHer": "She carried the tree and his daughter from his city down to the sea.",
+  "place": {
+    "world": "earth",
+    "lat": 25.62,
+    "lon": 85.15
+  },
+  "time": {
+    "stretch": "years",
+    "from": "-0249",
+    "sure": "about"
+  },
+  "people": [
+    "ashoka",
+    "sanghamitta",
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "verse": "āropetvā mahābodhiṃ\nnāvaṃ Gaṅgāya bhūpati",
+      "says": {
+        "en": "The king places the great tree on a ship on the Ganges, and with it the nun Sanghamitta and eleven nuns.",
+        "bn": "রাজা মহাবোধিকে গঙ্গায় জাহাজে তোলেন, সঙ্গে থেরী সংঘমিত্রা আর এগারো জন ভিক্ষুণী।"
+      },
+      "source": {
+        "id": "mahavamsa-1908",
+        "ref": {
+          "en": "Mahavamsa 19.4 to 19.6, Pali, edited by W. Geiger, 1908",
+          "bn": "মহাবংশ ১৯.৪ থেকে ১৯.৬, পালি, সম্পাদনা ডব্লিউ. গাইগার, ১৯০৮"
+        },
+        "url": "https://archive.org/details/india.history.resource.87991/page/n209"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "The king asks how he shall master his grief. She answers that her brother’s word is weighty. He draws a line around the bough, and it severs itself and comes to stand over the golden vase.",
+        "bn": "রাজা জিজ্ঞেস করেন, এ দুঃখ তিনি জয় করবেন কী করে। মেয়ে বলেন, দাদার কথার ওজন অনেক। রাজা ডাল ঘিরে রেখা টানেন, ডাল নিজেই আলাদা হয়ে সোনার পাত্রের উপরে এসে থামে।"
+      },
+      "source": {
+        "id": "mahavamsa-1912",
+        "ref": {
+          "en": "Mahavamsa 18.13 to 18.46, translated by W. Geiger, 1912, pages 123 to 125",
+          "bn": "মহাবংশ ১৮.১৩ থেকে ১৮.৪৬, ডব্লিউ. গাইগারের অনুবাদ, ১৯১২, পৃষ্ঠা ১২৩ থেকে ১২৫"
+        },
+        "url": "https://archive.org/details/in.gov.ignca.9195/page/n193"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "The king goes by land to Tamalitti. There he goes down into the water up to his neck, sets the tree on the ship, and stands with folded hands, shedding tears.",
+        "bn": "রাজা স্থলপথে যান তাম্রলিপ্তে। সেখানে গলা জলে নেমে গাছ তুলে দেন জাহাজে, তারপর হাত জোড় করে দাঁড়িয়ে থাকেন, চোখে জল।"
+      },
+      "source": {
+        "id": "mahavamsa-1912",
+        "ref": {
+          "en": "Mahavamsa 19.1 to 19.20, the same book, pages 128 and 129",
+          "bn": "মহাবংশ ১৯.১ থেকে ১৯.২০, একই বই, পৃষ্ঠা ১২৮ ও ১২৯"
+        },
+        "url": "https://archive.org/details/in.gov.ignca.9195/page/n198"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "Ashoka’s own inscription tells of his sorrow and remorse over Kalinga. Megasthenes described a wall of timber with 570 towers and 64 gates, and wooden palisades have been dug up at Patna.",
+        "bn": "অশোকের নিজের শিলালিপিতে আছে কলিঙ্গ নিয়ে দুঃখ আর অনুতাপ। মেগাস্থিনিস লিখেছেন কাঠের প্রাচীর, ৫৭০টা বুরুজ আর ৬৪টা ফটকের কথা। পাটনায় মাটি খুঁড়ে কাঠের বেড়া পাওয়া গেছে।"
+      },
+      "source": {
+        "id": "patna-gazetteer-1924",
+        "ref": {
+          "en": "Bihar and Orissa District Gazetteers: Patna, 1924, pages 17 and 167",
+          "bn": "Bihar and Orissa District Gazetteers: Patna, ১৯২৪, পৃষ্ঠা ১৭ ও ১৬৭"
+        },
+        "url": "https://archive.org/details/dli.csl.3099/page/n27"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "Anuradhapura was established around a cutting from the Buddha’s tree, brought there in the 3rd century BCE by Sanghamitta.",
+        "bn": "বুদ্ধের গাছের একটা চারা ঘিরে অনুরাধাপুরের পত্তন। খ্রিস্টপূর্ব তৃতীয় শতকে সেটি এনেছিলেন সংঘমিত্রা।"
+      },
+      "source": {
+        "id": "unesco-anuradhapura",
+        "ref": {
+          "en": "UNESCO World Heritage Centre, Sacred City of Anuradhapura",
+          "bn": "ইউনেস্কো বিশ্ব ঐতিহ্য কেন্দ্র, পবিত্র শহর অনুরাধাপুর"
+        },
+        "url": "https://whc.unesco.org/en/list/200/"
+      }
+    },
+    {
+      "kind": "shastra",
+      "says": {
+        "en": "The Bhagavata counts the Maurya kings, and Ashokavardhana among them, as kings of Kali yuga.",
+        "bn": "ভাগবতে মৌর্য রাজারা, তাঁদের মধ্যে অশোকবর্ধন, কলি যুগের রাজা।"
+      },
+      "source": {
+        "id": "bhagavata-1950",
+        "ref": {
+          "en": "Shrimad Bhagavata, Nirnaya Sagar Press, Bombay 1950, 1.3.24 and 12.1.12 to 12.1.13",
+          "bn": "শ্রীমদ্ভাগবত, নির্ণয়সাগর প্রেস, মুম্বই ১৯৫০, ১.৩.২৪ ও ১২.১.১২ থেকে ১২.১.১৩"
+        },
+        "url": "https://archive.org/details/sidc-shrimad-bhagavata-mahapurana-shridhari-tika-shridh"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "The year is an estimate. The journey itself we know only from the chronicle of Lanka, which tells it with many wonders. Whether any inscription of Ashoka speaks of it, we have not looked into. Tamalitti is usually taken to be Tamluk in Bengal.",
+    "bn": "সালটা আনুমানিক। যাত্রার কথা আমরা পেয়েছি শুধু লঙ্কার ইতিবৃত্তে, সেখানে অলৌকিক ঘটনাও অনেক। অশোকের কোনও শিলালিপিতে এর উল্লেখ আছে কি না, আমরা খুঁজে দেখিনি। তাম্রলিপ্তকে সাধারণত বাংলার তমলুক বলেই ধরা হয়।"
+  },
+  "ours": {
+    "en": "The faces, the hall, the ship and the parting light are drawn. The chronicle tells far more than we show: kings, processions, seven days of honour for the tree.",
+    "bn": "মুখ, সভাঘর, জাহাজ আর বিদায়ের আলো আমাদের আঁকা। ইতিবৃত্তে আরও অনেক কিছু আছে: রাজারা, শোভাযাত্রা, দিনের পর দিন গাছের পুজো।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "about 2,250 years ago",
+      "bn": "প্রায় ২,২৫০ বছর আগে"
+    },
+    "go": {
+      "en": "To Kali yuga, about 2,250 years ago, to a king and his daughter.",
+      "bn": "চলুন কলি যুগে, প্রায় ২,২৫০ বছর আগে, এক রাজা আর তাঁর মেয়ের কাছে।"
+    }
+  }
+}

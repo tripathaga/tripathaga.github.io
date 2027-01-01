@@ -1,6 +1,7 @@
 import { KASHI, KASHI_EVEN, KASHI_LARGER } from './plates5.ts';
 import { STORIES, STORIES_EVEN, STORIES_LARGER } from './plates6.ts';
 import { PRAYAG, PRAYAG_EVEN, PRAYAG_LARGER } from './plates4.ts';
+import { PATNA, PATNA_EVEN, PATNA_LARGER } from './plates7.ts';
 
 /**
  * The film from Prayag on: a file of its own, which comes once the beginning stands painted.
@@ -11,4 +12,6 @@ export { bathe, gives, tents } from './sand.ts';
 export { kashi, tonight } from './kashi.ts';
 export { court, exile, gift, lane, loom, parting } from './kashi-before.ts';
 export { burning, steps, verses } from './kashi-then.ts';
-export const plates = { ...PRAYAG, ...KASHI, ...STORIES }, even = { ...PRAYAG_EVEN, ...KASHI_EVEN, ...STORIES_EVEN }, larger = { ...PRAYAG_LARGER, ...KASHI_LARGER, ...STORIES_LARGER };
+export { dawn, east, evening } from './patna.ts';
+export { branch, builders, crosses, daughter, fleet, godown, parts, remorse, ship, village } from './patna-then.ts';
+export const plates = { ...PRAYAG, ...KASHI, ...STORIES, ...PATNA }, even = { ...PRAYAG_EVEN, ...KASHI_EVEN, ...STORIES_EVEN, ...PATNA_EVEN }, larger = { ...PRAYAG_LARGER, ...KASHI_LARGER, ...STORIES_LARGER, ...PATNA_LARGER };

@@ -1,0 +1,151 @@
+{
+  "id": "towards-patna",
+  "kind": "place",
+  "at": 754,
+  "from": 745.6,
+  "said": [
+    748,
+    752.6
+  ],
+  "name": {
+    "en": "On to Patna",
+    "bn": "পাটনার দিকে"
+  },
+  "line": {
+    "en": "On from Kashi, to the east. She is wide here, and islands of sand lie in her.",
+    "bn": "কাশী ছাড়িয়ে এবার পুব দিকে। এখানে তিনি চওড়া, বুকে বালির চর।"
+  },
+  "lines": [
+    {
+      "said": [
+        753.2,
+        757.8
+      ],
+      "line": {
+        "en": "In the cold months she is about half a kilometre across. In the floods, several kilometres.",
+        "bn": "শীতে তিনি চওড়া আধ কিলোমিটারের মতো। বন্যায় কয়েক কিলোমিটার।"
+      }
+    },
+    {
+      "said": [
+        758.4,
+        763.2
+      ],
+      "line": {
+        "en": "On her south bank comes Patna, the capital of Bihar. It began as a small village.",
+        "bn": "দক্ষিণ পাড়ে ওই পাটনা, বিহারের রাজধানী। একদিন এটা ছিল ছোট্ট এক গ্রাম।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "dolphin",
+      "name": {
+        "en": "River dolphins",
+        "bn": "শুশুক"
+      },
+      "says": {
+        "en": "They live in this river and come up to breathe. We drew them larger than they look from a boat.",
+        "bn": "এরা এই নদীতেই থাকে, শ্বাস নিতে ভেসে ওঠে। নৌকো থেকে যেমন দেখায়, আমরা তার চেয়ে বড় করে এঁকেছি।"
+      }
+    },
+    {
+      "id": "bridge",
+      "name": {
+        "en": "The bridge",
+        "bn": "সেতু"
+      },
+      "says": {
+        "en": "Road bridges cross her at Patna today. We drew one, not any single one of them.",
+        "bn": "আজ পাটনায় গঙ্গার উপর সড়ক সেতু আছে। আমরা একটা সেতু এঁকেছি, বিশেষ কোনওটা নয়।"
+      }
+    },
+    {
+      "id": "patna",
+      "name": {
+        "en": "Patna",
+        "bn": "পাটনা"
+      },
+      "says": {
+        "en": "The round building is our drawing of the Golghar, a great old store for grain.",
+        "bn": "গোল বাড়িটা গোলঘর, শস্য রাখার পুরনো বিরাট গোলা। ছবিটা আমাদের আঁকা।"
+      }
+    },
+    {
+      "id": "boats",
+      "name": {
+        "en": "Boats",
+        "bn": "নৌকো"
+      },
+      "says": {
+        "en": "People and loads have always gone by water here. We drew these boats.",
+        "bn": "এখানে মানুষ আর মাল চিরকাল জলপথেই গেছে। নৌকোগুলো আমাদের আঁকা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Below Kashi she turns to the east again. Big rivers join her before Patna: the Son from the south, the Gandak from the north.",
+      "The gazetteer of 1924 gives her width at Patna. In the cold season she is about 600 yards, some 550 metres, from bank to bank. From June to September she is several miles wide. Between her arms lie the diaras, islands of silt and sand that she makes and takes away again.",
+      "On the south bank stands Patna. It was once Pataligama, a village. Then it was Pataliputra, the capital of an empire."
+    ],
+    "bn": [
+      "কাশীর পরে তিনি আবার পুবে ফেরেন। পাটনার আগে বড় বড় নদী এসে মেশে: দক্ষিণ থেকে শোণ, উত্তর থেকে গণ্ডক।",
+      "১৯২৪ সালের গেজেটিয়ারে আছে পাটনায় তিনি কত চওড়া। শীতে এপার থেকে ওপার প্রায় ৬০০ গজ, মানে মোটামুটি ৫৫০ মিটার। জুন থেকে সেপ্টেম্বর কয়েক মাইল। তাঁর নানা ধারার মাঝে মাঝে দিয়ারা, পলি আর বালির চর। তিনিই গড়েন, তিনিই ভাঙেন।",
+      "দক্ষিণ পাড়ে পাটনা। একদিন ছিল পাটলিগ্রাম, একটা গ্রাম। তারপর পাটলিপুত্র, এক সাম্রাজ্যের রাজধানী।"
+    ]
+  },
+  "withoutHer": "She made the islands, she is the city’s northern edge, and she is why the city stands here.",
+  "place": {
+    "world": "earth",
+    "lat": 25.62,
+    "lon": 85.15
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "The Ganges is about 600 yards wide in the cold season and several miles wide from June to September. The Son joins her from the south and the Gandak from the north, and islands of silt lie between her channels.",
+        "bn": "শীতে গঙ্গা প্রায় ৬০০ গজ চওড়া, জুন থেকে সেপ্টেম্বর কয়েক মাইল। দক্ষিণ থেকে মেশে শোণ, উত্তর থেকে গণ্ডক। ধারাগুলোর মাঝে পলির চর।"
+      },
+      "source": {
+        "id": "patna-gazetteer-1924",
+        "ref": {
+          "en": "Bihar and Orissa District Gazetteers: Patna, 1924, pages 4 and 5",
+          "bn": "Bihar and Orissa District Gazetteers: Patna, ১৯২৪, পৃষ্ঠা ৪ ও ৫"
+        },
+        "url": "https://archive.org/details/dli.csl.3099/page/n14"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "Patna is the capital of Bihar and lies on the south bank of the Ganga.",
+        "bn": "পাটনা বিহারের রাজধানী, গঙ্গার দক্ষিণ পাড়ে।"
+      },
+      "source": {
+        "id": "patna-district",
+        "ref": {
+          "en": "Patna District, Government of Bihar, official site",
+          "bn": "পাটনা জেলা, বিহার সরকার, সরকারি ওয়েবসাইট"
+        },
+        "url": "https://patna.nic.in/"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Her width is from a book of 1924. How wide she is at Patna now, we have not looked into.",
+    "bn": "চওড়ার মাপ ১৯২৪ সালের বই থেকে। এখন পাটনায় তিনি কত চওড়া, তা আমরা খুঁজে দেখিনি।"
+  },
+  "ours": {
+    "en": "The boats, the bridge and the houses are drawn. The way from Kashi is far longer than these few seconds.",
+    "bn": "নৌকো, সেতু আর বাড়িঘর আমাদের আঁকা। কাশী থেকে পথটা এই কয়েক সেকেন্ডের চেয়ে অনেক লম্বা।"
+  },
+  "media": []
+}

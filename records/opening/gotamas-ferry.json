@@ -1,0 +1,343 @@
+{
+  "id": "gotamas-ferry",
+  "kind": "event",
+  "at": 771,
+  "from": 766.1,
+  "said": [
+    773.2,
+    777.8
+  ],
+  "name": {
+    "en": "The Buddha crosses Ganga",
+    "bn": "বুদ্ধ গঙ্গা পার হলেন"
+  },
+  "line": {
+    "en": "An old teacher comes on foot, almost eighty. He is the Buddha, and this is his last journey.",
+    "bn": "হেঁটে আসছেন এক বৃদ্ধ গুরু, বয়স প্রায় আশি। ইনি বুদ্ধ, এই তাঁর শেষ যাত্রা।"
+  },
+  "lines": [
+    {
+      "said": [
+        768.4,
+        772.6
+      ],
+      "line": {
+        "en": "Kali yuga, about 2,500 years ago. This is Pataligama, a village beside Ganga.",
+        "bn": "কলি যুগ, প্রায় ২,৫০০ বছর আগে। গঙ্গার ধারে একটা গ্রাম, নাম পাটলিগ্রাম।"
+      }
+    },
+    {
+      "said": [
+        778.4,
+        782
+      ],
+      "line": {
+        "en": "The people give him a house for the night, and light a lamp.",
+        "bn": "গ্রামের লোক রাত কাটাবার ঘর দিল, আলো জ্বেলে দিল।"
+      }
+    },
+    {
+      "said": [
+        783.4,
+        787.6
+      ],
+      "line": {
+        "en": "The king’s ministers are building a fort here, to keep an enemy out.",
+        "bn": "রাজার মন্ত্রীরা এখানে দুর্গ বানাচ্ছেন, শত্রু ঠেকাতে।"
+      }
+    },
+    {
+      "said": [
+        788.2,
+        793
+      ],
+      "line": {
+        "en": "He says: “This will be the first of cities. Three things will threaten it: fire, water, and quarrels.”",
+        "bn": "তিনি বললেন, “এ হবে সব শহরের সেরা। এর বিপদ তিনটে: আগুন, জল, আর নিজেদের ঝগড়া।”"
+      }
+    },
+    {
+      "said": [
+        798.6,
+        803.2
+      ],
+      "line": {
+        "en": "Then he comes to Ganga. She is full to the brim. People look for boats, or tie rafts.",
+        "bn": "তারপর তিনি এলেন গঙ্গার ধারে। জল কানায় কানায়। কেউ খুঁজছে নৌকো, কেউ বাঁধছে ভেলা।"
+      }
+    },
+    {
+      "said": [
+        803.8,
+        808.6
+      ],
+      "line": {
+        "en": "As quickly as a strong man stretches out his arm, he was on the other side, and the monks with him.",
+        "bn": "জোয়ান মানুষ যত তাড়াতাড়ি হাত বাড়ায়, তত তাড়াতাড়ি তিনি ওপারে, সঙ্গে ভিক্ষুরাও।"
+      }
+    },
+    {
+      "said": [
+        811,
+        815.4
+      ],
+      "line": {
+        "en": "From there he sees the people still at work on their rafts, and he says:",
+        "bn": "ওপার থেকে তিনি দেখলেন, লোকে তখনও ভেলা বাঁধছে। বললেন:"
+      }
+    },
+    {
+      "said": [
+        816,
+        821.8
+      ],
+      "line": {
+        "en": "“Some build a bridge and cross the sea. People are still tying rafts. The wise are already across.”",
+        "bn": "“কেউ কেউ সেতু গড়ে সাগর পার হয়। লোকে এখনও ভেলা বাঁধছে। জ্ঞানীরা পৌঁছে গেছেন ওপারে।”"
+      }
+    },
+    {
+      "said": [
+        822.8,
+        828
+      ],
+      "line": {
+        "en": "The sea he means is the sorrow of this life. The place where he crossed was called Gotama’s ferry.",
+        "bn": "সাগর মানে এই জীবনের দুঃখ। যেখানে পার হলেন, লোকে তার নাম দিল গোতম তীর্থ।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "buddha",
+      "kind": "shastra",
+      "name": {
+        "en": "The Buddha",
+        "bn": "বুদ্ধ"
+      },
+      "says": {
+        "en": "His name was Gotama. On this last journey he says he is turning eighty.",
+        "bn": "নাম তাঁর গোতম। এই শেষ যাত্রায় তিনি নিজেই বলেন, বয়স আশি হতে চলল।"
+      }
+    },
+    {
+      "id": "monks",
+      "kind": "shastra",
+      "name": {
+        "en": "His monks",
+        "bn": "ভিক্ষুরা"
+      },
+      "says": {
+        "en": "They left their homes and go with him, with a robe and a bowl.",
+        "bn": "ঘর ছেড়ে এঁরা তাঁর সঙ্গে চলেন। সম্বল চীবর আর ভিক্ষাপাত্র।"
+      }
+    },
+    {
+      "id": "village",
+      "name": {
+        "en": "Pataligama",
+        "bn": "পাটলিগ্রাম"
+      },
+      "says": {
+        "en": "A village then. The houses are our drawing.",
+        "bn": "তখন গ্রাম। ঘরগুলো আমাদের আঁকা।"
+      }
+    },
+    {
+      "id": "lamp",
+      "kind": "shastra",
+      "name": {
+        "en": "The lamp",
+        "bn": "প্রদীপ"
+      },
+      "says": {
+        "en": "In the rest house they set out seats, a pot of water and an oil lamp.",
+        "bn": "অতিথিশালায় তারা পেতে দিল আসন, রাখল জলের কলসি, জ্বালল তেলের প্রদীপ।"
+      }
+    },
+    {
+      "id": "posts",
+      "name": {
+        "en": "The fort",
+        "bn": "দুর্গ"
+      },
+      "says": {
+        "en": "The text says only “a fort”. That it is of wood is our drawing, after the later city’s wall.",
+        "bn": "গ্রন্থে শুধু আছে “দুর্গ”। কাঠের করে আমরা এঁকেছি, পরের শহরের প্রাচীর দেখে।"
+      }
+    },
+    {
+      "id": "builders",
+      "name": {
+        "en": "The builders",
+        "bn": "যারা গড়ছে"
+      },
+      "says": {
+        "en": "Two ministers lead the work, Sunidha and Vassakara. We drew the workers.",
+        "bn": "কাজ চালাচ্ছেন দুই মন্ত্রী, সুনীধ আর বস্সকার। মজুরদের আমরা এঁকেছি।"
+      }
+    },
+    {
+      "id": "city",
+      "name": {
+        "en": "The city to come",
+        "bn": "যে শহর হবে"
+      },
+      "says": {
+        "en": "He names it: Pataliputta. That it stands there in light is our drawing.",
+        "bn": "নামও তিনি বলেন: পাটলিপুত্ত। আলোয় গড়া ছবিটা আমাদের আঁকা।"
+      }
+    },
+    {
+      "id": "rafts",
+      "kind": "shastra",
+      "name": {
+        "en": "Rafts",
+        "bn": "ভেলা"
+      },
+      "says": {
+        "en": "Some look for boats, some for logs, and some tie rafts of basketwork.",
+        "bn": "কেউ খোঁজে নৌকো, কেউ কাঠ, কেউ বোনে ভেলা।"
+      }
+    },
+    {
+      "id": "boats",
+      "name": {
+        "en": "Boats",
+        "bn": "নৌকো"
+      },
+      "says": {
+        "en": "People and loads have always gone by water here. We drew these boats.",
+        "bn": "এখানে মানুষ আর মাল চিরকাল জলপথেই গেছে। নৌকোগুলো আমাদের আঁকা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "In the last year of his life the Buddha was walking north with his monks. He came to Pataligama, a village on Ganga. The people gave him their rest house, set up an oil lamp, and listened to him far into the night.",
+      "Two ministers of the king of Magadha were building a fort there against the Vajjis, who lived across the river. He rose early and said that this place would become Pataliputta, the chief of cities, and that fire, water and discord would be its dangers.",
+      "Then he went to the river. She was so full that a crow on the bank could drink from her. People looked for boats and for logs, and some tied rafts. But as quickly as a strong man stretches out his arm or draws it back, he vanished from this bank and stood with the monks on the other. The ministers named the gate by which he left, and the ferry where he crossed, after him: Gotama."
+    ],
+    "bn": [
+      "জীবনের শেষ বছরে বুদ্ধ ভিক্ষুদের নিয়ে হেঁটে চলেছেন উত্তরে। এলেন পাটলিগ্রামে, গঙ্গার ধারের এক গ্রাম। গ্রামের লোক তাঁকে অতিথিশালা ছেড়ে দিল, তেলের প্রদীপ জ্বালল, আর অনেক রাত পর্যন্ত তাঁর কথা শুনল।",
+      "মগধের রাজার দুই মন্ত্রী সেখানে দুর্গ গড়ছিলেন নদীর ওপারের বজ্জিদের ঠেকাতে। ভোরে উঠে তিনি বললেন, এ জায়গা একদিন হবে পাটলিপুত্ত, সব শহরের সেরা। আর এর বিপদ আসবে আগুন, জল আর নিজেদের বিবাদ থেকে।",
+      "তারপর গেলেন নদীর ধারে। জল এমন কানায় কানায় যে পাড়ে বসে কাকও খেতে পারে। কেউ খুঁজছে নৌকো, কেউ কাঠ, কেউ বাঁধছে ভেলা। কিন্তু জোয়ান মানুষ যত তাড়াতাড়ি হাত বাড়ায় বা গোটায়, তত তাড়াতাড়ি তিনি এপার থেকে মিলিয়ে গিয়ে ভিক্ষুদের নিয়ে দাঁড়ালেন ওপারে। যে ফটক দিয়ে বেরোলেন আর যে ঘাটে পার হলেন, মন্ত্রীরা দুটোরই নাম রাখলেন তাঁর নামে: গোতম।"
+    ]
+  },
+  "withoutHer": "She is what has to be crossed. His verse is about her, and about more than her.",
+  "place": {
+    "world": "earth",
+    "lat": 25.62,
+    "lon": 85.15
+  },
+  "time": {
+    "stretch": "years",
+    "from": "-0486",
+    "sure": "about"
+  },
+  "people": [
+    "buddha",
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "shastra",
+      "verse": "Ye taranti aṇṇavaṃ saraṃ\nsetuṃ katvāna visajja pallalāni.\nKullaṃ hi jano pabandhati,\ntiṇṇā medhāvino janā.",
+      "says": {
+        "en": "He goes to the river Ganges. She is brimful. Some people seek boats, some logs, some tie rafts of basketwork. As quickly as a strong man stretches out his arm, he vanishes from this side and stands on the other with the company of monks. Then he speaks the verse.",
+        "bn": "তিনি গঙ্গার কাছে যান। জল কানায় কানায়। কেউ খোঁজে নৌকো, কেউ কাঠ, কেউ বাঁধে ভেলা। জোয়ান মানুষ যত তাড়াতাড়ি হাত বাড়ায়, তত তাড়াতাড়ি তিনি এপার থেকে মিলিয়ে গিয়ে ভিক্ষুসংঘ নিয়ে ওপারে দাঁড়ান। তারপর বলেন গাথাটি।"
+      },
+      "source": {
+        "id": "digha-nikaya-1903",
+        "ref": {
+          "en": "Digha Nikaya 16 (Mahaparinibbana Sutta) 1.32 to 1.34, Pali Text Society, volume 2, 1903, page 89",
+          "bn": "দীঘ নিকায় ১৬ (মহাপরিনিব্বান সুত্ত) ১.৩২ থেকে ১.৩৪, পালি টেক্সট সোসাইটি, খণ্ড ২, ১৯০৩, পৃষ্ঠা ৮৯"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.343991/page/n97"
+      }
+    },
+    {
+      "kind": "shastra",
+      "says": {
+        "en": "The people of Pataligama prepare the rest house with seats, a water pot and an oil lamp. Sunidha and Vassakara, ministers of Magadha, build a fortress against the Vajjis. He foretells the city, and its three dangers: fire, water and dissension.",
+        "bn": "পাটলিগ্রামের লোক অতিথিশালায় আসন, জলের কলসি আর তেলের প্রদীপ সাজায়। মগধের মন্ত্রী সুনীধ আর বস্সকার বজ্জিদের ঠেকাতে দুর্গ গড়েন। তিনি বলেন শহরের কথা, আর তার তিন বিপদ: আগুন, জল, বিবাদ।"
+      },
+      "source": {
+        "id": "buddhist-suttas-1881",
+        "ref": {
+          "en": "Mahaparinibbana Sutta 1.19 to 1.34, translated by T. W. Rhys Davids, 1881, pages 15 to 22",
+          "bn": "মহাপরিনিব্বান সুত্ত ১.১৯ থেকে ১.৩৪, টি. ডব্লিউ. রিস ডেভিডসের অনুবাদ, ১৮৮১, পৃষ্ঠা ১৫ থেকে ২২"
+        },
+        "url": "https://archive.org/details/buddhistsuttas00davi/page/n66"
+      }
+    },
+    {
+      "kind": "shastra",
+      "says": {
+        "en": "On the same journey he says that he is old and is turning eighty.",
+        "bn": "একই যাত্রায় তিনি বলেন, তিনি বুড়ো হয়েছেন, বয়স আশি হতে চলল।"
+      },
+      "source": {
+        "id": "buddhist-suttas-1881",
+        "ref": {
+          "en": "Mahaparinibbana Sutta 2.25, the same book, page 37",
+          "bn": "মহাপরিনিব্বান সুত্ত ২.২৫, একই বই, পৃষ্ঠা ৩৭"
+        },
+        "url": "https://archive.org/details/buddhistsuttas00davi/page/n88"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "Patna stands where Pataliputra stood. He halted here for a night on his last journey, about 487 BCE.",
+        "bn": "পাটলিপুত্র যেখানে ছিল, পাটনা সেখানেই। শেষ যাত্রায় তিনি এখানে এক রাত ছিলেন, আনুমানিক খ্রিস্টপূর্ব ৪৮৭।"
+      },
+      "source": {
+        "id": "patna-gazetteer-1924",
+        "ref": {
+          "en": "Bihar and Orissa District Gazetteers: Patna, 1924, page 166",
+          "bn": "Bihar and Orissa District Gazetteers: Patna, ১৯২৪, পৃষ্ঠা ১৬৬"
+        },
+        "url": "https://archive.org/details/dli.csl.3099/page/n176"
+      }
+    },
+    {
+      "kind": "shastra",
+      "says": {
+        "en": "The Bhagavata places the Buddha in Kali yuga, among the Kikatas. Its commentary explains this as the country of Gaya.",
+        "bn": "ভাগবতে বুদ্ধের কাল কলি যুগ, জায়গা কীকট দেশ। টীকায় আছে, তা গয়া অঞ্চল।"
+      },
+      "source": {
+        "id": "bhagavata-1950",
+        "ref": {
+          "en": "Shrimad Bhagavata, Nirnaya Sagar Press, Bombay 1950, 1.3.24 and 12.1.12 to 12.1.13",
+          "bn": "শ্রীমদ্ভাগবত, নির্ণয়সাগর প্রেস, মুম্বই ১৯৫০, ১.৩.২৪ ও ১২.১.১২ থেকে ১২.১.১৩"
+        },
+        "url": "https://archive.org/details/sidc-shrimad-bhagavata-mahapurana-shridhari-tika-shridh"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "The year is an estimate, and scholars differ about it. The translator notes that the words about the city may have been written after it had become great. At which spot he crossed, nobody can say today.",
+    "bn": "সালটা আনুমানিক, পণ্ডিতদের মধ্যে মতভেদ আছে। অনুবাদক লিখেছেন, শহরের কথাগুলো হয়তো শহর বড় হওয়ার পরে লেখা। ঠিক কোনখানে তিনি পার হয়েছিলেন, আজ আর কেউ বলতে পারে না।"
+  },
+  "ours": {
+    "en": "The faces, the houses and the light are drawn. That the sea stands for the sorrow of life is our short way of explaining the verse. Texts of his own time do not describe his looks for us.",
+    "bn": "মুখ, ঘরবাড়ি আর আলো আমাদের আঁকা। সাগর মানে জীবনের দুঃখ, গাথাটা এভাবে সংক্ষেপে বোঝানো আমাদের। তাঁকে দেখতে কেমন ছিল, তা আমরা জানি না।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "about 2,500 years ago",
+      "bn": "প্রায় ২,৫০০ বছর আগে"
+    },
+    "go": {
+      "en": "To Kali yuga, about 2,500 years ago, when this was a village.",
+      "bn": "চলুন কলি যুগে, প্রায় ২,৫০০ বছর আগে, যখন এটা ছিল একটা গ্রাম।"
+    }
+  }
+}

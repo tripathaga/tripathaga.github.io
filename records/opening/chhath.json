@@ -1,0 +1,235 @@
+{
+  "id": "chhath",
+  "kind": "event",
+  "at": 945,
+  "from": 940.1,
+  "said": [
+    947.4,
+    952
+  ],
+  "name": {
+    "en": "Chhath, for the Sun",
+    "bn": "ছট, সূর্যের পুজো"
+  },
+  "line": {
+    "en": "In the evening they stand in Ganga, and offer fruit and sweet cakes to the setting Sun.",
+    "bn": "সন্ধ্যায় তারা গঙ্গায় দাঁড়িয়ে ফল আর ঠেকুয়া দেয় অস্ত যাওয়া সূর্যকে।"
+  },
+  "lines": [
+    {
+      "said": [
+        942,
+        946.8
+      ],
+      "line": {
+        "en": "Today, in Kali yuga still. It is the third evening of Chhath, the festival of the Sun, at Patna.",
+        "bn": "আজ, এখনও কলি যুগ। পাটনায় ছটের তৃতীয় দিনের সন্ধ্যা। এ সূর্যের উৎসব।"
+      }
+    },
+    {
+      "said": [
+        953.4,
+        957.8
+      ],
+      "line": {
+        "en": "At night lamps burn under a roof of sugar cane. Those who keep the fast have not eaten.",
+        "bn": "রাতে আখের ছাউনির নিচে জ্বলে প্রদীপ। ব্রত যারা রাখে, তাদের উপোস চলছে।"
+      }
+    },
+    {
+      "said": [
+        958.6,
+        963.2
+      ],
+      "line": {
+        "en": "The Sun has gone, and still they honour him. They are sure that he comes back.",
+        "bn": "সূর্য ডুবে গেছে, তবু তাঁকেই প্রণাম। তারা জানে, তিনি ফিরবেন।"
+      }
+    },
+    {
+      "said": [
+        967.6,
+        972
+      ],
+      "line": {
+        "en": "Before daybreak everybody is at the water again, and looks to the east.",
+        "bn": "ভোর হওয়ার আগেই সবাই আবার জলের ধারে, চোখ পুব আকাশে।"
+      }
+    },
+    {
+      "said": [
+        973,
+        977.4
+      ],
+      "line": {
+        "en": "There he is. The baskets go up to him, and now the fast may end.",
+        "bn": "ওই তিনি। কুলো উঠল তাঁর দিকে। এবার উপোস ভাঙবে।"
+      }
+    },
+    {
+      "said": [
+        978.6,
+        984.4
+      ],
+      "line": {
+        "en": "Here the journey rests for now. Further down, she comes to Bengal.",
+        "bn": "আপাতত যাত্রা এখানেই থামল। আরও ভাটিতে তাঁর পথ গেছে বাংলায়।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "keepers",
+      "name": {
+        "en": "Those who keep the fast",
+        "bn": "ব্রতীরা"
+      },
+      "says": {
+        "en": "In 2026 lakhs of people made the offering in Bihar. We drew them standing in the water.",
+        "bn": "২০২৬ সালে বিহারে অর্ঘ্য দিয়েছেন লাখ লাখ মানুষ। তাঁদের জলে দাঁড়ানো ছবিটা আমাদের আঁকা।"
+      }
+    },
+    {
+      "id": "baskets",
+      "kind": "history",
+      "name": {
+        "en": "The baskets",
+        "bn": "ডালা"
+      },
+      "says": {
+        "en": "Fruit and thekua, a sweet cake, go to the river in a daura, a basket of bamboo.",
+        "bn": "বাঁশের ডালায়, মানে দউরায়, ফল আর ঠেকুয়া যায় নদীতে।"
+      }
+    },
+    {
+      "id": "kosi",
+      "kind": "history",
+      "name": {
+        "en": "The roof of cane",
+        "bn": "আখের ছাউনি"
+      },
+      "says": {
+        "en": "Kosi: stalks of sugar cane tied together, and lamps below.",
+        "bn": "কোসি: আখ বেঁধে ছাউনি, তার নিচে প্রদীপ।"
+      }
+    },
+    {
+      "id": "sun",
+      "kind": "history",
+      "name": {
+        "en": "The Sun",
+        "bn": "সূর্য"
+      },
+      "says": {
+        "en": "At Chhath he is honoured as he sets, and again as he rises.",
+        "bn": "ছটে তাঁকে প্রণাম করা হয় ডোবার সময়, আবার ওঠার সময়।"
+      }
+    },
+    {
+      "id": "soop",
+      "kind": "history",
+      "name": {
+        "en": "The soop",
+        "bn": "কুলো"
+      },
+      "says": {
+        "en": "A winnowing basket, the same that cleans the rice, holds the offering.",
+        "bn": "যে কুলোয় চাল ঝাড়া হয়, তেমন কুলোতেই সাজানো অর্ঘ্য।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Chhath lasts four days and is kept above all in Bihar. On the third evening people carry fruit and sweet cakes in baskets to the water, and offer them to the setting Sun. At night, in many families, lamps burn below stalks of sugar cane. On the fourth morning they stand there again before daybreak, and offer to the Sun as he rises. Then the fast is broken.",
+      "In November 2026 offerings were made at more than ten thousand ghats in Bihar, on Ganga and on other rivers and ponds. At Patna alone more than a hundred ghats were prepared along Ganga.",
+      "The Buddha crossed her here, a tree went down her to Lanka, and opium went down her to China. This is what goes to her now: fruit, lamps, and songs."
+    ],
+    "bn": [
+      "ছট চার দিনের উৎসব, সবচেয়ে বেশি হয় বিহারে। তৃতীয় দিন সন্ধ্যায় লোকে ডালায় করে ফল আর ঠেকুয়া নিয়ে যায় জলের ধারে, অর্ঘ্য দেয় অস্ত যাওয়া সূর্যকে। রাতে অনেক বাড়িতে আখের ছাউনির নিচে জ্বলে প্রদীপ। চতুর্থ দিন ভোরের আগে সবাই আবার সেখানে, এবার অর্ঘ্য উঠতি সূর্যকে। তারপর উপোস ভাঙা।",
+      "২০২৬ সালের নভেম্বরে বিহারের দশ হাজারেরও বেশি ঘাটে অর্ঘ্য দেওয়া হয়েছে, গঙ্গায়, অন্য নদীতে, পুকুরেও। শুধু পাটনাতেই গঙ্গার ধারে সাজানো হয়েছিল একশোর বেশি ঘাট।",
+      "এখানেই বুদ্ধ পার হয়েছিলেন তাঁকে। তাঁর জল বেয়ে একটা গাছ গেছে লঙ্কায়, আফিম গেছে চিনে। আজ তাঁর কাছে আসে ফল, প্রদীপ আর গান।"
+    ]
+  },
+  "withoutHer": "At Patna the offering is made at her water, and the whole city comes down to her for it.",
+  "place": {
+    "world": "earth",
+    "lat": 25.62,
+    "lon": 85.15
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "On the third day, 15 November 2026, the offering was made to the setting Sun at more than 10,000 ghats in Bihar, on the Ganga, the Son, the Punpun and other waters, with fruit and thekua in baskets and winnowing trays, and with earthen lamps.",
+        "bn": "তৃতীয় দিন, ১৫ নভেম্বর ২০২৬, বিহারের ১০,০০০-এর বেশি ঘাটে অস্ত যাওয়া সূর্যকে অর্ঘ্য দেওয়া হয়। গঙ্গা, শোণ, পুনপুন আর অন্য জলে, ডালা আর কুলোয় ফল ও ঠেকুয়া, সঙ্গে মাটির প্রদীপ।"
+      },
+      "source": {
+        "id": "newsonair-chhath-2026",
+        "ref": {
+          "en": "Akashvani News, Government of India, 15 November 2026",
+          "bn": "আকাশবাণী সংবাদ, ভারত সরকার, ১৫ নভেম্বর ২০২৬"
+        },
+        "url": "https://newsonair.gov.in/chhath-puja-enters-third-day-with-sandhya-arghya/"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "Four days; the setting Sun is worshipped as well as the rising one. Lamps are lit under sugar cane sticks. Before sunrise on the fourth day all go to the river, offer to the rising Sun, and then the fast is broken.",
+        "bn": "চার দিনের উৎসব। উঠতি সূর্যের মতো অস্ত যাওয়া সূর্যেরও পুজো। আখের নিচে জ্বলে প্রদীপ। চতুর্থ দিন সূর্য ওঠার আগে সবাই নদীতে যায়, অর্ঘ্য দেয়, তারপর উপোস ভাঙে।"
+      },
+      "source": {
+        "id": "bihar-tourism-chhath",
+        "ref": {
+          "en": "Bihar Tourism, Government of Bihar: Chhath Puja",
+          "bn": "বিহার পর্যটন, বিহার সরকার: ছট পূজা"
+        },
+        "url": "https://tourism.bihar.gov.in/en/experiences/festivals-and-fairs/festivals/chhath-puja"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "On 16 November 2026 lakhs of people offered to the rising Sun in Bihar. More than a hundred ghats had been prepared along the Ganga at Patna.",
+        "bn": "১৬ নভেম্বর ২০২৬ বিহারে লাখ লাখ মানুষ উঠতি সূর্যকে অর্ঘ্য দেন। পাটনায় গঙ্গার ধারে তৈরি ছিল একশোর বেশি ঘাট।"
+      },
+      "source": {
+        "id": "theprint-chhath-2026",
+        "ref": {
+          "en": "ThePrint with Press Trust of India, 16 November 2026",
+          "bn": "ThePrint ও প্রেস ট্রাস্ট অফ ইন্ডিয়া, ১৬ নভেম্বর ২০২৬"
+        },
+        "url": "https://theprint.in/india/lakhs-offer-usha-arghya-in-bihar-as-chhath-puja-concludes/3099697/"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Since when Chhath is kept, and why it came to be kept here above all. We have not looked into that yet.",
+    "bn": "ছট কবে থেকে পালন হচ্ছে, আর কেন এ অঞ্চলেই সবচেয়ে বেশি, তা আমরা এখনও খুঁজে দেখিনি।"
+  },
+  "ours": {
+    "en": "That people stand in the water, their clothes, and the words “they are sure that he comes back” are ours. One evening and one morning pass here in less than a minute. For the days of Chhath in any year, follow your own panjika or the notice of the state.",
+    "bn": "জলে দাঁড়ানোর ছবি, পোশাক আর “তারা জানে, তিনি ফিরবেন” কথাটা আমাদের। এক সন্ধ্যা আর এক ভোর এখানে কেটে যায় এক মিনিটেরও কমে। কোন বছর ছট কবে, তা নিজের পঞ্জিকায় বা সরকারি ঘোষণায় দেখে নিন।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "today",
+      "bn": "আজ"
+    },
+    "go": {
+      "en": "And back to today. It is still Kali yuga.",
+      "bn": "আবার আজকের দিনে। এখনও কলি যুগ।"
+    }
+  }
+}

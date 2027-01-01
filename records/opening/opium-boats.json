@@ -1,0 +1,266 @@
+{
+  "id": "opium-boats",
+  "kind": "event",
+  "at": 908,
+  "from": 901.1,
+  "said": [
+    922,
+    926.6
+  ],
+  "name": {
+    "en": "The opium boats",
+    "bn": "আফিমের নৌকো"
+  },
+  "line": {
+    "en": "Ganga has to carry it. The boats go down to Calcutta, and from there it goes over the sea.",
+    "bn": "সে বোঝা বইতে হয় গঙ্গাকে। নৌকো যায় কলকাতায়, সেখান থেকে সাগরপারে।"
+  },
+  "lines": [
+    {
+      "said": [
+        903,
+        907.8
+      ],
+      "line": {
+        "en": "Kali yuga, about 180 years ago. This store at Patna belongs to the East India Company, from Britain.",
+        "bn": "কলি যুগ, প্রায় ১৮০ বছর আগে। পাটনার এই গুদাম ইস্ট ইন্ডিয়া কোম্পানির, ব্রিটেনের কোম্পানি।"
+      }
+    },
+    {
+      "said": [
+        908.4,
+        913
+      ],
+      "line": {
+        "en": "Every shelf is full of opium, a drug from poppies. Small boys creep along the racks all day.",
+        "bn": "তাকে তাকে আফিম, পোস্ত থেকে তৈরি নেশার জিনিস। ছোট ছোট ছেলে সারাদিন তাক বেয়ে বেড়ায়।"
+      }
+    },
+    {
+      "said": [
+        913.6,
+        918.8
+      ],
+      "line": {
+        "en": "China has forbidden it, for it ruins people. Yet 13,53,000 balls went there in one season.",
+        "bn": "চিনে এটা নিষিদ্ধ, এতে মানুষ শেষ হয়ে যায়। তবু এক মরসুমে সেখানে গেছে ১৩,৫৩,০০০ গোলা।"
+      }
+    },
+    {
+      "said": [
+        927.4,
+        932
+      ],
+      "line": {
+        "en": "A drum beats in front: everybody else, out of the way! The government’s boats come first.",
+        "bn": "সামনে ঢোল বাজে: সরে যাও সবাই! আগে যাবে সরকারের নৌকো।"
+      }
+    },
+    {
+      "said": [
+        932.8,
+        938.2
+      ],
+      "line": {
+        "en": "When China would not have it, Britain went to war with China, twice.",
+        "bn": "চিন যখন নিতে চাইল না, ব্রিটেন চিনের সঙ্গে যুদ্ধ করল, দু’বার।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "balls",
+      "kind": "history",
+      "name": {
+        "en": "Balls of opium",
+        "bn": "আফিমের গোলা"
+      },
+      "says": {
+        "en": "Ten to twelve thousand were made here in a day. They lay in tiers up to the roof.",
+        "bn": "এখানে দিনে তৈরি হত দশ-বারো হাজার। থাকে থাকে সাজানো থাকত ছাদ পর্যন্ত।"
+      }
+    },
+    {
+      "id": "boys",
+      "kind": "history",
+      "name": {
+        "en": "The boys",
+        "bn": "ছেলেরা"
+      },
+      "says": {
+        "en": "A traveller of 1848 saw them creep along the racks all day, to look after the balls.",
+        "bn": "১৮৪৮ সালে এক পর্যটক দেখেছেন, গোলা দেখাশোনা করতে সারাদিন এরা তাক বেয়ে বেড়ায়।"
+      }
+    },
+    {
+      "id": "workers",
+      "kind": "history",
+      "name": {
+        "en": "Those who work here",
+        "bn": "যারা কাজ করে"
+      },
+      "says": {
+        "en": "They work ten hours a day, and the smell makes them drowsy.",
+        "bn": "দিনে দশ ঘণ্টা কাজ। গন্ধে ঝিমুনি আসে।"
+      }
+    },
+    {
+      "id": "company",
+      "name": {
+        "en": "The Company’s men",
+        "bn": "কোম্পানির লোক"
+      },
+      "says": {
+        "en": "Nobody might grow poppies without their licence. We drew the men.",
+        "bn": "এদের অনুমতি ছাড়া কারও পোস্ত চাষের উপায় ছিল না। মানুষগুলো আমাদের আঁকা।"
+      }
+    },
+    {
+      "id": "fleet",
+      "kind": "history",
+      "name": {
+        "en": "The fleet",
+        "bn": "নৌবহর"
+      },
+      "says": {
+        "en": "A picture printed in Britain shows these native boats with many sails, below the hills of Monghyr.",
+        "bn": "ব্রিটেনে ছাপা এক ছবিতে আছে এইসব দেশি নৌকো, অনেক পাল, পিছনে মুঙ্গেরের পাহাড়।"
+      }
+    },
+    {
+      "id": "drum",
+      "kind": "history",
+      "name": {
+        "en": "The drum",
+        "bn": "ঢোল"
+      },
+      "says": {
+        "en": "The small boats sound the depth ahead, and warn others off by beat of drum.",
+        "bn": "ছোট নৌকোগুলো আগে আগে জল মাপে, আর ঢোল বাজিয়ে অন্যদের সরায়।"
+      }
+    },
+    {
+      "id": "boats",
+      "name": {
+        "en": "Other people’s boats",
+        "bn": "অন্যদের নৌকো"
+      },
+      "says": {
+        "en": "They have to give way. We drew them.",
+        "bn": "এদের পথ ছেড়ে দিতে হয়। এগুলো আমাদের আঁকা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "In 1848 the botanist Joseph Hooker visited the East India Company’s opium store at Patna. He saw shelves of opium balls up to the roof, and little boys who crept along them all day. Ten to twelve thousand balls were made in a day. In one season 13,53,000 balls, about 1.35 million, went to China alone.",
+      "Nobody might grow poppies without the Company’s licence. Hooker writes that more people asked for a licence than got one. Later historians write that many growers were forced into it. We show both.",
+      "The emperors of China had forbidden opium. Smokers there were counted in millions. When an official destroyed the foreign merchants’ opium in 1839, Britain went to war, and again in 1856. The opium of Patna had come down Ganga to Calcutta in fleets of boats, with a drum beating ahead. The factory at Patna was given up in 1911."
+    ],
+    "bn": [
+      "১৮৪৮ সালে উদ্ভিদবিদ জোসেফ হুকার গিয়েছিলেন পাটনায় ইস্ট ইন্ডিয়া কোম্পানির আফিমের গুদামে। দেখলেন ছাদ পর্যন্ত তাকে তাকে আফিমের গোলা, আর ছোট ছোট ছেলে সারাদিন তাক বেয়ে বেড়াচ্ছে। দিনে তৈরি হত দশ-বারো হাজার গোলা। এক মরসুমে শুধু চিনেই গেছে ১৩,৫৩,০০০, মানে সাড়ে তেরো লাখের বেশি।",
+      "কোম্পানির অনুমতি ছাড়া কেউ পোস্ত চাষ করতে পারত না। হুকার লিখেছেন, যত লোক অনুমতি চাইত, তত লোক পেত না। পরের ইতিহাসবিদেরা লিখেছেন, অনেককে জোর করে এ কাজে নামানো হত। আমরা দুটো কথাই রাখলাম।",
+      "চিনের সম্রাটেরা আফিম নিষিদ্ধ করেছিলেন। সেখানে নেশা করত লাখ লাখ মানুষ। ১৮৩৯ সালে এক রাজকর্মচারী বিদেশি বণিকদের আফিম নষ্ট করে দিলে ব্রিটেন যুদ্ধে নামে, ১৮৫৬ সালে আবার। পাটনার আফিম গঙ্গা বেয়ে কলকাতায় যেত নৌবহরে, সামনে বাজত ঢোল। পাটনার কারখানা উঠে যায় ১৯১১ সালে।"
+    ]
+  },
+  "withoutHer": "She was the road on which the opium went from Patna to the ships at Calcutta.",
+  "place": {
+    "world": "earth",
+    "lat": 25.62,
+    "lon": 85.15
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1848",
+    "sure": "year"
+  },
+  "people": [
+    "hooker",
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "The Company’s opium store at Patna: balls in tiers, little boys who creep along the racks all day, men who work ten hours, ten to twelve thousand balls a day, and 13,53,000 in one season for China alone. No poppy may be grown without a licence, and more ask for one than get it.",
+        "bn": "পাটনায় কোম্পানির আফিমের গুদাম: থাকে থাকে গোলা, ছোট ছেলেরা সারাদিন তাক বেয়ে বেড়ায়, লোকে কাজ করে দশ ঘণ্টা, দিনে দশ-বারো হাজার গোলা, এক মরসুমে শুধু চিনের জন্য ১৩,৫৩,০০০। অনুমতি ছাড়া পোস্ত চাষ বারণ, আর যত লোক চায় তত লোক পায় না।"
+      },
+      "source": {
+        "id": "hooker-1891",
+        "ref": {
+          "en": "J. D. Hooker, Himalayan Journals, edition of 1891, pages 57 and 58",
+          "bn": "জে. ডি. হুকার, Himalayan Journals, ১৮৯১ সংস্করণ, পৃষ্ঠা ৫৭ ও ৫৮"
+        },
+        "url": "https://archive.org/details/india.history.resource.117689/page/n98"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "A picture of the opium fleet on the Ganges, and its text: native boats on their way to Calcutta pass the hills of Monghyr. Small canoes go ahead, sound the depth and warn others off by beat of drum, for the Government’s boats claim the right of way.",
+        "bn": "গঙ্গায় আফিমের নৌবহরের ছবি, সঙ্গে লেখা: কলকাতার পথে দেশি নৌকো মুঙ্গেরের পাহাড় পেরোচ্ছে। আগে আগে ছোট ডিঙি জল মাপে, ঢোল বাজিয়ে অন্যদের সরায়, কারণ সরকারের নৌকো আগে যাবে।"
+      },
+      "source": {
+        "id": "broomhall-1882",
+        "ref": {
+          "en": "B. Broomhall, The Truth about Opium-Smoking, 1882, page 117, after The Graphic",
+          "bn": "বি. ব্রুমহল, The Truth about Opium-Smoking, ১৮৮২, পৃষ্ঠা ১১৭, The Graphic পত্রিকা থেকে"
+        },
+        "url": "https://archive.org/details/b28088141/page/n124"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "China’s emperors had prohibited opium. Britain fought China in 1839 to 1842 and in 1856 to 1860. Patna was a main centre of production, and labourers there were forced to work.",
+        "bn": "চিনের সম্রাটেরা আফিম নিষিদ্ধ করেছিলেন। ব্রিটেন চিনের সঙ্গে লড়ে ১৮৩৯ থেকে ১৮৪২, আর ১৮৫৬ থেকে ১৮৬০। পাটনা ছিল উৎপাদনের বড় কেন্দ্র, সেখানে মজুরদের জোর করে খাটানো হত।"
+      },
+      "source": {
+        "id": "mit-opium-war",
+        "ref": {
+          "en": "The First Opium War, MIT Visualizing Cultures",
+          "bn": "The First Opium War, এমআইটি Visualizing Cultures"
+        },
+        "url": "https://visualizingcultures.mit.edu/opium_wars_01/ow1_essay01.html"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The opium factory at Patna was given up in 1911.",
+        "bn": "পাটনার আফিম কারখানা উঠে যায় ১৯১১ সালে।"
+      },
+      "source": {
+        "id": "patna-gazetteer-1924",
+        "ref": {
+          "en": "Bihar and Orissa District Gazetteers: Patna, 1924, page 91",
+          "bn": "Bihar and Orissa District Gazetteers: Patna, ১৯২৪, পৃষ্ঠা ৯১"
+        },
+        "url": "https://archive.org/details/dli.csl.3099/page/n101"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How freely the growers took the work is told differently: Hooker, a guest of the Company’s world, and later historians do not agree. Which year’s 13,53,000 balls he means, we did not find.",
+    "bn": "চাষিরা কতটা নিজের ইচ্ছেয় এ কাজ করতেন, তা নিয়ে কথা মেলে না। কোম্পানির আতিথ্য পাওয়া হুকার বলেন এক রকম, পরের ইতিহাসবিদেরা আরেক। ১৩,৫৩,০০০ গোলা কোন বছরের, তা পাইনি।"
+  },
+  "ours": {
+    "en": "The picture of the boats was printed about 1882; we show them together with the store that Hooker saw in 1848. The room, the faces and the number of boats are drawn.",
+    "bn": "নৌবহরের ছবিটা ছাপা হয়েছিল ১৮৮২ নাগাদ। আমরা তা দেখাচ্ছি ১৮৪৮ সালে হুকারের দেখা গুদামের সঙ্গে। ঘর, মুখ আর নৌকোর সংখ্যা আমাদের আঁকা।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "about 180 years ago",
+      "bn": "প্রায় ১৮০ বছর আগে"
+    },
+    "go": {
+      "en": "To Kali yuga, about 180 years ago, when a company from Britain ruled here.",
+      "bn": "চলুন কলি যুগে, প্রায় ১৮০ বছর আগে, যখন এখানে ব্রিটেনের এক কোম্পানির রাজত্ব।"
+    }
+  }
+}

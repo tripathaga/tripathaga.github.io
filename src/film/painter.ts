@@ -292,6 +292,12 @@ export class Painter {
     gl.enable(gl.SCISSOR_TEST);
     gl.scissor(0, 0, canvas.width, Math.round(Math.min(1, Math.max(0, 1 - y / (2 * this.high))) * canvas.height));
   }
+  /** From here on nothing is drawn below this level of the drawing, as seen by the camera, until `clip()` frees it again: whoever stands in water. */
+  over(y: number): void {
+    const { gl, canvas, camera } = this, down = (y - 422) * camera.size + 422 + camera.y, from = Math.round(Math.min(1, Math.max(0, 1 - down / (2 * this.high))) * canvas.height);
+    gl.enable(gl.SCISSOR_TEST);
+    gl.scissor(0, from, canvas.width, canvas.height - from);
+  }
   /** Goes near to one point of the drawing, until it stands in the middle of the picture. */
   near(x: number, y: number, size: number, much = 1): void { this.camera = { x: (195 - x) * size * much, y: (422 - y) * size * much, size }; }
   /** A line through some points, as wide as asked. */

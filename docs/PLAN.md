@@ -1,6 +1,6 @@
 # Plan
 
-Last updated 2027-01-01. **Status: on 2026-12-29 the owner chose a film that the visitor moves, and on 2027-01-01 had its opening, F1, built, put live and approved it: "its good now bro", "this vibe only". The film is now the whole site. F2, from the chariot to Haridwar, was published and approved the same day: "Man I love thissss". F3, down the plain to Sita's crossing, with its corrections and the choice of yugas, was approved the same day: "Yes, this is the way", and with it the go for the rest of the journey, in more than one thread. F4, Prayag, and the new background sound of the whole film were approved the same day. F5, Kashi, was approved the same day: "The Kashi looks good now".** Where [The film](#the-film) and an older part of this page differ, the film holds.
+Last updated 2027-01-01. **Status: on 2026-12-29 the owner chose a film that the visitor moves, and on 2027-01-01 had its opening, F1, built, put live and approved it: "its good now bro", "this vibe only". The film is now the whole site. F2, from the chariot to Haridwar, was published and approved the same day: "Man I love thissss". F3, down the plain to Sita's crossing, with its corrections and the choice of yugas, was approved the same day: "Yes, this is the way", and with it the go for the rest of the journey, in more than one thread. F4, Prayag, and the new background sound of the whole film were approved the same day. F5, Kashi, was approved the same day: "The Kashi looks good now". F6, Patna, is published the same day and waits for the owner's word.** Where [The film](#the-film) and an older part of this page differ, the film holds.
 
 | Milestone | What you can open on your phone | Status |
 |---|---|---|
@@ -11,7 +11,8 @@ Last updated 2027-01-01. **Status: on 2026-12-29 the owner chose a film that the
 | F3. The film: down the plain | A lamp from Haridwar, the wide river, Shantanu and Ganga, Hastinapura with three times, and Sita's crossing | Published, corrected and **approved 2027-01-01** ([record](#f3-record)) |
 | F4. The film: Prayag | The brown and the green water meet, Rama hears them, he and Sita fly home, King Harsha gives everything away, the city of tents, and the bath at dawn | Published and **approved 2027-01-01** ([record](#f4-record)) |
 | F5. The film: Kashi | The curve of ghats at dawn, King Harishchandra at the burning ground, Kabir on the dark steps, the poet for whom she climbed, the fires of Manikarnika, and the night of the lamps | Published 2027-01-01. The owner: "The stories feel rushed. The first 3. The modern world is OK". The three old stories were then given two to three times their length, and approved the same day: "The Kashi looks good now" ([record](#f5-record)) |
-| F6 and on. The rest of the film | From Kashi to the sea, in the same style, one stretch per thread | Go given 2027-01-01. The next stretch, on from Kashi, starts in its own thread |
+| F6. The film: Patna | On from Kashi, the Buddha crosses her, Ashoka sends his daughter and a branch of the great tree down her, the opium boats, and Chhath from evening to sunrise | Published 2027-01-01, waits for the owner's word ([record](#f6-record)) |
+| F7 and on. The rest of the film | From Patna to the sea, in the same style, one stretch per thread. Bengal gets several ([what the owner wants there](#bengal-in-the-film)) | Go for the whole way given 2027-01-01. Each stretch starts on the owner's word |
 | M2. The whole journey | From Vamana's toe to Gangasagar and below | Not started |
 | M3. The time slider | Three stretches of time, the changing land, Kali's sky | Not started |
 | M4. The scriptures along her | Ramayana, Mahabharata, Bhagavatam, the Puranas' tirthas, and the saints | Not started |
@@ -72,6 +73,11 @@ What the owner asked for on 2026-12-29, in their words: "a whole ass movie", wit
 | The poet for whom she climbed | 656 to 708 | He sings to Ganga. With each verse, her water climbs one step. | Ganga Lahari 24, its editor of 1956, as tradition, Krishnamachariar 1937 |
 | The fires of Manikarnika | 708 to 725 | Whoever dies in Kashi goes free, says the old book of this city. | Kashi Khanda 30.10 to 30.14, Benares gazetteer, The National 2022 |
 | The night of the lamps | 725 to 746 | In 2026 there were about 11 lakh lamps, 1.1 million. The night is called Dev Deepavali. | Akashvani News 2026 |
+| On to Patna | 746 to 766 | She is wide here, with islands of sand and dolphins. A bridge goes over. Patna comes up on the south bank. | Patna gazetteer 1924 |
+| The Buddha crosses Ganga | 766 to 830 | An old teacher comes to a village. He sees the city it will be. She is brimful, and he stands on the other side. | Digha Nikaya 16 |
+| A king sends his daughter and a tree | 830 to 901 | Ashoka's remorse, Sanghamitta's farewell, the branch that parts by itself, the ship, and the king in the sea to his neck. | Mahavamsa 18 and 19 |
+| The opium boats | 901 to 940 | The Company's store at Patna, the boys on the racks, and the fleet with its drum. | Hooker, Broomhall, MIT |
+| Chhath, for the Sun | 940 to 986 | The offering to the setting Sun, lamps under the sugar cane, and the offering to the rising Sun. | Akashvani News and Bihar Tourism |
 
 **How it is made.** There are no picture files. The phone paints every drawing itself from our code (`src/film/plates.ts`), and then only moves them. The film is a function of one number, the second it is at, so a finger can move it either way. The moments are records in `records/opening/`, in the same format as all others, with seconds of film where the river has kilometres.
 
@@ -199,6 +205,42 @@ Today's Kashi has not changed, it only comes later. The film is now 746 seconds.
 Verified: the new pages of the Markandeya Purana and of Westcott on page images. No sudden changes, by the same measure as above, and by strips of frames at 390x844 and 720x405. Loudness by recording seconds 528 to 746 without a loudspeaker: the highest peak is 0.62 of 1. Drawing calls in the new scenes: 56 to 163 in one picture on the phone size. Approved by the owner the same day: "The Kashi looks good now". Not verified: how smooth it is on the Galaxy F16, how it sounds, and the new Bengali, which no one but its writer has read.
 
 **Left out for now**, and to be told: Chaitanya at Kashi, Tulsidas, Ravidas, Trailanga Swami, Dashashvamedha, who built the ghats (Ahilyabai and others), the temples broken and built again and the mosque at Panchaganga, 1781 and Chet Singh, the weavers, Sarnath, and the state of her water here. They can come as more times of this place.
+
+### F6 record
+
+The stretch was chosen by us: from Kashi to Patna, and there four times of one place. It ends at the sunrise of Chhath, before the hills of Monghyr and Bengal. The film is now 986 seconds, a little over 16 minutes. All four times of Patna are in Kali yuga: about 2,500 years ago (the Buddha), about 2,250 years ago (Ashoka), about 180 years ago (opium), and today. The three old stories have 64, 71 and 39 seconds. The opium has less, because it is two pictures and not a story of persons.
+
+**Verified, and how**
+
+- What the Buddha, Ashoka and opium records say: on page images of the Digha Nikaya (Pali, and the translation of 1881), the Mahavamsa (Pali, and the translation of 1912), the Patna gazetteer of 1924, Hooker and Broomhall. That both belong in Kali yuga: Bhagavata 1.3.24 and 12.1.12 to 12.1.13, on page images. Chhath: Akashvani and Bihar Tourism, on the pages themselves.
+- That the pictures move, that no words lie over others in both languages and three sizes, and that everything can be reached by keyboard: by browser tests.
+- That nothing pops in, and that scenes melt: by measuring the picture at every tenth of a second in small parts, and by strips of frames at every join. Looked at in 390x844 and 720x405, and the built site in 360x800, 800x360 and 1440x900.
+- Loudness, by recording seconds 740 to 986 without a loudspeaker: the highest peak is 0.48 of 1.
+- Drawing calls: 49 to 251 in one picture on the phone size.
+
+**Not verified**
+
+- How smooth it is on the Galaxy F16, and how it sounds. New is the drum of the fleet, which uses the same low beat as Jahnu's heart.
+- The new Bengali has been read by no one but its writer.
+- ThePrint's page on the morning of Chhath and UNESCO's page on Anuradhapura were read through a tool that summarises a page. The title page of Broomhall's book was not looked at.
+- That people stand in the water at Chhath: known to everybody, but not said in the pages we read. The record says it is our drawing.
+- How freely the poppy growers worked: Hooker and later historians differ, and the record shows both.
+- Whether an inscription of Ashoka speaks of the tree's journey.
+
+**Left out for now**, and to be told: Megasthenes, Chandragupta and Chanakya, Guru Gobind Singh, who was born at Patna, Ganga's meeting with the Gandak and the elephant and the crocodile of Sonepur, the floods of Bihar, the bridges, and the state of her water here.
+
+**What could come next** (proposed): Jahnu's rock at Sultanganj and the water that pilgrims carry on foot, the dolphins, and the place where her main water turns away to the Padma. Then Bengal.
+
+### Bengal in the film
+
+On 2027-01-01 the owner wrote: "also Durga Puja, Kali Puja, Sri Ram Krishna, Bengal stories, man. If you know what I mean." Read as: Bengal as it is lived and loved beside her, not only what old texts say. These are examples of the core, not the list. Our proposal to them was several stretches, so that nothing is rushed:
+
+- **Durga Puja:** clay from her bank becomes the face of the goddess, and on Dashami the image goes back into her.
+- **Kali Puja:** the night of the new Moon, and the ghats of Kali.
+- **Sri Ramakrishna** at Dakshineswar, with Rani Rashmoni and Sarada Devi.
+- **Bengal's own stories:** Chaitanya at Nabadwip and Halisahar, Ramprasad and his songs, the boatmen's songs, Behula's raft.
+
+None of these has been checked against a source yet. Where a story does not belong to Ganga herself but to another water, as may be so with Behula, the film has to say so.
 
 ### Corrections after F3
 
