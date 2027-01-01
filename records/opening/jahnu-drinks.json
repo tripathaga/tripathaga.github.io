@@ -22,8 +22,8 @@
         82.6
       ],
       "line": {
-        "en": "On her way, great-souled Jahnu is offering a sacrifice.",
-        "bn": "পথে মহাত্মা জহ্নু যজ্ঞ করছেন।"
+        "en": "On her way, the holy man Jahnu is making offerings into a fire.",
+        "bn": "পথে সাধু জহ্নু আগুন জ্বেলে যজ্ঞ করছেন।"
       }
     },
     {
@@ -52,7 +52,7 @@
       "id": "altar",
       "kind": "shastra",
       "name": {
-        "en": "Jahnu’s sacrifice",
+        "en": "Jahnu’s offering",
         "bn": "জহ্নুর যজ্ঞ"
       },
       "says": {
@@ -86,14 +86,14 @@
   ],
   "story": {
     "en": [
-      "She was following Bhagiratha’s chariot, as wild as ever. On the way Jahnu was offering a sacrifice. She went right over it.",
+      "She was following Bhagiratha’s chariot, as wild as ever. On the way the holy man Jahnu was making offerings into a fire, with prayers. She went right over it.",
       "Jahnu saw how proud she was. He was angry, and drank her, all of her.",
-      "The gods, the gandharvas and the rishis could hardly believe what they had seen."
+      "The gods, the singers of heaven and the sages could hardly believe what they had seen."
     ],
     "bn": [
-      "গঙ্গা চলেছেন ভগীরথের রথের পিছনে, আগের মতোই উদ্দাম। পথে জহ্নু তখন যজ্ঞ করছিলেন। গঙ্গা সোজা তার উপর দিয়ে বয়ে গেলেন।",
+      "গঙ্গা চলেছেন ভগীরথের রথের পিছনে, আগের মতোই উদ্দাম। পথে সাধু জহ্নু তখন আগুন জ্বেলে যজ্ঞ করছিলেন। গঙ্গা সোজা তার উপর দিয়ে বয়ে গেলেন।",
       "জহ্নু দেখলেন গঙ্গার কী অহংকার। রেগে গিয়ে তিনি গঙ্গাকে পান করে ফেললেন, পুরোটাই।",
-      "দেবতা, গন্ধর্ব, ঋষি, সবাই দেখে অবাক।"
+      "দেবতা, স্বর্গের গায়ক গন্ধর্বেরা, ঋষি, সবাই দেখে অবাক।"
     ]
   },
   "withoutHer": "It is she who floods the sacrifice, and she who is drunk.",

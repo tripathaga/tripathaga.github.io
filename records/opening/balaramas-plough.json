@@ -50,8 +50,8 @@
         "bn": "বলরাম"
       },
       "says": {
-        "en": "The Kurus had insulted him. He put his plough under their city.",
-        "bn": "কৌরবেরা অপমান করেছিল। তিনি তাদের শহরের তলায় লাঙল গেঁথে দিলেন।"
+        "en": "Krishna’s elder brother. The royal family, the Kurus, had insulted him. He put his plough under their city.",
+        "bn": "কৃষ্ণের দাদা। রাজপরিবার, মানে কৌরবেরা, অপমান করেছিল। তিনি তাদের শহরের তলায় লাঙল গেঁথে দিলেন।"
       }
     },
     {
@@ -70,15 +70,15 @@
   "story": {
     "en": [
       "Three generations have gone by in Hastinapura. Bhishma, the boy whom Ganga gave back, still lives there, old by now.",
-      "The Kurus of Hastinapura had made Balarama, Krishna’s elder brother, very angry.",
+      "The Kurus, the royal family of Hastinapura, had made Balarama, Krishna’s elder brother, very angry.",
       "With the tip of his plough he tore up the city and dragged it towards Ganga, to throw it in. It reeled like a boat.",
-      "The Kurus came running with their families, and he told them not to be afraid. The book says that the city still stands high towards the south, and leans to Ganga."
+      "The Kurus came running with their families, and he told them not to be afraid. The book that tells this, the Bhagavatam, says that the city still stands high towards the south, and leans to Ganga."
     ],
     "bn": [
       "হস্তিনাপুরে তিন পুরুষ কেটে গেছে। গঙ্গা যে ছেলেকে ফিরিয়ে দিয়েছিলেন, সেই ভীষ্ম এখনও সেখানে থাকেন। এখন তিনি বৃদ্ধ।",
-      "হস্তিনাপুরের কৌরবেরা কৃষ্ণের দাদা বলরামকে খুব রাগিয়ে দিয়েছিলেন।",
+      "হস্তিনাপুরের রাজপরিবার, কৌরবেরা, কৃষ্ণের দাদা বলরামকে খুব রাগিয়ে দিয়েছিলেন।",
       "লাঙলের ডগা দিয়ে শহরটা উপড়ে তিনি গঙ্গার দিকে টানতে লাগলেন, জলে ফেলবেন বলে। শহর নৌকোর মতো টলতে লাগল।",
-      "কৌরবেরা পরিবার নিয়ে ছুটে এলেন। তিনি অভয় দিলেন। বইয়ে আছে, শহরটা আজও গঙ্গার ধারে দক্ষিণ দিকে উঁচু হয়ে আছে।"
+      "কৌরবেরা পরিবার নিয়ে ছুটে এলেন। তিনি অভয় দিলেন। ভাগবতে আছে, শহরটা আজও গঙ্গার ধারে দক্ষিণ দিকে উঁচু হয়ে আছে।"
     ]
   },
   "withoutHer": "It is into her that he means to throw the city.",
