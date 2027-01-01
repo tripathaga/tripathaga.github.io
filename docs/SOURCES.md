@@ -43,7 +43,6 @@ A test reads this table. A record, picture or sound may use only an id that is m
 | `copernicus` | Copernicus DEM GLO-30, version of the open tiles on Amazon S3. [Licence](https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf) read whole. Measured between December 2010 and January 2015 ([product handbook 5.0](https://dataspace.copernicus.eu/sites/default/files/media/files/2024-06/geo1988-copernicusdem-spe-002_producthandbook_i5.0.pdf)) | Free, may be changed and shared with its notice, which stands in `public/land/licence.txt` and in the credits | Verified |
 | `openstreetmap` | The river, canals and ice: relations and ways from the OpenStreetMap API | Open Database License 1.0, with credit. The file has its own folder and licence, `public/land/river/` | Verified |
 | `gomukh-bourne` | Samuel Bourne, photograph of Gomukh, [J. Paul Getty Museum 84.XO.1126.38](https://www.getty.edu/art/collection/object/108Y70). Under the print: "24 Octr/65". The V&A dates Bourne's tour of the Himalaya to July to December 1866. Both are shown | CC0 on the museum's page | Verified |
-| `rishikesh-bank` | J. F. Cavro, her bank near Rishikesh, 12 June 2008, 30.131 N 78.331 E, [Internet Archive aporee_56016_64041](https://archive.org/details/aporee_56016_64041). 45 seconds taken, made louder, ends joined | Public Domain Mark in the item's own data | Verified: maker, place, date and licence. **Nobody has listened to it yet.** Its spectrum has steady tones near 1 kHz, perhaps a voice or a flute |
 
 Letters: Anek and Tiro, SIL Open Font License 1.1. The licence texts came with the packages and stand in `public/licences.txt`.
 
@@ -197,7 +196,7 @@ What the land data really shows, from four tiles that we downloaded:
 | Need | Found | Status |
 |---|---|---|
 | M1 photo | Bourne's photograph of Gomukh, see [On the site](#on-the-site). Wikimedia Commons answered our cloud with "too many requests", so its files were not used | Done |
-| M1 sound | Her bank near Rishikesh, see [On the site](#on-the-site). None found from above Devprayag | Done |
+| Sound | None. The recording of her bank near Rishikesh (`aporee_56016_64041`, public domain) was used until 2027-01-01 and removed: the owner heard people talking in it, again and again. All sound is made by our code | Done |
 | Anek Latin, Anek Bangla, Anek Devanagari (text) | Open Font License, its text read in the package | Verified |
 | Tiro Devanagari Sanskrit and Tiro Bangla (names and verses), as in Khagola | Open Font License, its text read in the package | Verified |
 | Khagola's own code | The owner's. Neither repository has a licence file | See question 9 in the plan |

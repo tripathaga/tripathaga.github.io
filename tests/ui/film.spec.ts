@@ -195,11 +195,13 @@ test.describe('once', () => {
     await film(page, '/#she-follows');
     const bell = page.locator('#bell');
     expect(await states()).toEqual([]);
-    expect(asked.filter((u) => u.endsWith('.mp3'))).toEqual([]);
+    const before = asked.length;
     await bell.click();
     await expect(bell).toHaveAttribute('aria-pressed', 'true');
     await expect.poll(states).toEqual(['running']);
-    await expect.poll(() => asked.some((u) => u.endsWith('.mp3'))).toBe(true);
+    await page.waitForTimeout(1500);
+    // Every sound is made on the phone.
+    expect(asked.slice(before)).toEqual([]);
     await bell.click();
     await expect.poll(states).toEqual(['suspended']);
   });

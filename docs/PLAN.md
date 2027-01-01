@@ -176,6 +176,17 @@ Approved by the owner on 2027-01-01, with F3.
 
 **Not verified:** how the sound feels, because nobody has listened to it yet. How smooth the joins are on the Galaxy F16: for two to five seconds the phone draws two pictures at once. The new Bengali has been read by no one but its writer.
 
+### The background sound
+
+On 2027-01-01 the owner said that the background sound itself should change, and that a conversation was repeating in it. They were right. Under the whole river, from Gomukh on, ran one recording of 45 seconds from a bank near Rishikesh, and there were people in it. `docs/SOURCES.md` had noted "perhaps a voice" when it was chosen, and nobody had listened. Its spectrum shows sung or spoken notes all through.
+
+- The recording is gone. No sound on the site is a recording now, and nothing is fetched for sound.
+- Her water is made by our code: quick over stones in the mountains, wide and slow in the plain.
+- Each part of the film has its own music (`MOODS` in `sound.ts`): its own instrument (plucked string, hammered strings, flute, bowl), its own notes, pace and pitch. The tune is made up as it goes, so it does not loop. It is silent where bells, the plough or the flood are to be heard. The choice of music is ours, and it is not a named raga.
+- Birds call at irregular times instead of in a loop.
+
+**Verified:** by recording all 507 seconds without a loudspeaker, that the voices stay below the limit and that the spectrum changes from scene to scene. By unit tests, that no voice goes on for a minute without a rest, that no two neighbouring parts have the same music, and that it is never silent. By a browser test, that the bell fetches nothing. **Not verified:** how it feels to an ear. Nobody here can listen.
+
 ## What it tells
 
 **Her life, and our life around her.** You said it on 2026-12-29: as she flows, many things happened in her life and in ours beside her. So the site has two strands, side by side all the way down:

@@ -1,8 +1,8 @@
-import { media, scenes } from 'virtual:opening';
+import { scenes } from 'virtual:opening';
 import type { Scene } from '../records/types.ts';
 import { say, t } from '../text/t.ts';
 import { h, kinds, licences, p, privacy, send } from '../ui/about.ts';
-import { closeButton, draw, make, outside } from '../ui/make.ts';
+import { closeButton, draw, make } from '../ui/make.ts';
 
 const menu = document.querySelector<HTMLDialogElement>('#menu')!;
 const STEP = 76;
@@ -51,8 +51,7 @@ export function wholeWay(wishes: Wishes, top: Node[] = []): void {
     ...privacy(),
     h('Whose work this stands on'),
     p('The verses and the old reports are read from scanned pages in the Internet Archive. Each has a link to its page.'),
-    p('We made the sounds, except one: the river you hear from the valley on is real.'),
-    make('p', {}, `${say(media['rishikesh-bank']!.label)}. `, outside(media['rishikesh-bank']!.credit, media['rishikesh-bank']!.url)),
+    p('We made all the sounds and the music too. Nothing in them is a recording.'),
     licences()));
 }
 

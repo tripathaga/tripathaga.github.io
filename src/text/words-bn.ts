@@ -35,7 +35,7 @@ export const WORDS: Readonly<Record<string, string>> = {
   'What is drawn, and what is told': 'কতটা আঁকা, কতটা শাস্ত্রের কথা',
   'Every picture here is drawn by us, and your phone paints it as you watch. What the texts say, and what is only our picture, stands with each moment: touch the screen, then the name below.': 'সব ছবি আমাদের আঁকা, আপনি দেখতে দেখতেই আপনার ফোন সেগুলো এঁকে চলে। কোনটা শাস্ত্রের কথা আর কোনটা শুধু আমাদের কল্পনা, প্রতিটি মুহূর্তের সঙ্গেই লেখা আছে: পর্দা ছুঁয়ে দিন, তারপর নিচের নামটা।',
   'The verses and the old reports are read from scanned pages in the Internet Archive. Each has a link to its page.': 'শ্লোক আর পুরনো প্রতিবেদনগুলো ইন্টারনেট আর্কাইভে রাখা বইয়ের পাতার ছবি থেকে পড়া। প্রত্যেকটার সঙ্গে সেই পাতার লিঙ্ক আছে।',
-  'We made the sounds, except one: the river you hear from the valley on is real.': 'শব্দগুলো আমাদের তৈরি, একটা বাদে: উপত্যকা থেকে যে নদীর শব্দ শুনছেন, সেটা সত্যি নদীর।',
+  'We made all the sounds and the music too. Nothing in them is a recording.': 'সব শব্দ আর সুরও আমাদের তৈরি। এর কোনোটাই রেকর্ড করা নয়।',
 
   // On the way.
 
