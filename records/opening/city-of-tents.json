@@ -1,0 +1,197 @@
+{
+  "id": "city-of-tents",
+  "kind": "place",
+  "at": 479,
+  "from": 469.1,
+  "said": [
+    475.2,
+    480.2
+  ],
+  "name": {
+    "en": "A city of tents",
+    "bn": "তাঁবুর শহর"
+  },
+  "line": {
+    "en": "Every winter, in the month of Magha, people come to live here and bathe each day.",
+    "bn": "প্রতি শীতে মাঘ মাসে মানুষ এখানে এসে থাকে, রোজ স্নান করে।"
+  },
+  "lines": [
+    {
+      "said": [
+        470.4,
+        474.8
+      ],
+      "line": {
+        "en": "Today, still in Kali yuga. On the sand by the rivers stands a city of tents.",
+        "bn": "আজকের দিন, এখনও কলি যুগ। নদীর চরে দাঁড়িয়ে তাঁবুর শহর।"
+      }
+    },
+    {
+      "said": [
+        480.7,
+        485.6
+      ],
+      "line": {
+        "en": "Every twelfth year it is the Kumbh, and many times more people come.",
+        "bn": "বারো বছর অন্তর হয় কুম্ভ। তখন আসে বহু গুণ বেশি মানুষ।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "tents",
+      "kind": "history",
+      "name": {
+        "en": "Tents",
+        "bn": "তাঁবু"
+      },
+      "says": {
+        "en": "Many stay the whole month, eat little, and bathe at dawn. It is called kalpavasa.",
+        "bn": "অনেকে পুরো মাস থাকেন, অল্প খান, ভোরে স্নান করেন। একে বলে কল্পবাস।"
+      }
+    },
+    {
+      "id": "lights",
+      "name": {
+        "en": "Lamps",
+        "bn": "আলো"
+      },
+      "says": {
+        "en": "A city that is there for a few weeks. The lamps are our drawing.",
+        "bn": "কয়েক সপ্তাহের শহর। আলোগুলো আমাদের আঁকা।"
+      }
+    },
+    {
+      "id": "bridge",
+      "name": {
+        "en": "A bridge of boats",
+        "bn": "ভাসা সেতু"
+      },
+      "says": {
+        "en": "Bridges that float on drums cross the river for the mela. We drew one.",
+        "bn": "মেলার সময় ড্রামের উপর ভাসা সেতু দিয়ে নদী পার হওয়া যায়। এটা আমাদের আঁকা।"
+      }
+    },
+    {
+      "id": "pilgrims",
+      "name": {
+        "en": "On the way to the water",
+        "bn": "স্নানের পথে"
+      },
+      "says": {
+        "en": "They go to bathe before the Sun is up. We drew them.",
+        "bn": "সূর্য ওঠার আগেই স্নানে চলেছেন। এঁরা আমাদের আঁকা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Every winter a town of tents goes up on the sand between the rivers, and after some weeks it is gone. People live here through the month of Magha, in January and February, eat little and bathe each day at dawn.",
+      "Every twelfth year the gathering is the Kumbh. In 2025 the government counted more than 66 crore people in 45 days, over 660 million. Nobody can check such a number.",
+      "It is also dangerous. Before dawn on 29 January 2025 people were crushed to death near the meeting of the rivers. The government first spoke of 30 dead and later of 37. Reporters who went to the families counted at least 79, and the BBC at least 82."
+    ],
+    "bn": [
+      "প্রতি শীতে দুই নদীর মাঝের চরে তাঁবুর একটা শহর গড়ে ওঠে, কয়েক সপ্তাহ পরে আর থাকে না। মাঘ মাস জুড়ে মানুষ এখানে থাকে, অল্প খায়, রোজ ভোরে স্নান করে।",
+      "বারো বছর অন্তর এই মেলাই কুম্ভ। ২০২৫ সালে সরকারের হিসেবে ৪৫ দিনে ৬৬ কোটিরও বেশি মানুষ এসেছিল। এমন সংখ্যা কারও পক্ষেই মিলিয়ে দেখা সম্ভব নয়।",
+      "বিপদও আছে। ২০২৫ সালের ২৯ জানুয়ারি ভোরের আগে মোহনার কাছে ভিড়ের চাপে মানুষ মারা যায়। সরকার প্রথমে বলে ৩০ জন, পরে ৩৭। সাংবাদিকেরা পরিবারে পরিবারে গিয়ে গোনেন অন্তত ৭৯, বিবিসি অন্তত ৮২।"
+    ]
+  },
+  "withoutHer": "The city stands on the sand that she leaves dry, and people come for her water.",
+  "place": {
+    "world": "earth",
+    "lat": 25.43,
+    "lon": 81.88
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "ganga",
+    "yamuna"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "In 1911: the whole of the month of Magh is sacred, and the strict bathe daily and fast by day. They are called kalpbasis. Every twelfth year is the Kumbh. In 1906 three million (30 lakh) were thought to have come, in other years three to six lakh.",
+        "bn": "১৯১১ সালে লেখা: পুরো মাঘ মাসই পবিত্র। যাঁরা নিয়ম মানেন, তাঁরা রোজ স্নান করেন আর দিনে উপোস থাকেন। তাঁদের বলে কল্পবাসী। বারো বছর অন্তর কুম্ভ। ১৯০৬ সালে আন্দাজ ৩০ লাখ মানুষ এসেছিল, অন্য বছরে ৩ থেকে ৬ লাখ।"
+      },
+      "source": {
+        "id": "allahabad-1911",
+        "ref": {
+          "en": "Allahabad: a Gazetteer, 1911, page 69",
+          "bn": "এলাহাবাদ গেজেটিয়ার, ১৯১১, পৃষ্ঠা ৬৯"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.47985/page/n79"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "Between Daraganj and the fort, where the great Magh Mela is held every year, a large town springs up for priests, pilgrims and shopkeepers.",
+        "bn": "দারাগঞ্জ আর কেল্লার মাঝে প্রতি বছর মাঘ মেলা বসে। পুরোহিত, তীর্থযাত্রী আর দোকানিদের জন্য সেখানে বড় একটা শহর গজিয়ে ওঠে।"
+      },
+      "source": {
+        "id": "allahabad-1911",
+        "ref": {
+          "en": "Allahabad: a Gazetteer, 1911, page 199",
+          "bn": "এলাহাবাদ গেজেটিয়ার, ১৯১১, পৃষ্ঠা ১৯৯"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.47985/page/n209"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The Kumbh of 2025 lasted from 13 January to 26 February. The government gives more than 66 crore people.",
+        "bn": "২০২৫ সালের কুম্ভ চলেছিল ১৩ জানুয়ারি থেকে ২৬ ফেব্রুয়ারি। সরকারের হিসেবে ৬৬ কোটির বেশি মানুষ।"
+      },
+      "source": {
+        "id": "pib-kumbh-2025",
+        "ref": {
+          "en": "Press Information Bureau, Government of India, 26 February 2025, “Mahakumbh 2025”",
+          "bn": "প্রেস ইনফরমেশন ব্যুরো, ভারত সরকার, ২৬ ফেব্রুয়ারি ২০২৫, “Mahakumbh 2025”"
+        },
+        "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/feb/doc2025226509201.pdf"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "On the crush of 29 January 2025: the government said 30 dead, later 37. Newslaundry counted at least 79, and names the BBC’s count of at least 82.",
+        "bn": "২৯ জানুয়ারি ২০২৫-এর ভিড়ের চাপ নিয়ে: সরকার বলেছে ৩০, পরে ৩৭। নিউজ়লন্ড্রি গুনেছে অন্তত ৭৯, আর বিবিসির অন্তত ৮২ জনের হিসেবও উল্লেখ করেছে।"
+      },
+      "source": {
+        "id": "newslaundry-2025",
+        "ref": {
+          "en": "Newslaundry, 13 June 2025, on the deaths of 29 January",
+          "bn": "নিউজ়লন্ড্রি, ১৩ জুন ২০২৫, ২৯ জানুয়ারির মৃত্যু নিয়ে"
+        },
+        "url": "https://www.newslaundry.com/amp/story/2025%2F06%2F13%2Fmahakumbh-stampede-six-months-on-no-clarity-on-death-toll"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How many died on 29 January 2025, and how many people really came. Also how old the Kumbh at Prayag is: we have not looked into that yet.",
+    "bn": "২৯ জানুয়ারি ২০২৫-এ ঠিক কত জন মারা যান, আর আসলে কত মানুষ এসেছিলেন। প্রয়াগের কুম্ভ কত পুরনো, তাও আমরা এখনও খুঁজে দেখিনি।"
+  },
+  "ours": {
+    "en": "The tents, the streets, the lamps, the bridge and the full Moon. When the mela is held each year is announced by the authorities, not by us.",
+    "bn": "তাঁবু, রাস্তা, আলো, সেতু আর পূর্ণিমার চাঁদ আমাদের আঁকা। কোন বছর মেলা কবে, তা জানায় কর্তৃপক্ষ, আমরা নয়।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "today",
+      "bn": "আজ"
+    },
+    "go": {
+      "en": "And back to today. It is still Kali yuga.",
+      "bn": "আবার আজকের দিনে। এখনও কলি যুগ।"
+    }
+  }
+}

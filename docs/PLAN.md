@@ -1,6 +1,6 @@
 # Plan
 
-Last updated 2027-01-01. **Status: on 2026-12-29 the owner chose a film that the visitor moves, and on 2027-01-01 had its opening, F1, built, put live and approved it: "its good now bro", "this vibe only". The film is now the whole site. F2, from the chariot to Haridwar, was published and approved the same day: "Man I love thissss". F3, down the plain to Sita's crossing, is published. The owner liked it ("Else is fire bro") and asked for corrections along the whole film, which were published the same day and wait for their word.** Where [The film](#the-film) and an older part of this page differ, the film holds.
+Last updated 2027-01-01. **Status: on 2026-12-29 the owner chose a film that the visitor moves, and on 2027-01-01 had its opening, F1, built, put live and approved it: "its good now bro", "this vibe only". The film is now the whole site. F2, from the chariot to Haridwar, was published and approved the same day: "Man I love thissss". F3, down the plain to Sita's crossing, with its corrections and the choice of yugas, was approved the same day: "Yes, this is the way", and with it the go for the rest of the journey, in more than one thread. F4, Prayag, is published and waits for the owner's word.** Where [The film](#the-film) and an older part of this page differ, the film holds.
 
 | Milestone | What you can open on your phone | Status |
 |---|---|---|
@@ -8,8 +8,9 @@ Last updated 2027-01-01. **Status: on 2026-12-29 the owner chose a film that the
 | F1. The film: the opening | From the first thread of light and Vamana's toe to Bhagiratha's chariot, one shot, moved by your finger. It is the home page | Published 2027-01-01. Made again the same day after the first verdict. **Approved 2027-01-01** ([record](#f1-record)) |
 | M1. Gomukh to Haridwar | One finger down the real river: 3 places, one drawn scene, one sound, one photo | Published 2026-12-29, **removed 2027-01-01** on the owner's word, because the film takes its place ([record](#m1-record)). It can be read at commit `2319337` |
 | F2. The film: from the chariot to Haridwar | Jahnu drinks her, Devprayag, the hands that lift you, and Haridwar with four times that a finger on the sky turns | Published and **approved 2027-01-01** ([record](#f2-record)) |
-| F3. The film: down the plain | A lamp from Haridwar, the wide river, Shantanu and Ganga, Hastinapura with three times, and Sita's crossing | Published 2027-01-01, liked, and corrected the same day. **The corrections wait for the owner's word** ([record](#f3-record)) |
-| F4 and on. The rest of the film | From Prayag on, in the same style | Not started |
+| F3. The film: down the plain | A lamp from Haridwar, the wide river, Shantanu and Ganga, Hastinapura with three times, and Sita's crossing | Published, corrected and **approved 2027-01-01** ([record](#f3-record)) |
+| F4. The film: Prayag | The brown and the green water meet, Rama hears them, he and Sita fly home, King Harsha gives everything away, the city of tents, and the bath at dawn | Published 2027-01-01. **Waits for the owner's word** ([record](#f4-record)) |
+| F5 and on. The rest of the film | From Prayag to the sea, in the same style, one stretch per thread. Kashi is next | Go given 2027-01-01. Starts after the word on F4 |
 | M2. The whole journey | From Vamana's toe to Gangasagar and below | Not started |
 | M3. The time slider | Three stretches of time, the changing land, Kali's sky | Not started |
 | M4. The scriptures along her | Ramayana, Mahabharata, Bhagavatam, the Puranas' tirthas, and the saints | Not started |
@@ -57,7 +58,13 @@ What the owner asked for on 2026-12-29, in their words: "a whole ass movie", wit
 | Hastinapura: the river came | 315 to 327 | Early in Kali yuga, the age we still live in, the river took the city. | Bhagavatam 9.22.40, Lal's excavation report |
 | Hastinapura: today | 327 to 343 | Today, still in Kali yuga, a mound is left of it. She has moved away. | Meerut gazetteer, Lal's report |
 | Sita asks her | 343 to 376 | In the middle of the river Sita asks Ganga: bring us home. | Ayodhya Kanda 52.80 to 52.86 |
-| The crossing today | 376 to 388 | People say that Rama crossed here. A platform marks the spot. | The district's page, as tradition |
+| The crossing today | 376 to 389 | People say that Rama crossed here. A platform marks the spot. | The district's page, as tradition |
+| Prayag | 389 to 409 | Here the two rivers meet. The place is called Prayag. | The district's page, Allahabad gazetteer |
+| The sound of two waters | 409 to 428 | "Listen," says Rama. "Two waters strike each other. We are there." | Ayodhya Kanda 54.2 to 54.25 |
+| Home through the sky | 428 to 448 | "Look, Sita," says Rama. "There is Ganga, who goes by three paths." | Yuddha Kanda 123.1, 123.51 and 124.1 |
+| The king who gave everything | 448 to 469 | At last he gives his crown, and begs an old garment from his sister. | Hwui Li, Xuanzang, Allahabad gazetteer |
+| A city of tents | 469 to 487 | Every winter, in the month of Magha, people come to live here and bathe each day. | Allahabad gazetteer, Press Information Bureau 2025, Newslaundry |
+| Where three meet | 487 to 507 | A third river joins them here, people say, and nobody sees her: Sarasvati. | The district's page, as tradition |
 
 **How it is made.** There are no picture files. The phone paints every drawing itself from our code (`src/film/plates.ts`), and then only moves them. The film is a function of one number, the second it is at, so a finger can move it either way. The moments are records in `records/opening/`, in the same format as all others, with seconds of film where the river has kilometres.
 
@@ -132,6 +139,26 @@ The stretch was chosen by us: from Haridwar down the plain to Shringaverapura, j
 - How many gharials live in her today, and how far from the mound she flows today: the sources are of 1908 and 1904.
 - The year 1929 of the Mahabharata edition is from the Archive's title, not from its title page.
 
+### F4 record
+
+The stretch was chosen by us: Prayag alone, from the two colours of the water to the bath at dawn. It ends there because three become one, and the next natural place is Kashi. The film is now 507 seconds. Prayag has three times to choose: Treta yuga (Rama's time), Kali yuga 1,400 years ago, Kali yuga today. The flight home answers Sita's prayer in the boat; that joining is ours, and its record says so.
+
+**Verified, and how**
+
+- Every verse shown, pages 184 to 187 of Hwui Li, pages 233 and 234 of Xuanzang, and pages 69, 70, 156, 166 and 199 of the gazetteer: on page images. The government's paper on the Kumbh of 2025 and the report on the deaths of 29 January 2025: on their own pages.
+- That the pictures move while she carries, in all six scenes, and that no words lie over others at each new moment in both languages and three sizes: by browser tests.
+- That nothing pops in and the joins are soft: by measuring the picture at every tenth of a second of the stretch in small parts, and by strips of frames. Looked at on the phone size and at 720x405, and played from the built site in parts in both languages.
+- That the voices made here stay far below the limit of loudness: by recording all 507 seconds without a loudspeaker. The recorded river is not in that measurement.
+
+**Not verified**
+
+- **How smooth it is on the Galaxy F16.** The heaviest new scene is the city of tents: about 500 small drawings in one picture, twice as many as any scene before, and about 870 for the three seconds in which it melts into the dawn.
+- **How it sounds.** Nobody has listened to it.
+- The new Bengali has been read by no one but its writer.
+- The BBC's own count of the dead was read only as Newslaundry names it.
+- How old the Kumbh at Prayag is, and what the texts say of the Sarasvati there. Not looked into, and the records say so.
+- Left out for now: Akbar's own time at Prayag, the undying tree in the fort, the pillar, and 1857. They can come as more times of this place.
+
 ### Corrections after F3
 
 Asked for by the owner on 2027-01-01, for the whole film: softer changes between scenes, words that come without a touch, sound that fits each scene, no words over other words, and that the visitor is guided.
@@ -145,6 +172,8 @@ Asked for by the owner on 2027-01-01, for the whole film: softer changes between
 
 **Verified, and how:** the changes by measuring the picture at every tenth of a second of the film, before and after, as a whole and in small parts, and by looking at strips of every join on the phone size and its middle at 720x405. That no words cover others at the beginning and the end, in both languages and three screen sizes, by a browser test. That names and lines come without a touch, by a browser test. That no moment of silence between lines is longer than 13 seconds, by a unit test. That the voices made here stay below the limit of loudness, by recording all 376 seconds without a loudspeaker; the recorded river is not in that measurement.
 
+Approved by the owner on 2027-01-01, with F3.
+
 **Not verified:** how the sound feels, because nobody has listened to it yet. How smooth the joins are on the Galaxy F16: for two to five seconds the phone draws two pictures at once. The new Bengali has been read by no one but its writer.
 
 ## What it tells
@@ -156,14 +185,14 @@ Asked for by the owner on 2027-01-01, for the whole film: softer changes between
 
 **A journey through places and through time, both.** The owner said so again on 2027-01-01, for the stretches to come. A story is tied to its place where the place is known. Where the place is only handed down or guessed, it is shown there and says so. Where nobody knows the place, it still has its scene, without one (`place: unknown` in its record, as for Jahnu and Shantanu).
 
-**Yugas.** The owner, 2027-01-01: Hastinapura, the Ramayana and the present are different yugas. "One can choose a yuga and the story will smoothly go there and restart again and then come back to present", and "not manually". Built the same day, and waiting for the owner's word:
+**Yugas.** The owner, 2027-01-01: Hastinapura, the Ramayana and the present are different yugas. "One can choose a yuga and the story will smoothly go there and restart again and then come back to present", and "not manually". Built the same day and approved ("Yes, this is the way"):
 
-- Today is home. At Haridwar, Hastinapura and Shringaverapura the film arrives today, and a small moon stands for each time. Under it stand its yuga and which part of it, because today is Kali yuga too (owner, 2027-01-01): Dvapara in its last days, Kali in 1854, Kali today; Dvapara, Kali in its early days, Kali today; Treta, Kali today.
+- Today is home. At Haridwar, Hastinapura, Shringaverapura and Prayag the film arrives today, and a small moon stands for each time. Under it stand its yuga and which part of it, because today is Kali yuga too (owner, 2027-01-01): Dvapara in its last days, Kali in 1854, Kali today; Dvapara, Kali in its early days, Kali today; Treta, Kali today; and at Prayag Treta, Kali 1,400 years ago, Kali today.
 - One tap, and days and nights fly by over the picture while it melts into that time. The story plays from its beginning. When it is over the film comes back to today by itself. The same tap starts the story again.
 - Who chooses nothing is taken through the times in order, in the same way. This was our recommended answer to the one open question, not yet confirmed by the owner.
 - The phone's screen does not go dark while the film is open (owner, 2027-01-01), by the browser's own wake lock. It asks nothing. Ten minutes after the last touch or movement it lets go, and a phone that saves its battery may refuse.
 - Dragging the sky to change the time is gone. A sideways finger looks around there, as everywhere.
-- The film is 388 seconds long now. After Sita's prayer it returns to today's Shringverpur, a new moment.
+- After Sita's prayer it returns to today's Shringverpur, a new moment.
 - Which yuga each story belongs to was read on page images of the Bhagavatam: 9.10.52 (Rama, Treta), 1.4.14 with 9.22.21 (Shantanu, Dvapara), 12.2.33 with 3.4.33 to 3.4.36 (Vidura, when Dvapara has just ended). The stories before Haridwar carry no yuga, because we have not read one for them.
 - Not verified: how it feels and runs on the owner's phone, and the platform at Shringverpur, which we know from the district's page in words only.
 

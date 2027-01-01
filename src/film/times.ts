@@ -8,9 +8,12 @@ export const HASTINAPURA: Place = { from: 302, opens: 231, closes: 340.6, wipes:
   { id: 'never-ask', from: 238.6, to: 314, start: 240.2 }, { id: 'the-river-takes-the-city', from: 315.5, to: 326, start: 317.2 }, { id: 'the-mound-today', from: 327.5, to: 340.6, start: 329.2 }] };
 const SHRINGAVERAPURA: Place = { from: 343.5, opens: 341, closes: 388, wipes: [], ages: [
   { id: 'sita-asks', from: 343.5, to: 376.5, start: 345 }, { id: 'shringverpur-today', from: 376.6, to: 388, start: 380.6 }] };
-export const PLACES: readonly Place[] = [HARIDWAR, HASTINAPURA, SHRINGAVERAPURA];
+const PRAYAG: Place = { from: 408.9, opens: 392, closes: 507, wipes: [], ages: [
+  { id: 'the-sound-of-two-waters', from: 408.9, to: 445.3, start: 410.6 }, { id: 'harsha-gives', from: 447.9, to: 466.5, start: 449.6 }, { id: 'city-of-tents', from: 469.1, to: 507, start: 470.8 }] };
+export const PLACES: readonly Place[] = [HARIDWAR, HASTINAPURA, SHRINGAVERAPURA, PRAYAG];
 /** Where the film goes to another time by itself, so many days and nights fly by. */
-export const RUNS: readonly { from: number; to: number; back: boolean }[] = [{ from: 153.4, to: 158.6, back: true }, { from: 236, to: 241, back: true }, { from: 340.6, to: 345, back: true }, { from: 375.8, to: 380.4, back: false }];
+export const RUNS: readonly { from: number; to: number; back: boolean }[] = [{ from: 153.4, to: 158.6, back: true }, { from: 236, to: 241, back: true }, { from: 340.6, to: 345, back: true }, { from: 375.8, to: 380.4, back: false },
+  { from: 406.4, to: 411.4, back: true }, { from: 445.4, to: 450.4, back: false }, { from: 466.6, to: 471.6, back: false }];
 
 /** The place with several times where the film is now. There a time can be chosen. */
 export const placeAt = (s: number): Place | undefined => PLACES.find((x) => s >= x.opens && s <= x.closes);

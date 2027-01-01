@@ -40,6 +40,7 @@ describe('the film', () => {
     expect([152, 164, 176, 190, 203].map(timeAt)).toEqual([2, 0, 1, 2, 2]);
     expect([233, 250, 321, 333].map(timeAt)).toEqual([2, 0, 1, 2]);
     expect([342, 360, 384].map(timeAt)).toEqual([1, 0, 1]);
+    expect([400, 415, 440, 460, 480, 500].map(timeAt)).toEqual([2, 0, 0, 1, 2, 2]);
     expect(timeAt(100)).toBe(-1); expect(timeAt(215)).toBe(-1);
     for (const place of PLACES) place.ages.forEach((x, i) => {
       expect(timeAt(x.start)).toBe(i); expect(x.start).toBeLessThan(x.to);

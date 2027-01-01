@@ -1,0 +1,275 @@
+{
+  "id": "the-sound-of-two-waters",
+  "kind": "event",
+  "at": 415.6,
+  "from": 408.9,
+  "said": [
+    414.4,
+    419.2
+  ],
+  "name": {
+    "en": "The sound of two waters",
+    "bn": "দুই জলের শব্দ"
+  },
+  "line": {
+    "en": "“Listen,” says Rama. “Two waters strike each other. We are there.”",
+    "bn": "রাম বললেন, শোনো, দুই জল ধাক্কা খাচ্ছে। আমরা এসে গেছি।"
+  },
+  "lines": [
+    {
+      "said": [
+        409.8,
+        413.9
+      ],
+      "line": {
+        "en": "Rama, Sita and Lakshmana have walked through the great forest all day.",
+        "bn": "রাম, সীতা আর লক্ষ্মণ সারাদিন বিরাট বনের মধ্যে দিয়ে হেঁটেছেন।"
+      }
+    },
+    {
+      "said": [
+        419.7,
+        423.7
+      ],
+      "line": {
+        "en": "The smoke is from the home of Bharadvaja, a sage. He takes them in.",
+        "bn": "ধোঁয়া উঠছে ভরদ্বাজ মুনির আশ্রম থেকে। তিনি তাঁদের আশ্রয় দিলেন।"
+      }
+    },
+    {
+      "said": [
+        424,
+        427.8
+      ],
+      "line": {
+        "en": "“Stay with me,” he says. But home is still too near.",
+        "bn": "মুনি বললেন, এখানেই থাকো। কিন্তু অযোধ্যা যে বড় কাছে।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "sound",
+      "kind": "shastra",
+      "name": {
+        "en": "The sound",
+        "bn": "শব্দ"
+      },
+      "says": {
+        "en": "“We have surely come to where Ganga and Yamuna meet,” says Rama, “for I hear water beating on water.”",
+        "bn": "রাম বললেন, “নিশ্চয় গঙ্গা-যমুনার মোহনায় এসে গেছি। জলে জল ঘষার শব্দ শুনছি।”"
+      }
+    },
+    {
+      "id": "rama",
+      "kind": "shastra",
+      "name": {
+        "en": "Rama",
+        "bn": "রাম"
+      },
+      "says": {
+        "en": "He sees the smoke, and knows that a sage is near.",
+        "bn": "ধোঁয়া দেখেই বুঝলেন, কাছেই কোনও মুনি আছেন।"
+      }
+    },
+    {
+      "id": "sita",
+      "kind": "shastra",
+      "name": {
+        "en": "Sita",
+        "bn": "সীতা"
+      },
+      "says": {
+        "en": "She has slept under a great tree, and walked since sunrise.",
+        "bn": "রাত কেটেছে বড় একটা গাছের তলায়। ভোর থেকে হাঁটছেন।"
+      }
+    },
+    {
+      "id": "lakshmana",
+      "kind": "shastra",
+      "name": {
+        "en": "Lakshmana",
+        "bn": "লক্ষ্মণ"
+      },
+      "says": {
+        "en": "Rama’s brother. It is to him that Rama says: listen.",
+        "bn": "রামের ভাই। রাম তাঁকেই বললেন, শোনো।"
+      }
+    },
+    {
+      "id": "deer",
+      "kind": "shastra",
+      "name": {
+        "en": "Deer",
+        "bn": "হরিণ"
+      },
+      "says": {
+        "en": "They start up when people with bows come near.",
+        "bn": "ধনুক হাতে মানুষ দেখে চমকে ওঠে।"
+      }
+    },
+    {
+      "id": "ashram",
+      "kind": "shastra",
+      "name": {
+        "en": "The home of Bharadvaja",
+        "bn": "ভরদ্বাজের আশ্রম"
+      },
+      "says": {
+        "en": "The fire is lit, his pupils sit round him. Three guests come at dusk.",
+        "bn": "আগুন জ্বলছে, শিষ্যেরা ঘিরে বসে। সন্ধেবেলা এলেন তিন অতিথি।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "The night after the crossing they slept under a great tree. In the morning they went on through the forest, to where Ganga and Yamuna meet.",
+      "When the sun hung low, Rama saw smoke. That must be the fire of a sage, he said. And listen: water beating on water. We have come to the meeting of the two rivers.",
+      "It was the home of Bharadvaja. He gave them food and a place to sleep, and asked them to stay for all the years of the forest. Rama said no. The people of his city were too near, and would come to see him and Sita. So the sage told them of a hill further on, Chitrakuta."
+    ],
+    "bn": [
+      "নদী পার হয়ে সেই রাতটা তাঁরা কাটালেন একটা বড় গাছের তলায়। সকালে আবার বনের পথ, গঙ্গা আর যমুনা যেখানে মেলে সেই দিকে।",
+      "সূর্য যখন ঢলে পড়েছে, রাম ধোঁয়া দেখতে পেলেন। বললেন, নিশ্চয় কোনও মুনির আগুন। আর শোনো, জলে জল ধাক্কা খাচ্ছে। আমরা দুই নদীর মোহনায় এসে গেছি।",
+      "সেটা ভরদ্বাজের আশ্রম। তিনি খেতে দিলেন, শোবার জায়গা দিলেন, আর বললেন, বনবাসের সব বছর এখানেই থাকো। রাম রাজি হলেন না। নিজের শহর বড় কাছে, লোকে তাঁকে আর সীতাকে দেখতে চলে আসবে। মুনি তখন আরও দূরের এক পাহাড়ের কথা বললেন, চিত্রকূট।"
+    ]
+  },
+  "withoutHer": "Rama knows where he is by the sound of her water against the Yamuna’s.",
+  "place": {
+    "world": "earth",
+    "lat": 25.43,
+    "lon": 81.88
+  },
+  "time": {
+    "stretch": "before-kali",
+    "after": "sita-asks",
+    "before": "never-ask"
+  },
+  "people": [
+    "rama",
+    "sita",
+    "lakshmana",
+    "bharadvaja",
+    "ganga",
+    "yamuna"
+  ],
+  "claims": [
+    {
+      "kind": "shastra",
+      "verse": "यत्र भागीरथीं गङ्गां यमुनाभिप्रवर्तते ।\nजग्मुस्तं देशमुद्दिश्य विगाह्य सुमहद्वनम् ॥ २ ॥",
+      "says": {
+        "en": "They entered the great forest and went towards the place where the Yamuna runs to Bhagirathi Ganga.",
+        "bn": "বিরাট বনে ঢুকে তাঁরা চললেন সেই দিকে, যেখানে যমুনা ভাগীরথী গঙ্গার দিকে ছুটে যায়।"
+      },
+      "source": {
+        "id": "ramayana-1888",
+        "ref": {
+          "en": "Valmiki Ramayana, Ayodhya Kanda 54.2, numbered as in the Nirnaya Sagar Press edition, Bombay 1888",
+          "bn": "বাল্মীকি রামায়ণ, অযোধ্যাকাণ্ড ৫৪.২, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৮৮৮) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/tbad-ramayana-purva-khanda-part-1-tilaka-rama-valmiki-k/page/n327"
+      }
+    },
+    {
+      "kind": "shastra",
+      "verse": "प्रयागमभितः पश्य सौमित्रे धूममुत्तमम् ।\nअग्नेर्भगवतः केतुं मन्ये संनिहितो मुनिः ॥ ५ ॥\nनूनं प्राप्ताः स्म संभेदं गङ्गायमुनयोर्वयम् ।\nतथाहि श्रूयते शब्दो वारिणोर्वारिघर्षजः ॥ ६ ॥",
+      "says": {
+        "en": "See, Lakshmana, the smoke rising near Prayag, the banner of holy Fire. I think the sage is at home. We have surely come to the meeting of Ganga and Yamuna, for one hears the sound of water beating on water.",
+        "bn": "দেখো লক্ষ্মণ, প্রয়াগের কাছে ধোঁয়া উঠছে, অগ্নিদেবের পতাকা। মনে হয় মুনি কাছেই আছেন। নিশ্চয় আমরা গঙ্গা-যমুনার মোহনায় এসেছি, কারণ জলে জল ঘষার শব্দ শোনা যাচ্ছে।"
+      },
+      "source": {
+        "id": "ramayana-1888",
+        "ref": {
+          "en": "Valmiki Ramayana, Ayodhya Kanda 54.5 and 54.6, numbered as in the Nirnaya Sagar Press edition, Bombay 1888",
+          "bn": "বাল্মীকি রামায়ণ, অযোধ্যাকাণ্ড ৫৪.৫ ও ৫৪.৬, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৮৮৮) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/tbad-ramayana-purva-khanda-part-1-tilaka-rama-valmiki-k/page/n327"
+      }
+    },
+    {
+      "kind": "shastra",
+      "verse": "धन्विनौ तौ सुखं गत्वा लम्बमाने दिवाकरे ।\nगङ्गायमुनयोः संधौ प्रापतुर्निलयं मुनेः ॥ ८ ॥",
+      "says": {
+        "en": "When the sun hung low, the two archers reached the sage’s home at the meeting of Ganga and Yamuna.",
+        "bn": "সূর্য যখন ঢলে পড়েছে, দুই ধনুর্ধর গঙ্গা-যমুনার মোহনায় মুনির আশ্রমে পৌঁছলেন।"
+      },
+      "source": {
+        "id": "ramayana-1888",
+        "ref": {
+          "en": "Valmiki Ramayana, Ayodhya Kanda 54.8, numbered as in the Nirnaya Sagar Press edition, Bombay 1888",
+          "bn": "বাল্মীকি রামায়ণ, অযোধ্যাকাণ্ড ৫৪.৮, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৮৮৮) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/tbad-ramayana-purva-khanda-part-1-tilaka-rama-valmiki-k/page/n327"
+      }
+    },
+    {
+      "kind": "shastra",
+      "verse": "अवकाशो विविक्तोऽयं महानद्योः समागमे ।\nपुण्यश्च रमणीयश्च वसत्विह भवान्सुखम् ॥ २२ ॥",
+      "says": {
+        "en": "This place where the two great rivers meet is quiet, holy and lovely. Live here in comfort, says the sage. In the next verses Rama says why he cannot.",
+        "bn": "দুই মহানদীর এই মিলনস্থল নির্জন, পবিত্র আর সুন্দর। এখানে সুখে থাকো, বললেন মুনি। পরের শ্লোকগুলোয় রাম বলেন, কেন তা হবে না।"
+      },
+      "source": {
+        "id": "ramayana-1888",
+        "ref": {
+          "en": "Valmiki Ramayana, Ayodhya Kanda 54.22 to 54.25, numbered as in the Nirnaya Sagar Press edition, Bombay 1888",
+          "bn": "বাল্মীকি রামায়ণ, অযোধ্যাকাণ্ড ৫৪.২২ থেকে ৫৪.২৫, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৮৮৮) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/tbad-ramayana-purva-khanda-part-1-tilaka-rama-valmiki-k/page/n328"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "The district’s page shows the home of Bharadvaja in today’s Colonelganj, inside the city.",
+        "bn": "জেলার পাতায় ভরদ্বাজের আশ্রম বলা হয়েছে আজকের কর্নেলগঞ্জে, শহরের ভেতরে।"
+      },
+      "source": {
+        "id": "prayagraj-places",
+        "ref": {
+          "en": "District Prayagraj, Government of Uttar Pradesh, “Places of Interest”",
+          "bn": "প্রয়াগরাজ জেলা, উত্তরপ্রদেশ সরকার, “Places of Interest”"
+        },
+        "url": "https://prayagraj.nic.in/places-of-interest/"
+      }
+    },
+    {
+      "kind": "shastra",
+      "verse": "त्रेतायां वर्तमानायां कालः कृतसमोऽभवत् ।\nरामे राजनि धर्मज्ञे सर्वभूतसुखावहे ॥ ५२ ॥",
+      "says": {
+        "en": "It was Treta, but while Rama was king the time became like Krita, the first and best age.",
+        "bn": "তখন ত্রেতা চলছে, কিন্তু রাম রাজা হওয়ায় সময়টা হয়ে উঠল কৃতযুগের মতো, চার যুগের প্রথম আর সেরা যুগ।"
+      },
+      "source": {
+        "id": "bhagavata-1950",
+        "ref": {
+          "en": "Bhagavatam 9.10.52, numbered as in the Nirnaya Sagar Press edition, Bombay 1950",
+          "bn": "ভাগবত ৯.১০.৫২, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৯৫০) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/sidc-shrimad-bhagavata-mahapurana-shridhari-tika-shridh/page/n870"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Where the sage lived in the land of today. The rivers have moved, and the text gives no more than that it was where they meet.",
+    "bn": "আজকের মাটিতে মুনির আশ্রম ঠিক কোথায় ছিল। নদী সরে গেছে, আর মূল বইয়ে শুধু আছে, দুই নদীর মোহনায়।"
+  },
+  "ours": {
+    "en": "The trees, the huts, the fireflies, and that the waters shine when they are heard. The line on the picture is our short form of two verses. In the text the smoke comes before the sound.",
+    "bn": "গাছ, কুঁড়েঘর, জোনাকি, আর শব্দের সঙ্গে জলের ঝিলিক আমাদের আঁকা। ছবির লাইনটা দুটো শ্লোকের ছোট রূপ। মূল বইয়ে আগে ধোঁয়া, তারপর শব্দ।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Treta yuga",
+      "bn": "ত্রেতা যুগ"
+    },
+    "when": {
+      "en": "Rama’s time",
+      "bn": "রামের কাল"
+    },
+    "go": {
+      "en": "Back to Treta yuga, the second age.",
+      "bn": "ফিরে চলা ত্রেতায়, দ্বিতীয় যুগে।"
+    }
+  }
+}

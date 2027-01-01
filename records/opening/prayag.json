@@ -1,0 +1,154 @@
+{
+  "id": "prayag",
+  "kind": "place",
+  "at": 402,
+  "from": 388.8,
+  "said": [
+    399.8,
+    404.6
+  ],
+  "name": {
+    "en": "Prayag",
+    "bn": "প্রয়াগ"
+  },
+  "line": {
+    "en": "Here the two rivers meet. The place is called Prayag.",
+    "bn": "এখানে দুই নদী মেলে। জায়গাটার নাম প্রয়াগ।"
+  },
+  "lines": [
+    {
+      "said": [
+        390.2,
+        394.6
+      ],
+      "line": {
+        "en": "The brown water is Ganga. The green water ahead is another great river, the Yamuna.",
+        "bn": "ঘোলা জলটা গঙ্গা। সামনের সবুজ জল আর এক বড় নদী, যমুনা।"
+      }
+    },
+    {
+      "said": [
+        395,
+        399.2
+      ],
+      "line": {
+        "en": "The red fort on the point was built by Akbar, a Mughal emperor.",
+        "bn": "মোহনার লাল কেল্লাটা মোগল সম্রাট আকবরের তৈরি।"
+      }
+    },
+    {
+      "said": [
+        405,
+        408.7
+      ],
+      "line": {
+        "en": "Now back to Treta yuga, to the day after Rama crossed.",
+        "bn": "এবার ত্রেতা যুগে, রাম নদী পার হওয়ার পরের দিনে।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "waters",
+      "kind": "tradition",
+      "name": {
+        "en": "Two colours",
+        "bn": "দুই রং"
+      },
+      "says": {
+        "en": "Brown Ganga and green Yamuna. They run side by side before they mix.",
+        "bn": "ঘোলা গঙ্গা আর সবুজ যমুনা। মিশে যাওয়ার আগে পাশাপাশি চলে।"
+      }
+    },
+    {
+      "id": "fort",
+      "kind": "history",
+      "name": {
+        "en": "Akbar’s fort",
+        "bn": "আকবরের কেল্লা"
+      },
+      "says": {
+        "en": "Akbar had it built in the 1570s and 1580s. It still stands.",
+        "bn": "১৫৭০ আর ১৫৮০-র দশকে আকবর এটা বানান। আজও আছে।"
+      }
+    },
+    {
+      "id": "boats",
+      "name": {
+        "en": "Boats to the meeting",
+        "bn": "মোহনার নৌকো"
+      },
+      "says": {
+        "en": "They take people out to where the waters touch. We drew them.",
+        "bn": "দুই জল যেখানে মেশে, সেখানে মানুষকে নিয়ে যায়। আমাদের আঁকা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Two great rivers come together here. Ganga is brown, the Yamuna is green, and for a while you can see both in one river.",
+      "The place is called Prayag. The city beside it is Prayagraj, which many still call Allahabad.",
+      "On the point of land stands a fort of the Mughal emperor Akbar. Boats take people from its foot to the place where the waters touch."
+    ],
+    "bn": [
+      "এখানে দুটো বড় নদী এক হয়। গঙ্গা ঘোলা, যমুনা সবুজ। কিছুটা পথ একই নদীতে দুটো রংই দেখা যায়।",
+      "জায়গাটার নাম প্রয়াগ। পাশের শহর প্রয়াগরাজ, অনেকে এখনও এলাহাবাদ বলেন।",
+      "মোহনার মাথায় মোগল সম্রাট আকবরের কেল্লা। তার তলা থেকে নৌকো মানুষকে নিয়ে যায়, যেখানে দুই জল মেশে।"
+    ]
+  },
+  "withoutHer": "Prayag is the place where the Yamuna comes into Ganga.",
+  "place": {
+    "world": "earth",
+    "lat": 25.43,
+    "lon": 81.88
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "ganga",
+    "yamuna",
+    "akbar"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "The district’s own page says that the brown water of Ganga meets the green water of the Yamuna here, and with them the Sarasvati, who is not seen.",
+        "bn": "জেলার নিজস্ব পাতায় আছে: এখানে গঙ্গার ঘোলা জল যমুনার সবুজ জলের সঙ্গে মেশে, আর তার সঙ্গে সরস্বতী, যাঁকে দেখা যায় না।"
+      },
+      "source": {
+        "id": "prayagraj-places",
+        "ref": {
+          "en": "District Prayagraj, Government of Uttar Pradesh, “Places of Interest”",
+          "bn": "প্রয়াগরাজ জেলা, উত্তরপ্রদেশ সরকার, “Places of Interest”"
+        },
+        "url": "https://prayagraj.nic.in/places-of-interest/"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The old historians do not agree on the year of the fort. Badaoni says that Akbar laid its foundations in 1575, Nizam-ud-din that he ordered a city and a fort here in 1584. The district’s page gives 1583.",
+        "bn": "কেল্লার সাল নিয়ে পুরনো ইতিহাসকারেরা একমত নন। বদাউনির মতে আকবর ভিত গাঁথেন ১৫৭৫ সালে। নিজামউদ্দিন বলেন, ১৫৮৪ সালে তিনি এখানে শহর আর কেল্লা বানাতে হুকুম দেন। জেলার পাতায় আছে ১৫৮৩।"
+      },
+      "source": {
+        "id": "allahabad-1911",
+        "ref": {
+          "en": "Allahabad: a Gazetteer, 1911, page 166",
+          "bn": "এলাহাবাদ গেজেটিয়ার, ১৯১১, পৃষ্ঠা ১৬৬"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.47985/page/n176"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How far the two colours can be told apart changes with the season. We have not read a measurement of it.",
+    "bn": "দুটো রং কত দূর পর্যন্ত আলাদা দেখা যায়, তা ঋতুর সঙ্গে বদলায়। এর কোনও মাপ আমরা পড়িনি।"
+  },
+  "ours": {
+    "en": "The shape of the land, of the fort and of the boats, the birds, and how sharply the two colours stand apart.",
+    "bn": "ডাঙা, কেল্লা আর নৌকোর চেহারা, পাখি, আর দুই রঙের এমন স্পষ্ট তফাত আমাদের আঁকা।"
+  },
+  "media": []
+}
