@@ -1,6 +1,6 @@
 # Plan
 
-Last updated 2027-01-01. **Status: on 2026-12-29 the owner chose a film that the visitor moves, and on 2027-01-01 had its opening, F1, built, put live and approved it: "its good now bro", "this vibe only". The film is now the whole site. F2, from the chariot to Haridwar, was published and approved the same day: "Man I love thissss". F3, down the plain to Sita's crossing, with its corrections and the choice of yugas, was approved the same day: "Yes, this is the way", and with it the go for the rest of the journey, in more than one thread. F4, Prayag, and the new background sound of the whole film were approved the same day. F5, Kashi, was approved the same day: "The Kashi looks good now". F6, Patna, is published the same day and waits for the owner's word.** Where [The film](#the-film) and an older part of this page differ, the film holds.
+Last updated 2027-01-01. **Status: on 2026-12-29 the owner chose a film that the visitor moves, and on 2027-01-01 had its opening, F1, built, put live and approved it: "its good now bro", "this vibe only". The film is now the whole site. F2, from the chariot to Haridwar, was published and approved the same day: "Man I love thissss". F3, down the plain to Sita's crossing, with its corrections and the choice of yugas, was approved the same day: "Yes, this is the way", and with it the go for the rest of the journey, in more than one thread. F4, Prayag, and the new background sound of the whole film were approved the same day. F5, Kashi, was approved the same day: "The Kashi looks good now". F6, Patna, is published the same day, and the owner gave the word to go on with the short stretch after it. F7, that stretch, from Jahnu's rock to where she parts, is published the same day and waits for the owner's word.** Where [The film](#the-film) and an older part of this page differ, the film holds.
 
 | Milestone | What you can open on your phone | Status |
 |---|---|---|
@@ -11,8 +11,9 @@ Last updated 2027-01-01. **Status: on 2026-12-29 the owner chose a film that the
 | F3. The film: down the plain | A lamp from Haridwar, the wide river, Shantanu and Ganga, Hastinapura with three times, and Sita's crossing | Published, corrected and **approved 2027-01-01** ([record](#f3-record)) |
 | F4. The film: Prayag | The brown and the green water meet, Rama hears them, he and Sita fly home, King Harsha gives everything away, the city of tents, and the bath at dawn | Published and **approved 2027-01-01** ([record](#f4-record)) |
 | F5. The film: Kashi | The curve of ghats at dawn, King Harishchandra at the burning ground, Kabir on the dark steps, the poet for whom she climbed, the fires of Manikarnika, and the night of the lamps | Published 2027-01-01. The owner: "The stories feel rushed. The first 3. The modern world is OK". The three old stories were then given two to three times their length, and approved the same day: "The Kashi looks good now" ([record](#f5-record)) |
-| F6. The film: Patna | On from Kashi, the Buddha crosses her, Ashoka sends his daughter and a branch of the great tree down her, the opium boats, and Chhath from evening to sunrise | Published 2027-01-01, waits for the owner's word ([record](#f6-record)) |
-| F7 and on. The rest of the film | From Patna to the sea, in the same style, one stretch per thread. Bengal gets several ([what the owner wants there](#bengal-in-the-film)) | Go for the whole way given 2027-01-01. Each stretch starts on the owner's word |
+| F6. The film: Patna | On from Kashi, the Buddha crosses her, Ashoka sends his daughter and a branch of the great tree down her, the opium boats, and Chhath from evening to sunrise | Published 2027-01-01. Asked whether Patna is good or what comes next, the owner answered "Do the short stretch" (spelling mended), and said nothing on Patna itself ([record](#f6-record)) |
+| F7. The film: where she parts | Jahnu's rock at Sultanganj, the people who carry her water to Deoghar, the sage Padma whom she followed by mistake, how her great stream went to the east, Farakka, and the first evening of Bengal | Published 2027-01-01, waits for the owner's word ([record](#f7-record)) |
+| F8 and on. The rest of the film | From the beginning of Bengal to the sea, in the same style, one stretch per thread. Bengal gets several ([what the owner wants there](#bengal-in-the-film)) | Go for the whole way given 2027-01-01. Each stretch starts on the owner's word |
 | M2. The whole journey | From Vamana's toe to Gangasagar and below | Not started |
 | M3. The time slider | Three stretches of time, the changing land, Kali's sky | Not started |
 | M4. The scriptures along her | Ramayana, Mahabharata, Bhagavatam, the Puranas' tirthas, and the saints | Not started |
@@ -78,6 +79,13 @@ What the owner asked for on 2026-12-29, in their words: "a whole ass movie", wit
 | A king sends his daughter and a tree | 830 to 901 | Ashoka's remorse, Sanghamitta's farewell, the branch that parts by itself, the ship, and the king in the sea to his neck. | Mahavamsa 18 and 19 |
 | The opium boats | 901 to 940 | The Company's store at Patna, the boys on the racks, and the fleet with its drum. | Hooker, Broomhall, MIT |
 | Chhath, for the Sun | 940 to 986 | The offering to the setting Sun, lamps under the sugar cane, and the offering to the rising Sun. | Akashvani News and Bihar Tourism |
+| Jahnu's rock | 986 to 1010 | In the rains, a rock with a temple stands in her. Long ago somebody cut her figure into it. She leans. | Cunningham 1882, Bhagalpur gazetteer 1911 |
+| They carry her away on foot | 1010 to 1030 | Pots on yokes, saffron, barefoot to Shiva at Deoghar. | Bihar Tourism, Deoghar District |
+| Here she parts in two | 1030 to 1044 | The eye goes up. The wide arm goes east, the narrow one south. Why two? | Murshidabad gazetteer 1914, Eaton 1993 |
+| She follows the wrong man | 1044 to 1096 | She takes the sage Padma for Bhagiratha. He looks round, and there is only dry earth. He calls, and she comes back. | Ramayana of Krittibas |
+| Her great stream turns east | 1096 to 1118 | Flood after flood, the bed in the south fills with silt, and the stream breaks away. | Eaton 1993, Oldham and Tavernier in the gazetteer of 1914 |
+| The barrage at Farakka | 1118 to 1134 | Gates across her, a canal to the old bed, and two countries that need one water. | Prothom Alo, PTI, Adda247 |
+| Into Bengal | 1134 to 1150 | South on the old bed, palms and straw roofs, and evening. The journey rests. | Eaton 1993 |
 
 **How it is made.** There are no picture files. The phone paints every drawing itself from our code (`src/film/plates.ts`), and then only moves them. The film is a function of one number, the second it is at, so a finger can move it either way. The moments are records in `records/opening/`, in the same format as all others, with seconds of film where the river has kilometres.
 
@@ -229,7 +237,29 @@ The stretch was chosen by us: from Kashi to Patna, and there four times of one p
 
 **Left out for now**, and to be told: Megasthenes, Chandragupta and Chanakya, Guru Gobind Singh, who was born at Patna, Ganga's meeting with the Gandak and the elephant and the crocodile of Sonepur, the floods of Bihar, the bridges, and the state of her water here.
 
-**What could come next** (proposed): Jahnu's rock at Sultanganj and the water that pilgrims carry on foot, the dolphins, and the place where her main water turns away to the Padma. Then Bengal.
+**What came next** (F7): Jahnu's rock at Sultanganj and the water that pilgrims carry on foot, the dolphins, and the place where her main water turns away to the Padma. Then Bengal.
+
+### F7 record
+
+On 2027-01-01 the owner answered our proposal with "Do the short stretch" (spelling mended). It goes from Patna to the beginning of Bengal and is 164 seconds long; the film is now 1,150 seconds, a little over 19 minutes. Where she parts there are three times: before Rama, about 500 years ago, and today. The story of Krittibas has 50 seconds. No yuga is named for it, because none was read in the poem; the two others are in Kali yuga.
+
+**Verified, and how**
+
+- What Cunningham, the two gazetteers and Krittibas say: on page images. What Eaton, Bihar Tourism, Deoghar District, Prothom Alo, PTI and Adda247 say: on the pages themselves.
+- That the pictures move, that no words lie over others in both languages and three sizes, and that everything can be reached by keyboard: by browser tests.
+- That nothing pops in, and that scenes melt: by measuring the picture at every tenth of a second in small parts, and by strips of frames at every join. Looked at in 300x650 and 720x405, and the built site in 360x800, 800x360 and 1440x900.
+- Loudness, by recording seconds 980 to 1,150 without a loudspeaker: the highest peak is 0.66 of 1.
+- Drawing calls: 60 to 200 in one picture on the phone size.
+
+**Not verified**
+
+- How smooth it is on the Galaxy F16, and how it sounds.
+- The new Bengali has been read by no one but its writer.
+- Whether the figure of Ganga at Sultanganj still leans as in 1880, and how it looks: no photograph was used.
+- Whether India and Bangladesh have agreed on anything since 12 December 2026. **The line on the treaty will grow old. Look at it again at every later stretch.**
+- How much water goes each way at Farakka today.
+
+**Left out for now**, and to be told: Vidyapati and Ganga, the sage Kandara in Krittibas, the hills of Rajmahal, Gaur, the people who lose their land to her in Malda and Murshidabad, and the Padma's own life in Bangladesh: her boatmen, her fish and her songs.
 
 ### Bengal in the film
 

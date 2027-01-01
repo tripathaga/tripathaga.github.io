@@ -1,0 +1,181 @@
+{
+  "id": "jahnus-rock",
+  "kind": "place",
+  "at": 994,
+  "from": 985.8,
+  "said": [
+    988,
+    992.6
+  ],
+  "name": {
+    "en": "Jahnu’s rock",
+    "bn": "জহ্নুর পাথর"
+  },
+  "line": {
+    "en": "Further down, at Sultanganj, a rock stands in the middle of her, with a temple on top.",
+    "bn": "আরও ভাটিতে সুলতানগঞ্জ। তাঁর জলের মাঝখানে একটা পাহাড়, মাথায় মন্দির।"
+  },
+  "lines": [
+    {
+      "said": [
+        993.4,
+        998.6
+      ],
+      "line": {
+        "en": "Do you remember Jahnu, the sage who drank her up? People say that this is where he lived.",
+        "bn": "জহ্নু মুনিকে মনে আছে, যিনি গঙ্গাকে পান করে ফেলেছিলেন? লোকে বলে, তিনি থাকতেন এখানেই।"
+      }
+    },
+    {
+      "said": [
+        1001.8,
+        1007.8
+      ],
+      "line": {
+        "en": "Long ago somebody cut her figure into the rock. She washed the stone loose, and now she leans.",
+        "bn": "বহুকাল আগে কেউ পাথর কেটে গড়েছিল তাঁর মূর্তি। তাঁরই জলে পাথর সরেছে, মূর্তি এখন হেলে আছে।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "rock",
+      "kind": "history",
+      "name": {
+        "en": "The rock",
+        "bn": "পাহাড়"
+      },
+      "says": {
+        "en": "Blocks of granite, 70 to 80 feet high. In the rains she rushes past so hard that hardly anybody could land.",
+        "bn": "গ্রানাইটের চাঁই, ৭০ থেকে ৮০ ফুট উঁচু। বর্ষায় স্রোত এমন যে সেকালে নৌকো ভেড়ানোই দায় ছিল।"
+      }
+    },
+    {
+      "id": "shrine",
+      "kind": "history",
+      "name": {
+        "en": "The temple",
+        "bn": "মন্দির"
+      },
+      "says": {
+        "en": "A temple of Shiva, called Ajgaibinath. We drew its shape ourselves.",
+        "bn": "শিবের মন্দির, নাম আজগৈবীনাথ। চেহারাটা আমাদের আঁকা।"
+      }
+    },
+    {
+      "id": "dolphin",
+      "name": {
+        "en": "River dolphins",
+        "bn": "শুশুক"
+      },
+      "says": {
+        "en": "They live in this river too. We drew them larger than they look from a boat.",
+        "bn": "এরাও এই নদীর বাসিন্দা। নৌকো থেকে যেমন দেখায়, আমরা তার চেয়ে বড় করে এঁকেছি।"
+      }
+    },
+    {
+      "id": "boats",
+      "name": {
+        "en": "Boats",
+        "bn": "নৌকো"
+      },
+      "says": {
+        "en": "We drew these boats. There was one safe landing, on the south side.",
+        "bn": "নৌকোগুলো আমাদের আঁকা। নামার নিরাপদ জায়গা ছিল একটাই, দক্ষিণ দিকে।"
+      }
+    },
+    {
+      "id": "carving",
+      "kind": "history",
+      "name": {
+        "en": "Ganga in stone",
+        "bn": "পাথরের গঙ্গা"
+      },
+      "says": {
+        "en": "In 1880 her figure stood 38 degrees out of the upright. How she looks here is our drawing.",
+        "bn": "১৮৮০ সালে মূর্তিটা ৩৮ ডিগ্রি হেলে ছিল। এখানে যেমন দেখছেন, সেটা আমাদের আঁকা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Alexander Cunningham, who surveyed the old places of India for the government, came here in the winter of 1879 to 1880. People told him that the sage Jahnu had his cell in a cleft of this rock. The river rushing against it disturbed his devotions, so he drank her up. Bhagiratha pleaded, and he let her out through his ear. The name of the rock, Jahngira, comes from Jahnu’s house.",
+      "She turns to the north here. Such a place, where she flows back towards the Himalaya, is held to be especially holy.",
+      "The blocks are covered with old figures: gods of the Hindus, and some of the Buddhists and Jains. One of them is Ganga. The river has washed under many blocks, and they have slipped. That is why she leans."
+    ],
+    "bn": [
+      "আলেকজান্ডার কানিংহাম সরকারের হয়ে ভারতের পুরনো জায়গা খুঁজে বেড়াতেন। ১৮৭৯-৮০ সালের শীতে তিনি এখানে আসেন। লোকে তাঁকে বলেছিল, এই পাহাড়ের এক ফাটলে ছিল জহ্নু মুনির কুটির। নদীর তোড়ে তাঁর সাধনা ভাঙছিল, তাই তিনি নদীটাকেই পান করে ফেলেন। ভগীরথ অনেক মিনতি করলে কান দিয়ে বার করে দেন। পাহাড়ের নাম জাহ্নগিরা, মানে জহ্নুর ঘর থেকেই।",
+      "এখানে তিনি উত্তরে বাঁক নেন। যেখানে তিনি এভাবে হিমালয়ের দিকে ফেরেন, সে জায়গাকে লোকে বিশেষ পবিত্র মানে।",
+      "পাথরগুলো জুড়ে পুরনো মূর্তি: হিন্দু দেবদেবী, কয়েকটা বৌদ্ধ আর জৈনও। তার একটা গঙ্গার। অনেক পাথরের তলা নদী ধুয়ে নিয়ে গেছে, পাথর সরে গেছে। তাই মূর্তিটা হেলে আছে।"
+    ]
+  },
+  "withoutHer": "The rock is holy because she breaks on it and turns north, and the sage who lived there is the one who drank her.",
+  "place": {
+    "world": "earth",
+    "lat": 25.25,
+    "lon": 86.74
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "ganga",
+    "jahnu"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "Jahnu Rishi had his cell in a cleft of this rock. Disturbed by the river, he angrily drank up its waters, and at Bhagiratha’s pleading let them out from his ear. The rock was called Jahnu’s house, in time Jahngira.",
+        "bn": "জহ্নু ঋষির কুটির ছিল এই পাহাড়ের ফাটলে। নদী তাঁর সাধনা ভাঙায় রেগে তিনি জল পান করে ফেলেন। ভগীরথের অনুরোধে কান দিয়ে বার করে দেন। পাহাড়টাকে বলা হত জহ্নুর ঘর, পরে জাহ্নগিরা।"
+      },
+      "source": {
+        "id": "cunningham-1882",
+        "ref": {
+          "en": "A. Cunningham, Report of a Tour in Bihar and Bengal in 1879-80, Archaeological Survey of India volume XV, Calcutta 1882, pages 20 and 21, as he was told",
+          "bn": "A. Cunningham, Report of a Tour in Bihar and Bengal in 1879-80, ভারতীয় পুরাতত্ত্ব সর্বেক্ষণ, খণ্ড ১৫, কলকাতা ১৮৮২, পৃষ্ঠা ২০ ও ২১, লোকে তাঁকে যেমন বলেছিল"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.21810/page/n32"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The pile of granite rises 70 or 80 feet from the water. There is a lingam temple on the top, called Gebinath and Ajgebinath. Many blocks were undermined by the river and have slipped; the standing figure of the Ganges is as much as 38 degrees out of the perpendicular. In the rains the rock was almost inaccessible.",
+        "bn": "গ্রানাইটের স্তূপ জল থেকে ৭০ বা ৮০ ফুট উঁচু। মাথায় লিঙ্গ-মন্দির, নাম গৈবীনাথ বা আজগৈবীনাথ। নদী তলা ধুয়ে দেওয়ায় অনেক পাথর সরে গেছে। গঙ্গার দাঁড়ানো মূর্তিটা খাড়া থেকে ৩৮ ডিগ্রি হেলে। বর্ষায় পাহাড়ে পৌঁছনো প্রায় অসম্ভব ছিল।"
+      },
+      "source": {
+        "id": "cunningham-1882",
+        "ref": {
+          "en": "The same report, page 22",
+          "bn": "ওই একই রিপোর্ট, পৃষ্ঠা ২২"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.21810/page/n34"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "Not far from Sultanganj lies the rocky islet Jahangira, holy because the Ganges bends north here. The name comes from a hermit, Jahnu Rishi (printed “Jahru”), not from the emperor Jahangir.",
+        "bn": "সুলতানগঞ্জের কাছেই পাথুরে দ্বীপ জাহাঙ্গিরা। গঙ্গা এখানে উত্তরে বাঁক নেন, তাই জায়গাটা পবিত্র। নামটা সম্রাট জাহাঙ্গিরের নয়, জহ্নু ঋষির (ছাপায় আছে “Jahru”)।"
+      },
+      "source": {
+        "id": "bhagalpur-gazetteer-1911",
+        "ref": {
+          "en": "J. Byrne, Bengal District Gazetteers: Bhagalpur, Calcutta 1911, page 38",
+          "bn": "J. Byrne, Bengal District Gazetteers: Bhagalpur, কলকাতা ১৯১১, পৃষ্ঠা ৩৮"
+        },
+        "url": "https://archive.org/details/dli.csl.3079/page/n45"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Who cut the figures, and in which century. Some told Cunningham that the rock was named after the emperor Jahangir; he did not believe it. The Ramayana itself names no place for Jahnu. Whether the carving leans the same way today, we have not found out.",
+    "bn": "মূর্তিগুলো কে গড়েছিল, কোন শতকে। কেউ কেউ কানিংহামকে বলেছিল পাহাড়ের নাম সম্রাট জাহাঙ্গিরের নামে, তিনি মানেননি। জহ্নু কোথায় ছিলেন, রামায়ণ নিজে তা বলে না। মূর্তিটা আজও এমন হেলে আছে কি না, আমরা জানতে পারিনি।"
+  },
+  "ours": {
+    "en": "The temple, the blocks and the figure of Ganga are drawn after Cunningham’s words and his small view of the rock, not after a photograph. What she rides on and what she holds are ours.",
+    "bn": "মন্দির, পাথর আর গঙ্গার মূর্তি আঁকা হয়েছে কানিংহামের বর্ণনা আর তাঁর বইয়ের ছোট ছবি দেখে, কোনও ফোটো থেকে নয়। মূর্তির বাহন আর হাতের ঘট আমাদের কল্পনা।"
+  },
+  "media": []
+}

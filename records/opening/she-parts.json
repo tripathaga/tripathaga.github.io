@@ -1,0 +1,136 @@
+{
+  "id": "she-parts",
+  "kind": "place",
+  "at": 1037,
+  "from": 1030,
+  "said": [
+    1032.4,
+    1036.8
+  ],
+  "name": {
+    "en": "Here she parts in two",
+    "bn": "এখানে তিনি দু’ভাগ"
+  },
+  "line": {
+    "en": "Past the hills of Rajmahal she comes to Bengal. And here she parts in two.",
+    "bn": "রাজমহলের পাহাড় পেরিয়ে তিনি এলেন বাংলায়। আর এখানেই তিনি দু’ভাগ।"
+  },
+  "lines": [
+    {
+      "said": [
+        1037.6,
+        1042.8
+      ],
+      "line": {
+        "en": "The wide arm goes east, to Bangladesh: the Padma. The narrow one goes south. Why two?",
+        "bn": "চওড়া ধারাটা গেছে পুবে, বাংলাদেশে: নাম পদ্মা। সরুটা গেছে দক্ষিণে। দুটো কেন?"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "padma",
+      "kind": "history",
+      "name": {
+        "en": "The Padma",
+        "bn": "পদ্মা"
+      },
+      "says": {
+        "en": "The main channel. It carries most of her water, to Bangladesh and the sea.",
+        "bn": "মূল ধারা। তাঁর বেশির ভাগ জল এ পথেই যায় বাংলাদেশে, তারপর সাগরে।"
+      }
+    },
+    {
+      "id": "bhagirathi",
+      "kind": "history",
+      "name": {
+        "en": "The Bhagirathi",
+        "bn": "ভাগীরথী"
+      },
+      "says": {
+        "en": "The old bed. Further down people call it Hooghly, and still Ganga.",
+        "bn": "পুরনো খাত। আরও ভাটিতে এরই নাম হুগলি। লোকে আজও বলে গঙ্গা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Below the Rajmahal hills the land lies flat all the way to the sea. She has built it herself, out of the silt she carries.",
+      "Near Farakka her two arms go apart. The Padma, the main channel, runs to the south-east and into Bangladesh. The Bhagirathi leaves it on the right and goes south through West Bengal. For a part of the year only little water found its way into it.",
+      "Why the small one is called Ganga and the great one is not, people have told in two ways: as a story, and as the history of a river."
+    ],
+    "bn": [
+      "রাজমহল পাহাড়ের পর থেকে সাগর পর্যন্ত সমান জমি। সে জমি তাঁরই গড়া, নিজের বয়ে আনা পলি দিয়ে।",
+      "ফরাক্কার কাছে তাঁর দুটো ধারা আলাদা হয়ে যায়। মূল ধারা পদ্মা যায় দক্ষিণ-পুবে, বাংলাদেশে। ডান দিকে বেরিয়ে ভাগীরথী চলে দক্ষিণে, পশ্চিমবঙ্গের ভেতর দিয়ে। বছরের অনেকটা সময় তাতে জল ঢুকত সামান্যই।",
+      "ছোটটার নাম কেন গঙ্গা, আর বড়টার নয়? মানুষ এর উত্তর দিয়েছে দু’ভাবে: এক গল্পে, আর এক নদীর ইতিহাসে।"
+    ]
+  },
+  "withoutHer": "It is she who parts here, and the land on both sides is made of her silt.",
+  "place": {
+    "world": "earth",
+    "lat": 24.8,
+    "lon": 87.92
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "The Padma is the main channel of the Ganges and forms the eastern border of Murshidabad. The Bhagirathi, once a large river, had become a spill channel, which carried off a part of the flood in the rains and had a very sluggish current for the rest of the year.",
+        "bn": "গঙ্গার মূল খাত পদ্মা, মুর্শিদাবাদের পুব সীমানা। একদা বড় নদী ভাগীরথী তখন উপচে পড়া জলের খাত মাত্র। বর্ষায় বন্যার কিছু জল বইত, বাকি বছর স্রোত প্রায় থাকতই না।"
+      },
+      "source": {
+        "id": "murshidabad-gazetteer-1914",
+        "ref": {
+          "en": "L. S. S. O’Malley, Bengal District Gazetteers: Murshidabad, Calcutta 1914, pages 1 and 5",
+          "bn": "L. S. S. O’Malley, Bengal District Gazetteers: Murshidabad, কলকাতা ১৯১৪, পৃষ্ঠা ১ ও ৫"
+        },
+        "url": "https://archive.org/details/dli.ministry.17511/page/n21"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "In 1913 the Bhagirathi branched off from the Ganges at Nurpur, about 25 miles below Farakka, and ran almost parallel to it for two miles, with a long narrow strip of land between the two.",
+        "bn": "১৯১৩ সালে ভাগীরথী গঙ্গা থেকে বেরোত নুরপুরে, ফরাক্কার প্রায় ২৫ মাইল ভাটিতে। দু’মাইল চলত পাশাপাশি, মাঝে সরু লম্বা চর।"
+      },
+      "source": {
+        "id": "murshidabad-gazetteer-1914",
+        "ref": {
+          "en": "The same gazetteer, page 6",
+          "bn": "ওই একই গেজেটিয়ার, পৃষ্ঠা ৬"
+        },
+        "url": "https://archive.org/details/dli.ministry.17511/page/n22"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "Even today the Bhagirathi-Hooghly is sometimes called the Adi-Ganga, the original Ganga.",
+        "bn": "আজও ভাগীরথী-হুগলিকে কখনও কখনও বলা হয় আদিগঙ্গা।"
+      },
+      "source": {
+        "id": "eaton-1993",
+        "ref": {
+          "en": "Richard M. Eaton, The Rise of Islam and the Bengal Frontier, 1204-1760, Berkeley 1993, chapter 1",
+          "bn": "Richard M. Eaton, The Rise of Islam and the Bengal Frontier, 1204-1760, বার্কলে ১৯৯৩, প্রথম অধ্যায়"
+        },
+        "url": "https://publishing.cdlib.org/ucpressebooks/view?docId=ft067n99v9&chunk.id=s1.8.1&toc.depth=1&toc.id=ch8&brand=ucpress"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How much of her water takes each way today. It changes with the season and with the gates at Farakka, and we have no figure that we could check.",
+    "bn": "আজ কোন পথে ঠিক কতটা জল যায়। ঋতু আর ফরাক্কার গেটের সঙ্গে তা বদলায়। যাচাই করা যায় এমন হিসেব আমরা পাইনি।"
+  },
+  "ours": {
+    "en": "The parting is drawn as a picture, not as a map. In truth it is a wide, changing country of sand and channels.",
+    "bn": "ছবিটা ছবিই, মানচিত্র নয়। আসলে জায়গাটা চর আর খাতের এক বিস্তীর্ণ দেশ, রোজ বদলায়।"
+  },
+  "media": []
+}

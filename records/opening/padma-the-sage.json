@@ -1,0 +1,234 @@
+{
+  "id": "padma-the-sage",
+  "kind": "event",
+  "at": 1062,
+  "from": 1043.5,
+  "said": [
+    1063.2,
+    1067.6
+  ],
+  "name": {
+    "en": "She follows the wrong man",
+    "bn": "ভুল মানুষের পিছনে"
+  },
+  "line": {
+    "en": "Ganga takes him for Bhagiratha. She turns, and goes after him.",
+    "bn": "গঙ্গা ভাবলেন, ইনিই ভগীরথ। ঘুরে চললেন তাঁর পিছনে।"
+  },
+  "lines": [
+    {
+      "said": [
+        1045.8,
+        1050.2
+      ],
+      "line": {
+        "en": "Long before Rama. King Bhagiratha drives ahead, and Ganga follows wherever he goes.",
+        "bn": "রামের অনেক আগের কথা। আগে আগে রথে রাজা ভগীরথ, তিনি যেদিকে যান, গঙ্গা যান পিছনে।"
+      }
+    },
+    {
+      "said": [
+        1051,
+        1055.4
+      ],
+      "line": {
+        "en": "His forefathers lie far in the south, burnt to ash. Only her water can set them free.",
+        "bn": "অনেক দক্ষিণে ছাই হয়ে পড়ে আছেন তাঁর পূর্বপুরুষেরা। গঙ্গার জলই পারে তাঁদের মুক্তি দিতে।"
+      }
+    },
+    {
+      "said": [
+        1057.6,
+        1062.4
+      ],
+      "line": {
+        "en": "Here another man crosses the way, a sage, walking to the east. His name is Padma.",
+        "bn": "এমন সময় পথে আর একজন, এক মুনি, চলেছেন পুব দিকে। নাম তাঁর পদ্ম।"
+      }
+    },
+    {
+      "said": [
+        1069.4,
+        1073.2
+      ],
+      "line": {
+        "en": "Bhagiratha looks round. Behind him there is only dry earth.",
+        "bn": "ভগীরথ ফিরে তাকালেন। পিছনে শুধু শুকনো মাটি।"
+      }
+    },
+    {
+      "said": [
+        1074.4,
+        1079.6
+      ],
+      "line": {
+        "en": "He joins his hands and calls to her: “My way does not go to the east.”",
+        "bn": "হাত জোড় করে তিনি বললেন, “পুব দিকে তো আমার পথ নয়।”"
+      }
+    },
+    {
+      "said": [
+        1082.4,
+        1087.2
+      ],
+      "line": {
+        "en": "She hears him and comes back. With him she goes south, and is called Bhagirathi, after him.",
+        "bn": "শুনে তিনি ফিরে এলেন। ভগীরথের সঙ্গে চললেন দক্ষিণে, তাঁর নামেই নাম হল ভাগীরথী।"
+      }
+    },
+    {
+      "said": [
+        1088.2,
+        1093.2
+      ],
+      "line": {
+        "en": "But part of her water has gone with the sage. That is the Padma.",
+        "bn": "কিন্তু তাঁর জলের একটা ধারা মুনির সঙ্গেই চলে গেছে। সেই ধারাই পদ্মা।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "chariot",
+      "kind": "tradition",
+      "name": {
+        "en": "Bhagiratha",
+        "bn": "ভগীরথ"
+      },
+      "says": {
+        "en": "The king who brought her down from the sky. She follows him to the sea.",
+        "bn": "আকাশ থেকে তাঁকে নামিয়ে এনেছেন এই রাজা। তাঁর পিছনেই গঙ্গা চলেছেন সাগরে।"
+      }
+    },
+    {
+      "id": "her",
+      "name": {
+        "en": "Ganga",
+        "bn": "গঙ্গা"
+      },
+      "says": {
+        "en": "She goes where he goes. So we drew her.",
+        "bn": "তিনি যেদিকে, গঙ্গাও সেদিকে। আমরা এভাবেই এঁকেছি।"
+      }
+    },
+    {
+      "id": "sage",
+      "kind": "tradition",
+      "name": {
+        "en": "The sage Padma",
+        "bn": "পদ্ম মুনি"
+      },
+      "says": {
+        "en": "Krittibas says only his name, and that he walks to the east.",
+        "bn": "কৃত্তিবাস শুধু নামটা বলেছেন, আর বলেছেন তিনি পুব মুখে চলেছেন।"
+      }
+    },
+    {
+      "id": "king",
+      "kind": "tradition",
+      "name": {
+        "en": "Bhagiratha asks",
+        "bn": "ভগীরথের মিনতি"
+      },
+      "says": {
+        "en": "Hands joined, he tells her that his way is not to the east.",
+        "bn": "হাত জোড় করে বলছেন, পুব দিকে তাঁর পথ নয়।"
+      }
+    },
+    {
+      "id": "ganga",
+      "name": {
+        "en": "Ganga",
+        "bn": "গঙ্গা"
+      },
+      "says": {
+        "en": "We drew her standing where her waters part. The poem does not describe her.",
+        "bn": "জল যেখানে ভাগ হল, সেখানেই তাঁকে এঁকেছি আমরা। কবিতায় তাঁর রূপের কথা নেই।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "This is how Krittibas tells it, in the Ramayana that Bengal knows by heart. Near Gaur a sage named Padma was walking to the east. Ganga took him for Bhagiratha and ran after him. Bhagiratha joined his hands and said that his way did not go east. So one part of her went with the sage and was named Padmavati. The other went with Bhagiratha and was named Bhagirathi.",
+      "The poem says one thing more, and it is hard: that Ganga told the Padma her water should not set the dead free. So the poet explained why the holy places stand on the smaller river. To those who live along the Padma she is as dear as Ganga is to others.",
+      "In the Sanskrit Ramayana of Valmiki there is no such sage. This story belongs to Bengal, where the river really does part."
+    ],
+    "bn": [
+      "এই গল্প কৃত্তিবাসের, বাংলার ঘরে ঘরে যে রামায়ণ পড়া হয় তার। গৌড়ের কাছে পদ্ম নামে এক মুনি পুব মুখে যাচ্ছিলেন। ভগীরথ ভেবে গঙ্গা ছুটলেন তাঁর পিছনে। ভগীরথ হাত জোড় করে বললেন, পুব দিকে তাঁর পথ নয়। তখন এক ধারা মুনির সঙ্গে গেল, নাম হল পদ্মাবতী। অন্য ধারা চলল ভগীরথের সঙ্গে, নাম ভাগীরথী।",
+      "কবিতায় আরও একটা কথা আছে, কঠিন কথা: গঙ্গা নাকি পদ্মাকে শাপ দেন, তাঁর জলে যেন মুক্তি না মেলে। তীর্থগুলো কেন ছোট নদীটার ধারে, কবি তার কারণ দিয়েছেন এভাবে। পদ্মার পাড়ে যাঁদের ঘর, তাঁদের কাছে পদ্মা কম আপন নন।",
+      "বাল্মীকির সংস্কৃত রামায়ণে এমন কোনও মুনি নেই। গল্পটা বাংলার নিজের, যেখানে নদী সত্যিই দু’ভাগ হয়েছে।"
+    ]
+  },
+  "withoutHer": "It is her mistake, her turning back, and her name.",
+  "place": {
+    "world": "earth",
+    "lat": 24.8,
+    "lon": 87.92
+  },
+  "time": {
+    "stretch": "before-kali",
+    "after": "jahnavi"
+  },
+  "people": [
+    "ganga",
+    "bhagiratha",
+    "padma-muni"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "verse": "পদ্মনামে এক মুনি পূর্ব্বমুখে যায় ।\nভগীরথ বলি গঙ্গা পশ্চাৎ গোড়ায় ॥\nযোড়হাত করিয়া বলেন ভগীরথ ।\nপূর্ব্বদিক্ যাইতে আমার নহে পথ ॥\nপদ্মমুনি লয়ে গেল নাম পদ্মাবতী ।\nভগীরথ সঙ্গেতে চলিল ভাগীরথী ॥",
+      "says": {
+        "en": "A sage named Padma goes towards the east. Taking him for Bhagiratha, Ganga runs behind. With joined hands Bhagiratha says: my way is not to go east. What the sage Padma took along was named Padmavati; with Bhagiratha went Bhagirathi.",
+        "bn": "পদ্ম নামে এক মুনি পুব মুখে যান। ভগীরথ ভেবে গঙ্গা পিছনে পিছনে চলেন। হাত জোড় করে ভগীরথ বলেন, পুব দিকে যাওয়ার পথ আমার নয়। পদ্মমুনি যাকে নিয়ে গেলেন তার নাম পদ্মাবতী। ভগীরথের সঙ্গে চলল ভাগীরথী।"
+      },
+      "source": {
+        "id": "krittibas-1959",
+        "ref": {
+          "en": "Ramayana of Krittibas, Adikanda, “Sagarbangsha-uddhar”, edition with a foreword by Gopal Haldar, page 21. The book was handed down and its language made new by Jaygopal Tarkalankar in the 1830s, as the foreword says",
+          "bn": "কৃত্তিবাসের রামায়ণ, আদিকাণ্ড, “সগরবংশ-উদ্ধার”, গোপাল হালদারের ভূমিকা-সহ সংস্করণ, পৃষ্ঠা ২১। ভূমিকা অনুযায়ী বইটা মুখে মুখে বদলেছে, ১৮৩০-এর দশকে জয়গোপাল তর্কালঙ্কার এর ভাষাও নতুন করে দেন"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.302457/page/n33"
+      }
+    },
+    {
+      "kind": "tradition",
+      "verse": "শাপবাণী সুরধুনী দিলেন পদ্মারে ।\nমুক্তিপদ যেন নাহি হয় তব নীরে ॥",
+      "says": {
+        "en": "Ganga spoke a curse over the Padma: may there be no liberation in your water.",
+        "bn": "গঙ্গা পদ্মাকে শাপ দিলেন: তোমার জলে যেন মুক্তি না মেলে।"
+      },
+      "source": {
+        "id": "krittibas-1959",
+        "ref": {
+          "en": "Ramayana of Krittibas, Adikanda, “Sagarbangsha-uddhar”, edition with a foreword by Gopal Haldar, page 21. The two lines after those above",
+          "bn": "কৃত্তিবাসের রামায়ণ, আদিকাণ্ড, “সগরবংশ-উদ্ধার”, গোপাল হালদারের ভূমিকা-সহ সংস্করণ, পৃষ্ঠা ২১। উপরের ছত্রগুলোর ঠিক পরের দুই ছত্র"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.302457/page/n33"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How much of this is Krittibas’s own. He lived about five hundred years ago or a little more, and the printed book was changed by many hands. Which yuga it was, the poem does not say here.",
+    "bn": "এর কতটা কৃত্তিবাসের নিজের লেখা। তিনি ছিলেন পাঁচশো বছর বা তার কিছু আগে, আর ছাপা বইটা বদলেছে বহু হাতে। এটা কোন যুগের কথা, কবিতার এই অংশে তা নেই।"
+  },
+  "ours": {
+    "en": "That Bhagiratha looks round and sees dry earth, the lotus in the sage’s hand, and what everybody wears, are ours. The poem gives the whole story in six lines.",
+    "bn": "ভগীরথের ফিরে তাকানো, শুকনো মাটি, মুনির হাতে পদ্ম, কার কী পোশাক, এসব আমাদের। কবিতায় পুরো গল্পটা মাত্র ছয় ছত্রে।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Before Rama",
+      "bn": "রামের আগে"
+    },
+    "when": {
+      "en": "Bhagiratha",
+      "bn": "রাজা ভগীরথ"
+    },
+    "go": {
+      "en": "To King Bhagiratha, long before Rama, when she first came this way.",
+      "bn": "চলুন রাজা ভগীরথের কাছে, রামেরও অনেক আগে, যখন তিনি প্রথম এলেন এ পথে।"
+    }
+  }
+}

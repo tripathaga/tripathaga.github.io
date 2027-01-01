@@ -46,7 +46,8 @@ export const NEEDS: readonly PlateName[] = ['foot', 'shell', 'crack', 'vimana', 
   'fort', 'trunk', 'walkers', 'ashram', 'pushpaka', 'swan', 'harsha', 'harshaPlain', 'diadem', 'hall', 'heap', 'monkey', 'tents', 'bathers', 'pours',
   'houses', 'parasol', 'harishchandra', 'queen', 'queenGlad', 'rohita', 'gods', 'ramananda', 'kabirLies', 'kabirSits', 'poet', 'pyre', 'wood', 'tends', 'gateway',
   'bay', 'raja', 'rajaPlain', 'asks', 'mother', 'buyer', 'keeper', 'loom', 'talkers', 'embrace', 'arch', 'emperor', 'courtiers', 'reciter', 'pair', 'doors',
-  'buddha', 'buddhaReach', 'monks', 'nun', 'cottage', 'stakes', 'tower', 'labour', 'ashoka', 'ashokaLifts', 'ashokaParts', 'bodhi', 'branch', 'vase', 'ship', 'rack', 'climber', 'store', 'patela', 'drum', 'keepers', 'cane', 'lifts', 'liftsRed', 'liftsGold', 'skyline', 'roofs'];
+  'buddha', 'buddhaReach', 'monks', 'nun', 'cottage', 'stakes', 'tower', 'labour', 'ashoka', 'ashokaLifts', 'ashokaParts', 'bodhi', 'branch', 'vase', 'ship', 'rack', 'climber', 'store', 'patela', 'drum', 'keepers', 'cane', 'lifts', 'liftsRed', 'liftsGold', 'skyline', 'roofs',
+  'rock', 'blocks', 'carving', 'bearers', 'palmTrees', 'nouka', 'bhagiLooks', 'bhagiPrays', 'padma', 'sluice', 'bangla'];
 
 /** Going to another time: from where, how far on, and whether it is back. The film itself already stands where it goes. */
 export interface Trip { from: number; t: number; back: boolean }
@@ -108,7 +109,9 @@ const WAY: readonly { to: number; over: number; draw: (p: Painter, m: Moving) =>
   { to: 531.1, over: 1.2, draw: then('kashi') }, { to: 546.8, over: 1.3, draw: then('gift') }, { to: 559.2, over: 1.3, draw: then('exile') }, { to: 573.6, over: 1.3, draw: then('parting') }, { to: 606.1, over: 1.2, draw: then('burning') },
   { to: 622.6, over: 1.3, draw: then('loom') }, { to: 656.1, over: 1.2, draw: then('steps') }, { to: 669, over: 1.3, draw: then('court') }, { to: 681.4, over: 1.3, draw: then('lane') }, { to: 708.1, over: 1.2, draw: then('verses') }, { to: 745.6, over: 1.5, draw: then('tonight') },
   { to: 766.1, over: 1.2, draw: then('east') }, { to: 782, over: 1.3, draw: then('village') }, { to: 797.5, over: 1.3, draw: then('builders') }, { to: 830.1, over: 1.2, draw: then('crosses') }, { to: 845.5, over: 1.3, draw: then('remorse') }, { to: 861, over: 1.3, draw: then('daughter') },
-  { to: 873, over: 1.3, draw: then('branch') }, { to: 886.6, over: 1.3, draw: then('ship') }, { to: 901.1, over: 1.2, draw: then('parts') }, { to: 920, over: 1.3, draw: then('godown') }, { to: 940.1, over: 1.2, draw: then('fleet') }, { to: 965, over: 1.5, draw: then('evening') }, { to: Infinity, over: 0, draw: then('dawn') },
+  { to: 873, over: 1.3, draw: then('branch') }, { to: 886.6, over: 1.3, draw: then('ship') }, { to: 901.1, over: 1.2, draw: then('parts') }, { to: 920, over: 1.3, draw: then('godown') }, { to: 940.1, over: 1.2, draw: then('fleet') }, { to: 965, over: 1.5, draw: then('evening') }, { to: 985.8, over: 1.4, draw: then('dawn') },
+  { to: 1000, over: 1.3, draw: then('rock') }, { to: 1010, over: 1.3, draw: then('stone') }, { to: 1030, over: 1.3, draw: then('carry') }, { to: 1043.5, over: 1.2, draw: then('fork') }, { to: 1056, over: 1.3, draw: then('led') }, { to: 1068, over: 1.3, draw: then('mistakes') }, { to: 1081, over: 1.3, draw: then('calls') },
+  { to: 1096, over: 1.2, draw: then('turns') }, { to: 1118, over: 1.2, draw: then('bed') }, { to: 1134, over: 1.4, draw: then('gates') }, { to: Infinity, over: 0, draw: then('bengal') },
 ];
 
 /** One scene, with a camera of its own. What is seen from near is also touched there. */

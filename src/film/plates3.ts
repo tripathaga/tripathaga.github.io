@@ -11,7 +11,7 @@ export const figure = (b: Brush, dark: string, rim: string, draw: (c: string) =>
   draw(dark);
 };
 export const oval = (b: Brush, x: number, y: number, rx: number, ry: number, c: string, turn = 0): void => { b.g.fillStyle = c; b.g.beginPath(); b.g.ellipse(x, y, rx, ry, turn, 0, 7); b.g.fill(); };
-export const soft = (b: Brush, c: string, from: P, ...rest: readonly (readonly [number, number, number, number, number, number])[]): void => { const { g } = b; g.fillStyle = c; g.beginPath(); g.moveTo(...from); for (const q of rest) g.bezierCurveTo(...q); g.closePath(); g.fill(); };
+export const soft = (b: Brush, c: string | CanvasGradient, from: P, ...rest: readonly (readonly [number, number, number, number, number, number])[]): void => { const { g } = b; g.fillStyle = c; g.beginPath(); g.moveTo(...from); for (const q of rest) g.bezierCurveTo(...q); g.closePath(); g.fill(); };
 export const curve = (b: Brush, c: string, w: number, a: number, ...p: P[]): void => { b.line(through(p), c, w, a); };
 
 /** A high crown, tier on tier, as the old sculptors cut them. `y` is the brow. */

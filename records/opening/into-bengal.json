@@ -1,0 +1,113 @@
+{
+  "id": "into-bengal",
+  "kind": "place",
+  "at": 1142,
+  "from": 1134,
+  "said": [
+    1136.4,
+    1141
+  ],
+  "name": {
+    "en": "Into Bengal",
+    "bn": "বাংলায়"
+  },
+  "line": {
+    "en": "We go south with her, on the old bed. Here too people call her Ganga.",
+    "bn": "তাঁর সঙ্গে আমরা চলি দক্ষিণে, পুরনো খাত ধরে। এখানেও লোকে তাঁকে গঙ্গাই বলে।"
+  },
+  "lines": [
+    {
+      "said": [
+        1142.4,
+        1147.8
+      ],
+      "line": {
+        "en": "Here the journey rests for now. Bengal lies before us, with all its stories.",
+        "bn": "আপাতত যাত্রা এখানেই থামল। সামনে বাংলা, তার সব গল্প নিয়ে।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "boatman",
+      "name": {
+        "en": "The boatman",
+        "bn": "মাঝি"
+      },
+      "says": {
+        "en": "We drew his boat with a hood of matting, and a long oar at the stern.",
+        "bn": "ছই-দেওয়া নৌকো আর পিছনের লম্বা হাল আমাদের আঁকা।"
+      }
+    },
+    {
+      "id": "homes",
+      "name": {
+        "en": "Houses of straw and clay",
+        "bn": "মাটির ঘর"
+      },
+      "says": {
+        "en": "Our drawing of an old village house of Bengal, with its roof bent like a bow.",
+        "bn": "বাংলার পুরনো গ্রামের ঘর, ধনুকের মতো বাঁকানো চাল। আমাদের আঁকা।"
+      }
+    },
+    {
+      "id": "sun",
+      "name": {
+        "en": "Evening",
+        "bn": "সন্ধে"
+      },
+      "says": {
+        "en": "We drew the Sun going down over the old bed of Ganga.",
+        "bn": "গঙ্গার পুরনো খাতের উপর সূর্য ডুবছে, আমাদের আঁকা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "On this smaller river lie the places that Bengal calls its own: Nabadwip, Katwa, Tribeni, Kalighat, and at the end Ganga Sagar. Krittibas names many of them, one after the other, as Bhagiratha’s chariot passes.",
+      "The film goes on here, when the next part is ready."
+    ],
+    "bn": [
+      "এই ছোট নদীটার ধারেই বাংলার আপন সব জায়গা: নবদ্বীপ, কাটোয়া, ত্রিবেণী, কালীঘাট, শেষে গঙ্গাসাগর। ভগীরথের রথ যেতে যেতে কৃত্তিবাস একে একে অনেকগুলোর নাম করেছেন।",
+      "পরের অংশ তৈরি হলে যাত্রা আবার শুরু হবে এখান থেকে।"
+    ]
+  },
+  "withoutHer": "The villages, the boats and the holy towns of this land stand along her old bed.",
+  "place": {
+    "world": "earth",
+    "lat": 24.47,
+    "lon": 88.07
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "For centuries Hindus made places of pilgrimage of the towns on this river: Nabadwip, Katwa, Tribeni, Kalighat and Ganga Sagar. Even today it is sometimes called the Adi-Ganga, the original Ganga.",
+        "bn": "বহু শতক ধরে এই নদীর ধারের শহরগুলো হিন্দুদের তীর্থ: নবদ্বীপ, কাটোয়া, ত্রিবেণী, কালীঘাট, গঙ্গাসাগর। আজও একে কখনও কখনও বলা হয় আদিগঙ্গা।"
+      },
+      "source": {
+        "id": "eaton-1993",
+        "ref": {
+          "en": "Richard M. Eaton, The Rise of Islam and the Bengal Frontier, 1204-1760, Berkeley 1993, chapter 1",
+          "bn": "Richard M. Eaton, The Rise of Islam and the Bengal Frontier, 1204-1760, বার্কলে ১৯৯৩, প্রথম অধ্যায়"
+        },
+        "url": "https://publishing.cdlib.org/ucpressebooks/view?docId=ft067n99v9&chunk.id=s1.8.1&toc.depth=1&toc.id=ch8&brand=ucpress"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Which village this is. It is none in particular.",
+    "bn": "এটা কোন গ্রাম। বিশেষ কোনওটা নয়।"
+  },
+  "ours": {
+    "en": "The whole scene is drawn: the river, the trees, the houses, and the evening.",
+    "bn": "পুরো দৃশ্যটাই আমাদের আঁকা: নদী, গাছ, ঘর, সন্ধে।"
+  },
+  "media": []
+}

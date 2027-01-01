@@ -70,13 +70,13 @@ test('everything works by keyboard', async ({ page }) => {
   await expect(page.locator('#view')).toBeFocused();
   await page.locator('#whole').focus();
   await page.keyboard.press('Enter');
-  await expect(page.locator('#menu .moments li')).toHaveCount(43);
+  await expect(page.locator('#menu .moments li')).toHaveCount(50);
   await page.getByRole('button', { name: 'Gomukh' }).click();
   await expect.poll(() => second(page)).toBeCloseTo(57.3, 0);
 });
 
 for (const address of ['/', '/bn/']) test(`fits the screen, with room for a thumb: ${address}`, async ({ page }) => {
-  await film(page, `${address}#chhath`);
+  await film(page, `${address}#into-bengal`);
   const small = (within: string) => page.evaluate((where) => [...document.querySelectorAll<HTMLElement>(`${where} button, ${where} a[id], ${where} .moments a`)].filter((e) => e.checkVisibility()).map((e) => [e.id || e.textContent, e.getBoundingClientRect()] as const).filter(([, r]) => r.width < 44 || r.height < 44).map(([id, r]) => `${id} ${r.width}x${r.height}`), within);
   const wide = () => page.evaluate(() => document.documentElement.scrollWidth <= innerWidth && [...document.querySelectorAll('#paper, #menu')].every((e) => e.scrollWidth <= e.clientWidth));
   await page.locator('#view').focus();
@@ -127,7 +127,7 @@ for (const address of ['/', '/bn/']) test(`no words lie over others, at the begi
   await page.locator('#view').focus();
   await page.keyboard.press('ArrowRight');
   await expect.poll(() => second(page), { timeout: 20_000 }).toBe(384);
-  for (let i = 0; i < 18; i++) { await page.keyboard.press('ArrowRight'); await page.waitForTimeout(500); expect(await over(), `moment ${i} after the crossing`).toEqual([]); }
+  for (let i = 0; i < 25; i++) { await page.keyboard.press('ArrowRight'); await page.waitForTimeout(500); expect(await over(), `moment ${i} after the crossing`).toEqual([]); }
   await expect(page.locator('#end')).toBeVisible();
   await page.waitForTimeout(600);
   expect(await over(), 'at the end').toEqual([]);
@@ -230,7 +230,7 @@ test.describe('once', () => {
       HTMLCanvasElement.prototype.getContext = function (this: HTMLCanvasElement, kind: string) { return kind === '2d' ? get.call(this, kind) : null; } as typeof get;
     });
     await page.goto('/');
-    await expect(page.locator('#menu .moments li')).toHaveCount(43);
+    await expect(page.locator('#menu .moments li')).toHaveCount(50);
     await page.locator('#menu .moments button').nth(4).click();
     await expect(reading(page)).toContainText('as vast as the Himalaya');
   });
@@ -257,6 +257,7 @@ test.describe('once', () => {
     'at Prayag': ['prayag', 'the-sound-of-two-waters', 'home-through-the-sky', 'harsha-gives', 'city-of-tents', 'where-three-meet'],
     'at Kashi': ['kashi', 'harishchandra', 'kabir-on-the-steps', 'ganga-lahari', 'fires-of-manikarnika', 'night-of-lamps'],
     'at Patna': ['towards-patna', 'gotamas-ferry', 'the-tree-goes', 'opium-boats', 'chhath'],
+    'where she parts': ['jahnus-rock', 'bol-bam', 'she-parts', 'padma-the-sage', 'the-stream-turns', 'farakka', 'into-bengal'],
   })) test(`it is a film: the picture moves while she carries, ${part} (${reducedMotion})`, async ({ page }) => {
     await page.emulateMedia({ reducedMotion });
     for (const moment of moments) {

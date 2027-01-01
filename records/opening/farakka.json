@@ -1,0 +1,163 @@
+{
+  "id": "farakka",
+  "kind": "event",
+  "at": 1124,
+  "from": 1118,
+  "said": [
+    1120.6,
+    1125.4
+  ],
+  "name": {
+    "en": "The barrage at Farakka",
+    "bn": "ফরাক্কা ব্যারেজ"
+  },
+  "line": {
+    "en": "Today, in Kali yuga still. Since 1975 a barrage at Farakka sends part of her water south again.",
+    "bn": "আজ, এখনও কলি যুগ। ১৯৭৫ থেকে ফরাক্কার ব্যারেজ তাঁর কিছু জল আবার পাঠায় দক্ষিণে।"
+  },
+  "lines": [
+    {
+      "said": [
+        1126.4,
+        1132.2
+      ],
+      "line": {
+        "en": "Two countries need this water. The treaty by which they shared it ran out in December 2026.",
+        "bn": "এ জল দুই দেশেরই চাই। ভাগাভাগির যে চুক্তি ছিল, তা ফুরিয়েছে ২০২৬-এর ডিসেম্বরে।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "barrage",
+      "kind": "history",
+      "name": {
+        "en": "The barrage",
+        "bn": "ব্যারেজ"
+      },
+      "says": {
+        "en": "A wall of gates across her, opened in 1975. Trains and lorries cross on top. We drew fewer gates than there are.",
+        "bn": "তাঁর বুক জুড়ে গেটের সারি, চালু ১৯৭৫ সালে। উপর দিয়ে চলে ট্রেন, লরি। গেট আসলে আরও অনেক, আমরা কম এঁকেছি।"
+      }
+    },
+    {
+      "id": "canal",
+      "kind": "history",
+      "name": {
+        "en": "The feeder canal",
+        "bn": "ফিডার ক্যানাল"
+      },
+      "says": {
+        "en": "Dug to lead up to 40,000 cubic feet of water a second into the Bhagirathi.",
+        "bn": "সেকেন্ডে ৪০,০০০ ঘনফুট পর্যন্ত জল ভাগীরথীতে নিয়ে যাওয়ার জন্য কাটা।"
+      }
+    },
+    {
+      "id": "fishers",
+      "name": {
+        "en": "Boats",
+        "bn": "নৌকো"
+      },
+      "says": {
+        "en": "We drew them with a hood of matting, after the country boats of Bengal.",
+        "bn": "ছই-দেওয়া নৌকো, বাংলার দেশি নৌকোর আদলে আমাদের আঁকা। "
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "The port of Kolkata lies on the old bed, and the old bed was silting up. So India built a barrage across her at Farakka, with a canal that leads water into the Bhagirathi. It was opened on 21 April 1975.",
+      "Every cubic foot that goes south does not go east. In Bangladesh people blame the barrage for dry rivers and salt water in the south-west. In West Bengal the government says that in the dry months too little reaches the Hooghly, and that banks are eaten away above and below the barrage.",
+      "From 12 December 1996 a treaty said who gets how much in the dry months. It was made for thirty years. On 12 December 2026 it ran out, and no new one had been agreed."
+    ],
+    "bn": [
+      "কলকাতা বন্দর পুরনো খাতের ধারে, আর সে খাত ভরে যাচ্ছিল পলিতে। তাই ভারত ফরাক্কায় তাঁর বুকে ব্যারেজ গড়ে, সঙ্গে একটা খাল, যা দিয়ে জল যায় ভাগীরথীতে। চালু হয় ২১ এপ্রিল ১৯৭৫।",
+      "যে জল দক্ষিণে যায়, তা আর পুবে যায় না। বাংলাদেশের মানুষ বলেন, দক্ষিণ-পশ্চিমের শুকনো নদী আর নোনা জলের জন্য দায়ী এই ব্যারেজ। পশ্চিমবঙ্গ সরকার বলে, শুখা মরসুমে হুগলিতে জল আসে কম, আর ব্যারেজের উজানে ভাটিতে দু’দিকেই পাড় ভাঙে।",
+      "শুখা মাসে কে কতটা জল পাবে, তা নিয়ে চুক্তি হয় ১২ ডিসেম্বর ১৯৯৬ সালে, তিরিশ বছরের জন্য। ২০২৬-এর ১২ ডিসেম্বর তা ফুরিয়েছে। নতুন চুক্তি তখনও হয়নি।"
+    ]
+  },
+  "withoutHer": "Everything here is about who gets her water.",
+  "place": {
+    "world": "earth",
+    "lat": 24.8,
+    "lon": 87.92
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1975",
+    "sure": "year"
+  },
+  "people": [
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "Work on the Farakka Barrage began in 1961, and it was formally inaugurated on 21 April 1975. The Indian government said that it was built to keep the port of Kolkata navigable and to revive the Hooghly. It was to divert 40,000 cusecs through a feeder canal. The writer, in Bangladesh, holds it responsible for salt water and dying rivers in the south-west.",
+        "bn": "ফরাক্কা ব্যারেজের কাজ শুরু ১৯৬১ সালে, আনুষ্ঠানিক উদ্বোধন ২১ এপ্রিল ১৯৭৫। ভারত সরকারের কথা, কলকাতা বন্দর চালু রাখতে আর হুগলিকে বাঁচাতে এটা তৈরি। ফিডার ক্যানাল দিয়ে ৪০,০০০ কিউসেক জল সরানোর পরিকল্পনা। বাংলাদেশের এই লেখকের মতে, দক্ষিণ-পশ্চিমের নোনা জল আর মরা নদীর দায় এরই।"
+      },
+      "source": {
+        "id": "prothomalo-farakka",
+        "ref": {
+          "en": "Prothom Alo English, Dhaka, opinion: How India withdraws water from the Ganges through the Farakka Barrage",
+          "bn": "প্রথম আলো ইংরেজি, ঢাকা, মতামত: How India withdraws water from the Ganges through the Farakka Barrage"
+        },
+        "url": "https://en.prothomalo.com/opinion/op-ed/b9jff4kk5o"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The government of West Bengal asked that enough water reach the Bhagirathi-Hooghly in the dry season. Too little flow has made shipping hard, and large stretches of Malda, Murshidabad and Nadia, above and below the barrage, lose land to the river every year.",
+        "bn": "পশ্চিমবঙ্গ সরকার চেয়েছে শুখা মরসুমে ভাগীরথী-হুগলিতে যথেষ্ট জল আসুক। জল কমায় জাহাজ চলা কঠিন হয়েছে। মালদা, মুর্শিদাবাদ আর নদিয়ার বড় এলাকা, ব্যারেজের উজানে ভাটিতে, প্রতি বছর ভাঙনে পড়ে।"
+      },
+      "source": {
+        "id": "telangana-today-farakka",
+        "ref": {
+          "en": "Press Trust of India in Telangana Today, 30 August 2026",
+          "bn": "প্রেস ট্রাস্ট অফ ইন্ডিয়া, Telangana Today, ৩০ আগস্ট ২০২৬"
+        },
+        "url": "https://telanganatoday.com/ganga-pact-renewal-west-bengal-urges-centre-to-protect-states-water-port-interests"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The Ganga water sharing treaty of 1996 expired on 12 December 2026, exactly thirty years after it was signed, with no renewal agreed.",
+        "bn": "১৯৯৬ সালের গঙ্গা জলবণ্টন চুক্তি ফুরোয় ১২ ডিসেম্বর ২০২৬, সই হওয়ার ঠিক তিরিশ বছর পরে। নতুন চুক্তি হয়নি।"
+      },
+      "source": {
+        "id": "adda247-treaty-2026",
+        "ref": {
+          "en": "Adda247 Current Affairs, 12 December 2026",
+          "bn": "Adda247 Current Affairs, ১২ ডিসেম্বর ২০২৬"
+        },
+        "url": "https://currentaffairs.adda247.com/india-bangladesh-ganga-water-treaty-expires-after-30-years/"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Whether the two countries have agreed on anything since 12 December 2026. We read about it on 1 January 2027. How much the barrage itself has changed, and how much other causes, is disputed.",
+    "bn": "১২ ডিসেম্বর ২০২৬-এর পর দুই দেশ কোনও বোঝাপড়ায় এসেছে কি না। আমরা পড়েছি ১ জানুয়ারি ২০২৭। কতটা ক্ষতি ব্যারেজের জন্য, কতটা অন্য কারণে, তা নিয়ে তর্ক আছে।"
+  },
+  "ours": {
+    "en": "The gates, the train, the lorries and the canal are drawn, closer together than they are.",
+    "bn": "গেট, ট্রেন, লরি আর খাল আমাদের আঁকা, আসলের চেয়ে কাছাকাছি।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "today",
+      "bn": "আজ"
+    },
+    "go": {
+      "en": "And back to today. It is still Kali yuga.",
+      "bn": "আবার আজকের দিনে। এখনও কলি যুগ।"
+    }
+  }
+}

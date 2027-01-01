@@ -1,0 +1,143 @@
+{
+  "id": "bol-bam",
+  "kind": "event",
+  "at": 1018,
+  "from": 1010,
+  "said": [
+    1018.2,
+    1022.8
+  ],
+  "name": {
+    "en": "They carry her away on foot",
+    "bn": "কাঁধে চলেছে গঙ্গাজল"
+  },
+  "line": {
+    "en": "They walk barefoot, about 105 kilometres, to Shiva’s temple at Deoghar.",
+    "bn": "খালি পায়ে হেঁটে চলেছে ওরা, প্রায় ১০৫ কিলোমিটার, দেওঘরে শিবের মন্দিরে।"
+  },
+  "lines": [
+    {
+      "said": [
+        1012.4,
+        1017.4
+      ],
+      "line": {
+        "en": "Every year in Shravan, the month of rain, lakhs of people come here and fill their pots.",
+        "bn": "প্রতি বছর শ্রাবণ মাসে লাখ লাখ মানুষ আসে এখানে, ঘটে ভরে নেয় তাঁর জল।"
+      }
+    },
+    {
+      "said": [
+        1023.6,
+        1028.4
+      ],
+      "line": {
+        "en": "Once she fell from the sky onto his head. Now they bring her to him on their shoulders.",
+        "bn": "একদিন আকাশ থেকে তিনি পড়েছিলেন শিবের মাথায়। আজ মানুষ তাঁকে নিয়ে যায় কাঁধে করে।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "bearers",
+      "kind": "history",
+      "name": {
+        "en": "The kanwariyas",
+        "bn": "কাঁওয়ারিয়া"
+      },
+      "says": {
+        "en": "They call “Bol Bam” to each other on the way. Many wear saffron.",
+        "bn": "পথে একে অপরকে ডাকে “বোল বম”। অনেকের পরনে গেরুয়া।"
+      }
+    },
+    {
+      "id": "yoke",
+      "kind": "history",
+      "name": {
+        "en": "The kanwar",
+        "bn": "কাঁওয়ার"
+      },
+      "says": {
+        "en": "A yoke of bamboo over the shoulder, with a pot of her water at each end.",
+        "bn": "কাঁধে বাঁশের বাঁক, দু’ধারে গঙ্গাজলের ঘট।"
+      }
+    },
+    {
+      "id": "fills",
+      "name": {
+        "en": "At the water",
+        "bn": "জলের ধারে"
+      },
+      "says": {
+        "en": "The pots are filled here because she flows to the north. We drew these people.",
+        "bn": "এখানে তিনি উত্তরবাহিনী, তাই এখান থেকেই জল ভরা। মানুষগুলো আমাদের আঁকা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "In the month of Shravan, July and August, people come to Sultanganj from Bihar, Jharkhand, Uttar Pradesh, West Bengal and Nepal. They bathe, fill two pots, hang them from a yoke of bamboo, and set out.",
+      "The way to Deoghar, in Jharkhand, is about 105 kilometres, and they walk it barefoot. There, in the temple of Baidyanath, they pour the water over Shiva’s linga.",
+      "So her water also goes where she herself does not flow."
+    ],
+    "bn": [
+      "শ্রাবণ মাসে সুলতানগঞ্জে লোক আসে বিহার, ঝাড়খণ্ড, উত্তরপ্রদেশ, পশ্চিমবঙ্গ থেকে, নেপাল থেকেও। স্নান করে দুটো ঘট ভরে, বাঁশের বাঁকে ঝোলায়, তারপর হাঁটা।",
+      "ঝাড়খণ্ডের দেওঘর প্রায় ১০৫ কিলোমিটার, পুরোটাই খালি পায়ে। সেখানে বৈদ্যনাথ মন্দিরে শিবলিঙ্গের মাথায় ঢালে সেই জল।",
+      "যেখানে তিনি নিজে বয়ে যান না, সেখানেও এভাবে পৌঁছে যায় তাঁর জল।"
+    ]
+  },
+  "withoutHer": "Without her water there is nothing to carry; the whole walk begins at her bank.",
+  "place": {
+    "world": "earth",
+    "lat": 25.25,
+    "lon": 86.74
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "ganga",
+    "shiva"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "In the month of Shravan pilgrims collect water from the Ganges at Sultanganj and walk barefoot about 105 kilometres to the Baba Baidyanath temple in Deoghar, with pitchers hung from a bamboo stick on their shoulders, calling “Bol Bam”. Devotees often wear saffron. Lakhs take part every year, from several states and from Nepal.",
+        "bn": "শ্রাবণ মাসে তীর্থযাত্রীরা সুলতানগঞ্জে গঙ্গার জল ভরে খালি পায়ে প্রায় ১০৫ কিলোমিটার হেঁটে যান দেওঘরের বাবা বৈদ্যনাথ মন্দিরে। কাঁধে বাঁশের লাঠিতে ঝোলানো ঘট, মুখে “বোল বম”। অনেকের পরনে গেরুয়া। প্রতি বছর যোগ দেন লাখ লাখ মানুষ, নানা রাজ্য আর নেপাল থেকে।"
+      },
+      "source": {
+        "id": "bihar-tourism-shrawani",
+        "ref": {
+          "en": "Bihar Tourism, Government of Bihar: Shrawani Mela",
+          "bn": "বিহার পর্যটন, বিহার সরকার: শ্রাবণী মেলা"
+        },
+        "url": "https://tourism.bihar.gov.in/en/experiences/festivals-and-fairs/fairs/shrawani-mela"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The fair is held every year in the month of Shrawan; devotees carry water from Sultanganj to the temple. The district gives the distance as 109 kilometres.",
+        "bn": "মেলা বসে প্রতি বছর শ্রাবণ মাসে। ভক্তেরা সুলতানগঞ্জ থেকে জল নিয়ে যান মন্দিরে। জেলা প্রশাসনের হিসেবে পথ ১০৯ কিলোমিটার।"
+      },
+      "source": {
+        "id": "deoghar-district-mela",
+        "ref": {
+          "en": "Deoghar District, Government of Jharkhand: Shrawani Mela 2026",
+          "bn": "দেওঘর জেলা, ঝাড়খণ্ড সরকার: শ্রাবণী মেলা ২০২৬"
+        },
+        "url": "https://deoghar.nic.in/shrawani-mela-2/"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How old this walk is. Two government offices give two lengths for the way, 105 and 109 kilometres.",
+    "bn": "এই যাত্রা কত পুরনো। পথের মাপ দুই সরকারি দফতরে দু’রকম: ১০৫ আর ১০৯ কিলোমিটার।"
+  },
+  "ours": {
+    "en": "The faces, the clothes and the crowd are drawn. That they bring to Shiva’s head what once fell on it is our way of putting it.",
+    "bn": "মুখ, পোশাক, ভিড়, সবই আমাদের আঁকা। একদিন যা শিবের মাথায় পড়েছিল তা-ই ফিরিয়ে নিয়ে যাওয়া, এ কথাটা আমাদের।"
+  },
+  "media": []
+}

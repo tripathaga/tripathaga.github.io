@@ -1,0 +1,175 @@
+{
+  "id": "the-stream-turns",
+  "kind": "event",
+  "at": 1106,
+  "from": 1096,
+  "said": [
+    1103.8,
+    1108.6
+  ],
+  "name": {
+    "en": "Her great stream turns east",
+    "bn": "মূল স্রোত গেল পুবে"
+  },
+  "line": {
+    "en": "Once most of her water went south. But she carries silt, and her own bed filled up with it.",
+    "bn": "একদিন তাঁর বেশির ভাগ জল যেত দক্ষিণে। কিন্তু পলি জমে জমে ভরে গেল তাঁর নিজেরই খাত।"
+  },
+  "lines": [
+    {
+      "said": [
+        1098.4,
+        1102.8
+      ],
+      "line": {
+        "en": "Kali yuga, some five hundred years ago. The poet Krittibas has told his story. This is the river’s.",
+        "bn": "কলি যুগ, শ’পাঁচেক বছর আগে। ওটা ছিল কবি কৃত্তিবাসের গল্প। এটা নদীর নিজের।"
+      }
+    },
+    {
+      "said": [
+        1109.6,
+        1115.2
+      ],
+      "line": {
+        "en": "In the sixteenth century her great stream broke away to the east. In the south, boats lay on sand.",
+        "bn": "ষোলো শতকে মূল স্রোত সরে গেল পুবে। দক্ষিণের খাতে নৌকো আটকে রইল চরে।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "stranded",
+      "kind": "history",
+      "name": {
+        "en": "Boats on the sand",
+        "bn": "চরে নৌকো"
+      },
+      "says": {
+        "en": "In 1666 a traveller had to go by land: a sandbank blocked the way at Suti. We drew these boats.",
+        "bn": "১৬৬৬ সালে এক ভ্রমণকারীকে যেতে হয়েছিল ডাঙা দিয়ে, সুতির কাছে চরে পথ বন্ধ। নৌকোগুলো আমাদের আঁকা।"
+      }
+    },
+    {
+      "id": "newbed",
+      "kind": "history",
+      "name": {
+        "en": "The way to the east",
+        "bn": "পুবের পথ"
+      },
+      "says": {
+        "en": "The Padma takes the great stream now, and joins the Brahmaputra’s water further on.",
+        "bn": "মূল স্রোত এখন পদ্মার। আরও এগিয়ে তাতে মেশে ব্রহ্মপুত্রের জল।"
+      }
+    },
+    {
+      "id": "silt",
+      "kind": "history",
+      "name": {
+        "en": "Silt",
+        "bn": "পলি"
+      },
+      "says": {
+        "en": "Sand and mud from the mountains. Where the water slows down, they settle.",
+        "bn": "পাহাড় থেকে আনা বালি আর কাদা। স্রোত যেখানে ধীর, সেখানেই জমে।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "A river that runs over flat land drops its silt and raises its own bed, until it lies higher than the land beside it. Then, in some flood, it leaves its bed and looks for a lower way. She has done this many times here.",
+      "From the oldest times her main stream ran south, in the bed of the Bhagirathi. In the sixteenth century it went over to the Padma. It took a long time, and no single day is known.",
+      "In January 1666 the French traveller Tavernier wrote that his companion Bernier had to go overland from near Rajmahal, because the river was blocked by a large sandbank at Suti. The holy places, Nabadwip, Katwa, Tribeni, Kalighat and Ganga Sagar, stayed on the old bed."
+    ],
+    "bn": [
+      "সমান জমিতে নদী পলি ফেলে ফেলে নিজের খাত উঁচু করে তোলে, শেষে পাশের জমির চেয়েও উঁচু। তারপর কোনও এক বন্যায় খাত ছেড়ে নিচু পথ খোঁজে। এখানে তিনি এমন করেছেন বহুবার।",
+      "আদি কাল থেকে তাঁর মূল স্রোত যেত দক্ষিণে, ভাগীরথীর খাতে। ষোলো শতকে তা সরে যায় পদ্মায়। সময় লেগেছিল অনেক, কোনও একটা দিনের কথা জানা নেই।",
+      "১৬৬৬ সালের জানুয়ারিতে ফরাসি ভ্রমণকারী তাভের্নিয়ে লেখেন, তাঁর সঙ্গী বের্নিয়েকে রাজমহলের কাছ থেকে ডাঙা দিয়ে যেতে হয়, কারণ সুতির কাছে বিরাট চরে নদী বন্ধ। তীর্থগুলো, নবদ্বীপ, কাটোয়া, ত্রিবেণী, কালীঘাট, গঙ্গাসাগর, রয়ে গেল পুরনো খাতেই।"
+    ]
+  },
+  "withoutHer": "It is she who changes her bed, and with it the life of both halves of Bengal.",
+  "place": {
+    "world": "earth",
+    "lat": 24.8,
+    "lon": 87.92
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1501",
+    "to": "1600",
+    "sure": "about"
+  },
+  "people": [
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "Until then the principal channel of the Ganges flowed down the delta’s westernmost corridor, through what is now the Bhagirathi-Hooghly. It did not divert eastward into the Padma until the sixteenth century. Nabadwip, Katwa, Tribeni, Kalighat and Ganga Sagar stand on the old bed.",
+        "bn": "তার আগে গঙ্গার মূল খাত ছিল ব-দ্বীপের একেবারে পশ্চিমে, আজকের ভাগীরথী-হুগলি দিয়ে। পুবে পদ্মার দিকে তা সরে ষোলো শতকে। নবদ্বীপ, কাটোয়া, ত্রিবেণী, কালীঘাট আর গঙ্গাসাগর পুরনো খাতের ধারে।"
+      },
+      "source": {
+        "id": "eaton-1993",
+        "ref": {
+          "en": "Richard M. Eaton, The Rise of Islam and the Bengal Frontier, 1204-1760, Berkeley 1993, chapter 1",
+          "bn": "Richard M. Eaton, The Rise of Islam and the Bengal Frontier, 1204-1760, বার্কলে ১৯৯৩, প্রথম অধ্যায়"
+        },
+        "url": "https://publishing.cdlib.org/ucpressebooks/view?docId=ft067n99v9&chunk.id=s1.8.1&toc.depth=1&toc.id=ch8&brand=ucpress"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "Streams in flat country raise their own beds with silt and sand until they must abandon them. The main waters of the Ganges have tracked from the west towards the east, and joined those of the Brahmaputra.",
+        "bn": "সমতলের নদী পলি আর বালিতে নিজের খাত উঁচু করে, শেষে তা ছাড়তে হয়। গঙ্গার মূল জলধারা পশ্চিম থেকে ক্রমে সরেছে পুবে, মিশেছে ব্রহ্মপুত্রের সঙ্গে।"
+      },
+      "source": {
+        "id": "murshidabad-gazetteer-1914",
+        "ref": {
+          "en": "Thomas Oldham, 1870, quoted in O’Malley, Bengal District Gazetteers: Murshidabad, 1914, pages 9 and 10",
+          "bn": "টমাস ওল্ডহ্যাম, ১৮৭০, উদ্ধৃত O’Malley, Bengal District Gazetteers: Murshidabad, ১৯১৪, পৃষ্ঠা ৯ ও ১০"
+        },
+        "url": "https://archive.org/details/dli.ministry.17511/page/n25"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "A letter of Tavernier, 6 January 1666: Bernier went overland from near Rajmahal to Cossimbazar, for when the river is low it is impassable because of a large sandbank before a town called Suti.",
+        "bn": "তাভের্নিয়ের চিঠি, ৬ জানুয়ারি ১৬৬৬: বের্নিয়ে রাজমহলের কাছ থেকে কাশিমবাজার যান ডাঙা দিয়ে। জল কমলে সুতি শহরের সামনে বিরাট চরের জন্য নদীপথ বন্ধ থাকে।"
+      },
+      "source": {
+        "id": "murshidabad-gazetteer-1914",
+        "ref": {
+          "en": "The same gazetteer, page 10",
+          "bn": "ওই একই গেজেটিয়ার, পৃষ্ঠা ১০"
+        },
+        "url": "https://archive.org/details/dli.ministry.17511/page/n26"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How long it took, and why it happened just then. Studies differ. When Krittibas lived is not certain either.",
+    "bn": "কত দিন ধরে এটা হয়েছিল, আর ঠিক তখনই কেন। গবেষকেরা একমত নন। কৃত্তিবাস ঠিক কবে ছিলেন, তা-ও নিশ্চিত নয়।"
+  },
+  "ours": {
+    "en": "A change of many years passes here in twelve seconds. The floods, the boats and the grass on the sand are drawn.",
+    "bn": "বহু বছরের বদল এখানে ঘটে যায় বারো সেকেন্ডে। বন্যা, নৌকো, চরের ঘাস আমাদের আঁকা।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "about 500 years ago",
+      "bn": "প্রায় ৫০০ বছর আগে"
+    },
+    "go": {
+      "en": "To Kali yuga, about 500 years ago, when her great stream changed its way.",
+      "bn": "চলুন কলি যুগে, প্রায় ৫০০ বছর আগে, যখন তাঁর মূল স্রোত পথ বদলাল।"
+    }
+  }
+}

@@ -34,13 +34,13 @@ export function horizon(p: Painter, v: View, haze: Rgb, trees?: Rgb, high = 9): 
   band(0, -46, 0.5, -4); band(0.5, -4, 0.7, 2); band(0.7, 2, 0, 34);
 }
 /** Small waves over the whole water, some light and some dark, that come nearer as the eye goes on. */
-export function waves(p: Painter, v: View, o: { gone: number; time: number; n: number; light: string; dark: string; alpha: number; far?: number }): void {
+export function waves(p: Painter, v: View, o: { gone: number; time: number; n: number; light: string; dark: string; alpha: number; far?: number; /** Where there is water, left and right, at each distance. */ from?: (z: number) => number; to?: (z: number) => number }): void {
   const far = o.far ?? 9, n = Math.round(o.n * Math.min(2.4, p.wide / 195)), w = p.wide + 60;
   for (const bright of [false, true]) {
     const out: number[] = [], c = rgb(bright ? o.light : o.dark);
     for (let i = 0; i < n; i++) {
       const u = (hash(i, bright ? 71 : 72) * far - o.gone) % far, z = 0.5 + (u < 0 ? u + far : u), y = v.level + v.high / z; if (y > 1000) continue;
-      const span = 2 * w, x = 195 - w + wrap(hash(i, 73) * span + ((v.x - 195) * z - v.aside) / z + o.time * (3 + 14 / z), span), k = Math.min(1.7, 1 / z), half = (12 + hash(i, 74) * 46) * k, tall = (0.8 + hash(i, 75) * 1.9) * k, q = y + Math.sin(o.time * 1.7 + i) * 2.4 * k;
+      const span = 2 * w, x = 195 - w + wrap(hash(i, 73) * span + ((v.x - 195) * z - v.aside) / z + o.time * (3 + 14 / z), span), k = Math.min(1.7, 1 / z), half = (12 + hash(i, 74) * 46) * k, tall = (0.8 + hash(i, 75) * 1.9) * k, q = y + Math.sin(o.time * 1.7 + i) * 2.4 * k, at = (x - v.x) * z + v.aside; if ((o.from && at - half * z < o.from(z)) || (o.to && at + half * z > o.to(z))) continue;
       const a = soft(z, far + 0.4, 0.5) * (0.3 + 0.7 * Math.max(0, Math.sin(o.time * (1.2 + hash(i, 76)) + i))), four = [[x - half, q], [x, q - tall], [x, q + tall], [x + half, q]];
       if (out.length) out.push(...out.slice(-6), ...four[0]!, ...c, a);
       for (const e of four) out.push(...e, ...c, a);
