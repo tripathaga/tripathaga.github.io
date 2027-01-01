@@ -1,6 +1,6 @@
 # Plan
 
-Last updated 2027-01-01. **Status: on 2026-12-29 the owner chose a film that the visitor moves, and on 2027-01-01 had its opening, F1, built, put live and approved it: "its good now bro", "this vibe only". The film is now the whole site. F2, from the chariot to Haridwar, was published and approved the same day: "Man I love thissss". F3, down the plain to Sita's crossing, with its corrections and the choice of yugas, was approved the same day: "Yes, this is the way", and with it the go for the rest of the journey, in more than one thread. F4, Prayag, and the new background sound of the whole film were approved the same day. F5, Kashi, was approved the same day: "The Kashi looks good now". F6, Patna, is published the same day, and the owner gave the word to go on with the short stretch after it. F7, that stretch, from Jahnu's rock to where she parts, was approved the same day: "Looks cool bro", with the word to start Bengal in a new thread. F8, Durga Puja, the first stretch of Bengal, is published the same day and waits for the owner's word.** Where [The film](#the-film) and an older part of this page differ, the film holds.
+Last updated 2027-01-01. **Status: on 2026-12-29 the owner chose a film that the visitor moves, and on 2027-01-01 had its opening, F1, built, put live and approved it: "its good now bro", "this vibe only". The film is now the whole site. F2, from the chariot to Haridwar, was published and approved the same day: "Man I love thissss". F3, down the plain to Sita's crossing, with its corrections and the choice of yugas, was approved the same day: "Yes, this is the way", and with it the go for the rest of the journey, in more than one thread. F4, Prayag, and the new background sound of the whole film were approved the same day. F5, Kashi, was approved the same day: "The Kashi looks good now". F6, Patna, is published the same day, and the owner gave the word to go on with the short stretch after it. F7, that stretch, from Jahnu's rock to where she parts, was approved the same day: "Looks cool bro", with the word to start Bengal in a new thread. F8, Durga Puja, the first stretch of Bengal, was approved the same day: "Yes, looks cool". Next, on the owner's word, is Kali Puja, in a new thread.** Where [The film](#the-film) and an older part of this page differ, the film holds.
 
 | Milestone | What you can open on your phone | Status |
 |---|---|---|
@@ -13,7 +13,7 @@ Last updated 2027-01-01. **Status: on 2026-12-29 the owner chose a film that the
 | F5. The film: Kashi | The curve of ghats at dawn, King Harishchandra at the burning ground, Kabir on the dark steps, the poet for whom she climbed, the fires of Manikarnika, and the night of the lamps | Published 2027-01-01. The owner: "The stories feel rushed. The first 3. The modern world is OK". The three old stories were then given two to three times their length, and approved the same day: "The Kashi looks good now" ([record](#f5-record)) |
 | F6. The film: Patna | On from Kashi, the Buddha crosses her, Ashoka sends his daughter and a branch of the great tree down her, the opium boats, and Chhath from evening to sunrise | Published 2027-01-01. Asked whether Patna is good or what comes next, the owner answered "Do the short stretch" (spelling mended), and said nothing on Patna itself ([record](#f6-record)) |
 | F7. The film: where she parts | Jahnu's rock at Sultanganj, the people who carry her water to Deoghar, the sage Padma whom she followed by mistake, how her great stream went to the east, Farakka, and the first evening of Bengal | Published and **approved 2027-01-01** ([record](#f7-record)) |
-| F8. The film: Durga Puja | Autumn and the clay, the two sisters Ganga and Uma, King Suratha and the merchant, 1803 as a missionary saw it, and today: the eyes, the nine plants, the nights, and the farewell in the river | Published 2027-01-01. **Waits for the owner's word** ([record](#f8-record)) |
+| F8. The film: Durga Puja | Autumn and the clay, the two sisters Ganga and Uma, King Suratha and the merchant, 1803 as a missionary saw it, and today: the eyes, the nine plants, the nights, and the farewell in the river | Published and **approved 2027-01-01** ([record](#f8-record)) |
 | F9 and on. The rest of the film | From Durga Puja to the sea, in the same style, one stretch per thread. Bengal gets several ([what the owner wants there](#bengal-in-the-film)) | Go for the whole way given 2027-01-01. Each stretch starts on the owner's word |
 | M2. The whole journey | From Vamana's toe to Gangasagar and below | Not started |
 | M3. The time slider | Three stretches of time, the changing land, Kali's sky | Not started |
@@ -289,6 +289,8 @@ Bengal's first stretch: Durga Puja. It is 256 seconds long; the film is now 1,40
 - How the trouble over clay in May 2026 was settled, and whether clay comes by boat again.
 - Whether India and Bangladesh have agreed on the water since 12 December 2026. Search results on 2027-01-01 show nothing new.
 
+Approved by the owner the same day: "Yes, looks cool. Kalipuja bro now".
+
 **Left out for now**, and to be told: Rama's autumn worship as a story of its own, the kumari puja at Belur, the great old houses of Kolkata, earth from the thresholds of brothels in the clay, Lakshmi Puja, the boats of Taki on the Ichamati, and Durga Puja in Bangladesh.
 
 ### Bengal in the film
@@ -299,6 +301,8 @@ On 2027-01-01 the owner wrote: "also Durga Puja, Kali Puja, Sri Ram Krishna, Ben
 - **Kali Puja:** the night of the new Moon, and the ghats of Kali.
 - **Sri Ramakrishna** at Dakshineswar, with Rani Rashmoni and Sarada Devi.
 - **Bengal's own stories:** Chaitanya at Nabadwip and Halisahar, Ramprasad and his songs, the boatmen's songs, Behula's raft.
+
+An order proposed to the owner on 2027-01-01, not yet answered: Kali Puja with Ramprasad; Nabadwip, Katwa and Halisahar with Chaitanya; Dakshineswar and Belur with Rashmoni, Ramakrishna and Sarada; the river's own people (Behula, boatmen, hilsa, lost land); the hard history of the Hooghly (Plassey, the European towns, widow burning, the ships of workers); Ganga Sagar.
 
 Except for Durga Puja, none of these has been checked against a source yet. Where a story does not belong to Ganga herself but to another water, as may be so with Behula, the film has to say so.
 
