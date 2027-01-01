@@ -1,0 +1,106 @@
+{
+  "id": "in-our-hands",
+  "kind": "event",
+  "at": 134,
+  "from": 129.2,
+  "said": [
+    138.6,
+    142
+  ],
+  "name": {
+    "en": "In our hands",
+    "bn": "আমাদের হাতে"
+  },
+  "line": {
+    "en": "“Ganga.”",
+    "bn": "“গঙ্গা।”"
+  },
+  "things": [
+    {
+      "id": "hands",
+      "name": {
+        "en": "A handful of her",
+        "bn": "এক আঁজলা গঙ্গা"
+      },
+      "says": {
+        "en": "People have lifted her like this for longer than anyone can count. You are in there. We drew it.",
+        "bn": "কত কাল ধরে মানুষ এভাবে তাঁকে হাতে তুলে নেন, কেউ গুনে বলতে পারবে না। আপনি আছেন ওই জলে। এটা আমাদের আঁকা।"
+      }
+    },
+    {
+      "id": "sage",
+      "kind": "shastra",
+      "name": {
+        "en": "Someone, long ago",
+        "bn": "কেউ একজন, বহু আগে"
+      },
+      "says": {
+        "en": "Those who lived on the earth touched her water, and held it pure.",
+        "bn": "পৃথিবীর মানুষ তাঁর জল ছুঁলেন, পবিত্র জেনে।"
+      }
+    },
+    {
+      "id": "woman",
+      "name": {
+        "en": "Someone, today",
+        "bn": "কেউ একজন, আজ"
+      },
+      "says": {
+        "en": "The same water, the same hands. We drew her as anyone you might know.",
+        "bn": "সেই জল, সেই দুটি হাত। আমরা এঁকেছি, যেন আপনার চেনা কেউ।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Somebody bends down, takes her in two hands, and says her name.",
+      "The Ramayana tells that when she first came, those who lived on the earth touched the water fallen from Shiva, because it was pure. People on her banks do it still.",
+      "For a moment you are the water in those hands. Then you are poured back, and go on."
+    ],
+    "bn": [
+      "কেউ একজন ঝুঁকে পড়ে দুহাতে গঙ্গাকে তুলে নেন, নাম ধরে ডাকেন।",
+      "রামায়ণে আছে, গঙ্গা যখন প্রথম এলেন, পৃথিবীর মানুষ শিবের মাথা থেকে পড়া সেই জল ছুঁয়েছিলেন, পবিত্র জেনে। তাঁর পাড়ের মানুষ আজও তাই করেন।",
+      "এক মুহূর্তের জন্য আপনি ওই হাতের জল। তারপর আবার নদীতে ঢেলে দেন, আপনি এগিয়ে চলেন।"
+    ]
+  },
+  "withoutHer": "It is her water that is lifted.",
+  "place": {
+    "world": "earth",
+    "along": [
+      "Devprayag",
+      "Haridwar"
+    ]
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "shastra",
+      "says": {
+        "en": "The hosts of gods, rishis and gandharvas, and those who dwell on the face of the earth, touched there the water fallen from Bhava’s body, holding it pure.",
+        "bn": "দেবতা, ঋষি, গন্ধর্বেরা, আর পৃথিবীর বাসিন্দারা শিবের শরীর থেকে পড়া সেই জল ছুঁলেন, পবিত্র জেনে।"
+      },
+      "source": {
+        "id": "ramayana-1888",
+        "ref": {
+          "en": "Valmiki Ramayana, Bala Kanda 43.26 and 43.27, numbered as in the Nirnaya Sagar Press edition, Bombay 1888",
+          "bn": "বাল্মীকি রামায়ণ, বালকাণ্ড ৪৩.২৬ ও ৪৩.২৭, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৮৮৮) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/tbad-ramayana-purva-khanda-part-1-tilaka-rama-valmiki-k/page/n125"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Who the first was to do it, nobody knows.",
+    "bn": "প্রথম কে করেছিলেন, কেউ জানে না।"
+  },
+  "ours": {
+    "en": "Both people, and that they stand in the same place. They are nobody in particular.",
+    "bn": "দুজন মানুষই, আর তাঁদের এক জায়গায় দাঁড়ানোটাও। তাঁরা বিশেষ কেউ নন।"
+  },
+  "media": []
+}

@@ -30,6 +30,8 @@ export interface Scene extends Named {
   from: number;
   /** From when to when its line is written over the picture. Most need none. */
   said?: [number, number];
+  /** Its time, in a word or two, where one place is shown at several times. */
+  moon?: Both;
   /** What can be touched in its picture, and what it then says in one line. */
   things?: Touchable[];
 }

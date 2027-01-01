@@ -1,0 +1,146 @@
+{
+  "id": "the-canal",
+  "kind": "event",
+  "at": 176.5,
+  "from": 170.5,
+  "said": [
+    174,
+    180
+  ],
+  "moon": {
+    "en": "8 April 1854",
+    "bn": "৮ এপ্রিল ১৮৫৪"
+  },
+  "name": {
+    "en": "The canal opens",
+    "bn": "খাল খুলল"
+  },
+  "line": {
+    "en": "Part of her was led away, to the fields.",
+    "bn": "গঙ্গার একটা ভাগ নিয়ে যাওয়া হল, মাঠে মাঠে।"
+  },
+  "things": [
+    {
+      "id": "gates",
+      "kind": "history",
+      "name": {
+        "en": "The head of the canal",
+        "bn": "খালের মুখ"
+      },
+      "says": {
+        "en": "Famine came first, then the plan. The canal opened on 8 April 1854.",
+        "bn": "আগে এল দুর্ভিক্ষ, তারপর পরিকল্পনা। খাল খুলল ১৮৫৪ সালের ৮ এপ্রিল।"
+      }
+    },
+    {
+      "id": "steps",
+      "kind": "history",
+      "name": {
+        "en": "The steps",
+        "bn": "ঘাটের সিঁড়ি"
+      },
+      "says": {
+        "en": "In 1820, 430 people were crushed to death on the old narrow steps. These were built after that.",
+        "bn": "১৮২০ সালে পুরনো সরু সিঁড়িতে চাপা পড়ে ৪৩০ জন মারা যান। তারপর তৈরি হয় এই চওড়া সিঁড়ি।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "After the famine of 1837, Proby Cautley of the East India Company’s army planned a great canal, to carry her water to the fields. He wrote himself that the priests and the people had settled where it begins. It opened on 8 April 1854, and was soon closed again for repairs, until November.",
+      "It is told that the priests feared the dam would imprison her, and that Cautley promised a gap in it, so that she could flow on.",
+      "The steps have a story of their own. The old way down was narrow. In 1820, 430 people were crushed to death there, some of the sepoys on duty among them. After that the Government built wide steps, a hundred feet across."
+    ],
+    "bn": [
+      "১৮৩৭ সালের দুর্ভিক্ষের পর ইস্ট ইন্ডিয়া কোম্পানির সেনাবাহিনীর প্রোবি কটলি এক বিরাট খালের পরিকল্পনা করেন, গঙ্গার জল মাঠে নিয়ে যাওয়ার জন্য। তিনি নিজেই লিখেছেন, খালের মুখ কোথায় হবে তা ঠিক করে দিয়েছিলেন পুরোহিতেরা আর সাধারণ মানুষ। খাল খোলে ১৮৫৪ সালের ৮ এপ্রিল। কিছু দিনের মধ্যেই মেরামতের জন্য আবার বন্ধ হয়, নভেম্বর পর্যন্ত।",
+      "লোকে বলে, পুরোহিতদের ভয় ছিল বাঁধ দিলে গঙ্গা বন্দি হবেন। কটলি নাকি কথা দিয়েছিলেন, বাঁধে একটা ফাঁক থাকবে, যাতে গঙ্গা বয়ে যেতে পারেন।",
+      "সিঁড়িরও একটা নিজের গল্প আছে। আগে নামার পথ ছিল সরু। ১৮২০ সালে সেখানে চাপা পড়ে ৪৩০ জন মারা যান, তাঁদের মধ্যে পাহারায় থাকা কয়েকজন সেপাইও ছিলেন। তারপর সরকার একশো ফুট চওড়া সিঁড়ি বানায়।"
+    ]
+  },
+  "withoutHer": "The canal is her water, and the steps lead down to her.",
+  "place": {
+    "world": "earth",
+    "lat": 29.9566,
+    "lon": 78.1709
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1854-04-08",
+    "sure": "day"
+  },
+  "people": [
+    "ganga",
+    "cautley"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "The famine of 1837 brought the plan forward, and it was sanctioned in 1841. The canal “was opened on the 8th of April 1854”, then closed again for repairs that ended on 6 November.",
+        "bn": "১৮৩৭ সালের দুর্ভিক্ষের পর পরিকল্পনাটা আবার ওঠে, মঞ্জুর হয় ১৮৪১ সালে। খাল খোলে ১৮৫৪ সালের ৮ এপ্রিল। তারপর মেরামতের জন্য আবার বন্ধ হয়, কাজ শেষ হয় ৬ নভেম্বর।"
+      },
+      "source": {
+        "id": "saharanpur-1909",
+        "ref": {
+          "en": "Saharanpur: a Gazetteer, 1909, page 64",
+          "bn": "সাহারানপুর গেজেটিয়ার, ১৯০৯, পৃষ্ঠা ৬৪"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.48115/page/n74"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "“The head works of the Ganges Canal, therefore, were, in limine, determined by the priests and the people”: that is, from the outset. The priests wanted water kept at their bathing places.",
+        "bn": "কটলি লিখেছেন, গঙ্গা খালের মুখ কোথায় হবে, গোড়াতেই তা ঠিক করে দিয়েছিলেন পুরোহিতেরা আর সাধারণ মানুষ। পুরোহিতেরা চাইতেন, স্নানের ঘাটে যেন জল থাকে।"
+      },
+      "source": {
+        "id": "cautley-1860",
+        "ref": {
+          "en": "P. T. Cautley, Report on the Ganges Canal Works, volume I, London 1860, page 124",
+          "bn": "পি. টি. কটলি, রিপোর্ট অন দ্য গ্যাঞ্জেস ক্যানাল ওয়ার্কস, ১ম খণ্ড, লন্ডন ১৮৬০, পৃষ্ঠা ১২৪"
+        },
+        "url": "https://archive.org/details/india.history.resource.41564/page/n143"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The bathing ghat was once only 34 feet wide at the top. In 1820, 430 persons, several sepoys among them, were crushed to death there. The Government then built the present ghat of sixty steps, 100 feet wide.",
+        "bn": "স্নানের ঘাটটা আগে উপরের দিকে মাত্র ৩৪ ফুট চওড়া ছিল। ১৮২০ সালে সেখানে চাপা পড়ে ৪৩০ জন মারা যান, তাঁদের মধ্যে কয়েকজন সেপাইও ছিলেন। তারপর সরকার ষাট ধাপের এই ঘাট তৈরি করে, একশো ফুট চওড়া।"
+      },
+      "source": {
+        "id": "saharanpur-1909",
+        "ref": {
+          "en": "Saharanpur: a Gazetteer, 1909, pages 254 and 255",
+          "bn": "সাহারানপুর গেজেটিয়ার, ১৯০৯, পৃষ্ঠা ২৫৪ ও ২৫৫"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.48115/page/n264"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "The priests felt that the dam would imprison her, and Cautley assured them of a gap through which she could flow unchecked. We know this only from a recent telling that names no document.",
+        "bn": "পুরোহিতদের মনে হয়েছিল, বাঁধ গঙ্গাকে বন্দি করবে। কটলি কথা দেন, একটা ফাঁক থাকবে, সেখান দিয়ে গঙ্গা অবাধে বইবেন। এটা আমরা পেয়েছি শুধু হালের একটি লেখায়, সেখানে কোনও দলিলের নাম নেই।"
+      },
+      "source": {
+        "id": "lhi-canal",
+        "ref": {
+          "en": "“Ganga Canal: Offering Deliverance”, Live History India. Read on 29 December 2026",
+          "bn": "“গঙ্গা ক্যানাল: অফারিং ডেলিভারেন্স”, লাইভ হিস্ট্রি ইন্ডিয়া। পড়া হয়েছে ২৯ ডিসেম্বর ২০২৬"
+        },
+        "url": "https://www.livehistoryindia.com/story/eras/ganga-canal-offering-deliverance"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Where people gathered on the opening day, we have not found yet. We searched the text of Cautley’s three volumes for the promise of a gap and did not find it. An older paper may still turn up.",
+    "bn": "খোলার দিন মানুষ কোথায় জড়ো হয়েছিলেন, এখনও খুঁজে পাইনি। বাঁধে ফাঁক রাখার কথা কটলির তিন খণ্ডের লেখায় খুঁজেছি, পাইনি। পুরনো কোনও কাগজ হয়তো পরে মিলবে।"
+  },
+  "ours": {
+    "en": "The gates stand below the town, not at the steps as we drew them. Their shape, the crowd and the noon are ours too. We do not claim that there was a ceremony here.",
+    "bn": "খালের মুখ আসলে শহরের নিচের দিকে, আমরা এঁকেছি ঘাটের পাশে। তার চেহারা, ভিড় আর দুপুরবেলাটাও আমাদের। সেদিন এখানে কোনও অনুষ্ঠান হয়েছিল, এমন দাবি আমরা করছি না।"
+  },
+  "media": []
+}

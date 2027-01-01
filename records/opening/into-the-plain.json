@@ -1,0 +1,79 @@
+{
+  "id": "into-the-plain",
+  "kind": "place",
+  "at": 150.5,
+  "from": 145,
+  "said": [
+    149.5,
+    154.5
+  ],
+  "name": {
+    "en": "Out of the hills",
+    "bn": "পাহাড় ছেড়ে"
+  },
+  "line": {
+    "en": "Here she leaves the hills.",
+    "bn": "এখানে গঙ্গা পাহাড় ছেড়ে সমতলে নামেন।"
+  },
+  "things": [
+    {
+      "id": "boat",
+      "name": {
+        "en": "A boat across",
+        "bn": "খেয়া নৌকা"
+      },
+      "says": {
+        "en": "People who cross her because they live here. We drew it.",
+        "bn": "এখানেই থাকেন, তাই গঙ্গা পার হচ্ছেন। এটা আমাদের আঁকা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "All the way from Gomukh there were walls on both sides. At Haridwar they end. She comes through the last hills by a gorge about a mile wide, in several streams, and the plain opens.",
+      "An old name of the town is Gangadwara, the gate of Ganga."
+    ],
+    "bn": [
+      "গোমুখ থেকে সারা পথ দুপাশে ছিল পাহাড়ের দেওয়াল। হরিদ্বারে এসে তা শেষ। শেষ পাহাড়ের মাঝখানে মাইলখানেক চওড়া একটা ফাঁক দিয়ে গঙ্গা কয়েকটা ধারায় বেরিয়ে আসেন, সামনে খুলে যায় সমতল।",
+      "এই শহরের একটা পুরনো নাম গঙ্গাদ্বার, মানে গঙ্গার দরজা।"
+    ]
+  },
+  "withoutHer": "The gate is named for her, and she made the opening.",
+  "place": {
+    "world": "earth",
+    "lat": 29.9566,
+    "lon": 78.1709
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "The gazetteer gives the old name Gangadwara, and translates it as the gate of the Ganges. It says that the river comes through a gorge about a mile wide, in several channels.",
+        "bn": "গেজেটিয়ারে পুরনো নাম দেওয়া আছে গঙ্গাদ্বার, তার মানে গঙ্গার দরজা। লেখা আছে, প্রায় এক মাইল চওড়া গিরিপথ দিয়ে নদী কয়েকটা ধারায় বেরিয়ে আসে।"
+      },
+      "source": {
+        "id": "saharanpur-1909",
+        "ref": {
+          "en": "Saharanpur: a Gazetteer, 1909, pages 253 to 255",
+          "bn": "সাহারানপুর গেজেটিয়ার, ১৯০৯, পৃষ্ঠা ২৫৩ থেকে ২৫৫"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.48115/page/n263"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How the banks looked before there was a town, we do not know.",
+    "bn": "শহর হওয়ার আগে পাড়টা কেমন ছিল, তার কোনও বর্ণনা আমরা পাইনি।"
+  },
+  "ours": {
+    "en": "The trees, the boats and the birds. The land is drawn, not measured. Today’s dams are not in the film yet.",
+    "bn": "গাছ, নৌকা আর পাখি। জমিটা আঁকা, মেপে করা নয়। আজকের বাঁধগুলো ছবিতে এখনও নেই।"
+  },
+  "media": []
+}

@@ -1,0 +1,106 @@
+{
+  "id": "jahnu-drinks",
+  "kind": "event",
+  "at": 89.6,
+  "from": 78,
+  "said": [
+    88.6,
+    92.6
+  ],
+  "name": {
+    "en": "Jahnu drinks her",
+    "bn": "জহ্নু গঙ্গাকে পান করলেন"
+  },
+  "line": {
+    "en": "He drank her, every drop.",
+    "bn": "তিনি গঙ্গাকে পান করলেন, শেষ বিন্দু পর্যন্ত।"
+  },
+  "things": [
+    {
+      "id": "altar",
+      "kind": "shastra",
+      "name": {
+        "en": "Jahnu’s sacrifice",
+        "bn": "জহ্নুর যজ্ঞ"
+      },
+      "says": {
+        "en": "The fire is lit and the priests sit round it. She is coming straight at it.",
+        "bn": "আগুন জ্বলছে, পুরোহিতেরা ঘিরে বসে। গঙ্গা আসছেন সোজা সেই দিকেই।"
+      }
+    },
+    {
+      "id": "jahnu",
+      "kind": "shastra",
+      "name": {
+        "en": "Jahnu",
+        "bn": "জহ্নু"
+      },
+      "says": {
+        "en": "He saw her pride, and was angry.",
+        "bn": "তিনি গঙ্গার অহংকার দেখলেন, রেগে গেলেন।"
+      }
+    },
+    {
+      "id": "inside",
+      "name": {
+        "en": "Ganga, inside him",
+        "bn": "জহ্নুর ভিতরে গঙ্গা"
+      },
+      "says": {
+        "en": "The text is silent about what it was like in there. We drew it.",
+        "bn": "ভিতরে কেমন ছিল, শাস্ত্রে নেই। আমরা এঁকেছি।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "She was following Bhagiratha’s chariot, as wild as ever. On the way Jahnu was offering a sacrifice. She went right over it.",
+      "Jahnu saw how proud she was. He was angry, and drank her, all of her.",
+      "The gods, the gandharvas and the rishis could hardly believe what they had seen."
+    ],
+    "bn": [
+      "গঙ্গা চলেছেন ভগীরথের রথের পিছনে, আগের মতোই উদ্দাম। পথে জহ্নু তখন যজ্ঞ করছিলেন। গঙ্গা সোজা তার উপর দিয়ে বয়ে গেলেন।",
+      "জহ্নু দেখলেন গঙ্গার কী অহংকার। রেগে গিয়ে তিনি গঙ্গাকে পান করে ফেললেন, পুরোটাই।",
+      "দেবতা, গন্ধর্ব, ঋষি, সবাই দেখে অবাক।"
+    ]
+  },
+  "withoutHer": "It is she who floods the sacrifice, and she who is drunk.",
+  "place": {
+    "world": "unknown"
+  },
+  "time": {
+    "stretch": "before-kali",
+    "after": "she-follows"
+  },
+  "people": [
+    "ganga",
+    "jahnu"
+  ],
+  "claims": [
+    {
+      "kind": "shastra",
+      "verse": "… ततो हि यजमानस्य जह्नोरद्भुतकर्मणः ॥ ३४ ॥\nगङ्गा संप्लावयामास यज्ञवाटं महात्मनः ।\nतस्यावलेपनं ज्ञात्वा क्रुद्धो जह्नुश्च राघव ॥ ३५ ॥\nअपिबत्तु जलं सर्वं गङ्गायाः परमाद्भुतम् ।\nततो देवाः सगन्धर्वा ऋषयश्च सुविस्मिताः ॥ ३६ ॥",
+      "says": {
+        "en": "Then Ganga flooded the sacrificial ground of great-souled Jahnu, whose deeds were wonders, while he was offering. Jahnu knew her pride, was angry, and drank all her water, a very great wonder. The gods, gandharvas and rishis were amazed.",
+        "bn": "তারপর গঙ্গা মহাত্মা জহ্নুর যজ্ঞভূমি ভাসিয়ে দিলেন, জহ্নু তখন যজ্ঞ করছেন। তাঁর সব কাজই আশ্চর্য। গঙ্গার অহংকার বুঝে জহ্নু রেগে গেলেন, আর গঙ্গার সমস্ত জল পান করে ফেললেন। সে এক পরম আশ্চর্য। দেবতা, গন্ধর্ব আর ঋষিরা অবাক হয়ে গেলেন।"
+      },
+      "source": {
+        "id": "ramayana-1888",
+        "ref": {
+          "en": "Valmiki Ramayana, Bala Kanda 43.34 to 43.36, numbered as in the Nirnaya Sagar Press edition, Bombay 1888",
+          "bn": "বাল্মীকি রামায়ণ, বালকাণ্ড ৪৩.৩৪ থেকে ৪৩.৩৬, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৮৮৮) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/tbad-ramayana-purva-khanda-part-1-tilaka-rama-valmiki-k/page/n126"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Where it happened, these verses do not say. Several places along her are shown as the spot. We have not looked into them yet.",
+    "bn": "কোথায় ঘটেছিল, এই শ্লোকগুলোয় নেই। গঙ্গার ধারে একাধিক জায়গাকে লোকে সেই জায়গা বলে দেখান। সে সব আমরা এখনও খতিয়ে দেখিনি।"
+  },
+  "ours": {
+    "en": "Jahnu’s face, his hands, the roof over the fire, and everything you see inside him. The text says only that he drank her.",
+    "bn": "জহ্নুর মুখ, তাঁর হাত, আগুনের উপরের চালা, আর তাঁর ভিতরে যা দেখছেন, সব আমাদের আঁকা। শাস্ত্রে শুধু আছে যে তিনি পান করেছিলেন।"
+  },
+  "media": []
+}

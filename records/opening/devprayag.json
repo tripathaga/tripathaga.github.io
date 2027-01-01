@@ -1,0 +1,136 @@
+{
+  "id": "devprayag",
+  "kind": "place",
+  "at": 124.4,
+  "from": 110,
+  "said": [
+    125.4,
+    129.0
+  ],
+  "name": {
+    "en": "Devprayag",
+    "bn": "দেবপ্রয়াগ"
+  },
+  "line": {
+    "en": "From here, people call her Ganga.",
+    "bn": "এখান থেকে লোকে তাঁকে গঙ্গা বলে ডাকে।"
+  },
+  "things": [
+    {
+      "id": "bridge",
+      "name": {
+        "en": "A bridge of rope",
+        "bn": "দড়ির সেতু"
+      },
+      "says": {
+        "en": "Somebody is crossing high above her. We drew it.",
+        "bn": "অনেক উঁচুতে কেউ গঙ্গা পার হচ্ছেন। এটা আমাদের আঁকা।"
+      }
+    },
+    {
+      "id": "town",
+      "kind": "history",
+      "name": {
+        "en": "Devprayag",
+        "bn": "দেবপ্রয়াগ"
+      },
+      "says": {
+        "en": "The temple of Raghunath. In 1803 an earthquake broke it, and it was repaired.",
+        "bn": "রঘুনাথের মন্দির। ১৮০৩ সালের ভূমিকম্পে ভেঙেছিল, পরে সারানো হয়।"
+      }
+    },
+    {
+      "id": "waters",
+      "kind": "history",
+      "name": {
+        "en": "Two rivers, one name",
+        "bn": "দুই নদী, এক নাম"
+      },
+      "says": {
+        "en": "On one side the Bhagirathi, on the other the Alakananda. From here on, Ganga.",
+        "bn": "এক দিকে ভাগীরথী, অন্য দিকে অলকানন্দা। এখান থেকে গঙ্গা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Two rivers meet below the town. The Bhagirathi is the one that has carried you from Gomukh. The other is the Alakananda, which comes down from the side of Badrinath. From here they go on under one name: Ganga.",
+      "Pilgrims bathe at the very point, in two basins cut into the rock, one in each river. Above them stands the great temple of Raghunath.",
+      "In 1803 an earthquake broke the temple and much of the town. Daulat Rao Sindhia paid for the repair."
+    ],
+    "bn": [
+      "শহরের নিচে দুটি নদী এসে মিলেছে। গোমুখ থেকে যে আপনাকে নিয়ে এল, সে ভাগীরথী। অন্যটি অলকানন্দা, আসে বদ্রীনাথের দিক থেকে। এখান থেকে দুজনের একটাই নাম: গঙ্গা।",
+      "ঠিক সঙ্গমের মুখে পাথর কেটে দুটি কুণ্ড, এক এক নদীতে একটি। যাত্রীরা সেখানে স্নান করেন। উপরে রঘুনাথের বড় মন্দির।",
+      "১৮০৩ সালের ভূমিকম্পে মন্দির আর শহরের অনেকটা ভেঙে যায়। সারানোর খরচ দিয়েছিলেন দৌলত রাও সিন্ধিয়া।"
+    ]
+  },
+  "withoutHer": "It is where she takes her name.",
+  "place": {
+    "world": "earth",
+    "lat": 30.1451,
+    "lon": 78.5975
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "Just below the two bazaars the rivers meet, “after which the united rivers bear the name Ganges”. The basins are Vasishtkund on the Alakananda and Brahmakund on the Bhagirathi.",
+        "bn": "দুই বাজারের ঠিক নিচে দুই নদী মেলে, আর তারপর থেকে মিলিত নদীর নাম গঙ্গা। কুণ্ড দুটি হল অলকানন্দায় বশিষ্ঠকুণ্ড আর ভাগীরথীতে ব্রহ্মকুণ্ড।"
+      },
+      "source": {
+        "id": "garhwal-1910",
+        "ref": {
+          "en": "British Garhwal: a Gazetteer, 1910, pages 147, 214 and 215",
+          "bn": "ব্রিটিশ গাড়োয়াল গেজেটিয়ার, ১৯১০, পৃষ্ঠা ১৪৭, ২১৪ ও ২১৫"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.48008/page/n157"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "It is one of the five sacred meetings of rivers in these hills. Its Brahmans counted the temple’s age at 10,000 years.",
+        "bn": "এই পাহাড়ের পাঁচটি পবিত্র সঙ্গমের, অর্থাৎ পঞ্চপ্রয়াগের একটি। এখানকার ব্রাহ্মণদের হিসাবে মন্দিরের বয়স দশ হাজার বছর।"
+      },
+      "source": {
+        "id": "garhwal-1910",
+        "ref": {
+          "en": "As written down in the same gazetteer, pages 214 and 215",
+          "bn": "ওই গেজেটিয়ারে যেমন লেখা আছে, পৃষ্ঠা ২১৪ ও ২১৫"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.48008/page/n224"
+      }
+    },
+    {
+      "kind": "shastra",
+      "verse": "तथैवालकनन्दा दक्षिणेन ब्रह्मसदनाद्बहूनि गिरिकूटान्यतिक्रम्य …\nभारतमभिवर्षं दक्षिणस्यां दिशि जलधिमभिप्रविशति … ॥ ९ ॥",
+      "says": {
+        "en": "Of the four streams into which she parts above, the Alakananda is the one that comes south, over many mountain tops, to Bharata and on to the sea. So the text names the Alakananda, while pilgrims and maps begin at Gomukh, on the Bhagirathi. We follow the pilgrims and leave the difference open.",
+        "bn": "উপরে গঙ্গা চার ধারায় ভাগ হন। তার মধ্যে অলকানন্দাই বহু পর্বতশিখর পেরিয়ে দক্ষিণে ভারতে আসেন, তারপর সমুদ্রে যান। অর্থাৎ শাস্ত্রে নাম অলকানন্দার, আর যাত্রী ও মানচিত্র শুরু করে ভাগীরথীর গোমুখ থেকে। আমরা যাত্রীদের পথ ধরেছি, তফাতটা তফাতই রেখেছি।"
+      },
+      "source": {
+        "id": "bhagavata-1940",
+        "ref": {
+          "en": "Bhagavatam 5.17.5 and 5.17.9, numbered as in the Nirnaya Sagar Press edition, Bombay 1940. The verse is shortened where the dots are",
+          "bn": "ভাগবত ৫.১৭.৫ ও ৫.১৭.৯, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৯৪০) ক্রম অনুযায়ী। ফুটকি দেওয়া জায়গায় শ্লোক ছোট করা হয়েছে"
+        },
+        "url": "https://archive.org/details/shrimad-bhagavata-maha-purana-bhavartha-dipika-by-shridhar-swami-by-vyasa-edited/page/n548"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "The verse gives no place that can be put on a map. That its Alakananda is this river is what people have long held.",
+    "bn": "শ্লোকে এমন কোনও জায়গার কথা নেই যা মানচিত্রে বসানো যায়। শাস্ত্রের অলকানন্দাই যে এই নদী, এ মানুষের বহু দিনের বিশ্বাস।"
+  },
+  "ours": {
+    "en": "The gorge, the bridge, the houses and the temple are drawn by hand, not measured. The two colours are ours, to tell the rivers apart. They change with the season.",
+    "bn": "গিরিখাত, সেতু, বাড়িঘর আর মন্দির হাতে আঁকা, মেপে করা নয়। দুই নদীর দুই রং আমাদের দেওয়া, আলাদা করে চেনানোর জন্য। ঋতুতে ঋতুতে রং বদলায়।"
+  },
+  "media": []
+}

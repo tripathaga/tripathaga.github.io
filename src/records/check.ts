@@ -20,6 +20,7 @@ export function faults(value: unknown, verified: ReadonlySet<string>, media: Rea
   if (!(r.at! >= 0)) found.push('at: says where in the film the visitor meets it');
   both(r.name, 'name');
   both(r.line, 'line');
+  if (r.moon) both(r.moon, 'moon');
   both(r.unknown, 'unknown');
   both(r.ours, 'ours');
   if (!r.withoutHer?.trim()) found.push('withoutHer: say in one sentence why it would not be the same without her');

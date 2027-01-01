@@ -7,4 +7,4 @@ export async function film(page: Page, address = '/'): Promise<void> {
 }
 /** Where the film is, in seconds, read from the light on her line. */
 export const second = async (page: Page): Promise<number> =>
-  Math.round((Number(/translate\(10 ([\d.]+)\)/.exec((await page.locator('#whole .me').getAttribute('transform')) ?? '')?.[1]) / 400) * 775) / 10;
+  Math.round((Number(/translate\(10 ([\d.]+)\)/.exec((await page.locator('#whole .me').getAttribute('transform')) ?? '')?.[1]) / 400) * 2060) / 10;
