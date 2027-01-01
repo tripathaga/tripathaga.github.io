@@ -1,0 +1,111 @@
+{
+  "id": "never-ask",
+  "kind": "event",
+  "at": 249.6,
+  "from": 239,
+  "said": [
+    247.6,
+    253.4
+  ],
+  "name": {
+    "en": "Shantanu meets her",
+    "bn": "শান্তনুর দেখা"
+  },
+  "line": {
+    "en": "She said: never ask me why.",
+    "bn": "বললেন, কখনও জানতে চেয়ো না, কেন।"
+  },
+  "things": [
+    {
+      "id": "king",
+      "kind": "shastra",
+      "name": {
+        "en": "King Shantanu",
+        "bn": "রাজা শান্তনু"
+      },
+      "says": {
+        "en": "He was walking along her, and saw a woman who shone.",
+        "bn": "গঙ্গার ধারে হাঁটতে হাঁটতে দেখলেন, এক উজ্জ্বল নারী।"
+      }
+    },
+    {
+      "id": "devi",
+      "kind": "shastra",
+      "name": {
+        "en": "Ganga",
+        "bn": "গঙ্গা"
+      },
+      "says": {
+        "en": "She who goes by three paths, in the shape of a woman.",
+        "bn": "ত্রিপথগামিনী গঙ্গা নিজে, মানুষের রূপে।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "King Shantanu of Hastinapura used to walk beside Ganga. One day a woman stood there, shining. He asked her to be his wife.",
+      "She agreed, on one condition. Whatever she did, good or bad, he must not stop her, and must not say a hard word. The day he did, she would leave.",
+      "He said yes. He did not know who she was."
+    ],
+    "bn": [
+      "হস্তিনাপুরের রাজা শান্তনু গঙ্গার ধারে ঘুরতেন। একদিন দেখলেন, এক উজ্জ্বল নারী দাঁড়িয়ে। রাজা তাঁকে বিয়ে করতে চাইলেন।",
+      "তিনি রাজি হলেন, এক শর্তে। তিনি যা-ই করুন, ভালো হোক বা মন্দ, রাজা বাধা দেবেন না, কটু কথাও বলবেন না। যেদিন বলবেন, সেদিনই তিনি চলে যাবেন।",
+      "রাজা রাজি হয়ে গেলেন। ইনি কে, তা জানতেন না।"
+    ]
+  },
+  "withoutHer": "The woman is the river herself.",
+  "place": {
+    "world": "unknown"
+  },
+  "time": {
+    "stretch": "before-kali",
+    "after": "jahnavi"
+  },
+  "people": [
+    "ganga",
+    "shantanu"
+  ],
+  "claims": [
+    {
+      "kind": "shastra",
+      "verse": "यत्तु कुर्यामहं राजञ्शुभं वा यदि वाशुभम् ।\nन तद्वारयितव्यास्मि न वक्तव्या तथाप्रियम् ॥ ३ ॥\nएवं हि वर्तमानेऽहं त्वयि वत्स्यामि पार्थिव ।\nवारिता विप्रियं चोक्ता त्यजेयं त्वामसंशयम् ॥ ४ ॥",
+      "says": {
+        "en": "Whatever I do, king, good or bad, I am not to be stopped, and nothing unkind is to be said to me. If you keep to this, I will live with you. Stopped, or spoken to harshly, I will leave you without doubt.",
+        "bn": "রাজা, আমি যা-ই করি, ভালো বা মন্দ, আমাকে বাধা দেওয়া চলবে না, অপ্রিয় কথাও বলা চলবে না। তুমি এভাবে চললে আমি তোমার সঙ্গে থাকব। বাধা দিলে বা কটু কথা বললে নিশ্চয়ই তোমাকে ছেড়ে যাব।"
+      },
+      "source": {
+        "id": "mahabharata-1929",
+        "ref": {
+          "en": "Mahabharata, Adi Parva 98.3 and 98.4, numbered as in the edition with Nilakantha’s commentary, 1929",
+          "bn": "মহাভারত, আদিপর্ব ৯৮.৩ ও ৯৮.৪, নীলকণ্ঠের টীকা সহ সংস্করণের (১৯২৯) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.406634/page/n200"
+      }
+    },
+    {
+      "kind": "shastra",
+      "verse": "दिव्यरूपा हि सा देवी गङ्गा त्रिपथगामिनी ।\nमानुषं विग्रहं कृत्वा श्रीमन्तं वरवर्णिनी ॥ ८ ॥",
+      "says": {
+        "en": "The goddess of heavenly form was Ganga, who goes by three paths. She had taken a human body.",
+        "bn": "দিব্যরূপা সেই দেবী ত্রিপথগামিনী গঙ্গা। তিনি মানুষের দেহ ধরেছিলেন।"
+      },
+      "source": {
+        "id": "mahabharata-1929",
+        "ref": {
+          "en": "Mahabharata, Adi Parva 98.8, numbered as in the edition with Nilakantha’s commentary, 1929",
+          "bn": "মহাভারত, আদিপর্ব ৯৮.৮, নীলকণ্ঠের টীকা সহ সংস্করণের (১৯২৯) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.406634/page/n200"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "The chapter does not say at which place on the river they met.",
+    "bn": "নদীর ঠিক কোন জায়গায় দেখা হয়েছিল, এই অধ্যায়ে বলা নেই।"
+  },
+  "ours": {
+    "en": "The evening, the Moon, and that she stands up out of its light. The line on the picture is her condition in our short words.",
+    "bn": "সন্ধ্যা, চাঁদ, আর চাঁদের আলো থেকে তাঁর উঠে আসা আমাদের আঁকা। ছবির লাইনটা তাঁর শর্ত, আমাদের ছোট করে বলা।"
+  },
+  "media": []
+}

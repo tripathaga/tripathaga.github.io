@@ -1,5 +1,6 @@
 import { clamp, mix } from './numbers.ts';
 import { MORE, MORE_EVEN, MORE_LARGER, MORE_SCENERY } from './plates2.ts';
+import { LATER, LATER_EVEN, LATER_LARGER, LATER_SCENERY } from './plates3.ts';
 import { Brush, dice, ease, fbm, hash, noise, person, through, type Body, type P, type Pose } from './brush.ts';
 
 /** A still part of the picture: where it lies, and how it is painted. `wide` is half the width of the visitor's picture. */
@@ -330,16 +331,17 @@ export const PLATES = {
   shadow: { box: () => [-20, -6, 300, 120], paint: shadow },
   crescent: { box: () => [-44, -44, 88, 88], paint: crescent },
   ...MORE,
+  ...LATER,
 } as const satisfies Record<string, Plate>;
 export type PlateName = keyof typeof PLATES;
 
 /** Those whose size does not follow the screen: their sides are powers of two, so that they can be drawn small without flicker. */
-const EVEN: Partial<Record<PlateName, number>> = { crowd: 1, rocks: 1, vimana: 1, ...MORE_EVEN };
+const EVEN: Partial<Record<PlateName, number>> = { crowd: 1, rocks: 1, vimana: 1, ...MORE_EVEN, ...LATER_EVEN };
 /** How far the picture goes sideways when the visitor looks aside. */
 export const LOOK = 90;
-const SCENERY: ReadonlySet<PlateName> = new Set(['land', 'outside', 'far', ...MORE_SCENERY]);
+const SCENERY: ReadonlySet<PlateName> = new Set(['land', 'outside', 'far', ...MORE_SCENERY, ...LATER_SCENERY]);
 /** Those that are also shown larger than they are painted. */
-const LARGER: Partial<Record<PlateName, number>> = { chariot: 1.6, horse: 1.6, man: 1.6, crack: 1.2, foot: 1.15, moon: 2, ...MORE_LARGER };
+const LARGER: Partial<Record<PlateName, number>> = { chariot: 1.6, horse: 1.6, man: 1.6, crack: 1.2, foot: 1.15, moon: 2, ...MORE_LARGER, ...LATER_LARGER };
 
 export function paintPlate(name: PlateName, wide: number, sharp: number): { canvas: HTMLCanvasElement; box: readonly [number, number, number, number] } {
   const plate: Plate = PLATES[name];

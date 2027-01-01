@@ -1,0 +1,149 @@
+{
+  "id": "down-the-plain",
+  "kind": "place",
+  "at": 228,
+  "from": 206.8,
+  "said": [
+    225.5,
+    232.5
+  ],
+  "name": {
+    "en": "Down the plain",
+    "bn": "সমতলে"
+  },
+  "line": {
+    "en": "Where she draws back, melons grow.",
+    "bn": "জল সরলে চরে তরমুজ ফলে।"
+  },
+  "things": [
+    {
+      "id": "lamps",
+      "name": {
+        "en": "A lamp from Haridwar",
+        "bn": "হরিদ্বারের প্রদীপ"
+      },
+      "says": {
+        "en": "It goes out when the sun comes. We drew it.",
+        "bn": "সূর্য উঠলে নিভে যায়। এটা আমাদের আঁকা।"
+      }
+    },
+    {
+      "id": "dolphin",
+      "kind": "history",
+      "name": {
+        "en": "River dolphin",
+        "bn": "শুশুক"
+      },
+      "says": {
+        "en": "They still live in her. In January 2026 a new count began, at Bijnor.",
+        "bn": "আজও গঙ্গায় আছে। ২০২৬-এর জানুয়ারিতে বিজনৌর থেকে নতুন গণনা শুরু হয়েছে।"
+      }
+    },
+    {
+      "id": "gharial",
+      "kind": "history",
+      "name": {
+        "en": "Gharial",
+        "bn": "ঘড়িয়াল"
+      },
+      "says": {
+        "en": "A paper of 1908 says that she abounds in them here.",
+        "bn": "১৯০৮ সালের এক বইয়ে আছে, এখানে গঙ্গায় ঘড়িয়াল প্রচুর।"
+      }
+    },
+    {
+      "id": "melons",
+      "kind": "history",
+      "name": {
+        "en": "Melon beds",
+        "bn": "তরমুজের খেত"
+      },
+      "says": {
+        "en": "Planted on the sand that she leaves bare.",
+        "bn": "জল সরে যাওয়া বালির চরে চাষ হয়।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "After Haridwar the mountains are behind her. She is wide and slow now, and on both sides there is sand.",
+      "People grow melons in the sandy soil beside the river.",
+      "Dolphins live in her, and long-nosed gharials. In January 2026 people set out from Bijnor in three boats, listening under the water, to count the dolphins as far as the sea."
+    ],
+    "bn": [
+      "হরিদ্বারের পর পাহাড় পিছনে পড়ে থাকে। গঙ্গা এখন চওড়া, ধীর। দুপাশে বালির চর।",
+      "নদীর ধারের বেলে মাটিতে মানুষ তরমুজ ফলান।",
+      "তাঁর জলে শুশুক থাকে, আর লম্বা নাকওয়ালা ঘড়িয়াল। ২০২৬-এর জানুয়ারিতে বিজনৌর থেকে তিনটে নৌকো বেরোয়, জলের নিচে কান পেতে, সাগর পর্যন্ত শুশুক গুনতে।"
+    ]
+  },
+  "withoutHer": "The sand, the melons and the dolphins are there because she is.",
+  "place": {
+    "world": "earth",
+    "along": [
+      "Haridwar",
+      "Hastinapur"
+    ]
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "The second count of dolphins began at Bijnor on 17 January 2026 and was to follow the main river to Ganga Sagar: 26 researchers, three boats, and microphones under water. The count before it, of 2021 to 2023, estimated about 6,327 river dolphins in India.",
+        "bn": "দ্বিতীয় শুশুক গণনা শুরু হয় বিজনৌরে, ২০২৬ সালের ১৭ জানুয়ারি। মূল নদী ধরে গঙ্গাসাগর পর্যন্ত যাওয়ার কথা: ২৬ জন গবেষক, তিনটে নৌকো, জলের নিচে মাইক্রোফোন। তার আগের গণনায় (২০২১ থেকে ২০২৩) ভারতে নদীর শুশুক ধরা হয়েছিল প্রায় ৬,৩২৭টি।"
+      },
+      "source": {
+        "id": "pib-dolphin-2026",
+        "ref": {
+          "en": "Press Information Bureau, Government of India, 17 January 2026. Read on 1 January 2027",
+          "bn": "প্রেস ইনফর্মেশন ব্যুরো, ভারত সরকার, ১৭ জানুয়ারি ২০২৬। পড়া হয়েছে ১ জানুয়ারি ২০২৭"
+        },
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2215575"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The Ganges here abounds in crocodiles and gharials, says the gazetteer of Bijnor.",
+        "bn": "বিজনৌরের গেজেটিয়ারে আছে, এখানে গঙ্গায় কুমির আর ঘড়িয়াল প্রচুর।"
+      },
+      "source": {
+        "id": "bijnor-1908",
+        "ref": {
+          "en": "Bijnor: a Gazetteer, 1908, page 30",
+          "bn": "বিজনৌর গেজেটিয়ার, ১৯০৮, পৃষ্ঠা ৩০"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.13287/page/n40"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "Melons are grown in the sandy soil beside the river beds. The gazetteer of Farrukhabad, further down, says that once only Muslims grew them.",
+        "bn": "নদীখাতের পাশের বেলে মাটিতে তরমুজ-খরমুজের চাষ হয়। আরও ভাটির ফর্‌রুখাবাদের গেজেটিয়ার বলছে, একসময় শুধু মুসলমানেরাই এই চাষ করতেন।"
+      },
+      "source": {
+        "id": "farrukhabad-1911",
+        "ref": {
+          "en": "Farrukhabad: a Gazetteer, 1911, page 33",
+          "bn": "ফর্‌রুখাবাদ গেজেটিয়ার, ১৯১১, পৃষ্ঠা ৩৩"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.48067/page/n44"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "We have read no count of the gharials in her today. The words about them are more than a hundred years old.",
+    "bn": "এখন গঙ্গায় ঘড়িয়াল কত, তার কোনও গণনা আমরা পড়িনি। তাদের কথাটা একশো বছরেরও বেশি পুরনো।"
+  },
+  "ours": {
+    "en": "The night with the lamps, the one lamp that we follow, the geese, and all of this close together on one short stretch. The melon beds we read about lie further down, near Farrukhabad.",
+    "bn": "প্রদীপের রাত, যে প্রদীপটার পিছনে আমরা চলি, হাঁসের সারি, আর সব কিছু এত কাছাকাছি, সবই আমাদের কল্পনা। তরমুজ খেতের কথা পড়েছি আরও ভাটির ফর্‌রুখাবাদের।"
+  },
+  "media": []
+}

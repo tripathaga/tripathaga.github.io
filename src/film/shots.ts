@@ -7,14 +7,17 @@ import { CROWD, LOOK, MAN, TOE, type PlateName } from './plates.ts';
 import { altar, jahnu, lifted } from './jahnu.ts';
 import { ride } from './ride.ts';
 import { ghat } from './ghat.ts';
-import { THERE } from './times.ts';
+import { plain, risen } from './plain.ts';
+import { shantanu } from './shantanu.ts';
+import { hastina } from './hastina.ts';
+import { crossed, sita } from './sita.ts';
+import { HARIDWAR } from './times.ts';
 import { things, touchable, type Moving } from './things.ts';
 
 /**
- * The film as one shot, without a cut. Its length is counted in seconds, as if nobody touched it, but the visitor's finger moves it.
+ * The film as one shot, without a cut. The visitor's finger moves it.
  * Everything below depends only on `s`, where the film is, and `time`, which makes water shimmer and stars twinkle while it rests.
  */
-export const LENGTH = 206;
 /** The fall takes this much longer than the same stretch would without it, so everything after it is counted from here. */
 export const SHIFT = 5.5;
 /** In his hair the finger turns her round and round, and hardly brings her on. So it is again inside Jahnu, for a shorter while. */
@@ -37,7 +40,8 @@ const WHITE: Rgb = rgb('#fdf3e2'), HAZE: Rgb = rgb('#eebf98');
 
 /** Which plates each part needs, so that they are painted before they are seen. */
 export const NEEDS: readonly PlateName[] = ['foot', 'shell', 'crack', 'vimana', 'moon', 'land', 'man', 'shadow', 'crescent', 'outside', 'rocks', 'far', 'crowd', 'chariot', 'horse',
-  'altar', 'jahnu', 'handOld', 'peaks', 'deodar', 'sangam', 'sage', 'woman', 'handNew', 'broad', 'boat', 'low', 'grove', 'maitreya', 'vidura', 'deer', 'town', 'steps', 'gates', 'folk', 'today', 'priest'];
+  'altar', 'jahnu', 'handOld', 'peaks', 'deodar', 'sangam', 'sage', 'woman', 'handNew', 'broad', 'boat', 'low', 'grove', 'maitreya', 'vidura', 'deer', 'town', 'steps', 'gates', 'folk', 'today', 'priest',
+  'dolphin', 'gharial', 'hut', 'melons', 'reeds', 'king', 'kingSpeaks', 'devi', 'archer', 'youth', 'city', 'balarama', 'mound', 'forest', 'ferry', 'sita', 'palms'];
 
 export function shoot(p: Painter, m: Moving): void {
   p.begin();
@@ -46,11 +50,15 @@ export function shoot(p: Painter, m: Moving): void {
   // The way after the chariot is counted in seconds of the whole film.
   if (film >= 86.4) {
     if (film < 109) jahnu(p, m);
-    else if (film < 129.6 || (film >= 144.9 && film < THERE)) ride(p, m);
-    else if (film >= THERE) ghat(p, m);
+    else if (film < 129.6 || (film >= 144.9 && film < HARIDWAR.from)) ride(p, m);
+    else if (film >= HARIDWAR.from) onward(p, m);
     if (film >= 128.3 && film < 144.9) lifted(p, m);
+    // What is seen from near is also touched there.
+    const { x, y, size } = p.camera;
+    for (const q of things) { q.x = (q.x - 195) * size + 195 + x; q.y = (q.y - 422) * size + 422 + y; q.r *= size; }
+    p.camera = { x: 0, y: 0, size: 1 };
     glints(p, m.time);
-    p.finish(mix(0.4, 0.3, ease(106, 109, film)) + 0.06 * ease(182, 185, film), 0.15);
+    p.finish(mix(0.4, 0.3, ease(106, 109, film)) + 0.06 * ease(182, 185, film) * (1 - ease(217, 222, film)) + 0.06 * ease(240, 245, film) * (1 - ease(280, 284, film)), 0.15);
     return;
   }
   const falling = film > FALLS.from && film < FALLS.to;
@@ -66,6 +74,23 @@ export function shoot(p: Painter, m: Moving): void {
   p.veil(WHITE, ease(53.9, 55.2, s) * (1 - ease(55.4, 57, s)));
   glints(p, m.time);
   p.finish(0.46 - 0.14 * ease(15, 20, film) + 0.1 * ease(34, 38, s) - 0.1 * ease(50, 56, s), 0.12 + 0.05 * ease(55, 58, s));
+}
+
+/** From Haridwar on. */
+function onward(p: Painter, m: Moving): void {
+  const { s } = m;
+  if (s < 209.8) {
+    // The steps go up out of the picture, and the eye goes down to the water.
+    const up = risen(s);
+    p.camera = { x: 0, y: -up, size: 1 };
+    ghat(p, m);
+    p.camera = { x: 0, y: 0, size: 1 };
+    if (s > 206) { things.length = 0; plain(p, m, 606 - up); }
+  } else if (s < 239) plain(p, m);
+  else if (s < 302) shantanu(p, m);
+  else if (s < 345) hastina(p, m);
+  else if (s < 368) sita(p, m);
+  else crossed(p, m);
 }
 
 /** A small ring passes over whatever answers a touch, one at a time, so that the visitor sees where to put a finger. */

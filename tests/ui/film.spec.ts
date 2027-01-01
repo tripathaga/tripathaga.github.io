@@ -70,13 +70,13 @@ test('everything works by keyboard', async ({ page }) => {
   await expect(page.locator('#view')).toBeFocused();
   await page.locator('#whole').focus();
   await page.keyboard.press('Enter');
-  await expect(page.locator('#menu .moments li')).toHaveCount(16);
+  await expect(page.locator('#menu .moments li')).toHaveCount(25);
   await page.getByRole('button', { name: 'Gomukh' }).click();
   await expect.poll(() => second(page)).toBeCloseTo(57.3, 0);
 });
 
 for (const address of ['/', '/bn/']) test(`fits the screen, with room for a thumb: ${address}`, async ({ page }) => {
-  await film(page, `${address}#all-together`);
+  await film(page, `${address}#sita-asks`);
   const small = (within: string) => page.evaluate((where) => [...document.querySelectorAll<HTMLElement>(`${where} button, ${where} a[id], ${where} .moments a`)].filter((e) => e.checkVisibility()).map((e) => [e.id || e.textContent, e.getBoundingClientRect()] as const).filter(([, r]) => r.width < 44 || r.height < 44).map(([id, r]) => `${id} ${r.width}x${r.height}`), within);
   const wide = () => page.evaluate(() => document.documentElement.scrollWidth <= innerWidth && [...document.querySelectorAll('#paper, #menu')].every((e) => e.scrollWidth <= e.clientWidth));
   await page.locator('#view').focus();
@@ -176,7 +176,7 @@ test.describe('once', () => {
       HTMLCanvasElement.prototype.getContext = function (this: HTMLCanvasElement, kind: string) { return kind === '2d' ? get.call(this, kind) : null; } as typeof get;
     });
     await page.goto('/');
-    await expect(page.locator('#menu .moments li')).toHaveCount(16);
+    await expect(page.locator('#menu .moments li')).toHaveCount(25);
     await page.locator('#menu .moments button').nth(4).click();
     await expect(reading(page)).toContainText('as vast as the Himalaya');
   });
@@ -197,9 +197,12 @@ test.describe('once', () => {
       return n / (x!.length / 4);
     }, [a, b]);
   };
-  for (const reducedMotion of ['no-preference', 'reduce'] as const) test(`it is a film: the picture moves while she carries (${reducedMotion})`, async ({ page }) => {
+  for (const reducedMotion of ['no-preference', 'reduce'] as const) for (const [part, moments] of Object.entries({
+    'to Haridwar': ['past-dhruva-and-the-moon', 'in-shivas-hair', 'she-follows', 'jahnu-drinks', 'devprayag', 'this-evening'],
+    'down the plain': ['down-the-plain', 'the-seven', 'given-back', 'balaramas-plough', 'the-river-takes-the-city', 'sita-asks'],
+  })) test(`it is a film: the picture moves while she carries, ${part} (${reducedMotion})`, async ({ page }) => {
     await page.emulateMedia({ reducedMotion });
-    for (const moment of ['past-dhruva-and-the-moon', 'in-shivas-hair', 'she-follows', 'jahnu-drinks', 'devprayag', 'this-evening']) {
+    for (const moment of moments) {
       await page.goto('about:blank');
       await film(page, `/#${moment}`);
       await page.waitForSelector('body[data-ready]', { state: 'attached', timeout: 60_000 });
@@ -267,7 +270,7 @@ test.describe('once', () => {
 
   test('at Haridwar the sky is drawn aside, and the time changes; a moon does the same', async ({ page }) => {
     await film(page, '/#vidura-asks-maitreya');
-    const moons = page.locator('#times button'), now = page.locator('#times [aria-current]');
+    const moons = page.locator('#times div:not([hidden]) button'), now = page.locator('#times [aria-current]');
     await expect(moons).toHaveCount(4);
     await expect(now).toHaveAccessibleName('In the Bhagavatam');
     const draw = async (from: number, to: number) => {
@@ -290,6 +293,26 @@ test.describe('once', () => {
     await moons.nth(3).click();
     await expect(now).toHaveAccessibleName('All of them, together');
     await expect.poll(() => second(page), { timeout: 15_000 }).toBeCloseTo(202, 0);
+  });
+
+  test('Hastinapura has three times of its own, and between the places there are no moons', async ({ page }) => {
+    await film(page, '/#never-ask');
+    await expect(page.locator('#times')).toBeHidden();
+    await page.goto('about:blank');
+    await film(page, '/#balaramas-plough');
+    const moons = page.locator('#times div:not([hidden]) button'), now = page.locator('#times [aria-current]');
+    await expect(moons).toHaveCount(3);
+    await expect(now).toHaveAccessibleName('Balarama’s day');
+    await page.mouse.move(290, 250);
+    await page.mouse.down();
+    for (let i = 1; i <= 6; i++) await page.mouse.move(290 - 43 * i, 252);
+    await page.mouse.up();
+    await expect(now).toHaveAccessibleName('When the river came');
+    await expect.poll(() => second(page), { timeout: 15_000 }).toBeGreaterThan(317);
+    await moons.nth(2).click();
+    await expect(now).toHaveAccessibleName('Today');
+    await moons.nth(0).click();
+    await expect(now).toHaveAccessibleName('Balarama’s day');
   });
 
   test('the film comes back after the phone has taken its drawing away', async ({ page }) => {

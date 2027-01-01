@@ -1,0 +1,140 @@
+{
+  "id": "the-eighth",
+  "kind": "event",
+  "at": 275,
+  "from": 269,
+  "said": [
+    271.6,
+    278
+  ],
+  "name": {
+    "en": "The eighth",
+    "bn": "অষ্টম সন্তান"
+  },
+  "line": {
+    "en": "The eighth time, he spoke.",
+    "bn": "আটবারের বার রাজা আর চুপ থাকতে পারলেন না।"
+  },
+  "things": [
+    {
+      "id": "king",
+      "kind": "shastra",
+      "name": {
+        "en": "King Shantanu",
+        "bn": "রাজা শান্তনু"
+      },
+      "says": {
+        "en": "“Do not kill him! Who are you? Whose are you?”",
+        "bn": "“মেরো না! কে তুমি? কার মেয়ে তুমি?”"
+      }
+    },
+    {
+      "id": "devi",
+      "kind": "shastra",
+      "name": {
+        "en": "Ganga",
+        "bn": "গঙ্গা"
+      },
+      "says": {
+        "en": "“I am Ganga, Jahnu’s daughter. I will not kill your son. But my stay is over.”",
+        "bn": "“আমি গঙ্গা, জহ্নুর মেয়ে। তোমার ছেলেকে মারব না। কিন্তু আমার থাকা ফুরোল।”"
+      }
+    },
+    {
+      "id": "seven",
+      "kind": "shastra",
+      "name": {
+        "en": "The seven",
+        "bn": "সাতজন"
+      },
+      "says": {
+        "en": "They are free.",
+        "bn": "তাঁরা মুক্ত।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "When the eighth son was born, the king could not keep silent. “Do not kill him,” he said. “Who are you? Why do you do this?”",
+      "So he kept his son, and lost his wife. She told him everything then: who she was, who the children were.",
+      "She took the boy with her, and was gone."
+    ],
+    "bn": [
+      "অষ্টম ছেলে জন্মালে রাজা আর চুপ থাকতে পারলেন না। বললেন, “মেরো না! কে তুমি? কেন এমন করছ?”",
+      "তাতে ছেলে বাঁচল, কিন্তু স্ত্রীকে হারালেন। তখন তিনি সব খুলে বললেন: তিনি কে, সন্তানেরা কারা।",
+      "তারপর ছেলেকে নিয়ে তিনি মিলিয়ে গেলেন।"
+    ]
+  },
+  "withoutHer": "It is from her that the eighth child comes, and with her that he goes.",
+  "place": {
+    "world": "unknown"
+  },
+  "time": {
+    "stretch": "before-kali",
+    "after": "the-seven"
+  },
+  "people": [
+    "ganga",
+    "shantanu",
+    "bhishma"
+  ],
+  "claims": [
+    {
+      "kind": "shastra",
+      "verse": "मा वधीः कस्य काऽसीति किं हिनत्सि सुतानिति ।\nपुत्रघ्नि सुमहत्पापं संप्राप्तं ते सुगर्हितम् ॥ १६ ॥",
+      "says": {
+        "en": "Do not kill him! Whose are you, who are you? Why do you destroy your sons? Killer of sons, a very great and shameful sin has come upon you.",
+        "bn": "মেরো না! তুমি কার, তুমি কে? কেন ছেলেদের মারছ? পুত্রঘাতিনী, মহা নিন্দার পাপ তোমার হল।"
+      },
+      "source": {
+        "id": "mahabharata-1929",
+        "ref": {
+          "en": "Mahabharata, Adi Parva 98.16, numbered as in the edition with Nilakantha’s commentary, 1929",
+          "bn": "মহাভারত, আদিপর্ব ৯৮.১৬, নীলকণ্ঠের টীকা সহ সংস্করণের (১৯২৯) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.406634/page/n200"
+      }
+    },
+    {
+      "kind": "shastra",
+      "verse": "अहं गङ्गा जह्नुसुता महर्षिगणसेविता",
+      "says": {
+        "en": "She answers that she will not kill this son, that her stay is over as they had agreed, and that she is Ganga, Jahnu’s daughter. The eight are the Vasus, made human by Vasishtha’s curse.",
+        "bn": "গঙ্গা বলেন, এই ছেলেকে তিনি মারবেন না, কথামতো তাঁর থাকা ফুরোল, আর তিনি জহ্নুর মেয়ে গঙ্গা। আটজন হলেন বসু, বশিষ্ঠের শাপে মানুষ।"
+      },
+      "source": {
+        "id": "mahabharata-1929",
+        "ref": {
+          "en": "Mahabharata, Adi Parva 98.17 to 98.19, numbered as in the edition with Nilakantha’s commentary, 1929",
+          "bn": "মহাভারত, আদিপর্ব ৯৮.১৭ থেকে ৯৮.১৯, নীলকণ্ঠের টীকা সহ সংস্করণের (১৯২৯) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.406634/page/n200"
+      }
+    },
+    {
+      "kind": "shastra",
+      "verse": "एतदाख्याय सा देवी तत्रैवान्तरधीयत ।\nआदाय च कुमारं तं जगामाथ यथेप्सितम् ॥ ४६ ॥",
+      "says": {
+        "en": "When she had told this, the goddess vanished there and then. She took the boy and went where she wished.",
+        "bn": "এই কথা বলে দেবী সেখানেই মিলিয়ে গেলেন। ছেলেকে নিয়ে চলে গেলেন নিজের ইচ্ছামতো।"
+      },
+      "source": {
+        "id": "mahabharata-1929",
+        "ref": {
+          "en": "Mahabharata, Adi Parva 99.46, numbered as in the edition with Nilakantha’s commentary, 1929",
+          "bn": "মহাভারত, আদিপর্ব ৯৯.৪৬, নীলকণ্ঠের টীকা সহ সংস্করণের (১৯২৯) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.406634/page/n204"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Where she went with him, this verse does not say.",
+    "bn": "ছেলেকে নিয়ে কোথায় গেলেন, এই শ্লোকে নেই।"
+  },
+  "ours": {
+    "en": "The raised hand, the light of his voice, and how she goes away over the water. What the two say when you touch them is shortened by us.",
+    "bn": "রাজার তোলা হাত, গলার আলো, আর জলের উপর দিয়ে তাঁর চলে যাওয়া আমাদের আঁকা। ছুঁলে দুজনে যা বলেন, তা আমরা ছোট করে লিখেছি।"
+  },
+  "media": []
+}

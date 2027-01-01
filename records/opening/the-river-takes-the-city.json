@@ -1,0 +1,145 @@
+{
+  "id": "the-river-takes-the-city",
+  "kind": "event",
+  "at": 321,
+  "from": 315.5,
+  "said": [
+    318.5,
+    325
+  ],
+  "moon": {
+    "en": "When the river came",
+    "bn": "নদী যেদিন এল"
+  },
+  "name": {
+    "en": "The river came",
+    "bn": "নদী শহর নিল"
+  },
+  "line": {
+    "en": "Then the river took it.",
+    "bn": "তারপর নদীই তাকে নিয়ে গেল।"
+  },
+  "things": [
+    {
+      "id": "city",
+      "kind": "history",
+      "name": {
+        "en": "Hastinapura",
+        "bn": "হস্তিনাপুর"
+      },
+      "says": {
+        "en": "The diggers found that a great flood had cut a large part of the old town away.",
+        "bn": "মাটি খুঁড়ে দেখা গেছে, এক বিরাট বন্যা পুরনো শহরের অনেকটা কেটে নিয়ে গিয়েছিল।"
+      }
+    },
+    {
+      "id": "leaving",
+      "kind": "shastra",
+      "name": {
+        "en": "Those who leave",
+        "bn": "যাঁরা চলে যাচ্ছেন"
+      },
+      "says": {
+        "en": "The Bhagavatam says that King Nemichakra will go and live at Kaushambi.",
+        "bn": "ভাগবতে আছে, রাজা নেমিচক্র গিয়ে থাকবেন কৌশাম্বীতে।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "The Bhagavatam tells it as something still to come: the river will carry Hastinapura away, and King Nemichakra will live at Kaushambi.",
+      "From 1950 to 1952 the Archaeological Survey dug in the mound. They found the mark of a great flood, which had cut away a large part of an old settlement. For a long time afterwards nobody lived there.",
+      "Is it the same flood? The editor of their report warned against taking it as proof of the epic."
+    ],
+    "bn": [
+      "ভাগবত বলছে ভবিষ্যতের কথা হিসেবে: নদী হস্তিনাপুরকে নিয়ে যাবে, রাজা নেমিচক্র থাকবেন কৌশাম্বীতে।",
+      "১৯৫০ থেকে ১৯৫২ সালে পুরাতত্ত্ব বিভাগ ঢিবিটা খোঁড়ে। সেখানে এক বিরাট বন্যার চিহ্ন মেলে, পুরনো বসতির অনেকটা কেটে নিয়ে গিয়েছিল। তারপর বহুদিন সেখানে কেউ থাকেনি।",
+      "দুটো কি একই বন্যা? তাঁদের রিপোর্টের সম্পাদক সাবধান করেছেন, একে মহাকাব্যের প্রমাণ বলে ধরা ঠিক হবে না।"
+    ]
+  },
+  "withoutHer": "It is the river that carries the city away.",
+  "place": {
+    "world": "earth",
+    "lat": 29.1667,
+    "lon": 78.0167
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "ganga",
+    "nemichakra"
+  ],
+  "claims": [
+    {
+      "kind": "shastra",
+      "verse": "गजाह्वये हृते नद्या कौशाम्ब्यां साधु वत्स्यति",
+      "says": {
+        "en": "When Hastinapura has been taken by the river, he will live well at Kaushambi.",
+        "bn": "নদী হস্তিনাপুর নিয়ে গেলে তিনি কৌশাম্বীতে ভালোভাবে থাকবেন।"
+      },
+      "source": {
+        "id": "bhagavata-1950",
+        "ref": {
+          "en": "Bhagavatam 9.22.40, numbered as in the Nirnaya Sagar Press edition, Bombay 1950",
+          "bn": "ভাগবত ৯.২২.৪০, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৯৫০) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/sidc-shrimad-bhagavata-mahapurana-shridhari-tika-shridh/page/n902"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "A great flood in the river “cut away a considerable portion of the settlement, as indicated by the erosional scar on the mound”. After it the place lay deserted for a considerable time.",
+        "bn": "নদীর এক বিরাট বন্যা বসতির অনেকখানি কেটে নিয়ে যায়, ঢিবির গায়ে তার দাগ আছে। তারপর জায়গাটা অনেক দিন খালি পড়ে ছিল।"
+      },
+      "source": {
+        "id": "hastinapura-1955",
+        "ref": {
+          "en": "B. B. Lal, Excavation at Hastinapura, Ancient India 10 and 11, Archaeological Survey of India, 1954 and 1955, page 14 and 15",
+          "bn": "বি. বি. লাল, হস্তিনাপুরের খনন, এনশিয়েন্ট ইন্ডিয়া ১০ ও ১১, ভারতীয় পুরাতত্ত্ব সর্বেক্ষণ, ১৯৫৪ ও ১৯৫৫, পৃষ্ঠা ১৪ ও ১৫"
+        },
+        "url": "https://archive.org/details/in.gov.ignca.18158/page/n30"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The editor of the same report writes that it would be unwarranted to call this proof of the Mahabharata: “caution is necessary that fancy does not fly ahead of facts”.",
+        "bn": "ওই রিপোর্টেরই সম্পাদক লিখেছেন, একে মহাভারতের প্রমাণ বলা ঠিক হবে না। কল্পনা যেন তথ্যের আগে না ছোটে।"
+      },
+      "source": {
+        "id": "hastinapura-1955",
+        "ref": {
+          "en": "B. B. Lal, Excavation at Hastinapura, Ancient India 10 and 11, Archaeological Survey of India, 1954 and 1955, page 3",
+          "bn": "বি. বি. লাল, হস্তিনাপুরের খনন, এনশিয়েন্ট ইন্ডিয়া ১০ ও ১১, ভারতীয় পুরাতত্ত্ব সর্বেক্ষণ, ১৯৫৪ ও ১৯৫৫, পৃষ্ঠা ৩"
+        },
+        "url": "https://archive.org/details/in.gov.ignca.18158/page/n11"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "That the old city was destroyed by the river is “a very ancient tradition”, says the gazetteer of 1904.",
+        "bn": "পুরনো শহর নদীতে ধ্বংস হয়েছিল, এ কথা বহুকাল ধরে চলে আসছে, বলছে ১৯০৪ সালের গেজেটিয়ার।"
+      },
+      "source": {
+        "id": "meerut-1904",
+        "ref": {
+          "en": "Meerut: a Gazetteer, 1904, page 18",
+          "bn": "মিরাট গেজেটিয়ার, ১৯০৪, পৃষ্ঠা ১৮"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.206941/page/n32"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Whether the flood in the text and the flood in the earth are one. The verse says “the river” and does not name her.",
+    "bn": "বইয়ের বন্যা আর মাটিতে পাওয়া বন্যা একই কি না, জানা নেই। শ্লোকে আছে শুধু “নদী”, নাম নেই।"
+  },
+  "ours": {
+    "en": "That it happened in one night, the rain, the lamps in the boats, and how the walls fall. The palace too is ours, not something that was dug up.",
+    "bn": "এক রাতে সব ঘটা, বৃষ্টি, নৌকোর আলো, দেওয়াল ভেঙে পড়া আমাদের কল্পনা। প্রাসাদটাও আমাদের আঁকা, মাটি খুঁড়ে পাওয়া নয়।"
+  },
+  "media": []
+}

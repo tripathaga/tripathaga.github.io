@@ -1,0 +1,124 @@
+{
+  "id": "the-seven",
+  "kind": "event",
+  "at": 262.2,
+  "from": 254,
+  "said": [
+    256,
+    262
+  ],
+  "name": {
+    "en": "Seven children",
+    "bn": "সাতটি সন্তান"
+  },
+  "line": {
+    "en": "Seven times she gave a child to the water.",
+    "bn": "সাতবার সন্তানকে জলে দিলেন।"
+  },
+  "things": [
+    {
+      "id": "seven",
+      "kind": "shastra",
+      "name": {
+        "en": "The Vasus",
+        "bn": "বসুরা"
+      },
+      "says": {
+        "en": "Gods under a curse, who had to be born. They had asked her for this themselves.",
+        "bn": "শাপে মানুষ হয়ে জন্মাতে হয়েছিল এই দেবতাদের। নিজেরাই মাকে এটা চেয়েছিলেন।"
+      }
+    },
+    {
+      "id": "king",
+      "kind": "shastra",
+      "name": {
+        "en": "King Shantanu",
+        "bn": "রাজা শান্তনু"
+      },
+      "says": {
+        "en": "He was unhappy, and said nothing. He was afraid that she would go.",
+        "bn": "কষ্ট পেলেন, তবু চুপ। ভয়, যদি চলে যান।"
+      }
+    },
+    {
+      "id": "devi",
+      "kind": "shastra",
+      "name": {
+        "en": "Ganga",
+        "bn": "গঙ্গা"
+      },
+      "says": {
+        "en": "“I do it to please you,” she said each time.",
+        "bn": "প্রতিবার বলতেন, “তোমাকে খুশি করছি।”"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "A son was born to them, and she put him into the water. Then another, and another. Seven times.",
+      "The king could not bear it. He said nothing, because he was afraid to lose her.",
+      "What he did not know: the children were the Vasus, gods whom a sage had cursed to be born on earth. They had asked Ganga to be their mother, and to let them go home at once."
+    ],
+    "bn": [
+      "তাঁদের ছেলে হল, তিনি তাকে জলে দিলেন। তারপর আর একটি, তারপর আরও। সাতবার।",
+      "রাজার সহ্য হত না। তবু কিছু বলতেন না, তাঁকে হারানোর ভয়ে।",
+      "রাজা যা জানতেন না: ওই সন্তানেরা বসু, এক ঋষির শাপে পৃথিবীতে জন্মাতে বাধ্য দেবতা। তাঁরাই গঙ্গাকে মা হতে বলেছিলেন, আর চেয়েছিলেন জন্মেই যেন ছাড়া পান।"
+    ]
+  },
+  "withoutHer": "She is their mother, and her water sets them free.",
+  "place": {
+    "world": "unknown"
+  },
+  "time": {
+    "stretch": "before-kali",
+    "after": "never-ask"
+  },
+  "people": [
+    "ganga",
+    "shantanu",
+    "vasus"
+  ],
+  "claims": [
+    {
+      "kind": "shastra",
+      "verse": "जातं जातं च सा पुत्रं क्षिपत्यम्भसि भारत ।\nप्रीणाम्यहं त्वामित्युक्त्वा गङ्गा स्रोतस्यमज्जयत् ॥ १३ ॥",
+      "says": {
+        "en": "Each son, as he was born, she put into the water. “I please you,” she said, and let him sink in the stream.",
+        "bn": "যে ছেলে জন্মাত, তাকেই তিনি জলে দিতেন। “তোমাকে খুশি করছি” বলে গঙ্গা তাকে স্রোতে ডুবিয়ে দিতেন।"
+      },
+      "source": {
+        "id": "mahabharata-1929",
+        "ref": {
+          "en": "Mahabharata, Adi Parva 98.13, numbered as in the edition with Nilakantha’s commentary, 1929",
+          "bn": "মহাভারত, আদিপর্ব ৯৮.১৩, নীলকণ্ঠের টীকা সহ সংস্করণের (১৯২৯) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.406634/page/n200"
+      }
+    },
+    {
+      "kind": "shastra",
+      "verse": "जाताञ्जातान्प्रक्षिपास्मान्स्वयं गङ्गे त्वमम्भसि",
+      "says": {
+        "en": "The Vasus themselves had asked it of her: as we are born, Ganga, put us into the water yourself.",
+        "bn": "বসুরা নিজেরাই তা চেয়েছিলেন: গঙ্গা, আমরা জন্মালেই তুমি নিজে আমাদের জলে দিয়ো।"
+      },
+      "source": {
+        "id": "mahabharata-1929",
+        "ref": {
+          "en": "Mahabharata, Adi Parva 99.43, numbered as in the edition with Nilakantha’s commentary, 1929",
+          "bn": "মহাভারত, আদিপর্ব ৯৯.৪৩, নীলকণ্ঠের টীকা সহ সংস্করণের (১৯২৯) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.406634/page/n203"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How many years passed is not said in the verses we read.",
+    "bn": "কত বছর কেটেছিল, আমাদের পড়া শ্লোকগুলিতে তা নেই।"
+  },
+  "ours": {
+    "en": "That each child is a light, that each rises as a star, and the flowers, rain and mist of the years between.",
+    "bn": "প্রতিটি শিশুকে আলো করে দেখানো, তাদের তারা হয়ে ওঠা, আর মাঝের বছরগুলোর ফুল, বৃষ্টি, কুয়াশা আমাদের কল্পনা।"
+  },
+  "media": []
+}

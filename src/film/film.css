@@ -25,10 +25,13 @@ h2, #title, #said, #here, #end p, #hint, .moments { font-family: Tiro, Georgia, 
 /* Words over the picture: one line at a time. */
 #title, #said, #hint { position: absolute; left: 20px; right: 20px; margin: 0; text-align: center; pointer-events: none; }
 #title { top: 62%; }
+#title.again { top: auto; bottom: 5%; }
+@media (max-height: 500px) { #title.again { top: 10%; bottom: auto; } }
+#title.again #calm { display: none; }
 #title p { margin: 0; }
 #title .mark { font: 400 clamp(46px, 14vw, 84px)/1.35 Wordmark, serif; }
 #title #calm { margin: 12px auto 0; max-width: 20em; font: 400 15px/1.4 Anek, system-ui, sans-serif; opacity: .9; text-wrap: balance; }
-#title:has(#calm:not([hidden])) { top: 54%; }
+#title:not(.again):has(#calm:not([hidden])) { top: 54%; }
 #title .line { font-family: Wordmark, Tiro, serif; font-size: 20px; }
 #said { bottom: calc(var(--bottom) + 72px); text-wrap: balance; font-size: 25px; line-height: 1.25; text-shadow: 0 1px 3px rgb(0 0 0 / .8), 0 0 18px rgb(0 0 0 / .8); }
 #hint { bottom: calc(var(--bottom) + 54px); font-size: 17px; display: grid; justify-items: center; gap: 2px; animation: come 1.2s; }

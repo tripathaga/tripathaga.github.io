@@ -1,0 +1,157 @@
+{
+  "id": "the-mound-today",
+  "kind": "place",
+  "at": 333,
+  "from": 327.5,
+  "said": [
+    331.6,
+    338
+  ],
+  "moon": {
+    "en": "Today",
+    "bn": "আজ"
+  },
+  "name": {
+    "en": "The mound today",
+    "bn": "আজকের ঢিবি"
+  },
+  "line": {
+    "en": "The mound is still here. She has moved away.",
+    "bn": "ঢিবিটা আছে। গঙ্গা সরে গেছেন।"
+  },
+  "things": [
+    {
+      "id": "cut",
+      "kind": "history",
+      "name": {
+        "en": "The cut of the diggers",
+        "bn": "খননের গর্ত"
+      },
+      "says": {
+        "en": "Layer under layer, each from another time.",
+        "bn": "স্তরের নিচে স্তর, এক এক সময়ের।"
+      }
+    },
+    {
+      "id": "oldbed",
+      "kind": "tradition",
+      "name": {
+        "en": "Burhganga, the old Ganga",
+        "bn": "বুড়ীগঙ্গা"
+      },
+      "says": {
+        "en": "People say that this was once her bed.",
+        "bn": "লোকে বলে, একদিন গঙ্গা এখান দিয়েই বইতেন।"
+      }
+    },
+    {
+      "id": "far",
+      "kind": "history",
+      "name": {
+        "en": "Ganga",
+        "bn": "গঙ্গা"
+      },
+      "says": {
+        "en": "Far over there she flows now.",
+        "bn": "এখন বইছেন ওই দূরে।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "At Hastinapur today there is a long grassy mound. An old channel lies under it, called Burhganga, the old Ganga.",
+      "She herself flows some miles away.",
+      "The mound keeps what she left."
+    ],
+    "bn": [
+      "আজকের হস্তিনাপুরে আছে একটা লম্বা, ঘাসে ঢাকা ঢিবি। তার নিচ দিয়ে গেছে একটা পুরনো খাত। নাম বুড়ীগঙ্গা।",
+      "গঙ্গা নিজে বইছেন কয়েক মাইল দূরে।",
+      "তিনি যা রেখে গেছেন, ঢিবিটা তা ধরে রেখেছে।"
+    ]
+  },
+  "withoutHer": "The mound stands on the bank that she has left.",
+  "place": {
+    "world": "earth",
+    "lat": 29.1667,
+    "lon": 78.0167
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1952",
+    "sure": "year"
+  },
+  "people": [
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "Hastinapur stands on the high bank of the Burhganga. The gazetteer of 1904 found it practically without people.",
+        "bn": "হস্তিনাপুর বুড়ীগঙ্গার উঁচু পাড়ে। ১৯০৪ সালের গেজেটিয়ারে আছে, সেখানে প্রায় কেউ থাকত না।"
+      },
+      "source": {
+        "id": "meerut-1904",
+        "ref": {
+          "en": "Meerut: a Gazetteer, 1904, page 242",
+          "bn": "মিরাট গেজেটিয়ার, ১৯০৪, পৃষ্ঠা ২৪২"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.206941/page/n260"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "That the Burhganga is an old bed of Ganga is how people there explain it.",
+        "bn": "বুড়ীগঙ্গা যে গঙ্গার পুরনো খাত, সেটা ওখানকার লোকের মুখে চলে আসা কথা।"
+      },
+      "source": {
+        "id": "meerut-1904",
+        "ref": {
+          "en": "Meerut: a Gazetteer, 1904, page 17 and 18",
+          "bn": "মিরাট গেজেটিয়ার, ১৯০৪, পৃষ্ঠা ১৭ ও ১৮"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.206941/page/n31"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "In the north of the district the Ganges lay about seven miles from the edge of the high land.",
+        "bn": "জেলার উত্তর দিকে উঁচু জমির কিনারা থেকে গঙ্গা তখন প্রায় সাত মাইল দূরে।"
+      },
+      "source": {
+        "id": "meerut-1904",
+        "ref": {
+          "en": "Meerut: a Gazetteer, 1904, page 16",
+          "bn": "মিরাট গেজেটিয়ার, ১৯০৪, পৃষ্ঠা ১৬"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.206941/page/n30"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The Archaeological Survey dug here in 1950 to 1952.",
+        "bn": "১৯৫০ থেকে ১৯৫২ সালে ভারতীয় পুরাতত্ত্ব সর্বেক্ষণ এখানে খোঁড়ে।"
+      },
+      "source": {
+        "id": "hastinapura-1955",
+        "ref": {
+          "en": "B. B. Lal, Excavation at Hastinapura, Ancient India 10 and 11, Archaeological Survey of India, 1954 and 1955, page 1",
+          "bn": "বি. বি. লাল, হস্তিনাপুরের খনন, এনশিয়েন্ট ইন্ডিয়া ১০ ও ১১, ভারতীয় পুরাতত্ত্ব সর্বেক্ষণ, ১৯৫৪ ও ১৯৫৫, পৃষ্ঠা ১"
+        },
+        "url": "https://archive.org/details/in.gov.ignca.18158/page/n9"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "When she left, we have not found. The distance is from a book of 1904, and she may lie differently now.",
+    "bn": "তিনি কবে সরে গেলেন, আমরা খুঁজে পাইনি। দূরত্বটা ১৯০৪ সালের বই থেকে, এখন অন্য রকম হতে পারে।"
+  },
+  "ours": {
+    "en": "The shape of the mound, the open cut and its colours, the small temple and the people. We have not been there, and drew this from words.",
+    "bn": "ঢিবির আকার, খোলা গর্ত আর তার রং, ছোট মন্দির, মানুষজন আমাদের আঁকা। আমরা সেখানে যাইনি, পড়ে এঁকেছি।"
+  },
+  "media": []
+}

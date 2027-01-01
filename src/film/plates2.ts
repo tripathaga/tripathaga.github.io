@@ -45,14 +45,14 @@ function altar(b: Brush): void {
   }
 }
 
-type Face = 'jahnu' | 'sage' | 'woman';
-const DARK: Record<Face, string> = { jahnu: '#35110c', sage: '#3f1a10', woman: '#2a2038' };
-const RIM: Record<Face, string> = { jahnu: '#ffc878', sage: '#ffe09a', woman: '#ffe3cf' };
-export const LINES: Record<Face, string> = { jahnu: '#e08a48', sage: '#c77a3c', woman: '#c08a86' };
+type Face = 'jahnu' | 'sage' | 'woman' | 'sita';
+const DARK: Record<Face, string> = { jahnu: '#35110c', sage: '#3f1a10', woman: '#2a2038', sita: '#43181c' };
+const RIM: Record<Face, string> = { jahnu: '#ffc878', sage: '#ffe09a', woman: '#ffe3cf', sita: '#ffd9a0' };
+export const LINES: Record<Face, string> = { jahnu: '#e08a48', sage: '#c77a3c', woman: '#c08a86', sita: '#d8965c' };
 /** Whoever bends over the water, against the light. The eyes are drawn by the film, because they move. */
 const head = (face: Face) => (b: Brush): void => {
   const { g } = b, r = dice(111), dark = DARK[face];
-  const old = face !== 'woman';
+  const old = face === 'jahnu' || face === 'sage';
   const whole = (c: string, dx = 0) => {
     g.save(); g.translate(dx, 0); g.fillStyle = c;
     g.beginPath(); g.moveTo(-60, 620); g.bezierCurveTo(-10, 440, 96, 402, 152, 388); g.lineTo(238, 388); g.bezierCurveTo(296, 402, 400, 440, 450, 620); g.lineTo(450, 900); g.lineTo(-60, 900); g.fill();
@@ -96,11 +96,23 @@ const head = (face: Face) => (b: Brush): void => {
     for (let i = 0; i <= 22; i++) { const u = (i / 22) * 2 - 1; g.fillStyle = '#7a3a1e'; g.strokeStyle = c; g.globalAlpha = 0.9; g.beginPath(); g.arc(195 + u * 92, 400 + (1 - u * u) * 130, 6, 0, 7); g.fill(); g.globalAlpha = 0.5; g.stroke(); }
     g.globalAlpha = 1;
   } else {
-    for (let i = 0; i < 16; i++) b.line(through([[120 + i * 1.6, 410 - i * 3], [116 + i * 3, 300], [136 + i * 3, 200 - i * 2], [200, 152 + i * 2]]), '#8a7aa8', 0.9, 0.34);
-    for (const s of [-1, 1]) { g.strokeStyle = '#e8c8b8'; g.lineWidth = 2; g.globalAlpha = 0.85; g.beginPath(); g.ellipse(195 + s * 28, 263, 19, 15, 0, 0, 7); g.stroke(); g.globalAlpha = 1; }
-    b.line([[186, 260], [195, 257], [204, 260]], '#e8c8b8', 2, 0.85);
+    if (face === 'woman') for (let i = 0; i < 16; i++) b.line(through([[120 + i * 1.6, 410 - i * 3], [116 + i * 3, 300], [136 + i * 3, 200 - i * 2], [200, 152 + i * 2]]), '#8a7aa8', 0.9, 0.34);
+    if (face === 'woman') {
+      for (const s of [-1, 1]) { g.strokeStyle = '#e8c8b8'; g.lineWidth = 2; g.globalAlpha = 0.85; g.beginPath(); g.ellipse(195 + s * 28, 263, 19, 15, 0, 0, 7); g.stroke(); g.globalAlpha = 1; }
+      b.line([[186, 260], [195, 257], [204, 260]], '#e8c8b8', 2, 0.85);
+    } else {
+      // Sita: gold at the parting and the ears, and the border of her veil.
+      const gold = '#ffd08a';
+      for (const s of [-1, 1]) {
+        f([[195, 172], [195 + s * 24, 184], [195 + s * 50, 226]], 1.6, 0.7); b.line(through([[195, 150], [195 + s * 50, 160], [195 + s * 66, 222], [195 + s * 64, 300], [195 + s * 84, 412]]), gold, 3.2, 0.85);
+        b.line(through([[195, 158], [195 + s * 44, 168], [195 + s * 58, 224], [195 + s * 56, 300], [195 + s * 76, 412]]), gold, 1, 0.6);
+        g.fillStyle = gold; for (const [y, r] of [[294, 4.6], [305, 6.4], [317, 3.4]] as const) { g.beginPath(); g.arc(195 + s * 55, y, r, 0, 7); g.fill(); }
+      }
+      b.line([[195, 166], [195, 202]], gold, 1.8, 0.9); g.beginPath(); g.ellipse(195, 207, 5, 6.5, 0, 0, 7); g.fill();
+      for (const k of [0, 1]) b.line(through([[146, 404 + k * 14], [195, 446 + k * 16], [244, 404 + k * 14]]), gold, 2.4 - k, 0.85);
+    }
     g.fillStyle = '#d8422e'; g.beginPath(); g.arc(195, 226, 4, 0, 7); g.fill();
-    // The edge of her dupatta.
+    // The edge of her veil or dupatta.
     b.line(through([[60, 470], [150, 560], [300, 640], [420, 690]]), '#e9a07a', 2, 0.6);
     b.line(through([[60, 480], [150, 571], [300, 652], [420, 702]]), '#e9a07a', 1, 0.5);
   }
@@ -172,7 +184,7 @@ function broad(b: Brush): void {
   }
 }
 
-function temple(b: Brush, x: number, y: number, h: number, c: string, o: { flag?: boolean; lit?: string; line?: string } = {}): void {
+export function temple(b: Brush, x: number, y: number, h: number, c: string, o: { flag?: boolean; lit?: string; line?: string } = {}): void {
   const { g } = b, w = h * 0.36;
   const shape = () => {
     g.beginPath(); g.moveTo(x - w / 2, y); g.lineTo(x - w / 2, y - h * 0.28); g.lineTo(x - w * 0.62, y - h * 0.3); g.lineTo(x - w * 0.45, y - h * 0.34);
@@ -336,6 +348,7 @@ export const MORE = {
   jahnu: { box: () => HEAD, paint: head('jahnu') },
   sage: { box: () => HEAD, paint: head('sage') },
   woman: { box: () => HEAD, paint: head('woman') },
+  sita: { box: () => HEAD, paint: head('sita') },
   handOld: { box: () => HAND, paint: hand(['#5e2412', '#b8501f', '#ef9444']) },
   handNew: { box: () => HAND, paint: hand(['#4a2430', '#a4565a', '#eba08a']) },
   peaks: { box: (w) => [195 - w * 1.1, 150, w * 2.2, 410], paint: peaks },

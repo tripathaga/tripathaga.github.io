@@ -1,0 +1,118 @@
+{
+  "id": "balaramas-plough",
+  "kind": "event",
+  "at": 308,
+  "from": 298.5,
+  "said": [
+    305.5,
+    311.8
+  ],
+  "moon": {
+    "en": "Balarama’s day",
+    "bn": "বলরামের দিনে"
+  },
+  "name": {
+    "en": "Balarama’s plough",
+    "bn": "বলরামের লাঙল"
+  },
+  "line": {
+    "en": "The city reeled like a boat.",
+    "bn": "শহরটা নৌকোর মতো টলে উঠল।"
+  },
+  "things": [
+    {
+      "id": "plough",
+      "kind": "shastra",
+      "name": {
+        "en": "Balarama",
+        "bn": "বলরাম"
+      },
+      "says": {
+        "en": "The Kurus had insulted him. He put his plough under their city.",
+        "bn": "কৌরবেরা অপমান করেছিল। তিনি তাদের শহরের তলায় লাঙল গেঁথে দিলেন।"
+      }
+    },
+    {
+      "id": "city",
+      "kind": "shastra",
+      "name": {
+        "en": "Hastinapura",
+        "bn": "হস্তিনাপুর"
+      },
+      "says": {
+        "en": "He dragged it towards Ganga.",
+        "bn": "টেনে নিয়ে চললেন গঙ্গার দিকে।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "The Kurus of Hastinapura had made Balarama, Krishna’s elder brother, very angry.",
+      "With the tip of his plough he tore up the city and dragged it towards Ganga, to throw it in. It reeled like a boat.",
+      "The Kurus came running with their families, and he told them not to be afraid. The book says that the city still stands high towards the south, and leans to Ganga."
+    ],
+    "bn": [
+      "হস্তিনাপুরের কৌরবেরা কৃষ্ণের দাদা বলরামকে খুব রাগিয়ে দিয়েছিলেন।",
+      "লাঙলের ডগা দিয়ে শহরটা উপড়ে তিনি গঙ্গার দিকে টানতে লাগলেন, জলে ফেলবেন বলে। শহর নৌকোর মতো টলতে লাগল।",
+      "কৌরবেরা পরিবার নিয়ে ছুটে এলেন। তিনি অভয় দিলেন। বইয়ে আছে, শহরটা আজও গঙ্গার ধারে দক্ষিণ দিকে উঁচু হয়ে আছে।"
+    ]
+  },
+  "withoutHer": "It is into her that he means to throw the city.",
+  "place": {
+    "world": "earth",
+    "lat": 29.1667,
+    "lon": 78.0167
+  },
+  "time": {
+    "stretch": "before-kali",
+    "after": "given-back"
+  },
+  "people": [
+    "balarama",
+    "kurus",
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "shastra",
+      "verse": "लाङ्गलाग्रेण नगरमुद्विदार्य गजाह्वयम् ।\nविचकर्ष स गङ्गायां प्रहरिष्यन्नमर्षितः ॥ ४१ ॥\nजलयानमिवाघूर्णं गङ्गायां नगरं पतत् ।\nआकृष्यमाणमालोक्य कौरवा जातसंभ्रमाः ॥ ४२ ॥",
+      "says": {
+        "en": "With the tip of the plough he tore up the city of Hastinapura and, furious, dragged it to throw it into Ganga. Like a boat the city reeled, falling into Ganga. Seeing it dragged along, the Kauravas were in panic.",
+        "bn": "লাঙলের ডগায় হস্তিনাপুর উপড়ে, রাগে, তিনি গঙ্গায় ফেলতে টানতে লাগলেন। নৌকোর মতো টলতে টলতে শহর গঙ্গায় পড়তে চলেছে দেখে কৌরবেরা ভয়ে দিশাহারা হলেন।"
+      },
+      "source": {
+        "id": "bhagavata-1950",
+        "ref": {
+          "en": "Bhagavatam 10.68.41 and 10.68.42, numbered as in the Nirnaya Sagar Press edition, Bombay 1950",
+          "bn": "ভাগবত ১০.৬৮.৪১ ও ১০.৬৮.৪২, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৯৫০) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/sidc-shrimad-bhagavata-mahapurana-shridhari-tika-shridh/page/n1190"
+      }
+    },
+    {
+      "kind": "shastra",
+      "verse": "अद्यापि च पुरं ह्येतत्सूचयद्रामविक्रमम् ।\nसमुन्नतं दक्षिणतो गङ्गायामनुदृश्यते ॥ ५४ ॥",
+      "says": {
+        "en": "And even today this city, telling of Rama’s strength, is seen raised high on the south, by Ganga.",
+        "bn": "আজও এই শহর বলরামের শক্তির কথা বলে, গঙ্গার ধারে দক্ষিণ দিকে উঁচু হয়ে আছে।"
+      },
+      "source": {
+        "id": "bhagavata-1950",
+        "ref": {
+          "en": "Bhagavatam 10.68.54, numbered as in the Nirnaya Sagar Press edition, Bombay 1950",
+          "bn": "ভাগবত ১০.৬৮.৫৪, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৯৫০) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/sidc-shrimad-bhagavata-mahapurana-shridhari-tika-shridh/page/n1190"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "That the city of the text and the mound of today are one place is handed down. Nothing dug up there proves the story.",
+    "bn": "বইয়ের শহর আর আজকের ঢিবি যে একই জায়গা, সেটা লোকপরম্পরায় জানা। মাটি খুঁড়ে এই কাহিনির প্রমাণ মেলেনি।"
+  },
+  "ours": {
+    "en": "The look of the city, how far it leans, and how large he stands before it.",
+    "bn": "শহরের চেহারা, কতটা হেলে গেল, আর তার সামনে বলরাম কত বড়, সব আমাদের আঁকা।"
+  },
+  "media": []
+}
