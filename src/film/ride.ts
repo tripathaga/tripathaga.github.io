@@ -100,7 +100,6 @@ export function ride(p: Painter, m: Moving): void {
     morning(p, m, { x: 195 * (1 - k), y: 500 + 100 * k - 600 * k, sx: k, sy: k }, ease(149.5, 151, s), haze);
   }
   p.wave(time + t * 0.35, mix(mix(960, 800, ease(107.5, 110, s)), 1010, ease(151, 157, s)) + bob * 1.4 + (s < 147 && plain ? -930 * (1 - ease(144.9, 146.9, s)) : 0), 196 - look * 30, 0.8);
-  p.veil(rgb('#eef3ea'), 1 - ease(108.6, 111.6, s));
 }
 
 /** Cloth in the wind. */

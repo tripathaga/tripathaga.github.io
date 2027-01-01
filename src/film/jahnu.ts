@@ -71,45 +71,37 @@ export function hands(p: Painter, skin: 'handOld' | 'handNew', at: At, time: num
 const FIRE = ['#1c0a14', '#5a1c18', '#b9481e', '#f09a3e', '#ffcf80'].map(rgb), OUT = ['#6f9fbd', '#b9cdc6', '#f4dcb0', '#fbe9c6', '#e9dcb8'].map(rgb);
 const INSIDE = rgb('#1c0706');
 /** From 86 to 109. */
-export function jahnu(p: Painter, m: Moving): void {
-  const { s, time, look, answer } = m;
-  if (s < 93.3) drinks(p, m);
-  else if (s < 102) within_(p, m);
-  else {
-    // By his ears she comes back into the world, and the gods see it.
-    const back = ease(102, 105.2, s), off = ease(106.2, 109, s), size = mix(1.75, 0.62, back) * mix(1, 0.5, off);
-    p.sky(OUT, [0.25, 0.45, 0.62]);
-    p.glow(195, 300, 420, '#ffe9b4', 0.8, 1, { x: -look * 20, y: 0, sx: 1, sy: 1 });
-    p.plate('far', { x: -look * 12, y: mix(150, 40, back), sx: 1, sy: 1 }, { alpha: 0.7 });
-    haze(p, mix(560, 450, back), '#ecdcc0');
-    const at = around(195, 270, size, -look * 26, mix(90, 0, back) + off * 60);
-    at.y += Math.sin(time * 1.1) * 2;
-    const joy = answer('gods');
-    for (let i = 0; i < 6; i++) {
-      const side = i % 2 ? 1 : -1, x = 195 + side * (120 + (i >> 1) * 74 + Math.sin(time * 0.5 + i) * 12) - look * (40 + i * 8), y = 96 + (i % 3) * 76 + Math.sin(time * 0.8 + i * 2) * 8 - joy * 12, tall = (74 + hash(i, 5) * 40) * back;
-      if (tall < 4) continue;
-      p.plate('vimana', { x, y: y + tall / 2, sx: -side, sy: 1 }, { part: [i % VIMANAS, VIMANAS], size: tall, fog: [OUT[2]!, 0.3], alpha: back * (1 - off) });
-      if (i < 2) touchable('gods', x, y, 52);
-      for (let k = 0; k < 7 + joy * 10; k++) { const w = (hash(k, i + 200) + time * (0.16 + hash(k, i + 210) * 0.1)) % 1; p.glow(x - side * w * 120 + Math.sin(time * 2 + k) * 8, y + 20 + w * 480, 4.4 + joy * 2, k % 3 ? '#ffb257' : '#ff7f6a', back * (1 - off) * Math.sin(w * 3.14)); }
-    }
-    face(p, 'jahnu', at, time, { open: 0.55 + 0.3 * answer('jahnu') });
-    touchable('jahnu', 195 - look * 26, at.y + 300 * size, 60);
-    const come = ease(102.2, 104.6, s), e = (x: number, y: number): [number, number] => [at.x + x * at.sx, at.y + y * at.sy];
-    for (const side of [-1, 1]) {
-      const [ex, ey] = e(195 + side * 68, 266), low = mix(620, 660, back);
-      p.her(path([ex, ey, 2], [ex + side * 34 * size, ey - 10 * size, 7 * size], [ex + side * 74 * size, ey + 110 * size, 24 * size], [ex + side * 84 * size, ey + 330 * size, 40 * size], [195 + side * 90, low, 60], [195 + side * 40, 800, 120], [195, 960, 200]), { time: time * 1.3, alpha: 0.42 * (1 - off * 0.5), come, curl: 13, part: 0.6, width: 0.9 });
-      p.glow(ex, ey, 70 * size, '#fff0c0', 0.9);
-      p.glow(ex, ey, 14 * size, '#ffffff', 1);
-    }
-    for (let i = 0; i < 7; i++) p.glow(((i * 163 + time * 12) % (p.wide * 2 + 300)) + 45 - p.wide, 690 + (i % 3) * 40, 190, '#eef3ea', 0.34 * back, 0.3);
-    p.wave(time, mix(980, 786, ease(103.4, 105.5, s)), 195, 0.8);
+/** By his ears she comes back into the world, and the gods see it. */
+export function outside(p: Painter, { s, time, look, answer }: Moving): void {
+  const back = ease(102, 105.2, s), off = ease(106.2, 109, s), size = mix(1.75, 0.62, back) * mix(1, 0.5, off);
+  p.sky(OUT, [0.25, 0.45, 0.62]);
+  p.glow(195, 300, 420, '#ffe9b4', 0.8, 1, { x: -look * 20, y: 0, sx: 1, sy: 1 });
+  p.plate('far', { x: -look * 12, y: mix(150, 40, back), sx: 1, sy: 1 }, { alpha: 0.7 });
+  haze(p, mix(560, 450, back), '#ecdcc0');
+  const at = around(195, 270, size, -look * 26, mix(90, 0, back) + off * 60);
+  at.y += Math.sin(time * 1.1) * 2;
+  const joy = answer('gods');
+  for (let i = 0; i < 6; i++) {
+    const side = i % 2 ? 1 : -1, x = 195 + side * (120 + (i >> 1) * 74 + Math.sin(time * 0.5 + i) * 12) - look * (40 + i * 8), y = 96 + (i % 3) * 76 + Math.sin(time * 0.8 + i * 2) * 8 - joy * 12, tall = (74 + hash(i, 5) * 40) * back;
+    if (tall < 4) continue;
+    p.plate('vimana', { x, y: y + tall / 2, sx: -side, sy: 1 }, { part: [i % VIMANAS, VIMANAS], size: tall, fog: [OUT[2]!, 0.3], alpha: back * (1 - off) });
+    if (i < 2) touchable('gods', x, y, 52);
+    for (let k = 0; k < 7 + joy * 10; k++) { const w = (hash(k, i + 200) + time * (0.16 + hash(k, i + 210) * 0.1)) % 1; p.glow(x - side * w * 120 + Math.sin(time * 2 + k) * 8, y + 20 + w * 480, 4.4 + joy * 2, k % 3 ? '#ffb257' : '#ff7f6a', back * (1 - off) * Math.sin(w * 3.14)); }
   }
-  // In the throat it is dark, and out of the ear there is light.
-  p.veil(INSIDE, ease(92.4, 93.3, s) * (1 - ease(93.3, 94.2, s)));
-  p.veil(rgb('#fff6e2'), ease(101, 101.9, s) * (1 - ease(102.1, 103.4, s)));
+  face(p, 'jahnu', at, time, { open: 0.55 + 0.3 * answer('jahnu') });
+  touchable('jahnu', 195 - look * 26, at.y + 300 * size, 60);
+  const come = ease(102.2, 104.6, s), e = (x: number, y: number): [number, number] => [at.x + x * at.sx, at.y + y * at.sy];
+  for (const side of [-1, 1]) {
+    const [ex, ey] = e(195 + side * 68, 266), low = mix(620, 660, back);
+    p.her(path([ex, ey, 2], [ex + side * 34 * size, ey - 10 * size, 7 * size], [ex + side * 74 * size, ey + 110 * size, 24 * size], [ex + side * 84 * size, ey + 330 * size, 40 * size], [195 + side * 90, low, 60], [195 + side * 40, 800, 120], [195, 960, 200]), { time: time * 1.3, alpha: 0.42 * (1 - off * 0.5), come, curl: 13, part: 0.6, width: 0.9 });
+    p.glow(ex, ey, 70 * size, '#fff0c0', 0.9);
+    p.glow(ex, ey, 14 * size, '#ffffff', 1);
+  }
+  for (let i = 0; i < 7; i++) p.glow(((i * 163 + time * 12) % (p.wide * 2 + 300)) + 45 - p.wide, 690 + (i % 3) * 40, 190, '#eef3ea', 0.34 * back, 0.3);
+  p.wave(time, mix(980, 786, ease(103.4, 105.5, s)), 195, 0.8);
 }
 
-function drinks(p: Painter, { s, time, look, answer }: Moving): void {
+export function drinks(p: Painter, { s, time, look, answer }: Moving): void {
   const near = ease(90.4, 93.9, s), zoom = Math.exp(near * 2.9), at = around(195, 322, 1.16 * zoom, -look * 30 * (1 - near), mix(30, 70, near) + Math.sin(time * 1.3) * 4);
   p.sky(FIRE, [0.22, 0.42, 0.6]);
   const anger = 1 + answer('jahnu') * 0.6;
@@ -131,10 +123,12 @@ function drinks(p: Painter, { s, time, look, answer }: Moving): void {
   // At first all the world is water. It runs down, and there he is.
   const level = mix(-130, 760, ease(86, 88.4, s)) + 260 * ease(88.6, 91, s);
   if (level < 980) p.wave(time * 1.4, level, 195, 1);
+  // In the throat it is dark.
+  p.veil(INSIDE, ease(92.4, 93.3, s));
 }
 
 /** Inside him: warm, dark, round and round, and his heart beats. */
-function within_(p: Painter, { s, time, spin, rich, look, answer }: Moving): void {
+export function inside(p: Painter, { s, time, spin, rich, look, answer }: Moving): void {
   const open = ease(99.2, 102, s) ** 1.6, x = 200 - look * 40 + Math.sin(s * 1.3) * 16 * (1 - open), y = 405 + Math.cos(s * 1.1) * 14 * (1 - open);
   const beat = Math.max(0, Math.sin(time * 5.4)) ** 6 + 0.6 * Math.max(0, Math.sin(time * 5.4 - 1.1)) ** 6, touch = answer('inside');
   p.sky(['#fff6dc', '#fff1cc', '#ffe9b8', '#ffe3a8', '#ffdc9a'].map(rgb), [0.3, 0.5, 0.7]);
@@ -151,11 +145,17 @@ function within_(p: Painter, { s, time, spin, rich, look, answer }: Moving): voi
   p.glow(x, y, 110 * (1 + touch + beat * 0.14), '#ffe6a8', 0.8 * her);
   p.glow(x, y, 26, '#ffffff', her);
   if (s < 100) touchable('inside', x, y, 76);
+  p.veil(INSIDE, 1 - ease(93.3, 94.2, s));
 }
 
 const OLD = ['#7f8fb0', '#d7b39a', '#f7d09a', '#fbe0ae', '#f0cf98'].map(rgb), NOW = ['#4f8fc0', '#9cc6dc', '#dfeaea', '#f6efe0', '#e6e4dc'].map(rgb);
-/** From 129.6 to 145. People lift her in their hands: first one of long ago, then one of today. */
-export function lifted(p: Painter, { s, time, look, answer }: Moving): void {
+/** The hands that come up around her, already while the river still goes by. */
+export function hold(p: Painter, { s, time, look }: Moving, who: 'handOld' | 'handNew' = 'handOld', fall = 0): void {
+  hands(p, who, { x: -look * 52, y: mix(420, 0, ease(128.4, 131, s)) + fall * 80, sx: 1, sy: 1 }, time, { full: 1 - ease(142, 143.4, s) * 0.9, part: fall });
+}
+/** From 128.6 to 145. People lift her in their hands: first one of long ago, then one of today. */
+export function lifted(p: Painter, m: Moving): void {
+  const { s, time, look, answer } = m;
   const cross = ease(135, 138.4, s), line = mix(195 + p.wide + 20, 195 - p.wide - 20, cross), fall = ease(142, 144.6, s);
   const one = (who: 'sage' | 'woman') => {
     const old = who === 'sage', at = around(195, 300, mix(1.3, 1.06, ease(129.6, 133, s)), -look * 30, mix(-240, 20, ease(129.6, 132, s)) + Math.sin(time * 0.9) * 4 - fall * 420);
@@ -166,16 +166,14 @@ export function lifted(p: Painter, { s, time, look, answer }: Moving): void {
     for (let i = 0; i < 4; i++) bird(p, 195 + Math.cos(time * 0.4 + i * 1.6) * (150 + i * 20), 110 + i * 22 + Math.sin(time * 0.5 + i) * 16, 8 + i, time * 5 + i * 2, old ? '#5a3a34' : '#3a4a5a');
     face(p, who, at, time, { open: mix(0.25, 0.85, answer(who === 'sage' ? 'sage' : 'woman')) + 0.25 * ease(133, 134, s) * (1 - ease(140.5, 141.5, s)) });
   };
-  const held = (who: 'handOld' | 'handNew') => { hands(p, who, { x: -look * 52, y: mix(420, 0, ease(128.4, 131, s)) + fall * 80, sx: 1, sy: 1 }, time, { full: 1 - ease(142, 143.4, s) * 0.9, part: fall }); };
-  if (s >= 129.6) {
-    if (cross > 0 && cross < 1) {
+  const held = (who: 'handOld' | 'handNew') => { hold(p, m, who, fall); };
+  if (cross > 0 && cross < 1) {
       p.clip(195 - p.wide, line); one('sage'); held('handOld');
       p.clip(line, 195 + p.wide); one('woman'); held('handNew');
       p.clip();
       crossing(p, line, time);
-    } else if (cross === 0) { one('sage'); p.veil(rgb('#eef6ee'), 1 - ease(129.8, 131.4, s)); held('handOld'); } else { one('woman'); held('handNew'); }
+    } else if (cross === 0) { one('sage'); held('handOld'); } else { one('woman'); held('handNew'); }
     if (s < 142.5 && s > 131) { const old = cross < 0.5; touchable(old ? 'sage' : 'woman', 195, 300, 80); touchable('hands', 195, 690, 90); }
-  } else { p.veil(rgb('#eef6ee'), ease(128.8, 129.6, s)); held('handOld'); }
   // Given back to the river.
   if (fall > 0) p.wave(time * 1.3, mix(960, -130, ease(142.8, 144.9, s)), 195, 1);
 }

@@ -19,6 +19,18 @@
     "en": "The city reeled like a boat.",
     "bn": "শহরটা নৌকোর মতো টলে উঠল।"
   },
+  "lines": [
+    {
+      "said": [
+        299.6,
+        304
+      ],
+      "line": {
+        "en": "Hastinapura, the city of the Kurus.",
+        "bn": "হস্তিনাপুর, কৌরবদের শহর।"
+      }
+    }
+  ],
   "things": [
     {
       "id": "plough",

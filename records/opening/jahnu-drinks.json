@@ -15,6 +15,28 @@
     "en": "He drank her, every drop.",
     "bn": "তিনি গঙ্গাকে পান করলেন, শেষ বিন্দু পর্যন্ত।"
   },
+  "lines": [
+    {
+      "said": [
+        79.2,
+        83.4
+      ],
+      "line": {
+        "en": "Ahead of her, Jahnu is offering a sacrifice.",
+        "bn": "সামনে জহ্নু যজ্ঞ করছেন।"
+      }
+    },
+    {
+      "said": [
+        94.6,
+        99
+      ],
+      "line": {
+        "en": "Now she is inside him, all of her.",
+        "bn": "গঙ্গা এখন পুরোটাই জহ্নুর ভিতরে।"
+      }
+    }
+  ],
   "things": [
     {
       "id": "altar",

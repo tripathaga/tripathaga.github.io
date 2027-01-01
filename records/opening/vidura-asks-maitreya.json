@@ -19,6 +19,18 @@
     "en": "We work to be happy. Why are we not?",
     "bn": "সুখের জন্যই তো এত খাটি। তবু সুখ কই?"
   },
+  "lines": [
+    {
+      "said": [
+        157.6,
+        161.8
+      ],
+      "line": {
+        "en": "At the gate of Ganga, Vidura comes to a sage.",
+        "bn": "গঙ্গার দ্বারে এক ঋষির কাছে এলেন বিদুর।"
+      }
+    }
+  ],
   "things": [
     {
       "id": "vidura",

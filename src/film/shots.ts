@@ -4,13 +4,13 @@ import { around, blend, HERE, rgb, within, type At, type Rgb } from './gl.ts';
 import { between, path, type Painter } from './painter.ts';
 import { clouds, fall, fallenAt, FALLS } from './fall.ts';
 import { CROWD, LOOK, MAN, TOE, type PlateName } from './plates.ts';
-import { altar, jahnu, lifted } from './jahnu.ts';
+import { altar, drinks, hold, inside, lifted, outside } from './jahnu.ts';
 import { ride } from './ride.ts';
 import { ghat } from './ghat.ts';
 import { plain, risen } from './plain.ts';
 import { shantanu } from './shantanu.ts';
 import { hastina } from './hastina.ts';
-import { crossed, sita } from './sita.ts';
+import { crossed, ferry, prays } from './sita.ts';
 import { HARIDWAR } from './times.ts';
 import { things, touchable, type Moving } from './things.ts';
 
@@ -36,7 +36,7 @@ const skies: readonly (readonly [number, readonly [string, string, string, strin
   [35, ['#101728', '#3a3344', '#5a4452', '#d08a55', '#efbd78'], [0.16, 0.28, 0.4]],
 ];
 const DAWN: readonly Rgb[] = ['#48618c', '#8a7f92', '#c99a96', '#fbd49a', '#fbd9a6'].map(rgb);
-const WHITE: Rgb = rgb('#fdf3e2'), HAZE: Rgb = rgb('#eebf98');
+const HAZE: Rgb = rgb('#eebf98');
 
 /** Which plates each part needs, so that they are painted before they are seen. */
 export const NEEDS: readonly PlateName[] = ['foot', 'shell', 'crack', 'vimana', 'moon', 'land', 'man', 'shadow', 'crescent', 'outside', 'rocks', 'far', 'crowd', 'chariot', 'horse',
@@ -49,14 +49,8 @@ export function shoot(p: Painter, m: Moving): void {
   const film = m.s;
   // The way after the chariot is counted in seconds of the whole film.
   if (film >= 86.4) {
-    if (film < 109) jahnu(p, m);
-    else if (film < 129.6 || (film >= 144.9 && film < HARIDWAR.from)) ride(p, m);
-    else if (film >= HARIDWAR.from) onward(p, m);
-    if (film >= 128.3 && film < 144.9) lifted(p, m);
-    // What is seen from near is also touched there.
-    const { x, y, size } = p.camera;
-    for (const q of things) { q.x = (q.x - 195) * size + 195 + x; q.y = (q.y - 422) * size + 422 + y; q.r *= size; }
-    p.camera = { x: 0, y: 0, size: 1 };
+    const k = WAY.findIndex((x) => film < x.to + x.over), now = WAY[k]!, next = WAY[k + 1];
+    join(p, next && now.over ? ease(now.to - now.over, now.to + now.over, film) : 0, () => { now.draw(p, m); }, () => { next?.draw(p, m); });
     glints(p, m.time);
     p.finish(mix(0.4, 0.3, ease(106, 109, film)) + 0.06 * ease(182, 185, film) * (1 - ease(217, 222, film)) + 0.06 * ease(240, 245, film) * (1 - ease(280, 284, film)), 0.15);
     return;
@@ -67,30 +61,50 @@ export function shoot(p: Painter, m: Moving): void {
   const { s } = m;
   if (film < 13.4 || (!falling && s < 36.5)) above(p, m);
   clouds(p, film, m.time);
-  if (s > 46 && s < 56.5) light(p, m);
-  if (s > 33.5 && s < 56) hair(p, m);
-  if (s >= 55.2) valley(p, m);
-  // Out of the cave, for a moment there is only light.
-  p.veil(WHITE, ease(53.9, 55.2, s) * (1 - ease(55.4, 57, s)));
+  // Out of the cave, and the valley is there.
+  join(p, ease(54, 56.2, s), () => {
+    if (s > 46) light(p, m);
+    if (s > 33.5) hair(p, m);
+  }, () => { valley(p, m); });
   glints(p, m.time);
   p.finish(0.46 - 0.14 * ease(15, 20, film) + 0.1 * ease(34, 38, s) - 0.1 * ease(50, 56, s), 0.12 + 0.05 * ease(55, 58, s));
 }
 
-/** From Haridwar on. */
-function onward(p: Painter, m: Moving): void {
-  const { s } = m;
-  if (s < 209.8) {
-    // The steps go up out of the picture, and the eye goes down to the water.
-    const up = risen(s);
-    p.camera = { x: 0, y: -up, size: 1 };
-    ghat(p, m);
-    p.camera = { x: 0, y: 0, size: 1 };
-    if (s > 206) { things.length = 0; plain(p, m, 606 - up); }
-  } else if (s < 239) plain(p, m);
-  else if (s < 302) shantanu(p, m);
-  else if (s < 345) hastina(p, m);
-  else if (s < 368) sita(p, m);
-  else crossed(p, m);
+/** What follows what after the chariot. Around `to` one scene melts into the next, from `over` seconds before it to as many after. */
+const WAY: readonly { to: number; over: number; draw: (p: Painter, m: Moving) => void }[] = [
+  { to: 93.3, over: 0, draw: drinks }, { to: 101.9, over: 1.1, draw: inside }, { to: 108.6, over: 1.2, draw: outside },
+  { to: 129.7, over: 1.1, draw: (p, m) => { ride(p, m); if (m.s > 128.3) hold(p, m); } }, { to: 144.9, over: 0, draw: lifted }, { to: HARIDWAR.from, over: 0, draw: ride },
+  { to: 209.8, over: 0, draw: leaves }, { to: 238.6, over: 1.4, draw: plain }, { to: 302, over: 0, draw: shantanu }, { to: 343.5, over: 1.2, draw: hastina },
+  { to: 356.6, over: 1.1, draw: ferry }, { to: 367.4, over: 1.4, draw: prays }, { to: Infinity, over: 0, draw: crossed },
+];
+
+/** One scene, with a camera of its own. What is seen from near is also touched there. */
+function scene(p: Painter, draw: () => void): void {
+  const from = things.length;
+  p.camera = { x: 0, y: 0, size: 1 };
+  draw();
+  const { x, y, size } = p.camera;
+  for (const q of things.slice(from)) { q.x = (q.x - 195) * size + 195 + x; q.y = (q.y - 422) * size + 422 + y; q.r *= size; }
+  p.camera = { x: 0, y: 0, size: 1 };
+}
+/** One picture melts into another. Of the two, the one that is seen more can be touched. */
+function join(p: Painter, t: number, a: () => void, b: () => void): void {
+  if (t < 1) scene(p, a);
+  if (t <= 0) return;
+  const before = things.splice(0);
+  if (t < 1) p.keep();
+  scene(p, b);
+  if (t < 1) p.lay(1 - t);
+  if (t < 0.5) things.splice(0, things.length, ...before);
+}
+
+/** Haridwar. At the end its steps go up out of the picture, and the eye goes down to the water. */
+function leaves(p: Painter, m: Moving): void {
+  const up = risen(m.s);
+  p.camera = { x: 0, y: -up, size: 1 };
+  ghat(p, m);
+  p.camera = { x: 0, y: 0, size: 1 };
+  if (m.s > 206) { things.length = 0; plain(p, m, 606 - up); }
 }
 
 /** A small ring passes over whatever answers a touch, one at a time, so that the visitor sees where to put a finger. */
@@ -213,6 +227,7 @@ const MIDDLE: readonly [number, number] = [205, 410];
 /** How far the way out of the ice stands open. It goes on growing until the visitor is through. */
 const opening = (s: number) => ease(45.6, 50, s) ** 1.5 * 1.02 * Math.exp(Math.max(0, s - 50.4) ** 1.7 * 0.24);
 
+let unwound = Infinity;
 /** His hair closes over her. Round and round. Then one lock opens, and the hair is ice. */
 function hair(p: Painter, { s, time, spin, rich, look, answer }: Moving): void {
   const caught = ease(33.8, 37, s), free = ease(44.6, 49.4, s);
@@ -240,8 +255,10 @@ function hair(p: Painter, { s, time, spin, rich, look, answer }: Moving): void {
   const inner = mix(1.9, Math.log(Math.max(6.7, 76 * size)), ease(44.4, 48, s));
   const outer = Math.log(p.wide * 1.5 + 800);
   const turns = -going * 5.45;
+  // To which side she unwinds is chosen once, when the lock begins to open. Chosen anew in each picture it would leap.
+  if (free === 0 || Math.abs(unwound - turns) > 12.6) unwound = nearest(-1 + turns, Math.PI / 2);
   p.coil(x, y + 24 * free, {
-    twist: mix(5.45, 0, free), turn: mix(-1 + turns, nearest(-1 + turns, Math.PI / 2), free), spread: mix(0, 0.62, free), straight: free,
+    twist: mix(5.45, 0, free), turn: mix(-1 + turns, unwound, free), spread: mix(0, 0.62, free), straight: free,
     from: mix(outer - 0.05, inner, ease(34.4, 38.6, s)), to: outer, alpha: mix(0.24, 0.16, river) * ease(34, 35.4, s) * (1 - ease(51.5, 54, s)), time,
   });
   const wake = answer('caught');

@@ -15,6 +15,38 @@
     "en": "Where she draws back, melons grow.",
     "bn": "জল সরলে চরে তরমুজ ফলে।"
   },
+  "lines": [
+    {
+      "said": [
+        209,
+        213.4
+      ],
+      "line": {
+        "en": "One small lamp, and the night. You go with it.",
+        "bn": "রাতের জলে একটি ছোট প্রদীপ। আপনি চলেছেন তার সঙ্গে।"
+      }
+    },
+    {
+      "said": [
+        219,
+        223.4
+      ],
+      "line": {
+        "en": "The mountains are behind her. She is wide now, and slow.",
+        "bn": "পাহাড় পিছনে পড়ে রইল। গঙ্গা এখন চওড়া, ধীর।"
+      }
+    },
+    {
+      "said": [
+        233.2,
+        237.2
+      ],
+      "line": {
+        "en": "Dolphins live in her.",
+        "bn": "গঙ্গার জলে শুশুক থাকে।"
+      }
+    }
+  ],
   "things": [
     {
       "id": "lamps",

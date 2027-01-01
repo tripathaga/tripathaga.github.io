@@ -11,17 +11,10 @@ import { touchable, type Moving } from './things.ts';
 const MORNING = ['#7fa6b8', '#bcd0c4', '#f6dcae', '#fbe6c0', '#fbe6c0'].map(rgb), NEAR = ['#8a9cae', '#d9bfa0', '#f6cf94', '#fbe0ae', '#f0cf98'].map(rgb), STARS = ['#050920', '#0e1a40', '#2c3566', '#8a5a78', '#e09a6a'].map(rgb);
 const AT = 0.8, LEVEL = 664;
 
-export function sita(p: Painter, m: Moving): void {
-  const { s } = m;
-  if (s < 357) water(p, m); else close(p, m);
-  p.veil(rgb('#fff6dc'), Math.max(1 - ease(345, 347, s), ease(355.8, 357, s) * (1 - ease(357, 358.8, s))));
-  p.veil(rgb('#131a3c'), ease(366.4, 368, s));
-}
-
 /** Where the forest stands on the far side, as often as the width asks. */
 function shore(p: Painter, x: number, fog: readonly [Rgb, number], y = 0): void { p.plate('forest', { x, y, sx: 1, sy: 1 }, { fog }); }
 
-function water(p: Painter, m: Moving): void {
+export function ferry(p: Painter, m: Moving): void {
   const { s, time, look, answer } = m, gone = ease(345.5, 354, s), x = mix(120, 214, ease(345, 356, s)) - look * 40, bob = Math.sin(time * 1.5) * 3 + answer('ferry') * Math.sin(time * 6) * 5, y = LEVEL + bob;
   p.near(x - 20 * AT, y - 86 * AT, mix(1, 3, ease(353.4, 357, s)), ease(353.4, 356.6, s));
   p.sky(MORNING, [0.24, 0.44, 0.58]);
@@ -54,7 +47,7 @@ function water(p: Painter, m: Moving): void {
 }
 
 /** Near to her: folded hands, and the light of the water on her face. */
-function close(p: Painter, m: Moving): void {
+export function prays(p: Painter, m: Moving): void {
   const { s, time, look, answer } = m, k = mix(1.02, 1.16, ease(357, 367, s));
   p.sky(NEAR, [0.25, 0.45, 0.62]);
   p.glow(195 - look * 12, 250, 380, '#ffe6b0', 0.85);
@@ -90,5 +83,4 @@ export function crossed(p: Painter, { s, time, look, answer }: Moving): void {
   p.glow(x, y - 6, 90, '#ffb870', 0.5); p.plate('ferry', { x, y, sx: 0.34, sy: 0.34 }, { fog: [rgb('#131a3c'), 0.5] }); p.plate('ferry', { x, y: y + 12, sx: 0.34, sy: -0.24 }, { fog: [rgb('#131a3c'), 0.7], alpha: 0.35 });
   p.glow(x - 26, y - 44, 6, '#ffe0a0', 1);
   touchable('ferry', x, y - 16, 50); touchable('ways', 224 + a, 300, 80);
-  p.veil(rgb('#131a3c'), 1 - ease(368, 369.6, s));
 }

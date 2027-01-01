@@ -1,6 +1,6 @@
 # Plan
 
-Last updated 2027-01-01. **Status: on 2026-12-29 the owner chose a film that the visitor moves, and on 2027-01-01 had its opening, F1, built, put live and approved it: "its good now bro", "this vibe only". The film is now the whole site. F2, from the chariot to Haridwar, was published and approved the same day: "Man I love thissss". F3, down the plain to Sita's crossing, is published and waits for the owner's word.** Where [The film](#the-film) and an older part of this page differ, the film holds.
+Last updated 2027-01-01. **Status: on 2026-12-29 the owner chose a film that the visitor moves, and on 2027-01-01 had its opening, F1, built, put live and approved it: "its good now bro", "this vibe only". The film is now the whole site. F2, from the chariot to Haridwar, was published and approved the same day: "Man I love thissss". F3, down the plain to Sita's crossing, is published. The owner liked it ("Else is fire bro") and asked for corrections along the whole film, which were published the same day and wait for their word.** Where [The film](#the-film) and an older part of this page differ, the film holds.
 
 | Milestone | What you can open on your phone | Status |
 |---|---|---|
@@ -8,7 +8,7 @@ Last updated 2027-01-01. **Status: on 2026-12-29 the owner chose a film that the
 | F1. The film: the opening | From the first thread of light and Vamana's toe to Bhagiratha's chariot, one shot, moved by your finger. It is the home page | Published 2027-01-01. Made again the same day after the first verdict. **Approved 2027-01-01** ([record](#f1-record)) |
 | M1. Gomukh to Haridwar | One finger down the real river: 3 places, one drawn scene, one sound, one photo | Published 2026-12-29, **removed 2027-01-01** on the owner's word, because the film takes its place ([record](#m1-record)). It can be read at commit `2319337` |
 | F2. The film: from the chariot to Haridwar | Jahnu drinks her, Devprayag, the hands that lift you, and Haridwar with four times that a finger on the sky turns | Published and **approved 2027-01-01** ([record](#f2-record)) |
-| F3. The film: down the plain | A lamp from Haridwar, the wide river, Shantanu and Ganga, Hastinapura with three times, and Sita's crossing | Published 2027-01-01, **waits for the owner's word** ([record](#f3-record)) |
+| F3. The film: down the plain | A lamp from Haridwar, the wide river, Shantanu and Ganga, Hastinapura with three times, and Sita's crossing | Published 2027-01-01, liked, and corrected the same day. **The corrections wait for the owner's word** ([record](#f3-record)) |
 | F4 and on. The rest of the film | From Prayag on, in the same style | Not started |
 | M2. The whole journey | From Vamana's toe to Gangasagar and below | Not started |
 | M3. The time slider | Three stretches of time, the changing land, Kali's sky | Not started |
@@ -125,11 +125,24 @@ The stretch was chosen by us: from Haridwar down the plain to Shringaverapura, j
 **Not verified**
 
 - **How smooth it is on the Galaxy F16**, above all on the wide river by day, in the flood, and during a change of time.
-- **How it sounds.** Nobody has heard the new stretch: its loudness was not measured either. New are a deep note for Shantanu and for the plough, wind and roar in the flood, a bell for each new thing.
+- **How it sounds.** Nobody had heard the stretch when it was published. New were a deep note for Shantanu and for the plough, wind and roar in the flood, a bell for each new thing.
 - The new Bengali has been read by no one but its writer.
 - That the city of the texts is the mound of today. The report's own editor warns against calling it proved, and the record says so.
 - How many gharials live in her today, and how far from the mound she flows today: the sources are of 1908 and 1904.
 - The year 1929 of the Mahabharata edition is from the Archive's title, not from its title page.
+
+### Corrections after F3
+
+Asked for by the owner on 2027-01-01, for the whole film: softer changes between scenes, words that come without a touch, sound that fits each scene, no words over other words, and that the visitor is guided.
+
+- **Changes.** Scenes now melt into each other at eight joins (out of Gomukh, out of Jahnu, into the gorge, into the hands, to Shantanu, from the mound to the ferry, to Sita, and into the last night) instead of going through white or dark or cutting. The Moon no longer vanishes at once, the white spiral in Shiva's hair no longer leaps when it begins to open, the green flash after Haridwar is gone, the lamps now drift into a sunrise over open water from which the banks come slowly (the owner saw that they popped in), the light over Hastinapura comes slowly, and its lightning is half as strong.
+- **Words.** Every moment says its name by itself for six seconds. Nineteen more lines lead through the long stretches that had none. They are in the records, under `lines`, and each says what its record's story or picture says. How to look around, touch and turn the sky is said where it can be done, until it has been done. Whoever rests for five seconds is told how to go on.
+- **Sound.** Each voice now comes and goes with its picture. New: a conch and louder bells for the Arati alone, a tanpura where people stand close or speak to her, birds by day, crickets by night, rain in the flood.
+- **Overlaps.** The note on battery saver stands between the light and her name. While her name stands at the end, the moment's name is away.
+
+**Verified, and how:** the changes by measuring the picture at every tenth of a second of the film, before and after, as a whole and in small parts, and by looking at strips of every join on the phone size and its middle at 720x405. That no words cover others at the beginning and the end, in both languages and three screen sizes, by a browser test. That names and lines come without a touch, by a browser test. That no moment of silence between lines is longer than 13 seconds, by a unit test. That the voices made here stay below the limit of loudness, by recording all 376 seconds without a loudspeaker; the recorded river is not in that measurement.
+
+**Not verified:** how the sound feels, because nobody has listened to it yet. How smooth the joins are on the Galaxy F16: for two to five seconds the phone draws two pictures at once. The new Bengali has been read by no one but its writer.
 
 ## What it tells
 
@@ -137,6 +150,8 @@ The stretch was chosen by us: from Haridwar down the plain to Shringaverapura, j
 
 - **Her life:** she enters the world, falls, is caught, is led, is swallowed and let go, marries, gives up her children, weeps for a son, changes her bed, is dammed, dirtied and fought for, and reaches the sea.
 - **Our life beside her:** the first bath of a child, ashes given to the water, boats and nets, lamps at evening, fields after the flood, cities, songs, kings, saints, wars and work.
+
+**A journey through places and through time, both.** The owner said so again on 2027-01-01, for the stretches to come. A story is tied to its place where the place is known. Where the place is only handed down or guessed, it is shown there and says so. Where nobody knows the place, it still has its scene, without one (`place: unknown` in its record, as for Jahnu and Shantanu).
 
 No one person is the centre. Rashmoni is one event among many, as are Parikshit, Karna and Chaitanya.
 

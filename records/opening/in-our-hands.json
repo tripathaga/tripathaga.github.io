@@ -15,6 +15,18 @@
     "en": "“Ganga.”",
     "bn": "“গঙ্গা।”"
   },
+  "lines": [
+    {
+      "said": [
+        131.4,
+        135.6
+      ],
+      "line": {
+        "en": "Somebody takes her up in two hands.",
+        "bn": "কেউ একজন দুহাতে গঙ্গাকে তুলে নেন।"
+      }
+    }
+  ],
   "things": [
     {
       "id": "hands",

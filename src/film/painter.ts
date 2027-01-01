@@ -37,6 +37,7 @@ export class Painter {
   private readonly paper: WebGLTexture;
   private paintedFor = 0;
   private sharpest = 1;
+  private kept: { texture: WebGLTexture; width: number; height: number } | null = null;
   triangles = 0;
   /** The camera: how far the whole drawing is moved, and how much larger it is seen around the middle. Skies stay where they are. */
   camera = { x: 0, y: 0, size: 1 };
@@ -314,6 +315,26 @@ export class Painter {
     if (alpha <= 0.003) return;
     const w = this.wide + 5, c = [...colour, 1];
     this.strip('veil', [195 - w, -900, ...c, 195 + w, -900, ...c, 195 - w, 1900, ...c, 195 + w, 1900, ...c], alpha);
+  }
+  /** Keeps the picture as it is now, so that it can be laid over the next one. */
+  keep(): void {
+    const { gl, canvas: { width, height } } = this, same = this.kept?.width === width && this.kept.height === height;
+    const made = same ? this.kept!.texture : gl.createTexture();
+    gl.bindTexture(gl.TEXTURE_2D, made);
+    if (same) { gl.copyTexSubImage2D(gl.TEXTURE_2D, 0, 0, 0, 0, 0, width, height); return; }
+    if (this.kept) gl.deleteTexture(this.kept.texture);
+    gl.copyTexImage2D(gl.TEXTURE_2D, 0, gl.RGB, 0, 0, width, height, 0);
+    for (const [what, how] of [[gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR], [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE]] as const) gl.texParameteri(gl.TEXTURE_2D, what, how);
+    this.kept = { texture: made, width, height };
+  }
+  /** Lays the kept picture over this one, as thickly as asked. */
+  lay(alpha: number): void {
+    const { gl } = this;
+    if (!this.kept || alpha <= 0.003) return;
+    gl.bindTexture(gl.TEXTURE_2D, this.kept.texture);
+    this.camera = { x: 0, y: 0, size: 1 };
+    this.start(this.p.plate, this.m.box, HERE).set('uBox', 195 - this.wide, 0, 2 * this.wide, 2 * this.high).set('uCut', 0, 1, 1, -1)
+      .set('uFog', ...BLACK, 0).set('uAlpha', alpha, 1).set('uShow', 0.5, 0.5, 99).draw(this.m.box);
   }
   finish(rim: number, much: number): void {
     const { gl } = this;

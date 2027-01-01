@@ -15,6 +15,18 @@
     "en": "He went ahead, and she followed.",
     "bn": "তিনি আগে আগে চললেন, গঙ্গা চললেন পিছনে।"
   },
+  "lines": [
+    {
+      "said": [
+        73,
+        77.6
+      ],
+      "line": {
+        "en": "You are riding on her first wave.",
+        "bn": "আপনি এখন গঙ্গার প্রথম ঢেউয়ের উপর।"
+      }
+    }
+  ],
   "things": [
     {
       "id": "horses",
