@@ -3,6 +3,7 @@ import type { Scene } from '../records/types.ts';
 import { say, t } from '../text/t.ts';
 import { kindMark, make, draw } from '../ui/make.ts';
 import { Smooth } from '../ui/smooth.ts';
+import { Awake } from './awake.ts';
 import { ease } from './brush.ts';
 import { Hands } from './hands.ts';
 import { Painter } from './painter.ts';
@@ -22,6 +23,7 @@ const { body } = document;
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
 /** Calm stretches with something to touch and to look at. */
 const TIPS = [[14, 21], [29.5, 33], [110, 118], [224, 233]] as const;
+const ageOf = (id: string) => scenes.find((x) => x.id === id)!.age!;
 const sceneAt = (s: number): Scene => scenes.findLast((x) => s >= x.from) ?? scenes[0]!;
 
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
@@ -79,7 +81,7 @@ function film(first: Painter): void {
     word.hidden = true;
     chosen = { place, age };
     if (reel.still) { go(start); return; }
-    const line = say(scenes.find((x) => x.id === id)!.age!.go);
+    const line = say(ageOf(id).go);
     trip = { from, to: start, t: 0, back: age < place.ages.length - 1 && age <= timeAt(from), line };
     told.textContent = line;
     reel.jump(start);
@@ -152,7 +154,12 @@ function film(first: Painter): void {
   };
 
   let [asked, last, touched, clock, dirty, movedBefore] = [0, 0, performance.now(), 0, true, false];
+  const awake = new Awake();
+  let held = 0;
+  /** While the film moves, every few seconds are enough. */
+  const seenMoving = (now: number) => { if (now - held > 5000) { held = now; awake.here(); } };
   function wake(): void {
+    awake.here();
     touched = performance.now();
     dirty = true;
     if (!asked && !document.hidden) { last = 0; asked = requestAnimationFrame(frame); }
@@ -170,6 +177,7 @@ function film(first: Painter): void {
     if (movedBefore && !moving) stir();
     if (moving && movedBefore && last) { measure(ms); smooth?.add(ms, now, { triangles: painter.triangles, ratio }); }
     movedBefore = moving;
+    if (moving) seenMoving(now);
     last = now;
     dirty = false;
     if (!reel.still) clock += seconds;
@@ -210,7 +218,7 @@ function film(first: Painter): void {
       const w = 6.5 - (16.5 * i) / (place.ages.length - 1);
       return make('button', { on: () => { if (!trip) { chose = true; travel(place, i); } } },
         draw('svg', { viewBox: '-14 -14 28 28', 'aria-hidden': 'true' }, draw('circle', { r: 10 }), draw('path', { d: `M0 -10A10 10 0 0 1 0 10A${Math.abs(w) || 0.01} 10 0 0 ${w > 0 ? 0 : 1} 0 -10Z`, class: 'lit' })),
-        make('span', {}, say(scenes.find((x) => x.id === id)!.age!.name)));
+        make('span', {}, say(ageOf(id).name), make('small', {}, say(ageOf(id).when))));
     });
     const box = make('div', {}, ...row);
     times.append(box);

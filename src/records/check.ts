@@ -20,7 +20,7 @@ export function faults(value: unknown, verified: ReadonlySet<string>, media: Rea
   if (!(r.at! >= 0)) found.push('at: says where in the film the visitor meets it');
   both(r.name, 'name');
   both(r.line, 'line');
-  if (r.age) { both(r.age.name, 'age'); both(r.age.go, 'age go'); }
+  if (r.age) { both(r.age.name, 'age'); both(r.age.when, 'age when'); both(r.age.go, 'age go'); }
   for (const x of r.lines ?? []) both(x.line, 'lines');
   both(r.unknown, 'unknown');
   both(r.ours, 'ours');

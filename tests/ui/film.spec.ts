@@ -317,11 +317,11 @@ test.describe('once', () => {
   test('a yuga is chosen with one tap: time runs there, and the film goes on from the beginning of its story', async ({ page }) => {
     await film(page, '/#this-evening');
     const { all, now } = ages(page);
-    await expect(all).toHaveText(['End of Dvapara', 'Kali, 1854', 'Today']);
-    await expect(now).toHaveText('Today');
+    await expect(all).toHaveText([/^Dvapara yuga\s*its last days$/, /^Kali yuga\s*1854$/, /^Kali yuga\s*today$/]);
+    await expect(now).toContainText('today');
     await all.nth(0).click();
     await expect(page.locator('#said')).toHaveText('Back, to the last days of Dvapara, the third age.');
-    await expect(now).toHaveText('End of Dvapara');
+    await expect(now).toContainText('its last days');
     await expect.poll(() => second(page), { timeout: 30_000 }).toBeGreaterThan(159.3);
     expect(await second(page)).toBeLessThan(168);
   });
@@ -329,14 +329,33 @@ test.describe('once', () => {
   test('when the chosen story is over, the film comes back to today by itself', async ({ page }) => {
     await film(page, '/#never-ask');
     const { all, now } = ages(page);
-    await expect(now).toHaveText('Dvapara yuga');
+    await expect(now).toContainText('Dvapara yuga');
     await all.nth(0).click();
     await expect.poll(() => second(page), { timeout: 30_000 }).toBeGreaterThan(240.5);
     // To the end of the story, by the wheel.
     await page.mouse.move(150, 400);
     for (let i = 0; i < 80 && (await second(page)) < 312; i++) { await page.mouse.wheel(0, 900); await page.waitForTimeout(60); }
-    await expect(now).toHaveText('Today', { timeout: 40_000 });
+    await expect(now).toContainText('today', { timeout: 40_000 });
     await expect.poll(() => second(page), { timeout: 20_000 }).toBeGreaterThan(328.9);
+  });
+
+  test('the screen is kept awake while the film is open, and again after the visitor comes back', async ({ page }) => {
+    await page.addInitScript(() => {
+      const kept: { lets: () => void; on: boolean }[] = [];
+      Object.assign(window, { kept });
+      Object.defineProperty(navigator, 'wakeLock', { value: { request: () => {
+        const lock = Object.assign(new EventTarget(), { release: () => { one.on = false; lock.dispatchEvent(new Event('release')); return Promise.resolve(); } }), one = { on: true, lets: () => { void lock.release(); } };
+        kept.push(one);
+        return Promise.resolve(lock);
+      } } });
+    });
+    await film(page);
+    const on = () => page.evaluate(() => (window as unknown as { kept: { on: boolean }[] }).kept.map((x) => x.on));
+    await expect.poll(on).toEqual([true]);
+    // What the browser does when the page is hidden.
+    await page.evaluate(() => { (window as unknown as { kept: { lets: () => void }[] }).kept[0]!.lets(); });
+    await page.mouse.click(150, 400);
+    await expect.poll(on).toEqual([false, true]);
   });
 
   test('between the places no time can be chosen', async ({ page }) => {

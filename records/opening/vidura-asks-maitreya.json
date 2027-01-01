@@ -184,8 +184,12 @@
   "media": [],
   "age": {
     "name": {
-      "en": "End of Dvapara",
-      "bn": "দ্বাপরের শেষ"
+      "en": "Dvapara yuga",
+      "bn": "দ্বাপর যুগ"
+    },
+    "when": {
+      "en": "its last days",
+      "bn": "শেষ দিনগুলো"
     },
     "go": {
       "en": "Back, to the last days of Dvapara, the third age.",
