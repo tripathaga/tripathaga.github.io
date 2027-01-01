@@ -117,7 +117,7 @@ function moon(b: Brush): void {
   // The dark plains of the Moon, soft.
   const seas = document.createElement('canvas');
   seas.width = seas.height = 138;
-  const c = seas.getContext('2d')!, d = c.createImageData(138, 138);
+  const c = seas.getContext('2d', { willReadFrequently: true })!, d = c.createImageData(138, 138);
   for (let i = 0; i < 138 * 138; i++) d.data.set([104, 128, 160, 255 * clamp((fbm((234 + (i % 138) * 2) * 0.018 + 3, (462 + Math.floor(i / 138) * 2) * 0.018 + 1) - 0.47) * 4.2, 0, 0.72)], i * 4);
   c.putImageData(d, 0, 0);
   g.globalAlpha = 0.8;
@@ -312,7 +312,7 @@ export function paintPlate(name: PlateName, wide: number, sharp: number): { canv
   const canvas = document.createElement('canvas');
   canvas.width = Math.ceil(box[2] * scale);
   canvas.height = Math.ceil(box[3] * scale);
-  const g = canvas.getContext('2d')!;
+  const g = canvas.getContext('2d', { willReadFrequently: true })!;
   g.scale(canvas.width / box[2], canvas.height / box[3]);
   g.translate(-box[0], -box[1]);
   plate.paint(new Brush(g), wide);
@@ -323,7 +323,7 @@ export function paintPlate(name: PlateName, wide: number, sharp: number): { canv
 export function grain(): HTMLCanvasElement {
   const canvas = document.createElement('canvas');
   canvas.width = canvas.height = 256;
-  const g = canvas.getContext('2d')!, d = g.createImageData(256, 256), r = dice(5);
+  const g = canvas.getContext('2d', { willReadFrequently: true })!, d = g.createImageData(256, 256), r = dice(5);
   for (let i = 0; i < 65536; i++) {
     const x = i % 256, y = Math.floor(i / 256);
     const n = 110 + r.next() * 70 + 38 * (noise(x * 0.06, y * 0.9) - 0.5) + 30 * (noise(x * 0.35, y * 0.35) - 0.5);
