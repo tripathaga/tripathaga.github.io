@@ -15,6 +15,28 @@
     "en": "From here, people call her Ganga.",
     "bn": "এখান থেকে লোকে তাঁকে গঙ্গা বলে ডাকে।"
   },
+  "lines": [
+    {
+      "said": [
+        111.6,
+        115.8
+      ],
+      "line": {
+        "en": "Down through the hills she runs.",
+        "bn": "পাহাড়ের মাঝখান দিয়ে গঙ্গা ছুটে চলেছেন।"
+      }
+    },
+    {
+      "said": [
+        119.6,
+        124.2
+      ],
+      "line": {
+        "en": "Here two rivers meet: Bhagirathi and Alakananda.",
+        "bn": "এখানে দুই নদী মিলেছে: ভাগীরথী আর অলকানন্দা।"
+      }
+    }
+  ],
   "things": [
     {
       "id": "bridge",

@@ -11,6 +11,18 @@
     "en": "She falls through heaven.",
     "bn": "স্বর্গের ভিতর দিয়ে গঙ্গা নামছেন।"
   },
+  "lines": [
+    {
+      "said": [
+        23.4,
+        27.4
+      ],
+      "line": {
+        "en": "She floods the Moon, and falls on.",
+        "bn": "চাঁদ ভাসিয়ে গঙ্গা নেমে চলেন।"
+      }
+    }
+  ],
   "things": [
     {
       "id": "dhruva",

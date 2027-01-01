@@ -28,6 +28,18 @@ describe('records', () => {
     });
   });
 
+  it('the lines over the picture come one at a time, each in its own moment, and never leave the visitor alone for long', () => {
+    const all = scenes.flatMap(({ r }, i) => [...(r.said ? [r.said] : []), ...(r.lines ?? []).map((x) => x.said)].map((said) => ({ said, id: r.id, from: r.from, next: scenes[i + 1]?.r.from ?? LENGTH }))).sort((a, b) => a.said[0] - b.said[0]);
+    let before = 3.4;
+    for (const { said: [a, b], id, from, next } of all) {
+      expect(a, id).toBeGreaterThanOrEqual(Math.max(from, before));
+      expect(a - before, `${id}: silence before it`).toBeLessThan(13);
+      expect(b - a, id).toBeGreaterThan(3);
+      expect(b, id).toBeLessThanOrEqual(next);
+      before = b;
+    }
+  });
+
   it('pictures and sounds are Verified, credited, in both languages, on this site and within their sizes', () => {
     for (const [id, m] of Object.entries(media)) {
       expect(verified, id).toContain(id);

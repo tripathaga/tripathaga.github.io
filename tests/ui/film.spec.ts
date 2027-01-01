@@ -99,6 +99,33 @@ for (const address of ['/', '/bn/']) test(`fits the screen, with room for a thum
   expect(await wide()).toBe(true);
 });
 
+for (const address of ['/', '/bn/']) test(`no words lie over others, at the beginning and at the end: ${address}`, async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  /** Pairs of texts that are seen and cover each other. */
+  const over = () => page.evaluate(() => {
+    const seen = ['.mark', '.line', '#calm', '#said', '#tip', '#hint', '#answer', '#here', '#bell', '#steps', '#language', '#times', '#end p', '#again'].flatMap((q) => [...document.querySelectorAll<HTMLElement>(q)].filter((e) => {
+      if (!e.textContent.trim() || !e.checkVisibility({ visibilityProperty: true })) return false;
+      for (let x: HTMLElement | null = e; x; x = x.parentElement) if (Number(getComputedStyle(x).opacity) < 0.2) return false;
+      return true;
+    }).map((e) => { const r = document.createRange(); r.selectNodeContents(e); return [q, r.getBoundingClientRect()] as const; }));
+    return seen.flatMap(([a, r], i) => seen.slice(i + 1).filter(([, t]) => r.left < t.right - 1 && t.left < r.right - 1 && r.top < t.bottom - 1 && t.top < r.bottom - 1).map(([b]) => `${a} and ${b}`));
+  });
+  await film(page, address);
+  await expect(page.locator('#hint')).toBeVisible();
+  await expect(page.locator('#calm')).toBeVisible();
+  await page.waitForTimeout(1300);
+  expect(await over()).toEqual([]);
+  await page.goto('about:blank');
+  await film(page, `${address}#sita-asks`);
+  await pull(page, 0.1);
+  // The pointer moves all the time, so that the quiet things are there too.
+  for (const until of [367, 372.5, 375.9]) {
+    await expect.poll(async () => { await page.mouse.move(100 + Math.random() * 40, 200); return second(page); }, { timeout: 40_000, intervals: [100] }).toBeGreaterThan(until);
+    await page.waitForTimeout(300);
+    expect(await over(), `after ${until}`).toEqual([]);
+  }
+});
+
 /** What belongs to the film whatever the screen: once, on the phone. */
 test.describe('once', () => {
   test.skip(({ viewport }) => viewport!.width !== 360);
@@ -235,6 +262,17 @@ test.describe('once', () => {
     const now = await drawn();
     await page.waitForTimeout(1000);
     expect(await drawn()).toBe(now);
+  });
+
+  test('names and lines come by themselves while nobody touches anything', async ({ page }) => {
+    await film(page, '/#the-canal');
+    await pull(page, 0.1);
+    const here = page.locator('#here');
+    await expect(here).toHaveCSS('opacity', '0', { timeout: 15_000 });
+    await expect(here).toHaveText('The evening lamps', { timeout: 30_000 });
+    await expect(here).toHaveCSS('opacity', '1');
+    await expect(page.locator('body')).not.toHaveClass(/awake/);
+    await expect(page.locator('#said')).toHaveText('Every evening they bring her light.', { timeout: 15_000 });
   });
 
   test('what is touched in the picture answers, and leads to what is told of it', async ({ page }) => {

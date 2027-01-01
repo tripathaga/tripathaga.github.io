@@ -11,6 +11,18 @@
     "en": "Where she comes into the worlds.",
     "bn": "এখান দিয়েই গঙ্গা জগতে এলেন।"
   },
+  "lines": [
+    {
+      "said": [
+        8.2,
+        12.4
+      ],
+      "line": {
+        "en": "His toe cracks the shell of the universe, and she comes in.",
+        "bn": "তাঁর পায়ের আঙুলে ব্রহ্মাণ্ডের খোলা ফাটল, আর গঙ্গা ভিতরে এলেন।"
+      }
+    }
+  ],
   "things": [
     {
       "id": "foot",

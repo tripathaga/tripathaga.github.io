@@ -15,6 +15,18 @@
     "en": "The eighth time, he spoke.",
     "bn": "আটবারের বার রাজা আর চুপ থাকতে পারলেন না।"
   },
+  "lines": [
+    {
+      "said": [
+        278.6,
+        282.8
+      ],
+      "line": {
+        "en": "So he kept his son, and lost his wife.",
+        "bn": "ছেলে বাঁচল, কিন্তু স্ত্রীকে হারালেন।"
+      }
+    }
+  ],
   "things": [
     {
       "id": "king",

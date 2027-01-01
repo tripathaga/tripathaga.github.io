@@ -88,7 +88,7 @@ export function fall(p: Painter, { s, time, look, answer }: Moving): void {
   // The Moon comes up from below until it fills the sky, and she floods it.
   const moon = p.point(eye, 10, fallen - MOON, 8.5);
   if (moon.far > 4 && moon.far < 175) row.push({ far: moon.far, draw: () => {
-    const { x, y } = moon, r = 11 * moon.size, seen = ease(175, 120, moon.far) * (1 - ease(28.2, 28.9, s)), much = ease(70, 34, moon.far), sing = answer('moon');
+    const { x, y } = moon, r = 11 * moon.size, seen = ease(175, 120, moon.far) * ease(4, 18, moon.far), much = ease(70, 34, moon.far), sing = answer('moon');
     p.glow(x, y, r * 2.3, '#9fc0ff', (0.42 + sing * 0.3) * seen);
     p.plate('moon', { x, y, sx: r / 118, sy: r / 118 }, { alpha: seen });
     if (much > 0) {

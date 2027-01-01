@@ -15,6 +15,18 @@
     "en": "Seven times she gave a child to the water.",
     "bn": "সাতবার সন্তানকে জলে দিলেন।"
   },
+  "lines": [
+    {
+      "said": [
+        263.4,
+        268
+      ],
+      "line": {
+        "en": "The king said nothing. He was afraid to lose her.",
+        "bn": "রাজা কিছু বলতেন না। তাঁকে হারানোর ভয় ছিল।"
+      }
+    }
+  ],
   "things": [
     {
       "id": "seven",

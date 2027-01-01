@@ -11,7 +11,7 @@ import { Reel } from './reel.ts';
 import { LENGTH } from './length.ts';
 import { NEEDS, shoot } from './shots.ts';
 import { Sound } from './sound.ts';
-import { drawn, HARIDWAR, type Place, placeAt, PLACES, timeAt } from './times.ts';
+import { drawn, type Place, placeAt, PLACES, timeAt } from './times.ts';
 import { things } from './things.ts';
 import { Touch } from './touch.ts';
 import { openWhole, wholeWay } from './whole.ts';
@@ -20,6 +20,8 @@ const find = <T extends HTMLElement>(id: string) => document.getElementById(id) 
 const canvas = find<HTMLCanvasElement>('view');
 const { body } = document;
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
+/** Calm stretches with something to touch and to look at. */
+const TIPS = [[14, 21], [29.5, 33], [110, 118], [224, 233]] as const;
 const sceneAt = (s: number): Scene => scenes.findLast((x) => s >= x.from) ?? scenes[0]!;
 
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
@@ -172,6 +174,8 @@ function film(first: Painter): void {
     if (!moving && !dirty && last && now - last < 31) { asked = requestAnimationFrame(frame); return; }
     const ms = last ? now - last : 16, seconds = Math.min(0.1, ms / 1000);
     hands.frame = ms;
+    // When the film comes to rest, the quiet things are there.
+    if (movedBefore && !moving) stir();
     if (moving && movedBefore && last) { measure(ms); smooth?.add(ms, now, { triangles: painter.triangles, ratio }); }
     movedBefore = moving;
     last = now;
@@ -202,6 +206,8 @@ function film(first: Painter): void {
   const wave = (n: number, h: number) => `M10 0 ${Array.from({ length: n }, (_, i) => `Q${i % 2 ? 15 : 5} ${(h * (i + 0.5)) / n} 10 ${(h * (i + 1)) / n}`).join(' ')}`;
   find('whole').append(draw('svg', { viewBox: '0 0 20 400', 'aria-hidden': 'true' }, draw('path', { d: wave(7, 400), class: 'bed' }), draw('path', { d: wave(7, 400) }), light));
   let now: Scene | null = null;
+  const note = find('calm'), spoken = scenes.flatMap((x) => [...(x.said ? [{ said: x.said, line: x.line, more: false }] : []), ...(x.lines ?? []).map((y) => ({ ...y, more: true }))]);
+  let [spoke, rested]: [typeof spoken[number] | undefined, number] = [undefined, performance.now()];
   const start = reel.s, tip = find('tip');
   let [looked, moon] = [false, -1];
   // A place with several times has a small moon for each, over the picture.
@@ -236,13 +242,17 @@ function film(first: Painter): void {
     title.hidden = name === 0;
     title.classList.toggle('again', s > 10);
     body.classList.toggle('title', s < 1.5);
-    const line = scenes.find((x) => x.said && s > x.said[0] && s < x.said[1]);
+    note.style.opacity = String(s < 10 ? name : 0);
+    // While her name stands at the end, nothing else is written there.
+    body.classList.toggle('called', s > 10 && name > 0);
+    const line = spoken.find((x) => s > x.said[0] && s < x.said[1]);
     said.hidden = !line;
     if (line) {
-      const [a, b] = line.said!;
-      said.textContent = say(line.line);
+      const [a, b] = line.said;
+      if (line !== spoke) { said.textContent = say(line.line); if (line.more) told.textContent = say(line.line); }
       said.style.opacity = String(ease(a, a + 0.9, s) * (1 - ease(b - 0.9, b, s)));
     }
+    spoke = line;
     light.setAttribute('transform', `translate(10 ${((s / LENGTH) * 400).toFixed(1)})`);
     const scene = sceneAt(s);
     if (scene !== now) {
@@ -251,12 +261,18 @@ function film(first: Painter): void {
       if (now) told.textContent = `${say(scene.name)}. ${say(scene.line)}`;
       now = scene;
     }
+    // Every new moment says its name by itself, for a while.
+    body.classList.toggle('named', scene.from > 0 && s > scene.from + 0.2 && s < scene.from + 6);
     if (Math.abs(s - start) > 0.3 || reel.held) hint.hidden = true;
     if (reel.look !== 0) looked = true;
-    const early = !reel.still && s > 14 && s < 21 && !(looked && touchedOne), there = s > HARIDWAR.from + 2 && s < HARIDWAR.from + 10 && !swiped;
-    tip.hidden = !hint.hidden || (!early && !there);
-    if (!tip.hidden) tip.textContent = there ? t('Draw the sky aside, and the time changes') : looked ? t('Touch what shines') : t('Drag sideways to look around. Touch what shines.');
-    const place = placeAt(s), which = place ? PLACES.indexOf(place) * 10 + timeAt(s) : -1;
+    const place = placeAt(s);
+    // What a finger can do is said where it can be done, until it has been done. Who stops for a while hears how to go on.
+    const early = !reel.still && !(looked && touchedOne) && TIPS.some(([a, b]) => s > a && s < b), there = place !== undefined && s > place.from + 2 && s < place.from + 10 && !swiped;
+    if (reel.moving || answers.size > 0 || slide || isReading()) rested = performance.now();
+    const waits = !reel.still && s > 2 && s < LENGTH - 1 && performance.now() - rested > 5000;
+    tip.hidden = !hint.hidden || !(early || there || waits);
+    if (!tip.hidden) tip.textContent = waits ? t('Pull down, and she carries you on') : there ? t('Draw the sky aside, and the time changes') : looked ? t('Touch what shines') : t('Drag sideways to look around. Touch what shines.');
+    const which = place ? PLACES.indexOf(place) * 10 + timeAt(s) : -1;
     if (which !== moon) {
       moon = which;
       times.hidden = !place;

@@ -15,6 +15,18 @@
     "en": "She gave him back, grown.",
     "bn": "বড় করে ছেলেকে ফিরিয়ে দিলেন।"
   },
+  "lines": [
+    {
+      "said": [
+        284.8,
+        289.4
+      ],
+      "line": {
+        "en": "Years later, a boy stops the whole river with his arrows.",
+        "bn": "অনেক বছর পরে, এক কিশোর তির দিয়ে গোটা নদী আটকে দিয়েছে।"
+      }
+    }
+  ],
   "things": [
     {
       "id": "arrows",

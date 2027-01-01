@@ -4,7 +4,7 @@ import { blend, rgb, type Rgb } from './gl.ts';
 import type { Painter } from './painter.ts';
 import { TREES } from './plates2.ts';
 import { bird } from './jahnu.ts';
-import { touchable, type Moving } from './things.ts';
+import { things, touchable, type Moving } from './things.ts';
 
 /** From Haridwar down the plain: one lamp in the night, and then the wide river by day. `s` is the second of the whole film. */
 const LENS = 400, HIGH = 0.6, LEVEL = 500;
@@ -20,10 +20,10 @@ export function spot(eye: Eye, x: number, z: number): Spot {
 export const wrap = (v: number, n: number): number => ((v % n) + n) % n;
 const ROWS = [60, 30, 18, 12, 9, 7, 5.5, 4.4, 3.5, 2.8, 2.2, 1.75, 1.4, 1.1, 0.86, 0.66, 0.5, 0.36, 0.24, 0.12, 0, -0.12, -0.24, -0.36];
 
-export interface River { gone: number; time: number; half: number; far: Rgb; mid: Rgb; deep: Rgb; light: Rgb; alpha?: number; land?: readonly [Rgb, Rgb, Rgb]; sand?: number; night?: number; marks?: number }
+export interface River { gone: number; time: number; half: number; far: Rgb; mid: Rgb; deep: Rgb; light: Rgb; alpha?: number; land?: readonly [Rgb, Rgb, Rgb]; sand?: number; night?: number; marks?: number; /** Nothing but water, as far as the eye goes. */ open?: boolean }
 /** The river and the land on both sides, as far as the horizon. */
 export function river(p: Painter, eye: Eye, o: River): void {
-  const alpha = o.alpha ?? 1, w = p.wide + 20, flat = eye.pitch < 0.02;
+  const alpha = o.alpha ?? 1, w = p.wide + 20, flat = eye.pitch < 0.02 && !o.open;
   const rows = ROWS.map((z) => ({ z, at: spot(eye, 0, z) })).filter(({ at }) => at.far > 0.06 && at.y < 2600);
   const edge = (z: number, side: number, more = 0) => side * (o.half + more + Math.sin((z + o.gone) * 1.1 + side) * 26 + Math.sin((z + o.gone) * 2.7 + side * 2) * 13);
   const tone = (a: Rgb, b: Rgb, c: Rgb, far: number) => { const near = Math.min(1, 1 / Math.max(far, 0.3) / 1.5); return near < 0.4 ? blend(a, b, near / 0.4) : blend(b, c, (near - 0.4) / 0.6); };
@@ -70,10 +70,14 @@ const pitchAt = (s: number): number => 1.15 * ease(205.9, 209.6, s) * (1 - ease(
 /** How far the steps of Haridwar have gone up out of the picture. */
 export const risen = (s: number): number => 760 * ease(205.9, 209.8, s);
 
-/** `lifted`: below this level the night water is laid over the last picture of Haridwar. */
-export function plain(p: Painter, { s, time, look, answer }: Moving, lifted?: number): void {
-  const pitch = pitchAt(s), day = ease(215.5, 221.5, s) + ease(221, 227, s), dusk = ease(234, 241, s), gone = (s - 206) * 1.5 * (1 - 0.3 * ease(238, 242, s)) + time * 0.06, flat = pitch < 0.02;
-  const eye: Eye = { x: 195 + Math.sin(s * 0.33) * 22 * ease(218, 224, s) * (1 - ease(236, 241, s)) - look * 80, pitch };
+/** `lifted`: below this level the night water is laid over the last picture of Haridwar. `open`: only the water, before its banks are seen. */
+export function plain(p: Painter, m: Moving, lifted?: number, open = false): void {
+  const { s, time, look, answer } = m;
+  const pitch = pitchAt(s), day = ease(215.5, 221.5, s) + ease(221, 227, s), dusk = ease(234, 241, s), gone = (s - 206) * 1.5 * (1 - 0.3 * ease(238, 242, s)) + time * 0.06, flat = pitch < 0.02 && !open && lifted === undefined;
+  // At sunrise there is only water. Then the banks come slowly out of the haze, from both sides.
+  const banks = ease(220.8, 226, s);
+  if (flat && banks < 1) { plain(p, m, undefined, true); p.keep(); }
+  const eye: Eye = { x: 195 + Math.sin(s * 0.33) * 22 * ease(218, 224, s) * (1 - ease(236, 241, s)) - look * 80, pitch: lifted === undefined ? pitch : Math.max(pitch, 0.021) };
   const alpha = lifted === undefined ? 1 : ease(206, 208.6, s);
   if (lifted === undefined) {
     p.sky(over(day, NIGHT, DAWN, DAY).map((c, i) => blend(c, DUSK[i]!, dusk)), [0.24, 0.44, 0.58]);
@@ -84,8 +88,8 @@ export function plain(p: Painter, { s, time, look, answer }: Moving, lifted?: nu
   const rim = skyAt(over(day, NIGHT, DAWN, DAY), (LEVEL + LENS * Math.tan(pitch) * -1) / 844), lost = ease(0, 0.1, pitch);
   const green: [Rgb, Rgb, Rgb] = [blend(one(day, FAR), rgb('#b9c49a'), 0.5), blend(rgb('#8a9a6c'), rgb('#9fb066'), ease(222, 227, s)), blend(rgb('#4a5a44'), rgb('#6d8244'), ease(222, 227, s))];
   const tint = (c: Rgb, d: string) => blend(c, rgb(d), dusk * 0.72);
-  const half = mix(340, 620, ease(234.5, 239, s));
-  river(p, eye, { gone, time, half, far: blend(tint(one(day, FAR), '#f0a468'), rim, lifted === undefined ? lost : 0), mid: tint(one(day, MID), '#8a5a70'), deep: tint(one(day, DEEP), '#241f4a'), light: blend(rgb('#fff2cc'), rgb('#ffffff'), 0.5), alpha, land: green.map((c) => blend(c, rgb('#4a2f4a'), dusk * 0.6)) as [Rgb, Rgb, Rgb], sand: 560, night: dusk * 0.4, marks: ease(219, 222, s) });
+  const half = mix(mix(760, 340, ease(220.6, 227, s)), 620, ease(234.5, 239, s));
+  river(p, eye, { gone, time, half, far: blend(tint(one(day, FAR), '#f0a468'), rim, lifted === undefined ? lost : 0), mid: tint(one(day, MID), '#8a5a70'), deep: tint(one(day, DEEP), '#241f4a'), light: blend(rgb('#fff2cc'), rgb('#ffffff'), 0.5), alpha, land: green.map((c) => blend(c, rgb('#4a2f4a'), dusk * 0.6)) as [Rgb, Rgb, Rgb], sand: 560, night: dusk * 0.4, marks: ease(219, 222, s), open });
 
   // Night: the stars stand in the water, and the lamps go by like stars.
   const night = (1 - ease(217, 221.5, s)) * alpha;
@@ -107,7 +111,7 @@ export function plain(p: Painter, { s, time, look, answer }: Moving, lifted?: nu
   }
   if (lifted !== undefined) { p.clip(); return; }
   if (!flat) return;
-  const haze = blend(blend(rgb('#f4d6ae'), rgb('#dfe9da'), ease(221, 226, s)), rgb('#a85e5c'), dusk), DEPTH = 14, seen = ease(219.5, 222, s);
+  const haze = blend(blend(rgb('#f4d6ae'), rgb('#dfe9da'), ease(221, 226, s)), rgb('#a85e5c'), dusk), DEPTH = 14, seen = ease(222.5, 226, s);
   const row: { z: number; draw: () => void }[] = [];
   const stands = (x: number, z: number, draw: (at: Spot, a: number, fog: readonly [Rgb, number]) => void) => {
     const at = spot(eye, x, z);
@@ -151,4 +155,7 @@ export function plain(p: Painter, { s, time, look, answer }: Moving, lifted?: nu
   // Geese, in their long line.
   const fly = wrap((s - 222) * 26 + time * 9, p.wide * 2 + 500);
   for (let i = 0; i < 11; i++) { const k = i - 5; bird(p, 195 - p.wide - 200 + fly - Math.abs(k) * 15 - look * 40, 210 + k * 7 + Math.abs(k) * 5 - fly * 0.1 + Math.sin(time * 1.2 + i) * 3, 8, time * 6 + i * 0.7, '#3c4a50', seen * 0.8); }
+  if (banks < 1) p.lay(1 - banks);
+  // What is not seen yet cannot be touched.
+  if (banks < 0.5) things.splice(0, things.length, ...things.filter((x) => x.id === 'lamps'));
 }

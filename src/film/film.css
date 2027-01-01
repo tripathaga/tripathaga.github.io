@@ -27,11 +27,10 @@ h2, #title, #said, #here, #end p, #hint, .moments { font-family: Tiro, Georgia, 
 #title { top: 62%; }
 #title.again { top: auto; bottom: 5%; }
 @media (max-height: 500px) { #title.again { top: 10%; bottom: auto; } }
-#title.again #calm { display: none; }
 #title p { margin: 0; }
 #title .mark { font: 400 clamp(46px, 14vw, 84px)/1.35 Wordmark, serif; }
-#title #calm { margin: 12px auto 0; max-width: 20em; font: 400 15px/1.4 Anek, system-ui, sans-serif; opacity: .9; text-wrap: balance; }
-#title:not(.again):has(#calm:not([hidden])) { top: 54%; }
+/* What helps on a slow device stands between the thread of light and her name, away from the hint. */
+#calm { position: absolute; top: 46%; left: 24px; right: 24px; margin: 0 auto; max-width: 24em; text-align: center; font-size: 15px; line-height: 1.4; text-wrap: balance; text-shadow: 0 1px 8px #000; pointer-events: none; }
 #title .line { font-family: Wordmark, Tiro, serif; font-size: 20px; }
 #said { bottom: calc(var(--bottom) + 72px); text-wrap: balance; font-size: 25px; line-height: 1.25; text-shadow: 0 1px 3px rgb(0 0 0 / .8), 0 0 18px rgb(0 0 0 / .8); }
 #hint { bottom: calc(var(--bottom) + 54px); font-size: 17px; display: grid; justify-items: center; gap: 2px; animation: come 1.2s; }
@@ -60,8 +59,8 @@ body:has(#times:not([hidden])) #tip, body:not(.title):has(#times:not([hidden])) 
 
 /* The quiet things: only while touched, at the title and at the end. */
 .quiet { position: absolute; opacity: 0; pointer-events: none; transition: opacity .6s; text-shadow: 0 1px 10px #000, 0 0 2px rgb(0 0 0 / .7); }
-.awake .quiet, .title .quiet, .ended .quiet { opacity: 1; pointer-events: auto; transition-duration: .2s; }
-.title #here { opacity: 0; pointer-events: none; }
+.awake .quiet, .title .quiet, .ended .quiet, .named #here { opacity: 1; pointer-events: auto; transition-duration: .2s; }
+.title #here, .called #here { opacity: 0; pointer-events: none; }
 #language { top: var(--top); right: calc(var(--right) + 4px); min-width: 48px; min-height: 48px; padding: 0 8px; display: grid; place-items: center; color: inherit; text-decoration: none; }
 #bell { left: var(--left); bottom: var(--bottom); min-width: 48px; min-height: 48px; display: flex; align-items: center; gap: 8px; font-size: 15px; }
 #bell svg { width: 26px; flex: none; filter: drop-shadow(0 0 4px rgb(0 0 0 / .8)); }
@@ -107,7 +106,7 @@ body:has(#times:not([hidden])) #tip, body:not(.title):has(#times:not([hidden])) 
 #paper h3 { font: 600 16px/1.4 Anek, system-ui, sans-serif; margin: 8px 0 2px; }
 #paper.verse .ways { margin-top: auto !important; padding-top: 14px; justify-content: center; }
 #paper.verse .back { border: 1px solid var(--conch); border-radius: 24px; padding: 0 26px; }
-.reading .quiet, .reading #said, .reading #hint, .reading #end, .reading #title, .reading #tip, .reading #times, .reading #answer { visibility: hidden; }
+.reading .quiet, .reading #said, .reading #hint, .reading #end, .reading #title, .reading #tip, .reading #calm, .reading #times, .reading #answer { visibility: hidden; }
 
 /* Her line, and below it what a visitor should know. */
 #menu { margin: 0; width: 100%; max-width: none; height: 100%; max-height: none; border: 0; padding: var(--top) calc(20px + env(safe-area-inset-right)) calc(28px + var(--bottom)) calc(20px + env(safe-area-inset-left)); background: linear-gradient(#070b18, #0f2436 55%, #1a0f16); color: var(--conch); overflow-y: auto; }
@@ -140,7 +139,7 @@ body:has(#times:not([hidden])) #tip, body:not(.title):has(#times:not([hidden])) 
 /* Without WebGL the list of her moments is the site. */
 .no-film { overflow: auto; }
 .no-film main { inset: 0 0 auto; }
-.no-film #view, .no-film #title, .no-film #bell, .no-film #here, .no-film #times, .no-film #whole, .no-film #steps, .no-film #hint { display: none; }
+.no-film #view, .no-film #title, .no-film #calm, .no-film #bell, .no-film #here, .no-film #times, .no-film #whole, .no-film #steps, .no-film #hint { display: none; }
 .no-film #language { opacity: 1; pointer-events: auto; z-index: 1; }
 .no-film #menu { position: static; display: block; height: auto; }
 .no-film #paper { position: fixed; z-index: 6; }
@@ -151,8 +150,7 @@ body:has(#times:not([hidden])) #tip, body:not(.title):has(#times:not([hidden])) 
 @keyframes unroll-side { from { transform: translateX(40%); opacity: 0; } }
 @media (max-height: 480px) {
   #title { top: 46%; }
-  #title:has(#calm:not([hidden])) { top: 40%; }
-  #title #calm { margin-top: 2px; max-width: none; }
+  #calm { top: 37.5%; max-width: none; }
   #title .mark { font-size: 46px; }
   #hint { bottom: 6px; }
   #times { top: var(--top); }

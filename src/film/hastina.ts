@@ -27,7 +27,6 @@ export function hastina(p: Painter, m: Moving): void {
     }
   });
   p.camera = { x: 0, y: 0, size: 1 };
-  p.veil(rgb('#fff6dc'), ease(343, 344.8, s));
 }
 
 /** The city in upright slices, each of which can move by itself. */
@@ -66,11 +65,11 @@ const sway = (x: number, a: number, time: number): readonly [number, number] => 
 /** Balarama has set his plough under the wall, and the city reels like a boat. */
 function ploughed(p: Painter, m: Moving, g: At): void {
   const { s, time, answer } = m, pulls = ease(304.4, 306, s) * (1 - ease(311.2, 312.6, s)) + answer('plough');
-  p.glow(195 + g.x, 330, 300, '#fff0c0', 0.55);
+  p.glow(195 + g.x, 330, 300, '#fff0c0', 0.55 * ease(302, 304.5, s));
   for (let i = 0; i < 9; i++) bird(p, 195 + Math.cos(time * 0.5 + i * 0.9) * (90 + i * 22), 170 + i * 16 + Math.sin(time * 0.7 + i) * 24, 8 + (i % 3), time * 7 + i * 2, '#4a3a3c', ease(304, 306, s) * 0.85);
   approach(p, m, g, rgb('#f2dcaa'));
   // Her water rises against the bank.
-  swell(p, time, EDGE + 12, 5 + pulls * 9, ['#dff0e4', '#3f8f9c'], 0.55);
+  swell(p, time, EDGE + 12, 5 + pulls * 9, ['#dff0e4', '#3f8f9c'], 0.55 * ease(302, 304.5, s));
   touchable('city', 268 + g.x, 470, 72);
   const come = ease(302.4, 304.6, s), x = mix(-300, 96, come) + g.x * 1.15 - pulls * (7 + Math.sin(time * 2.6) * 6), out: number[] = [];
   for (let i = 0; i <= 20; i++) { const u = i / 20, xx = mix(195 - p.wide - 30, x + 190, u), h = (1 - u ** 4) ** 0.5; out.push(xx, 650 - 22 * h, ...rgb('#d0a878'), 1, xx, 654 + 40 * h, ...rgb('#7c573a'), 1); }
@@ -95,7 +94,7 @@ function swell(p: Painter, time: number, top: number, high: number, colours: rea
 
 /** The last night: her flood takes the bank, and the city with it. */
 function flood(p: Painter, m: Moving, g: At): void {
-  const { s, time, answer } = m, up = ease(317, 324.5, s), level = mix(EDGE, 560, up), fog: Fog = [rgb('#141a38'), 0.42], flash = Math.max(0, Math.sin(time * 0.9) * Math.sin(time * 7.3) - 0.72) * 2.4;
+  const { s, time, answer } = m, up = ease(317, 324.5, s), level = mix(EDGE, 560, up), fog: Fog = [rgb('#141a38'), 0.42], flash = Math.max(0, Math.sin(time * 0.9) * Math.sin(time * 7.3) - 0.72) * 1.1;
   p.glow(250 + g.x * 0.5, 200, 420, '#9fb0e0', 0.16 + flash * 0.6);
   for (let i = 0; i < 12; i++) p.glow(195 - p.wide + ((hash(i, 31) * p.wide * 2.4 + time * 14) % (p.wide * 2.4)) - 40, 60 + hash(i, 32) * 190, 170, '#3a4066', 0.42, 0.42, undefined, 0);
   groves(p, g, time, fog, 1, BANK, 1);

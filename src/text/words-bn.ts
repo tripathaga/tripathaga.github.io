@@ -16,6 +16,7 @@ export const WORDS: Readonly<Record<string, string>> = {
   'The times of this place': 'এই জায়গার নানা কাল',
   'Draw the sky aside, and the time changes': 'আকাশটা পাশে টানুন, কাল বদলে যাবে',
   'Touch what shines': 'যা জ্বলছে, ছুঁয়ে দেখুন',
+  'Pull down, and she carries you on': 'নিচের দিকে টানুন, গঙ্গা আপনাকে নিয়ে চলবেন',
   'Show still pictures instead': 'বরং স্থির ছবি দেখান',
   'Let the pictures move': 'ছবি চলতে দিন',
   'Pull down, then let go': 'নিচে টানুন, তারপর ছেড়ে দিন',

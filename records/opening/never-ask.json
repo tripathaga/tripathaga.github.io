@@ -15,6 +15,18 @@
     "en": "She said: never ask me why.",
     "bn": "বললেন, কখনও জানতে চেয়ো না, কেন।"
   },
+  "lines": [
+    {
+      "said": [
+        240.4,
+        244.6
+      ],
+      "line": {
+        "en": "King Shantanu used to walk beside her.",
+        "bn": "রাজা শান্তনু গঙ্গার ধারে ঘুরতেন।"
+      }
+    }
+  ],
   "things": [
     {
       "id": "king",

@@ -15,6 +15,28 @@
     "en": "In the middle of the river she asked: bring us home.",
     "bn": "মাঝগঙ্গায় বললেন, আমাদের ঘরে ফিরিয়ো।"
   },
+  "lines": [
+    {
+      "said": [
+        346.2,
+        351.4
+      ],
+      "line": {
+        "en": "Rama, Sita and Lakshmana cross her, on their way to the forest.",
+        "bn": "রাম, সীতা আর লক্ষ্মণ গঙ্গা পেরোচ্ছেন, বনে যাওয়ার পথে।"
+      }
+    },
+    {
+      "said": [
+        365,
+        369.2
+      ],
+      "line": {
+        "en": "And she called her by her old name.",
+        "bn": "আর ডাকলেন গঙ্গার পুরনো নামে।"
+      }
+    }
+  ],
   "things": [
     {
       "id": "sita",
