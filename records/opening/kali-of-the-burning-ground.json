@@ -1,0 +1,143 @@
+{
+  "id": "kali-of-the-burning-ground",
+  "kind": "event",
+  "at": 1649.2,
+  "from": 1642.6,
+  "said": [
+    1649.2,
+    1654.2
+  ],
+  "name": {
+    "en": "Where the dead are burned",
+    "bn": "শ্মশানের কালী"
+  },
+  "line": {
+    "en": "In the same yard they worship Kali. Here she has two arms, and her tongue is not seen.",
+    "bn": "সেখানেই কালীপুজো। এ কালীর দুই হাত, জিভ দেখা যায় না।"
+  },
+  "lines": [
+    {
+      "said": [
+        1644,
+        1648.2
+      ],
+      "line": {
+        "en": "A little further down the same old bed, the city burns its dead. Tonight too.",
+        "bn": "সেই পুরনো খাতের ধারেই একটু দূরে শহরের শ্মশান। আজ রাতেও চিতা জ্বলছে।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "image",
+      "kind": "history",
+      "name": {
+        "en": "The quiet Kali",
+        "bn": "শান্ত কালী"
+      },
+      "says": {
+        "en": "Worshipped in this burning ground since 1870, it is written.",
+        "bn": "১৮৭০ থেকে এই শ্মশানে পুজো হচ্ছে বলে লেখা আছে।"
+      }
+    },
+    {
+      "id": "pyre",
+      "kind": "history",
+      "name": {
+        "en": "A fire",
+        "bn": "চিতা"
+      },
+      "says": {
+        "en": "The fires are not stopped for the festival.",
+        "bn": "পুজোর জন্য দাহ বন্ধ থাকে না।"
+      }
+    },
+    {
+      "id": "hall",
+      "kind": "history",
+      "name": {
+        "en": "Keoratala",
+        "bn": "কেওড়াতলা"
+      },
+      "says": {
+        "en": "The burning ground stands on Adi Ganga since 1862.",
+        "bn": "১৮৬২ থেকে আদিগঙ্গার পাড়ে এই শ্মশান।"
+      }
+    },
+    {
+      "id": "doms",
+      "kind": "history",
+      "name": {
+        "en": "The Doms",
+        "bn": "ডোমেরা"
+      },
+      "says": {
+        "en": "They tend the fires, and this Kali Puja is theirs: they conduct it.",
+        "bn": "চিতা সামলান এঁরাই। এখানকার কালীপুজোও এঁদেরই।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Keoratala is the burning ground beside Kalighat. The poet Jibanananda Das, Bagha Jatin, who fought the British, and the film maker Satyajit Ray were burned here, and with them people whom nobody knows.",
+      "On the night of Kali Puja an image is set up in the same yard. The Doms, whose work is to burn the dead, conduct the puja. The mourners and the worshippers stand side by side. In Bengal Kali belongs to such places: she is there when everything else has been taken."
+    ],
+    "bn": [
+      "কালীঘাটের পাশেই কেওড়াতলা মহাশ্মশান। জীবনানন্দ দাশ, বাঘা যতীন, সত্যজিৎ রায়ের দাহ এখানেই। আর কত মানুষের, যাঁদের কেউ চেনে না।",
+      "কালীপুজোর রাতে সেই চত্বরেই মূর্তি বসে। পুজো করেন ডোমেরা, শবদাহই যাঁদের কাজ। শোকের মানুষ আর পুজোর মানুষ পাশাপাশি দাঁড়ান। বাংলায় কালী এমন জায়গারই দেবী। সব যখন চলে যায়, তিনি থাকেন।"
+    ]
+  },
+  "withoutHer": "The dead are burned here because this was her bank.",
+  "place": {
+    "world": "earth",
+    "lat": 22.517,
+    "lon": 88.343
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "kali"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "Kali has been worshipped in the Keoratala burning ground since 1870. Her image there has two arms and the tongue is not visible. Cremations go on beside the puja, which the Doms conduct.",
+        "bn": "কেওড়াতলা শ্মশানে ১৮৭০ থেকে কালীপুজো হয়। মূর্তির দুই হাত, জিভ দেখা যায় না। পুজোর পাশেই দাহ চলে, পুজো করেন ডোমেরা।"
+      },
+      "source": {
+        "id": "hindublog-keoratala",
+        "ref": {
+          "en": "Hindu Blog, “Kolkata Keoratala Mahashmashan Kali Puja”",
+          "bn": "Hindu Blog, কেওড়াতলা মহাশ্মশানের কালীপুজো নিয়ে"
+        },
+        "url": "https://www.hindu-blog.com/2024/02/kolkata-keoratala-mahashmashan-kali-puja.html"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The burning ground was set up in 1862 beside Adi Ganga. Jibanananda Das, Bagha Jatin and Satyajit Ray were cremated here.",
+        "bn": "আদিগঙ্গার পাশে শ্মশানটা চালু হয় ১৮৬২-তে। জীবনানন্দ দাশ, বাঘা যতীন আর সত্যজিৎ রায়ের দাহ এখানে।"
+      },
+      "source": {
+        "id": "wikipedia-keoratala",
+        "ref": {
+          "en": "Wikipedia, “Keoratola crematorium”",
+          "bn": "উইকিপিডিয়া, “Keoratola crematorium”"
+        },
+        "url": "https://en.wikipedia.org/wiki/Keoratola_crematorium"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "We have only one source for the image and its year, and no document of 1870.",
+    "bn": "মূর্তি আর সালের জন্য আমাদের সূত্র একটাই। ১৮৭০-এর কোনও নথি পাইনি।"
+  },
+  "ours": {
+    "en": "The hall with its chimneys, the tent and the people. We could not check how the yard looks, so this is no picture of the real one.",
+    "bn": "চিমনিওয়ালা বাড়ি, ম্যারাপ, মানুষ আমাদের আঁকা। জায়গাটা আসলে কেমন, মিলিয়ে দেখতে পারিনি।"
+  },
+  "media": []
+}

@@ -1,0 +1,180 @@
+{
+  "id": "his-last-kali-puja",
+  "kind": "event",
+  "at": 1594.4,
+  "from": 1587.6,
+  "said": [
+    1594.4,
+    1598.4
+  ],
+  "name": {
+    "en": "His last Kali Puja",
+    "bn": "শেষ কালীপুজো"
+  },
+  "line": {
+    "en": "Then he goes with her into Ganga, as every year. And he sings.",
+    "bn": "তারপর মাকে নিয়ে নামলেন গঙ্গায়, ফি বছরের মতো। গান ধরলেন।"
+  },
+  "lines": [
+    {
+      "said": [
+        1589.4,
+        1593.6
+      ],
+      "line": {
+        "en": "He is old. On the night of Kali Puja he looks at her for a long time.",
+        "bn": "বয়স হয়েছে। কালীপুজোর রাতে অনেকক্ষণ চেয়ে রইলেন মায়ের দিকে।"
+      }
+    },
+    {
+      "said": [
+        1600,
+        1604.4
+      ],
+      "line": {
+        "en": "Four songs. “What happens, brother, when we die?” asks one of them.",
+        "bn": "চারটে গান। একটায় বলেন, “বল দেখি ভাই, কি হয় ম’লে?”"
+      }
+    },
+    {
+      "said": [
+        1605.6,
+        1610.6
+      ],
+      "line": {
+        "en": "With the last words of the fourth his life ends, they say, and Ganga takes him.",
+        "bn": "লোকে বলে, চতুর্থ গানের শেষ কথাটির সঙ্গেই প্রাণ গেল। গঙ্গা কোলে নিলেন।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "image",
+      "kind": "tradition",
+      "name": {
+        "en": "Kali, made for one night",
+        "bn": "এক রাতের কালী"
+      },
+      "says": {
+        "en": "Each year he made her of clay, and took her to Ganga in the end.",
+        "bn": "ফি বছর মাটির মূর্তি গড়তেন, শেষে নিয়ে যেতেন গঙ্গায়।"
+      }
+    },
+    {
+      "id": "ramprasad",
+      "kind": "tradition",
+      "name": {
+        "en": "Ramprasad",
+        "bn": "রামপ্রসাদ"
+      },
+      "says": {
+        "en": "The king Krishnachandra gave him land and the title Kaviranjan, one who delights with poems.",
+        "bn": "রাজা কৃষ্ণচন্দ্র তাঁকে জমি দেন, আর কবিরঞ্জন উপাধি।"
+      }
+    },
+    {
+      "id": "people",
+      "name": {
+        "en": "The people on the bank",
+        "bn": "পাড়ের মানুষ"
+      },
+      "says": {
+        "en": "We drew them, with lamps.",
+        "bn": "প্রদীপ হাতে, আমাদের আঁকা।"
+      }
+    },
+    {
+      "id": "flowers",
+      "name": {
+        "en": "What is left",
+        "bn": "যা রইল"
+      },
+      "says": {
+        "en": "We drew red hibiscus, Kali’s flower, and lamps on the water.",
+        "bn": "জলে মায়ের জবাফুল আর প্রদীপ, এঁকেছি আমরা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Every year he worshipped Kali on the night of the new Moon, and carried the sacred pot to Ganga on his own head. The last time, it is told, he sat long before the image on the bank. Then he asked the others to take her into the water, and followed.",
+      "He sang four songs. The fourth ends with the words dakshina hoyechhe, the last gift is paid: the rite is complete. With them he died. So the story goes, told here as his people tell it. "
+    ],
+    "bn": [
+      "প্রতি বছর অমাবস্যার রাতে কালীপুজো করতেন, ঘট মাথায় নিয়ে যেতেন গঙ্গায়। শেষবার, শোনা যায়, পাড়ে মূর্তির সামনে অনেকক্ষণ বসে ছিলেন। তারপর সবাইকে বললেন মাকে জলে নামাতে। নামলেন নিজেও।",
+      "চারখানা গান গাইলেন। চতুর্থটার শেষ কথা, দক্ষিণা হয়েছে। মানে, পুজো সাঙ্গ। সেই কথার সঙ্গেই তাঁর মৃত্যু। তাঁর আপনজনেরা যেমন বলেন, এখানে তেমনই বলা।"
+    ]
+  },
+  "withoutHer": "He and the image both go into her.",
+  "place": {
+    "world": "earth",
+    "lat": 22.95,
+    "lon": 88.41
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1775",
+    "sure": "about"
+  },
+  "people": [
+    "ramprasad",
+    "kali",
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "At his last Shyama Puja he sat long before the image on the bank, had it taken into the river, went in himself and sang four songs. At the words “dakshina hoyechhe” his life ended, and Ganga took him.",
+        "bn": "শেষ শ্যামাপুজোয় পাড়ে মূর্তির সামনে অনেকক্ষণ বসে থেকে মাকে জলে নামাতে বলেন, নিজে নেমে চারটি গান গান। “দক্ষিণা হয়েছে” কথাটির সঙ্গে প্রাণ যায়, গঙ্গা তাঁকে নেন।"
+      },
+      "source": {
+        "id": "ramprasad-basumati",
+        "ref": {
+          "en": "The life of Ramprasad by Tinkari Mukhopadhyay, in Ramprasad Sener Granthabali, sixth edition, Basumati Sahitya Mandir, Calcutta, page images n17 and n18",
+          "bn": "তিনকড়ি মুখোপাধ্যায়ের লেখা রামপ্রসাদের জীবনী, রামপ্রসাদ সেনের গ্রন্থাবলী, ষষ্ঠ সংস্করণ, বসুমতী সাহিত্য মন্দির, কলকাতা, পাতার ছবি n17 ও n18"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.298373/page/n18"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "Dinesh Chandra Sen tells that he followed the clay image into the river in a trance on the day of Kali Puja, and drowned. Thompson and Spencer give the year 1775.",
+        "bn": "দীনেশচন্দ্র সেন লিখেছেন, কালীপুজোর দিন ভাবাবেশে প্রতিমার পিছন পিছন নদীতে নেমে তিনি ডুবে যান। Thompson ও Spencer সাল দিয়েছেন ১৭৭৫।"
+      },
+      "source": {
+        "id": "thompson-spencer-1923",
+        "ref": {
+          "en": "Thompson and Spencer, Bengali Religious Lyrics, Sakta, pages 17 and 18",
+          "bn": "Thompson ও Spencer, Bengali Religious Lyrics, Sakta, ১৭ ও ১৮ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/bengalireligious00thom/page/n26"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "Banglapedia too calls the death at the immersion a folk story. King Krishnachandra gave him a hundred bighas of land, free of tax, and a title.",
+        "bn": "বাংলাপিডিয়াতেও ভাসানের সময় মৃত্যুর কথাটা লোককথা। রাজা কৃষ্ণচন্দ্র দেন একশো বিঘা নিষ্কর জমি আর উপাধি।"
+      },
+      "source": {
+        "id": "banglapedia-ramprasad",
+        "ref": {
+          "en": "Banglapedia, “Ramprasad Sen”",
+          "bn": "বাংলাপিডিয়া, “Ramprasad Sen”"
+        },
+        "url": "https://en.banglapedia.org/index.php/Ramprasad_Sen"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "When and how he died. 1775 is often given, other years too, and only tradition tells of that night.",
+    "bn": "কবে, কীভাবে মারা যান। ১৭৭৫ সালটা অনেকে দেন, অন্য সালও আছে। সেই রাতের কথা শুধু লোকমুখে।"
+  },
+  "ours": {
+    "en": "The night, the faces, the arch around the image, and the rings of light that rise with each song.",
+    "bn": "রাত, মুখ, চালচিত্র, আর প্রতি গানের সঙ্গে ওঠা আলোর বলয় আমাদের আঁকা।"
+  },
+  "media": []
+}

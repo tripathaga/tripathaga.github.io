@@ -1,0 +1,157 @@
+{
+  "id": "fourteen-lamps",
+  "kind": "event",
+  "at": 1413,
+  "from": 1405,
+  "said": [
+    1413,
+    1417.6
+  ],
+  "name": {
+    "en": "Fourteen lamps",
+    "bn": "চোদ্দ প্রদীপ"
+  },
+  "line": {
+    "en": "On the night before the darkest one, each house lights fourteen lamps.",
+    "bn": "সবচেয়ে অন্ধকার রাতের আগের সন্ধেয় ঘরে ঘরে জ্বলে চোদ্দ প্রদীপ।"
+  },
+  "lines": [
+    {
+      "said": [
+        1406.2,
+        1410.8
+      ],
+      "line": {
+        "en": "The Moon grows full, and then thinner every night, until there is none.",
+        "bn": "চাঁদ পূর্ণ হয়, তারপর রোজ একটু করে ক্ষয়ে যায়। শেষে আর থাকে না।"
+      }
+    },
+    {
+      "said": [
+        1418.4,
+        1422.8
+      ],
+      "line": {
+        "en": "They are for those of the family who lived before, fourteen generations of them.",
+        "bn": "যাঁরা আগে ছিলেন, বাড়ির সেই চোদ্দ পুরুষের জন্য।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "moon",
+      "kind": "history",
+      "name": {
+        "en": "The Moon that goes",
+        "bn": "ক্ষয়ে যাওয়া চাঁদ"
+      },
+      "says": {
+        "en": "Kali Puja falls on the new Moon of the month of Kartik.",
+        "bn": "কালীপুজো হয় কার্তিকের অমাবস্যায়।"
+      }
+    },
+    {
+      "id": "lamps",
+      "kind": "tradition",
+      "name": {
+        "en": "Fourteen lamps",
+        "bn": "চোদ্দ প্রদীপ"
+      },
+      "says": {
+        "en": "One for each generation before. Some also say they keep ghosts away.",
+        "bn": "এক এক পুরুষের নামে একটা। কেউ বলেন, ভূতও দূরে থাকে।"
+      }
+    },
+    {
+      "id": "woman",
+      "name": {
+        "en": "The woman with the lamp",
+        "bn": "প্রদীপ হাতে"
+      },
+      "says": {
+        "en": "We drew her, and her house by the river.",
+        "bn": "এঁকে আর নদীর ধারের বাড়িটা আমরা এঁকেছি।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Durga Puja ends with a growing Moon. Kali Puja comes at the next new Moon, in the month of Kartik. In 2026 that was Sunday, 8 November.",
+      "The evening before is Bhoot Chaturdashi, the fourteenth of the spirits. People eat fourteen kinds of greens and set fourteen lamps in the dark corners of the house, for fourteen generations who went before.",
+      "For the days of vrata and puja, follow your own panjika."
+    ],
+    "bn": [
+      "দুর্গাপুজো শেষ হয় শুক্লপক্ষে। কালীপুজো আসে তার পরের অমাবস্যায়, কার্তিক মাসে। ২০২৬-এ দিনটা ছিল ৮ নভেম্বর, রবিবার।",
+      "আগের সন্ধেটা ভূত চতুর্দশী। চোদ্দ শাক খাওয়া হয়, বাড়ির অন্ধকার কোণে কোণে চোদ্দ প্রদীপ দেওয়া হয়, চোদ্দ পুরুষের নামে।",
+      "ব্রত আর পুজোর সময়ের জন্য নিজের পঞ্জিকা দেখুন।"
+    ]
+  },
+  "withoutHer": "The festival that begins with these lamps ends in her water.",
+  "place": {
+    "world": "earth",
+    "lat": 22.95,
+    "lon": 88.41
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "On the eve of Kali Puja, Bhoot Chaturdashi, fourteen lamps are lit for fourteen generations of ancestors, and fourteen kinds of greens are eaten. The lamps are also said to keep spirits away.",
+        "bn": "কালীপুজোর আগের দিন ভূত চতুর্দশীতে চোদ্দ পুরুষের জন্য চোদ্দ প্রদীপ জ্বলে, চোদ্দ শাক খাওয়া হয়। বলা হয় প্রদীপে ভূতপ্রেতও দূরে থাকে।"
+      },
+      "source": {
+        "id": "federal-chaturdashi",
+        "ref": {
+          "en": "The Federal, on Bhoot Chaturdashi in Bengal",
+          "bn": "The Federal, বাংলার ভূত চতুর্দশী নিয়ে লেখা"
+        },
+        "url": "https://thefederal.com/category/features/diwali-kali-puja-bengal-bhoot-chaturdashi-halloween-choddo-pradeep-choddo-shaak-seasonal-greens-healthy-eating-customs-traditons-rituals-spirits-ghosts-262127"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The festival of Kali called Shyama is held on the last night of the waning Moon in Kartik.",
+        "bn": "কার্তিকের কৃষ্ণপক্ষের শেষ রাতে কালীর যে উৎসব, তার নাম শ্যামা।"
+      },
+      "source": {
+        "id": "ward-1815",
+        "ref": {
+          "en": "William Ward, A View of the History, Literature, and Religion of the Hindoos, second edition, volume 2, Serampore 1815, page 122",
+          "bn": "William Ward, A View of the History, Literature, and Religion of the Hindoos, দ্বিতীয় সংস্করণ, দ্বিতীয় খণ্ড, শ্রীরামপুর ১৮১৫, ১২২ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.217398/page/n216"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "In 2026 Kali Puja was on Sunday, 8 November.",
+        "bn": "২০২৬-এ কালীপুজো ছিল ৮ নভেম্বর, রবিবার।"
+      },
+      "source": {
+        "id": "print-kali-2026",
+        "ref": {
+          "en": "PTI in ThePrint, 8 November 2026",
+          "bn": "PTI, ThePrint, ৮ নভেম্বর ২০২৬"
+        },
+        "url": "https://theprint.in/india/bengal-celebrates-kali-puja-with-festive-fervour/3093745/"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How old the custom of the fourteen lamps is.",
+    "bn": "চোদ্দ প্রদীপের রীতি কত পুরনো।"
+  },
+  "ours": {
+    "en": "The picture lets nearly three weeks pass in a few seconds, and leaves out the nights in which the Moon still grows. The lamps really stand all over the house; we put them on the bank, so that they can be seen.",
+    "bn": "ছবিতে প্রায় তিন সপ্তাহ কেটে যায় কয়েক সেকেন্ডে, চাঁদ বাড়ার রাতগুলো বাদ। প্রদীপ আসলে দেওয়া হয় সারা বাড়িতে, দেখানোর জন্য আমরা পাড়ে সাজিয়েছি।"
+  },
+  "media": []
+}

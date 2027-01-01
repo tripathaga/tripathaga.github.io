@@ -1,0 +1,113 @@
+{
+  "id": "shiva-lies-down",
+  "kind": "event",
+  "at": 1479,
+  "from": 1473,
+  "said": [
+    1479,
+    1482.6
+  ],
+  "name": {
+    "en": "She stops",
+    "bn": "থামলেন কালী"
+  },
+  "line": {
+    "en": "Nobody can stop her. So Shiva, her husband, lies down in her way.",
+    "bn": "থামায় কার সাধ্য! তখন স্বামী শিব শুয়ে পড়লেন তাঁর পথে।"
+  },
+  "lines": [
+    {
+      "said": [
+        1474.2,
+        1478
+      ],
+      "line": {
+        "en": "She has won. Wild with joy she dances, and the earth shakes.",
+        "bn": "জিতে গেছেন। আনন্দে পাগল হয়ে নাচছেন কালী, পৃথিবী কাঁপছে।"
+      }
+    },
+    {
+      "said": [
+        1483.6,
+        1488.2
+      ],
+      "line": {
+        "en": "Her foot is on him. She sees it, puts out her tongue in shame, and stands still.",
+        "bn": "পা পড়ল শিবের বুকে। দেখেই লজ্জায় জিভ কাটলেন। থেমে গেলেন।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "kali",
+      "kind": "tradition",
+      "name": {
+        "en": "Kali",
+        "bn": "কালী"
+      },
+      "says": {
+        "en": "In Bengal, whoever has done something shameful bites the tongue, as she does here.",
+        "bn": "বাংলায় লজ্জার কিছু করে ফেললে মানুষ জিভ কাটে। ইনিও তা-ই করেছেন।"
+      }
+    },
+    {
+      "id": "shiva",
+      "kind": "tradition",
+      "name": {
+        "en": "Shiva",
+        "bn": "শিব"
+      },
+      "says": {
+        "en": "He lay down among the dead, for nothing else could stop her.",
+        "bn": "আর কিছুতে থামছিলেন না, তাই মৃতদের মধ্যে শুয়ে পড়েছেন।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "This is why Bengal’s images look as they do: a dark goddess with her tongue out, one foot on a white god who lies on his back. William Ward heard the story around 1800 and wrote it down.",
+      "Worshippers have other readings too. Some say the tongue is the one that drank the blood. Some say that Shiva without her is a body without life."
+    ],
+    "bn": [
+      "বাংলার কালীমূর্তি কেন এমন, এ তারই গল্প: কালো দেবী, জিভ বের করা, পায়ের নীচে চিত হয়ে শুয়ে সাদা শিব। ১৮০০ সালের কাছাকাছি উইলিয়াম ওয়ার্ড গল্পটা শুনে লিখে রেখেছিলেন।",
+      "ভক্তদের আরও ব্যাখ্যা আছে। কেউ বলেন, এ সেই রক্ত-পান-করা জিভ। কেউ বলেন, তাঁকে ছাড়া শিব তো শব।"
+    ]
+  },
+  "withoutHer": "It explains the image that is given to her water each year.",
+  "place": {
+    "world": "unknown"
+  },
+  "time": {
+    "stretch": "before-kali"
+  },
+  "people": [
+    "kali",
+    "shiva"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "After her victory Kali danced until the earth shook. At the wish of the gods Shiva threw himself among the slain. When she saw that she was dancing on her husband she put out her tongue, and stood motionless. In this posture she is shown in almost all images in Bengal.",
+        "bn": "জয়ের পর কালীর নাচে পৃথিবী কাঁপতে থাকে। দেবতাদের কথায় শিব মৃতদের মধ্যে শুয়ে পড়েন। স্বামীর উপর নাচছেন দেখে কালী জিভ বের করে নিশ্চল হয়ে যান। বাংলার প্রায় সব মূর্তিতেই তাঁর এই ভঙ্গি।"
+      },
+      "source": {
+        "id": "ward-1815",
+        "ref": {
+          "en": "William Ward, A View of the History, Literature, and Religion of the Hindoos, second edition, volume 2, Serampore 1815, page 116. On page 117 he adds that women put out the tongue when they are ashamed",
+          "bn": "William Ward, A View of the History, Literature, and Religion of the Hindoos, দ্বিতীয় সংস্করণ, দ্বিতীয় খণ্ড, শ্রীরামপুর ১৮১৫, ১১৬ পৃষ্ঠা। ১১৭ পৃষ্ঠায় আছে, মেয়েরা লজ্জা পেলে জিভ কাটে"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.217398/page/n210"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How old this story is. The Devi Mahatmya, which tells the war, does not have it in the cantos we read.",
+    "bn": "গল্পটা কত পুরনো। যুদ্ধের কথা যেখানে আছে, সেই দেবীমাহাত্ম্যের যে অধ্যায়গুলো আমরা পড়েছি, তাতে এটা নেই।"
+  },
+  "ours": {
+    "en": "We join the dance to the war with Raktabija, so that it is one story. The mountains, the faces and the steps of the dance are ours.",
+    "bn": "নাচটা রক্তবীজের যুদ্ধের সঙ্গে জুড়ে এক গল্প করেছি আমরা। পাহাড়, মুখ, নাচের ভঙ্গি আমাদের আঁকা।"
+  },
+  "media": []
+}

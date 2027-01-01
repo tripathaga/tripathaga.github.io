@@ -1,0 +1,187 @@
+{
+  "id": "boro-ma",
+  "kind": "event",
+  "at": 1614.6,
+  "from": 1612,
+  "said": [
+    1614.6,
+    1618.8
+  ],
+  "name": {
+    "en": "Boro Ma",
+    "bn": "বড়মা"
+  },
+  "line": {
+    "en": "Kali Puja today, in Naihati on Ganga. They call her Boro Ma, the big Mother.",
+    "bn": "আজকের কালীপুজো, গঙ্গাপাড়ের নৈহাটি। লোকে ডাকে বড়মা।"
+  },
+  "lines": [
+    {
+      "said": [
+        1620,
+        1624.6
+      ],
+      "line": {
+        "en": "She is over six metres tall. On wheels she goes to the river.",
+        "bn": "একুশ ফুট উঁচু। চাকায় চড়ে গঙ্গায় যান।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "boroma",
+      "kind": "history",
+      "name": {
+        "en": "Boro Ma",
+        "bn": "বড়মা"
+      },
+      "says": {
+        "en": "About 21 feet, or 6.4 metres, and covered with gold and silver, made from what people gave her over the years.",
+        "bn": "একুশ ফুট, গা-ভরা সোনা-রুপোর গয়না, বছরের পর বছর মানুষের দানে গড়া।"
+      }
+    },
+    {
+      "id": "trolley",
+      "kind": "history",
+      "name": {
+        "en": "The wheels",
+        "bn": "চাকা"
+      },
+      "says": {
+        "en": "Until about 1970 she was carried on shoulders, it is said.",
+        "bn": "শোনা যায়, ১৯৭০-এর আগে কাঁধে করে নিয়ে যাওয়া হত।"
+      }
+    },
+    {
+      "id": "crowd",
+      "name": {
+        "en": "The crowd",
+        "bn": "ভিড়"
+      },
+      "says": {
+        "en": "We drew a small part of it.",
+        "bn": "তার সামান্যই আমরা এঁকেছি।"
+      }
+    },
+    {
+      "id": "drums",
+      "name": {
+        "en": "Dhak",
+        "bn": "ঢাক"
+      },
+      "says": {
+        "en": "We drew the drummers you met at Durga Puja.",
+        "bn": "দুর্গাপুজোর সেই ঢাকিদেরই এঁকেছি।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "In 1923 a man of Naihati named Bhavesh Chakraborty began this worship. He had seen the very tall images of the Rash festival at Nabadwip, and wanted one for his own town. She is still made each year, a few steps from Ganga.",
+      "That night all Bengal is awake: crowds at Kalighat, Dakshineswar and Tarapith.",
+      "In 2026 it was quieter at some places. On 17 October, during Durga Puja, 19 people had died in a crush at a pandal in Kolkata, and the city set new rules for crowds."
+    ],
+    "bn": [
+      "১৯২৩-এ নৈহাটির ভবেশ চক্রবর্তী এই পুজো শুরু করেন। নবদ্বীপের রাসে মস্ত মস্ত মূর্তি দেখে এসে ভেবেছিলেন, নিজের শহরেও এমন হোক। আজও ফি বছর তাঁকে গড়া হয়, গঙ্গার কয়েক পা দূরে।",
+      "সে রাতে গোটা বাংলা জাগে। ভিড় কালীঘাট, দক্ষিণেশ্বর, তারাপীঠে।",
+      "২০২৬-এ কোথাও কোথাও সুর ছিল চাপা। ১৭ অক্টোবর, দুর্গাপুজোর ভিড়ে, কলকাতার এক মণ্ডপে পিষ্ট হয়ে মারা যান ১৯ জন। ভিড় সামলাতে নতুন নিয়ম করে শহর।"
+    ]
+  },
+  "withoutHer": "She stands by the ghat, and is taken into the river at the end.",
+  "place": {
+    "world": "earth",
+    "lat": 22.89,
+    "lon": 88.41
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "kali"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "The worship was begun in 1923 by Bhavesh Chakraborty. The image is 21 feet high, stands a few steps from Ganga, and is moved on a large trolley with wheels.",
+        "bn": "১৯২৩-এ ভবেশ চক্রবর্তী পুজো শুরু করেন। মূর্তি ২১ ফুট, গঙ্গার কয়েক পা দূরে, বড় চাকা-লাগানো গাড়িতে সরানো হয়।"
+      },
+      "source": {
+        "id": "t2-naihati",
+        "ref": {
+          "en": "t2, “a 21-feet Kali idol worshipped for 101 years”",
+          "bn": "t2, নৈহাটির ২১ ফুট কালী নিয়ে লেখা"
+        },
+        "url": "https://t2online.in/goodlife/books/t2-made-a-trip-to-naihati-to-chronicle-a-21-feet-kali-idol-worshipped-for-101-years/1198576"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "Before 1970 she went to the river on people’s shoulders, and since then on wheels.",
+        "bn": "১৯৭০-এর আগে মানুষের কাঁধে, তার পর থেকে চাকায় চড়ে গঙ্গায় যান।"
+      },
+      "source": {
+        "id": "telegraph-boroma",
+        "ref": {
+          "en": "My Kolkata, The Telegraph, “Naihati’s Boro Maa Kali”",
+          "bn": "My Kolkata, The Telegraph, নৈহাটির বড়মা নিয়ে লেখা"
+        },
+        "url": "https://obeta.ttef.in/my-kolkata/places/naihatis-boro-maa-kali-where-grandeur-meets-devotion/cid/1837252"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "On 8 November 2026 thousands went to Kalighat, Dakshineswar and Tarapith, and to Boro Ma in Naihati.",
+        "bn": "৮ নভেম্বর ২০২৬ হাজার হাজার মানুষ যান কালীঘাট, দক্ষিণেশ্বর, তারাপীঠ আর নৈহাটির বড়মার কাছে।"
+      },
+      "source": {
+        "id": "print-kali-2026",
+        "ref": {
+          "en": "PTI in ThePrint, 8 November 2026",
+          "bn": "PTI, ThePrint, ৮ নভেম্বর ২০২৬"
+        },
+        "url": "https://theprint.in/india/bengal-celebrates-kali-puja-with-festive-fervour/3093745/"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "On 17 October 2026 a crush at a Durga Puja pandal in Kolkata killed 19 people and injured 25. New rules followed for Kali Puja.",
+        "bn": "১৭ অক্টোবর ২০২৬ কলকাতার এক দুর্গামণ্ডপে ভিড়ের চাপে মারা যান ১৯ জন, আহত ২৫। কালীপুজোয় আসে নতুন নিয়ম।"
+      },
+      "source": {
+        "id": "samosa-chorbagan",
+        "ref": {
+          "en": "Local Samosa on Kali Puja 2026",
+          "bn": "Local Samosa, কালীপুজো ২০২৬ নিয়ে"
+        },
+        "url": "https://www.localsamosa.com/people-culture/kali-puja-this-year-arrives-in-chorbagan-shadow-12770856"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Her exact height; the reports say 21 or 22 feet.",
+    "bn": "ঠিক কত উঁচু। কোথাও ২১ ফুট, কোথাও ২২।"
+  },
+  "ours": {
+    "en": "Her face, the houses and the lights are ours. She leaves for the river some days after the night of worship; we show both at once.",
+    "bn": "মুখ, বাড়ি, আলো আমাদের আঁকা। গঙ্গায় যান পুজোর ক’দিন পরে, আমরা একসঙ্গে দেখিয়েছি।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "today",
+      "bn": "আজ"
+    },
+    "go": {
+      "en": "And back to today. It is still Kali yuga.",
+      "bn": "আবার আজকের দিনে। এখনও কলি যুগ।"
+    }
+  }
+}

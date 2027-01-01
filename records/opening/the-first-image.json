@@ -1,0 +1,279 @@
+{
+  "id": "the-first-image",
+  "kind": "event",
+  "at": 1505.4,
+  "from": 1491,
+  "said": [
+    1505.4,
+    1510.2
+  ],
+  "name": {
+    "en": "The first image",
+    "bn": "প্রথম মূর্তি"
+  },
+  "line": {
+    "en": "At dawn a dark woman is plastering a wall, one foot up, her hair loose.",
+    "bn": "ভোরবেলা। দেওয়ালে গোবর-মাটি লেপছে এক কালো মেয়ে। এক পা তোলা, চুল খোলা।"
+  },
+  "lines": [
+    {
+      "said": [
+        1493.4,
+        1497.8
+      ],
+      "line": {
+        "en": "Nabadwip, a town of scholars on Ganga. Krishnananda prays to Kali before a pot of water.",
+        "bn": "গঙ্গার ধারে পণ্ডিতদের শহর নবদ্বীপ। ঘটে জল ভরে কালীর পুজো করেন কৃষ্ণানন্দ।"
+      }
+    },
+    {
+      "said": [
+        1498.6,
+        1503.4
+      ],
+      "line": {
+        "en": "No image shows her face. In a dream she says: “Look at the first woman you see at dawn.”",
+        "bn": "তাঁর মুখ কেউ গড়েনি। স্বপ্নে মা বললেন, “ভোরে প্রথম যে মেয়েকে দেখবি, সে-ই আমার রূপ।”"
+      }
+    },
+    {
+      "said": [
+        1511.4,
+        1516
+      ],
+      "line": {
+        "en": "She sees the scholar, is ashamed, and bites her tongue. He has seen Kali.",
+        "bn": "পণ্ডিতকে দেখে লজ্জায় জিভ কাটল সে। কৃষ্ণানন্দ দেখলেন, কালী।"
+      }
+    },
+    {
+      "said": [
+        1522.6,
+        1527
+      ],
+      "line": {
+        "en": "He shapes her out of the clay of Ganga, and paints her, all in one day.",
+        "bn": "গঙ্গার মাটি দিয়ে দিনে দিনেই মূর্তি গড়লেন, রং করলেন।"
+      }
+    },
+    {
+      "said": [
+        1530,
+        1533.8
+      ],
+      "line": {
+        "en": "That night he worships her.",
+        "bn": "সেই রাতেই পুজো।"
+      }
+    },
+    {
+      "said": [
+        1534.8,
+        1539.2
+      ],
+      "line": {
+        "en": "And before the night is over he gives her back to the river.",
+        "bn": "আর রাত ফুরোনোর আগেই বিসর্জন, গঙ্গায়।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "pot",
+      "kind": "tradition",
+      "name": {
+        "en": "The pot",
+        "bn": "ঘট"
+      },
+      "says": {
+        "en": "Before there was an image, a pot of water stood for her.",
+        "bn": "মূর্তি যখন ছিল না, ঘটেই তাঁর পুজো হত।"
+      }
+    },
+    {
+      "id": "window",
+      "name": {
+        "en": "The window",
+        "bn": "জানলা"
+      },
+      "says": {
+        "en": "We drew the river behind it.",
+        "bn": "ওপারে নদী, আমাদের আঁকা।"
+      }
+    },
+    {
+      "id": "scholar",
+      "kind": "tradition",
+      "name": {
+        "en": "Krishnananda",
+        "bn": "কৃষ্ণানন্দ"
+      },
+      "says": {
+        "en": "He is called Agamavagisha, master of the sacred books of the Goddess.",
+        "bn": "তাঁকে বলে আগমবাগীশ, মানে দেবীর শাস্ত্রে মস্ত পণ্ডিত।"
+      }
+    },
+    {
+      "id": "woman",
+      "kind": "tradition",
+      "name": {
+        "en": "The woman at the wall",
+        "bn": "দেওয়ালের মেয়েটি"
+      },
+      "says": {
+        "en": "Some say she was a cowherd’s young wife. Nobody wrote down her name.",
+        "bn": "কেউ বলেন গোয়ালা-বউ। নামটা কেউ লিখে রাখেনি।"
+      }
+    },
+    {
+      "id": "wall",
+      "name": {
+        "en": "The wall",
+        "bn": "দেওয়াল"
+      },
+      "says": {
+        "en": "We drew it: earth and cow dung, smoothed by hand, as walls in villages are kept.",
+        "bn": "আমাদের আঁকা। মাটি আর গোবর, হাতে লেপা, গ্রামের ঘর যেমন হয়।"
+      }
+    },
+    {
+      "id": "image",
+      "kind": "tradition",
+      "name": {
+        "en": "Made and given in one night",
+        "bn": "এক রাতের মূর্তি"
+      },
+      "says": {
+        "en": "At Shantipur and Nabadwip the Kali called Agameshvari is still worshipped.",
+        "bn": "শান্তিপুর আর নবদ্বীপে আগমেশ্বরী কালীর পুজো আজও হয়।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "People in Nabadwip and Shantipur tell it of Krishnananda Agamavagisha, who wrote the book of rites called Tantrasara. He wished to worship Kali in a form that everybody could look at, and did not know how she looked.",
+      "So the face of Bengal’s best loved goddess is that of a village woman at her morning work, caught with her hair open. One telling says that it was he who bit his tongue.",
+      "William Ward wrote around 1815 that Agum-vageeshu had formed the image about 500 years before, and that he made, worshipped and destroyed it in the same night. Others give 1533 for his birth, or place him in the 1600s."
+    ],
+    "bn": [
+      "নবদ্বীপ আর শান্তিপুরের মানুষ এই গল্প বলেন। কৃষ্ণানন্দ আগমবাগীশ, তন্ত্রসার বইটা যাঁর লেখা, চেয়েছিলেন এমন রূপে কালীর পুজো করতে, যা সবাই দেখতে পায়। কিন্তু মা দেখতে কেমন?",
+      "বাংলার সবচেয়ে আদরের দেবীর রূপ তাহলে গ্রামের এক মেয়ের, সকালের কাজে ব্যস্ত, চুল খোলা। এক বিবরণে আছে, জিভ কেটেছিলেন পণ্ডিত নিজে।",
+      "উইলিয়াম ওয়ার্ড ১৮১৫ নাগাদ লেখেন, প্রায় ৫০০ বছর আগে আগমবাগীশ এই মূর্তি গড়েন, আর এক রাতেই গড়া, পুজো, বিসর্জন সারতেন। অন্যেরা বলেন জন্ম ১৫৩৩-এ, কিংবা তিনি সতেরো শতকের মানুষ।"
+    ]
+  },
+  "withoutHer": "The image is made of her clay, and goes back into her the same night.",
+  "place": {
+    "world": "earth",
+    "lat": 23.41,
+    "lon": 88.37
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1550",
+    "sure": "about"
+  },
+  "people": [
+    "krishnananda",
+    "kali"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "Kali told him in a dream that the first woman he saw at dawn would show her form. It was a dark girl plastering a wall with cow dung. He made an image of Ganga clay, worshipped it and gave it to the water in the same night.",
+        "bn": "স্বপ্নে কালী বলেন, ভোরে প্রথম যে মেয়েকে দেখবেন তার রূপই তাঁর রূপ। দেখলেন, এক কালো মেয়ে দেওয়ালে গোবর দিচ্ছে। গঙ্গামাটিতে মূর্তি গড়ে সেই রাতেই পুজো আর বিসর্জন।"
+      },
+      "source": {
+        "id": "zee-agameshwari",
+        "ref": {
+          "en": "Zee 24 Ghanta on the Agameshwari Kali of Shantipur, 2024",
+          "bn": "জি ২৪ ঘণ্টা, শান্তিপুরের আগমেশ্বরী কালী নিয়ে, ২০২৪"
+        },
+        "url": "https://zeenews.india.com/bengali/state/kali-puja-2024-history-of-shantipur-agameswari-kali_546843.html"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "In another telling she was the young wife of a cowherd, and bit her tongue in shame when she saw him. The image he made is worshipped at Nabadwip as Agameshvari.",
+        "bn": "আর এক বিবরণে সে গোয়ালার বউ, তাঁকে দেখে লজ্জায় জিভ কেটেছিল। সেই মূর্তি নবদ্বীপে আগমেশ্বরী নামে পূজিত।"
+      },
+      "source": {
+        "id": "bhattacharya-kali",
+        "ref": {
+          "en": "Pradip Bhattacharya, “Origin of Kali worship”, 2017",
+          "bn": "Pradip Bhattacharya, “Origin of Kali worship”, ২০১৭"
+        },
+        "url": "https://pradipbhattacharya.com/2017/10/20/origin-of-kali-worship"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "He was the first to worship her image; before him a pot was used.",
+        "bn": "মূর্তিতে কালীপুজো তিনিই প্রথম করেন, তার আগে হত ঘটে।"
+      },
+      "source": {
+        "id": "mitra-debdebi",
+        "ref": {
+          "en": "Sudhirkumar Mitra, Deb-debir Katha o Kahini, on Kali",
+          "bn": "সুধীরকুমার মিত্র, দেব-দেবীর কথা ও কাহিনী, কালী প্রসঙ্গে"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.455627"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "Krishnananda wrote the Brihat Tantrasara. His dates are given as born 1533, or living around 1575 or 1653.",
+        "bn": "বৃহৎ তন্ত্রসার কৃষ্ণানন্দের লেখা। সাল নিয়ে নানা কথা: জন্ম ১৫৩৩, কিংবা জীবনকাল ১৫৭৫ বা ১৬৫৩ নাগাদ।"
+      },
+      "source": {
+        "id": "wikipedia-agamavagisha",
+        "ref": {
+          "en": "Wikipedia, “Krishnananda Agamavagisha”",
+          "bn": "উইকিপিডিয়া, “Krishnananda Agamavagisha”"
+        },
+        "url": "https://en.wikipedia.org/wiki/Krishnananda_Agamavagisha"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "Ward writes that Agum-vageeshu formed this image about 500 years ago, and made, worshipped and destroyed it in one night.",
+        "bn": "ওয়ার্ড লিখেছেন, আগমবাগীশ প্রায় ৫০০ বছর আগে এই মূর্তি গড়েন। এক রাতেই গড়া, পুজো আর বিসর্জন।"
+      },
+      "source": {
+        "id": "ward-1815",
+        "ref": {
+          "en": "William Ward, A View of the History, Literature, and Religion of the Hindoos, second edition, volume 2, Serampore 1815, page 122",
+          "bn": "William Ward, A View of the History, Literature, and Religion of the Hindoos, দ্বিতীয় সংস্করণ, দ্বিতীয় খণ্ড, শ্রীরামপুর ১৮১৫, ১২২ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.217398/page/n216"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "When he lived. Some make him a contemporary of Chaitanya, about 500 years ago, others put him a century later, and Ward much earlier. And whether there was no image of Kali before him.",
+    "bn": "কবেকার মানুষ। কেউ বলেন চৈতন্যের সমসাময়িক, পাঁচশো বছর আগের। কেউ বলেন আরও একশো বছর পরের। ওয়ার্ড বলেন ঢের আগের। তাঁর আগে কালীর কোনও মূর্তিই ছিল কি না, তা-ও জানা নেই।"
+  },
+  "ours": {
+    "en": "The room, the wall, the faces and her red sari are ours. So is the crowned Kali who shines through the woman, and the arch around the clay image.",
+    "bn": "ঘর, দেওয়াল, মুখ, লাল শাড়ি আমাদের আঁকা। মেয়েটির মধ্যে মুকুট-পরা কালীর আভাস আর মূর্তির চালচিত্রও তাই।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "about 450 years ago",
+      "bn": "প্রায় ৪৫০ বছর আগে"
+    },
+    "go": {
+      "en": "To Nabadwip in Kali yuga, some 450 years ago, to a scholar who wants to see her face.",
+      "bn": "চলুন কলি যুগের নবদ্বীপে, প্রায় সাড়ে চারশো বছর আগে, এক পণ্ডিতের কাছে। তিনি মায়ের মুখ দেখতে চান।"
+    }
+  }
+}

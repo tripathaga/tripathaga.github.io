@@ -1,0 +1,184 @@
+{
+  "id": "kali-steps-out",
+  "kind": "event",
+  "at": 1431.6,
+  "from": 1424,
+  "said": [
+    1431.6,
+    1435.4
+  ],
+  "name": {
+    "en": "Kali comes",
+    "bn": "কালী এলেন"
+  },
+  "line": {
+    "en": "Parvati, Shiva’s wife, comes to bathe in Ganga, and hears them.",
+    "bn": "শিবের স্ত্রী পার্বতী এলেন গঙ্গায় স্নান করতে। শুনলেন।"
+  },
+  "lines": [
+    {
+      "said": [
+        1426.4,
+        1430.8
+      ],
+      "line": {
+        "en": "Another age. Two demon kings have taken heaven. The gods stand by Ganga and pray.",
+        "bn": "আর এক কাল। দুই অসুর রাজা স্বর্গ কেড়ে নিয়েছে। গঙ্গার ধারে দেবতারা স্তব করছেন।"
+      }
+    },
+    {
+      "said": [
+        1436.2,
+        1439.6
+      ],
+      "line": {
+        "en": "Out of her body steps a goddess, all light.",
+        "bn": "তাঁর শরীর থেকে বেরিয়ে এলেন এক আলোর দেবী।"
+      }
+    },
+    {
+      "said": [
+        1440,
+        1443.4
+      ],
+      "line": {
+        "en": "She herself is left dark. So they call her Kalika.",
+        "bn": "তিনি নিজে হয়ে গেলেন কালো। নাম হল কালিকা।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "gods",
+      "kind": "shastra",
+      "name": {
+        "en": "The gods",
+        "bn": "দেবতারা"
+      },
+      "says": {
+        "en": "They have lost heaven to Shumbha and Nishumbha, and ask for help.",
+        "bn": "শুম্ভ-নিশুম্ভ স্বর্গ কেড়ে নিয়েছে, তাই সাহায্য চাইছেন।"
+      }
+    },
+    {
+      "id": "parvati",
+      "kind": "shastra",
+      "name": {
+        "en": "Parvati",
+        "bn": "পার্বতী"
+      },
+      "says": {
+        "en": "Uma, whom you have met: the daughter of the Mountain.",
+        "bn": "সেই উমা, যাঁকে আগে দেখেছেন। পর্বতের মেয়ে।"
+      }
+    },
+    {
+      "id": "golden",
+      "kind": "shastra",
+      "name": {
+        "en": "The goddess of light",
+        "bn": "আলোর দেবী"
+      },
+      "says": {
+        "en": "She came out of Parvati’s body. One of her names is Kaushiki, another is Ambika.",
+        "bn": "পার্বতীর শরীর থেকে বেরিয়েছেন। তাঁর এক নাম কৌশিকী, আর এক নাম অম্বিকা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "The Devi Mahatmya, a part of the Markandeya Purana, tells it. The demons Shumbha and Nishumbha have driven the gods out. They go to the Himalaya and praise the Goddess. Just then Parvati comes to bathe in the water of Jahnavi, which is Ganga, and asks whom they are praising.",
+      "The answer comes from her own body: a shining goddess steps out and says, they are praising me. Parvati is left dark, and is known as Kalika from then on.",
+      "A little later in the same text another Kali appears, out of anger. That is the next scene."
+    ],
+    "bn": [
+      "মার্কণ্ডেয় পুরাণের দেবীমাহাত্ম্যে আছে। শুম্ভ আর নিশুম্ভ নামে দুই অসুর দেবতাদের তাড়িয়েছে। দেবতারা হিমালয়ে গিয়ে দেবীর স্তব করছেন। ঠিক তখনই পার্বতী এলেন জাহ্নবীর, মানে গঙ্গার জলে স্নান করতে। জিজ্ঞেস করলেন, কার স্তব করছেন?",
+      "উত্তর এল তাঁর নিজের শরীর থেকে। এক উজ্জ্বল দেবী বেরিয়ে এসে বললেন, আমার। পার্বতী হয়ে গেলেন কালো, সেই থেকে তাঁর নাম কালিকা।",
+      "একই শাস্ত্রে একটু পরে আর এক কালী আসেন, রাগ থেকে। সেটা পরের দৃশ্য।"
+    ]
+  },
+  "withoutHer": "It happens because Parvati comes to bathe in her.",
+  "place": {
+    "world": "unknown"
+  },
+  "time": {
+    "stretch": "before-kali"
+  },
+  "people": [
+    "ganga",
+    "parvati",
+    "kalika"
+  ],
+  "claims": [
+    {
+      "kind": "shastra",
+      "verse": "एवं स्तवाभियुक्तानां देवानां तत्र पार्वती ।\nस्नातुमभ्याययौ तोये जाह्नव्या नृपनन्दन ॥",
+      "says": {
+        "en": "While the gods were praising, Parvati came there to bathe in the water of Jahnavi.",
+        "bn": "দেবতারা যখন স্তব করছেন, পার্বতী সেখানে এলেন জাহ্নবীর জলে স্নান করতে।"
+      },
+      "source": {
+        "id": "saptashati-1893",
+        "ref": {
+          "en": "Durga Saptashati 5.40, Shri Venkateshvar Press, Bombay 1893, page 47",
+          "bn": "দুর্গাসপ্তশতী ৫.৪০, শ্রীবেঙ্কটেশ্বর প্রেস, বোম্বাই ১৮৯৩, পৃষ্ঠা ৪৭"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.405347/page/n73"
+      }
+    },
+    {
+      "kind": "shastra",
+      "verse": "तस्यां विनिर्गतायां तु कृष्णाभूत्सापि पार्वती ।\nकालिकेति समाख्याता हिमाचलकृताश्रया ॥",
+      "says": {
+        "en": "When that goddess had come out of her, Parvati too became dark. She is known as Kalika, and lives on the Himalaya.",
+        "bn": "সেই দেবী বেরিয়ে আসার পর পার্বতীও কালো হয়ে গেলেন। তিনি কালিকা নামে খ্যাত, হিমালয়ে তাঁর বাস।"
+      },
+      "source": {
+        "id": "saptashati-1893",
+        "ref": {
+          "en": "Durga Saptashati 5.44, in the same edition, page 48",
+          "bn": "দুর্গাসপ্তশতী ৫.৪৪, একই সংস্করণ, পৃষ্ঠা ৪৮"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.405347/page/n74"
+      }
+    },
+    {
+      "kind": "shastra",
+      "says": {
+        "en": "The same in translation: the gods praise, Parvati comes to bathe in the water of the Ganges, and an auspicious goddess springs from her body.",
+        "bn": "অনুবাদেও তাই: দেবতারা স্তব করছেন, পার্বতী এলেন গঙ্গার জলে স্নানে, তাঁর শরীর থেকে এক মঙ্গলময়ী দেবী বেরিয়ে এলেন।"
+      },
+      "source": {
+        "id": "markandeya-1904",
+        "ref": {
+          "en": "Markandeya Purana 85.37 to 85.41, pages 493 and 494 of F. E. Pargiter’s translation, Calcutta 1904",
+          "bn": "মার্কণ্ডেয় পুরাণ ৮৫.৩৭ থেকে ৮৫.৪১, এফ. ই. পার্জিটারের অনুবাদের (কলকাতা ১৯০৪) ৪৯৩ ও ৪৯৪ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.188841/page/n532"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "In which of our yugas it was; the verses we read do not say. Nor do they name the spot on the river.",
+    "bn": "আমাদের কোন যুগে, যে শ্লোক আমরা পড়েছি তাতে নেই। নদীর কোন জায়গায়, তা-ও নেই।"
+  },
+  "ours": {
+    "en": "The faces, and how the light leaves her. Parvati stands in the water here; the text says only that she came to bathe.",
+    "bn": "মুখগুলো, আর আলো বেরিয়ে আসার ধরন আমাদের আঁকা। এখানে পার্বতী জলে দাঁড়িয়ে, শাস্ত্রে শুধু আছে তিনি স্নানে এসেছিলেন।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Long ago",
+      "bn": "বহু আগে"
+    },
+    "when": {
+      "en": "Kali comes",
+      "bn": "কালী এলেন"
+    },
+    "go": {
+      "en": "To the gods, who have lost heaven and pray by Ganga, in another age.",
+      "bn": "চলুন আর এক কালে, স্বর্গ হারিয়ে দেবতারা যেখানে গঙ্গার ধারে স্তব করছেন।"
+    }
+  }
+}

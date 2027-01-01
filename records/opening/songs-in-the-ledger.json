@@ -1,0 +1,161 @@
+{
+  "id": "songs-in-the-ledger",
+  "kind": "event",
+  "at": 1549.4,
+  "from": 1542,
+  "said": [
+    1549.4,
+    1553
+  ],
+  "name": {
+    "en": "Songs in the ledger",
+    "bn": "হিসেবের খাতায় গান"
+  },
+  "line": {
+    "en": "But he fills the book with songs to Kali, his mother.",
+    "bn": "কিন্তু খাতা ভরে ওঠে গানে, মা কালীর গানে।"
+  },
+  "lines": [
+    {
+      "said": [
+        1544.4,
+        1548.6
+      ],
+      "line": {
+        "en": "The 1700s. Ramprasad, a young man from Halisahar, keeps accounts for a rich house.",
+        "bn": "আঠারো শতক। হালিশহরের ছেলে রামপ্রসাদ এক ধনীর বাড়িতে হিসেব লেখেন।"
+      }
+    },
+    {
+      "said": [
+        1553.4,
+        1556.8
+      ],
+      "line": {
+        "en": "His master reads, and weeps: “Go home and sing. I shall pay you.”",
+        "bn": "পড়ে মনিবের চোখে জল, “বাড়ি যাও, গান লেখো। মাইনে পাবে।”"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "ramprasad",
+      "kind": "tradition",
+      "name": {
+        "en": "Ramprasad Sen",
+        "bn": "রামপ্রসাদ সেন"
+      },
+      "says": {
+        "en": "A poet of the 1700s. His songs are still sung all over Bengal.",
+        "bn": "আঠারো শতকের কবি। তাঁর গান আজও গোটা বাংলা গায়।"
+      }
+    },
+    {
+      "id": "ledger",
+      "kind": "tradition",
+      "name": {
+        "en": "The account book",
+        "bn": "হিসেবের খাতা"
+      },
+      "says": {
+        "en": "“Make me your treasurer, Mother,” one song begins, “I shall not betray you.”",
+        "bn": "“আমায় দাও মা তবিলদারী, আমি নিমকহারাম নই শঙ্করী।”"
+      }
+    },
+    {
+      "id": "master",
+      "kind": "tradition",
+      "name": {
+        "en": "His master",
+        "bn": "মনিব"
+      },
+      "says": {
+        "en": "He gave him thirty rupees a month for life, the books say.",
+        "bn": "মাসে তিরিশ টাকা বৃত্তি বেঁধে দিলেন, বইয়ে আছে।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Ramprasad was born around 1720 in Kumarhatta, which is Halisahar today, on the east bank of Ganga. His father died, and he found work as a clerk.",
+      "An elder clerk showed the spoiled ledger to the master. He read: make me your treasurer, Mother. He did not scold him. He sent him home with a monthly allowance, to do nothing but make songs.",
+      "In his songs he scolds Kali, begs, sulks and laughs, as a child does with its mother. The tune he made for them bears his name."
+    ],
+    "bn": [
+      "রামপ্রসাদের জন্ম ১৭২০ নাগাদ, গঙ্গার পূব পাড়ে কুমারহট্টে, আজ যার নাম হালিশহর। বাবা মারা গেলে মুহুরির কাজ নেন।",
+      "উপরওয়ালা নষ্ট খাতা নিয়ে গেলেন মনিবের কাছে। মনিব পড়লেন, আমায় দাও মা তবিলদারী। বকলেন না। মাসোহারা দিয়ে বাড়ি পাঠালেন, শুধু গান লেখার জন্য।",
+      "গানে তিনি কালীকে বকেন, সাধেন, অভিমান করেন, হাসেন, ছেলে যেমন মায়ের সঙ্গে করে। সেই সুরের নামই রামপ্রসাদী।"
+    ]
+  },
+  "withoutHer": "He goes home to live and sing at her side.",
+  "place": {
+    "world": "earth",
+    "lat": 22.57,
+    "lon": 88.36
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1740",
+    "sure": "about"
+  },
+  "people": [
+    "ramprasad",
+    "kali"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "verse": "আমায় দাও মা তবিলদারী,\nআমি নিমকহারাম নই শঙ্করী।",
+      "says": {
+        "en": "He wrote songs on the pages of the account book. His master read “Amay dao ma tabildari”, wept, and sent him home with thirty rupees a month.",
+        "bn": "হিসেবের খাতার পাতায় গান লিখতেন। “আমায় দাও মা তবিলদারী” পড়ে মনিব কাঁদলেন, মাসে তিরিশ টাকা বৃত্তি দিয়ে বাড়ি পাঠালেন।"
+      },
+      "source": {
+        "id": "ramprasad-basumati",
+        "ref": {
+          "en": "The life of Ramprasad by Tinkari Mukhopadhyay, in Ramprasad Sener Granthabali, sixth edition, Basumati Sahitya Mandir, Calcutta, page image n12",
+          "bn": "তিনকড়ি মুখোপাধ্যায়ের লেখা রামপ্রসাদের জীবনী, রামপ্রসাদ সেনের গ্রন্থাবলী, ষষ্ঠ সংস্করণ, বসুমতী সাহিত্য মন্দির, কলকাতা, পাতার ছবি n12"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.298373/page/n12"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "Born near Halisahar in 1718, he worked as a copyist in Calcutta and was given a pension of thirty rupees.",
+        "bn": "১৭১৮-য় হালিশহরের কাছে জন্ম, কলকাতায় নকলনবিশের কাজ, তিরিশ টাকা বৃত্তি।"
+      },
+      "source": {
+        "id": "thompson-spencer-1923",
+        "ref": {
+          "en": "E. J. Thompson and A. M. Spencer, Bengali Religious Lyrics, Sakta, Calcutta 1923, pages 16 to 18",
+          "bn": "E. J. Thompson ও A. M. Spencer, Bengali Religious Lyrics, Sakta, কলকাতা ১৯২৩, ১৬ থেকে ১৮ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/bengalireligious00thom/page/n25"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Who the master was; the books name different men. Also the exact year of his birth: 1718, about 1720 and others are given.",
+    "bn": "মনিব কে ছিলেন, এক এক বইয়ে এক এক নাম। জন্মের সালও ঠিক জানা নেই: ১৭১৮, ১৭২০, আরও আছে।"
+  },
+  "ours": {
+    "en": "The office, the faces and the flower in the book are ours. The signs on the page are no real writing.",
+    "bn": "দফতর, মুখ, খাতার ফুল আমাদের আঁকা। পাতার আঁকিবুঁকি সত্যিকারের লেখা নয়।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "about 280 years ago",
+      "bn": "প্রায় ২৮০ বছর আগে"
+    },
+    "go": {
+      "en": "To Kali yuga, some 280 years ago, to a clerk who could not keep his mind on the sums.",
+      "bn": "চলুন কলি যুগে, প্রায় ২৮০ বছর আগে, এক মুহুরির কাছে। হিসেবে তাঁর মন বসে না।"
+    }
+  }
+}

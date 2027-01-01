@@ -1,0 +1,231 @@
+{
+  "id": "neck-deep-in-ganga",
+  "kind": "event",
+  "at": 1558.6,
+  "from": 1557,
+  "said": [
+    1558.6,
+    1562.8
+  ],
+  "name": {
+    "en": "Neck-deep in Ganga",
+    "bn": "গলা-জলে গান"
+  },
+  "line": {
+    "en": "Every day he stands in Ganga up to his neck, and sings to Kali.",
+    "bn": "রোজ গঙ্গায় গলা-জলে দাঁড়িয়ে মাকে গান শোনান রামপ্রসাদ।"
+  },
+  "lines": [
+    {
+      "said": [
+        1564,
+        1567.6
+      ],
+      "line": {
+        "en": "Boats stop on the river to listen.",
+        "bn": "শুনতে মাঝগঙ্গায় নৌকো থেমে যায়।"
+      }
+    },
+    {
+      "said": [
+        1568.6,
+        1572.6
+      ],
+      "line": {
+        "en": "They say even the prince of Bengal, Siraj, had his boat halted.",
+        "bn": "শোনা যায়, নবাব সিরাজও বজরা থামিয়েছিলেন।"
+      }
+    },
+    {
+      "said": [
+        1575.2,
+        1579.4
+      ],
+      "line": {
+        "en": "At home he mends his fence. His little daughter passes him the cord.",
+        "bn": "বাড়িতে বেড়া বাঁধছেন। ওপার থেকে দড়ি এগিয়ে দিচ্ছে ছোট মেয়ে।"
+      }
+    },
+    {
+      "said": [
+        1582.8,
+        1587.2
+      ],
+      "line": {
+        "en": "Then his daughter comes: “Father, who helped you? I was not here.”",
+        "bn": "একটু পরে মেয়ে এসে বলে, “বাবা, কে বেঁধে দিল? আমি তো ছিলাম না!”"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "ramprasad",
+      "kind": "tradition",
+      "name": {
+        "en": "Ramprasad",
+        "bn": "রামপ্রসাদ"
+      },
+      "says": {
+        "en": "He sang while he bathed, and did not see who listened.",
+        "bn": "স্নানের সময় গাইতেন, কে শুনছে খেয়াল থাকত না।"
+      }
+    },
+    {
+      "id": "boats",
+      "kind": "tradition",
+      "name": {
+        "en": "The boats",
+        "bn": "নৌকো"
+      },
+      "says": {
+        "en": "The boatmen tied up at the bank until the song was over.",
+        "bn": "গান শেষ না হওয়া অবধি মাঝিরা নৌকো বেঁধে রাখতেন।"
+      }
+    },
+    {
+      "id": "nawab",
+      "kind": "tradition",
+      "name": {
+        "en": "Siraj-ud-daulah",
+        "bn": "সিরাজউদ্দৌলা"
+      },
+      "says": {
+        "en": "He wanted no court song, the story says, but the one sung in the river.",
+        "bn": "দরবারি গান নয়, গল্পে আছে, শুনতে চেয়েছিলেন জলে দাঁড়িয়ে গাওয়া সেই গানটাই।"
+      }
+    },
+    {
+      "id": "girl",
+      "kind": "tradition",
+      "name": {
+        "en": "The girl at the fence",
+        "bn": "বেড়ার ধারের মেয়েটি"
+      },
+      "says": {
+        "en": "Ramprasad understood who had come to help him.",
+        "bn": "কে এসে হাত লাগিয়েছিল, রামপ্রসাদ বুঝলেন।"
+      }
+    },
+    {
+      "id": "daughter",
+      "kind": "tradition",
+      "name": {
+        "en": "Jagadishvari",
+        "bn": "জগদীশ্বরী"
+      },
+      "says": {
+        "en": "His own daughter.",
+        "bn": "তাঁর নিজের মেয়ে।"
+      }
+    },
+    {
+      "id": "fence",
+      "name": {
+        "en": "The fence",
+        "bn": "বেড়া"
+      },
+      "says": {
+        "en": "We drew it of bamboo.",
+        "bn": "বাঁশের, আমাদের আঁকা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "He bathed in Ganga every day and sang, in water up to the neck. Boats tied up to hear him. Once, it is told, Nawab Siraj-ud-daulah passed and called him aboard. Ramprasad first sang something courtly. No, said the Nawab, the song you sang in the water.",
+      "The tale of the fence was told in his own lifetime. The song says that the Mother comes in the shape of a daughter and ties his fence, to tease the one who loves her."
+    ],
+    "bn": [
+      "রোজ গঙ্গাস্নানে গিয়ে গলা-জলে দাঁড়িয়ে গান ধরতেন। শুনতে নৌকো বাঁধা পড়ত। গল্প আছে, একদিন নবাব সিরাজউদ্দৌলা যাচ্ছিলেন, ডেকে নিলেন বজরায়। রামপ্রসাদ প্রথমে ধরলেন দরবারি ঢঙের গান। নবাব বললেন, না, জলে যেটা গাইছিলে সেটা।",
+      "বেড়া বাঁধার গল্প তাঁর জীবদ্দশাতেই চালু ছিল। গানে আছে, ভক্তকে ছলনা করতে মা মেয়ের রূপে এসে ঘরের বেড়া বেঁধে দেন।"
+    ]
+  },
+  "withoutHer": "She is where he sings, and she carries his listeners.",
+  "place": {
+    "world": "earth",
+    "lat": 22.95,
+    "lon": 88.41
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1755",
+    "sure": "about"
+  },
+  "people": [
+    "ramprasad",
+    "kali",
+    "siraj"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "At his daily bath he sang, up to the neck in Ganga, and boats tied up to hear him.",
+        "bn": "রোজ স্নানের সময় গলা-জলে দাঁড়িয়ে গাইতেন, শুনতে নৌকো বাঁধা পড়ত।"
+      },
+      "source": {
+        "id": "ramprasad-basumati",
+        "ref": {
+          "en": "The life of Ramprasad by Tinkari Mukhopadhyay, in Ramprasad Sener Granthabali, sixth edition, Basumati Sahitya Mandir, Calcutta, page image n12",
+          "bn": "তিনকড়ি মুখোপাধ্যায়ের লেখা রামপ্রসাদের জীবনী, রামপ্রসাদ সেনের গ্রন্থাবলী, ষষ্ঠ সংস্করণ, বসুমতী সাহিত্য মন্দির, কলকাতা, পাতার ছবি n12"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.298373/page/n12"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "Siraj-ud-daulah heard him from his boat, and asked for the song he had sung in the river.",
+        "bn": "সিরাজউদ্দৌলা বজরা থেকে তাঁর গান শোনেন, আর জলে গাওয়া গানটাই শুনতে চান।"
+      },
+      "source": {
+        "id": "ramprasad-basumati",
+        "ref": {
+          "en": "The same book, page image n14",
+          "bn": "একই বই, পাতার ছবি n14"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.298373/page/n14"
+      }
+    },
+    {
+      "kind": "tradition",
+      "verse": "মা ভক্তে ছলিতে তনয়ারূপেতে,\nবাঁধেন আসি ঘরের বেড়া।",
+      "says": {
+        "en": "The Mother comes in a daughter’s shape to tease her devotee, and ties the fence of his house.",
+        "bn": "ভক্তকে ছলনা করতে মা মেয়ের রূপে এসে ঘরের বেড়া বাঁধেন।"
+      },
+      "source": {
+        "id": "ramprasad-basumati",
+        "ref": {
+          "en": "The same book, page images n17 and n18",
+          "bn": "একই বই, পাতার ছবি n17 ও n18"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.298373/page/n17"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "The legend of Kali the fence-maker was current in his lifetime.",
+        "bn": "বেড়া বাঁধার গল্প তাঁর জীবদ্দশাতেই প্রচলিত ছিল।"
+      },
+      "source": {
+        "id": "thompson-spencer-1923",
+        "ref": {
+          "en": "Thompson and Spencer, Bengali Religious Lyrics, Sakta, page 64, song LVI",
+          "bn": "Thompson ও Spencer, Bengali Religious Lyrics, Sakta, ৬৪ পৃষ্ঠা, গান ৫৬"
+        },
+        "url": "https://archive.org/details/bengalireligious00thom/page/n73"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Whether Siraj ever heard him. It is a story; we found no document of that time.",
+    "bn": "সিরাজ সত্যিই শুনেছিলেন কি না। এটা গল্প, সে সময়ের কোনও নথি আমরা পাইনি।"
+  },
+  "ours": {
+    "en": "The boat with the peacock’s head, the faces and the blue light about the girl are ours.",
+    "bn": "ময়ূরপঙ্খি বজরা, মুখ, মেয়েটিকে ঘিরে নীল আলো, সব আমাদের আঁকা।"
+  },
+  "media": []
+}

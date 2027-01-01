@@ -44,7 +44,7 @@ export function wholeWay(wishes: Wishes, top: Node[] = []): void {
     ...top, make('div', { class: 'line' }, line, list), ...share,
     h('What this is'),
     p('This is how Ganga came down to us and where she goes, drawn as one film. You move it: pull down and she takes you along, touch and she stops, pull up and it goes back. Where one place is shown at several times, choose a time: she takes you there, its story plays, and you come back to today.'),
-    p('So far it goes from heaven down the plain, past Prayag, Kashi and Patna, to Durga Puja in Bengal. The rest of the way to the sea, with all its people and times, is still being made.'),
+    p('So far it goes from heaven down the plain, past Prayag, Kashi and Patna, to Durga Puja and Kali Puja in Bengal. The rest of the way to the sea, with all its people and times, is still being made.'),
     ...kinds(),
     h('What is drawn, and what is told'),
     p('Every picture here is drawn by us, and your phone paints it as you watch. What the texts say, and what is only our picture, stands with each moment: touch the screen, then the name below.'),

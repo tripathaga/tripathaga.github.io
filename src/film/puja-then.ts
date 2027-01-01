@@ -13,10 +13,10 @@ import { touchable, type Moving } from './things.ts';
 import { channel } from './puja.ts';
 
 /** The old stories of Durga Puja: the two daughters of the Mountain, and the king and the merchant who made the first image of river earth; and the boats of 1803. `s` is the second of the whole film. */
-const fade = (a: readonly Rgb[], b: readonly Rgb[], t: number): Rgb[] => a.map((c, i) => blend(c, b[i]!, t));
-const petals = (p: Painter, time: number, n: number, much: number, c: readonly string[] = ['#ffd27a', '#ff9a6a', '#ffffff']): void => { for (let i = 0; i < n; i++) { const u = (hash(i, 3) + time * (0.05 + hash(i, 4) * 0.05)) % 1; p.glow(195 + (hash(i, 5) - 0.5) * p.wide * 2 + Math.sin(time + i) * 24, -20 + u * 820, 6 + hash(i, 6) * 5, c[i % c.length]!, much * Math.sin(u * 3.14), 0.7); } };
+export const fade = (a: readonly Rgb[], b: readonly Rgb[], t: number): Rgb[] => a.map((c, i) => blend(c, b[i]!, t));
+export const petals = (p: Painter, time: number, n: number, much: number, c: readonly string[] = ['#ffd27a', '#ff9a6a', '#ffffff']): void => { for (let i = 0; i < n; i++) { const u = (hash(i, 3) + time * (0.05 + hash(i, 4) * 0.05)) % 1; p.glow(195 + (hash(i, 5) - 0.5) * p.wide * 2 + Math.sin(time + i) * 24, -20 + u * 820, 6 + hash(i, 6) * 5, c[i % c.length]!, much * Math.sin(u * 3.14), 0.7); } };
 /** The ground before the Mountain’s home, and his peaks behind it. */
-function heights(p: Painter, m: Moving, v: View, sky: readonly Rgb[], fog: Rgb, much: number, ground: readonly Rgb[]): void {
+export function heights(p: Painter, m: Moving, v: View, sky: readonly Rgb[], fog: Rgb, much: number, ground: readonly Rgb[]): void {
   const { time, look } = m; p.sky(sky, [0.18, 0.36, 0.5]); clouds(p, 80, time, look, ['#ffffff', '#fff0d4'], 0.3); p.plate('peaks', { x: -look * 30 - v.aside * 0.06, y: v.level - 500, sx: 1, sy: 1 }, { fog: [fog, much] }); p.glow(195, v.level - 6, 420, '#' + fog.map((x) => Math.round(x * 255).toString(16).padStart(2, '0')).join(''), 0.5, 0.24, undefined, 0);
   level(p, v, 'meadow', ground, undefined, undefined, { near: 0.4 }); horizon(p, v, fog);
 }

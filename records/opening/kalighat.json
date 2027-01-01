@@ -1,0 +1,196 @@
+{
+  "id": "kalighat",
+  "kind": "event",
+  "at": 1634,
+  "from": 1627,
+  "said": [
+    1634,
+    1637.6
+  ],
+  "name": {
+    "en": "Kalighat",
+    "bn": "কালীঘাট"
+  },
+  "line": {
+    "en": "Then she found another way. This is what is left of her here.",
+    "bn": "তারপর তিনি অন্য পথ নিলেন। এখানে পড়ে আছে এইটুকু।"
+  },
+  "lines": [
+    {
+      "said": [
+        1628.6,
+        1632.8
+      ],
+      "line": {
+        "en": "Ganga once flowed here, past Kali’s old temple, Kalighat.",
+        "bn": "একদিন গঙ্গা বইতেন এখান দিয়ে, কালীঘাটের মন্দির ছুঁয়ে।"
+      }
+    },
+    {
+      "said": [
+        1638.2,
+        1642.2
+      ],
+      "line": {
+        "en": "A black drain, with pillars of the metro in its bed. Still it is called Adi Ganga, the first.",
+        "bn": "কালো নালা, বুকে মেট্রোর থাম। তবু নাম আদিগঙ্গা।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "temple",
+      "kind": "tradition",
+      "name": {
+        "en": "Kalighat",
+        "bn": "কালীঘাট"
+      },
+      "says": {
+        "en": "Toes of the goddess Sati fell here, it is told. That is a story of its own, for later.",
+        "bn": "সতীর পায়ের আঙুল পড়েছিল এখানে, বলা হয়। সে আলাদা গল্প, পরে হবে।"
+      }
+    },
+    {
+      "id": "boats",
+      "name": {
+        "en": "Boats on the old river",
+        "bn": "পুরনো নদীর নৌকো"
+      },
+      "says": {
+        "en": "We drew them. We know of no picture from that time.",
+        "bn": "আমাদের আঁকা। সে সময়ের ছবি আমাদের জানা নেই।"
+      }
+    },
+    {
+      "id": "drain",
+      "kind": "history",
+      "name": {
+        "en": "Adi Ganga today",
+        "bn": "আজকের আদিগঙ্গা"
+      },
+      "says": {
+        "en": "57 drains run into it. In most places nothing can breathe in the water any more.",
+        "bn": "৫৭টা নালা এসে পড়েছে এতে। বেশির ভাগ জায়গায় জলে আর অক্সিজেনই নেই।"
+      }
+    },
+    {
+      "id": "pillars",
+      "kind": "history",
+      "name": {
+        "en": "The pillars",
+        "bn": "থাম"
+      },
+      "says": {
+        "en": "About 300 of them rise from the middle of the channel and carry the metro railway.",
+        "bn": "খাতের মাঝখান থেকে উঠেছে শ’তিনেক থাম, মাথায় মেট্রো রেল।"
+      }
+    },
+    {
+      "id": "crowd",
+      "name": {
+        "en": "The people",
+        "bn": "মানুষজন"
+      },
+      "says": {
+        "en": "We drew them before the temple, as on the night of Kali Puja.",
+        "bn": "মন্দিরের সামনে, কালীপুজোর রাতে যেমন হয়, এঁকেছি আমরা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Ghat means the steps at a river. The temple that stands here today was finished in 1809, but the place is older, and its name keeps the memory of the water.",
+      "The main stream of Ganga once went south past it to the sea, about 75 kilometres. Around 1750 a canal near Sankrail let most of the water go west, by the way the Hooghly takes today. In the 1770s an Englishman, William Tolly, dug out 15 kilometres for boats. Since then the city has poured its waste into it.",
+      "William Ward tells that about 4,000 people came to Kalighat at the festivals of Shyama and Durga in his time."
+    ],
+    "bn": [
+      "ঘাট মানে নদীতে নামার সিঁড়ি। আজকের মন্দিরটা শেষ হয় ১৮০৯-এ, জায়গাটা আরও পুরনো। নামটুকুতে জলের কথা রয়ে গেছে।",
+      "গঙ্গার মূল স্রোত একদিন এর পাশ দিয়ে দক্ষিণে সাগরে যেত, প্রায় ৭৫ কিলোমিটার। ১৭৫০ নাগাদ সাঁকরাইলের কাছে একটা খাল কাটা হলে বেশির ভাগ জল চলে যায় পশ্চিমে, আজকের হুগলির পথে। ১৭৭০-এর দশকে উইলিয়াম টলি নামে এক ইংরেজ নৌকো চলার জন্য ১৫ কিলোমিটার কাটিয়ে নেন। তারপর থেকে শহর তার নোংরা ঢেলে চলেছে এখানে।",
+      "ওয়ার্ডের সময়ে শ্যামা আর দুর্গার উৎসবে কালীঘাটে আসতেন হাজার চারেক মানুষ।"
+    ]
+  },
+  "withoutHer": "The temple stands on what was her bank.",
+  "place": {
+    "world": "earth",
+    "lat": 22.52,
+    "lon": 88.342
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "kali",
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "Adi Ganga was the old channel of the river, about 75 km long, past the Kalighat temple. Tolly had 15 km dredged in the 1770s. Around 1750 a canal led most of the water west. Today it is a sewer under garbage: 57 drains run into it, and some 300 pillars of the metro stand in it.",
+        "bn": "আদিগঙ্গা নদীর পুরনো খাত, প্রায় ৭৫ কিমি, কালীঘাট মন্দিরের পাশ দিয়ে। ১৭৭০-এর দশকে টলি ১৫ কিমি কাটান। ১৭৫০ নাগাদ এক খালে বেশির ভাগ জল পশ্চিমে চলে যায়। আজ আবর্জনায় ঢাকা নর্দমা: ৫৭টা নালা এসে পড়ে, মাঝে মেট্রোর শ’তিনেক থাম।"
+      },
+      "source": {
+        "id": "dialogue-adi-ganga",
+        "ref": {
+          "en": "Dialogue Earth, “Adi Ganga disappears”",
+          "bn": "Dialogue Earth, আদিগঙ্গা নিয়ে লেখা"
+        },
+        "url": "https://dialogue.earth/en/pollution/adi-ganga-disappears/"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "Toes of Sati’s right foot fell at Kalighat, where Ganga then flowed.",
+        "bn": "সতীর ডান পায়ের আঙুল পড়েছিল কালীঘাটে, গঙ্গা তখন সেখান দিয়েই বইতেন।"
+      },
+      "source": {
+        "id": "mitra-debdebi",
+        "ref": {
+          "en": "Sudhirkumar Mitra, Deb-debir Katha o Kahini, on Kalighat",
+          "bn": "সুধীরকুমার মিত্র, দেব-দেবীর কথা ও কাহিনী, কালীঘাট প্রসঙ্গে"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.455627"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The present temple was completed in 1809.",
+        "bn": "এখনকার মন্দির শেষ হয় ১৮০৯-এ।"
+      },
+      "source": {
+        "id": "wikipedia-kalighat",
+        "ref": {
+          "en": "Wikipedia, “Kalighat Kali Temple”",
+          "bn": "উইকিপিডিয়া, “Kalighat Kali Temple”"
+        },
+        "url": "https://en.wikipedia.org/wiki/Kalighat_Temple"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "Kali of Kalighat is a black stone with a face. At the Shyama and Durga festivals some 4,000 people come.",
+        "bn": "কালীঘাটের কালী কালো পাথর, তাতে মুখ বসানো। শ্যামা আর দুর্গার উৎসবে হাজার চারেক লোক আসেন।"
+      },
+      "source": {
+        "id": "ward-1815",
+        "ref": {
+          "en": "William Ward, A View of the History, Literature, and Religion of the Hindoos, second edition, volume 2, Serampore 1815, page 125",
+          "bn": "William Ward, A View of the History, Literature, and Religion of the Hindoos, দ্বিতীয় সংস্করণ, দ্বিতীয় খণ্ড, শ্রীরামপুর ১৮১৫, ১২৫ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.217398/page/n219"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "When exactly Ganga left this bed. We read of a canal around 1750, and not in a document of that time.",
+    "bn": "গঙ্গা ঠিক কবে এই খাত ছাড়লেন। ১৭৫০ নাগাদ একটা খালের কথা পড়েছি, তবে সে সময়ের নথিতে নয়।"
+  },
+  "ours": {
+    "en": "How wide she was, the boats and the far bank. Today’s temple stands in both pictures, though it is younger than the river that we show beside it.",
+    "bn": "কত চওড়া ছিলেন, নৌকো, ওপার, সব আমাদের আঁকা। দুই ছবিতেই আজকের মন্দির, যদিও পাশে আঁকা নদীটা তার চেয়ে পুরনো।"
+  },
+  "media": []
+}

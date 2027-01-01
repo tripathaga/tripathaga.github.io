@@ -5,17 +5,17 @@ import type { Plate } from './plates.ts';
 /** The still drawings of Durga Puja: the two sisters and their home, the king and the merchant, the image from straw to paint, and those who bring her and see her off. */
 const GOLD = '#ffd684', INK = '#2a1018';
 
-type Arms = readonly [readonly P[], readonly P[]];
+export type Arms = readonly [readonly P[], readonly P[]];
 const both = (...p: P[]): Arms => [p.map(([x, y]): P => [-x, y]), p];
 const ARMS = {
   down: both([30, -160], [41, -128], [35, -98]), pray: both([30, -160], [42, -130], [3, -138]), open: both([30, -160], [58, -138], [86, -158]), up: both([28, -162], [50, -194], [38, -236]), hold: both([30, -160], [44, -126], [12, -114]),
   ask: [[[-30, -160], [-42, -128], [-10, -138]], [[30, -160], [58, -144], [90, -166]]], wave: [[[-30, -160], [-41, -128], [-35, -98]], [[30, -162], [56, -186], [66, -226]]], cheek: [[[-30, -160], [-46, -140], [-16, -174]], [[30, -160], [41, -126], [0, -116]]],
 } as const satisfies Record<string, Arms>;
-interface Look { skin: string; cloth: string; dark: string; light: string; rim?: string; sari?: boolean; arms: keyof typeof ARMS; hair?: 'bun' | 'long' | 'knot' | 'crown' | 'short' | 'turban' | 'veil' | 'locks'; hairy?: string; beard?: string; shawl?: string; gold?: boolean; low?: boolean; bare?: boolean }
+export interface Look { skin: string; cloth: string; dark: string; light: string; rim?: string; sari?: boolean; arms: keyof typeof ARMS | Arms; hair?: 'bun' | 'long' | 'knot' | 'crown' | 'short' | 'turban' | 'veil' | 'locks'; hairy?: string; beard?: string; shawl?: string; gold?: boolean; low?: boolean; bare?: boolean }
 
 /** Somebody who stands and looks at the visitor, feet at 0,0, about 210 units tall. */
-const who = (o: Look) => (b: Brush): void => {
-  const { g } = b, rim = o.rim ?? '#ffe6b4', hair = o.hairy ?? '#1e0e16', arms = ARMS[o.arms];
+export const who = (o: Look) => (b: Brush): void => {
+  const { g } = b, rim = o.rim ?? '#ffe6b4', hair = o.hairy ?? '#1e0e16', arms = typeof o.arms === 'string' ? ARMS[o.arms] : o.arms;
   const limbs = (c: string) => { for (const a of arms) { b.taper(a, [13, 10, 6], c); oval(b, a[2]![0], a[2]![1], 4.4, 4.8, c); } };
   const skirt = (c: string | CanvasGradient) => { if (o.sari) soft(b, c, [-19, -118], [-34, -92, -33, -50, -40, 0], [-20, 6, 20, 6, 40, 0], [33, -50, 34, -92, 19, -118]); else soft(b, c, [-20, -116], [-33, -76, -34, -44, -30, -16], [-20, -6, -6, -12, 0, -28], [6, -12, 20, -6, 30, -16], [34, -44, 33, -76, 20, -116]); };
   const trunk = (c: string) => { const w = o.sari ? 30 : 35; soft(b, c, [-w, -160], [-26, -172, -12, -172, -6, -177], [-2, -179, 2, -179, 6, -177], [12, -172, 26, -172, w, -160], [w - 5, -140, 22, -130, 20, -112], [6, -108, -6, -108, -20, -112], [-22, -130, 5 - w, -140, -w, -160]); };

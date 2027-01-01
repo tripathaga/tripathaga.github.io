@@ -48,7 +48,8 @@ export const NEEDS: readonly PlateName[] = ['foot', 'shell', 'crack', 'vimana', 
   'bay', 'raja', 'rajaPlain', 'asks', 'mother', 'buyer', 'keeper', 'loom', 'talkers', 'embrace', 'arch', 'emperor', 'courtiers', 'reciter', 'pair', 'doors',
   'buddha', 'buddhaReach', 'monks', 'nun', 'cottage', 'stakes', 'tower', 'labour', 'ashoka', 'ashokaLifts', 'ashokaParts', 'bodhi', 'branch', 'vase', 'ship', 'rack', 'climber', 'store', 'patela', 'drum', 'keepers', 'cane', 'lifts', 'liftsRed', 'liftsGold', 'skyline', 'roofs',
   'rock', 'blocks', 'carving', 'bearers', 'palmTrees', 'nouka', 'bhagiLooks', 'bhagiPrays', 'padma', 'sluice', 'bangla',
-  'kash', 'clay', 'puja', 'himavat', 'mena', 'gangaGirl', 'umaGirl', 'shiva', 'uma', 'menaAsks', 'children', 'lashed', 'suratha', 'samadhi', 'medhas', 'rides', 'buffalo', 'durga', 'eyes', 'earthen', 'surathaPrays', 'samadhiPrays', 'mansion', 'protima', 'strawed', 'clayed', 'potter', 'pandal', 'lampstand', 'boron', 'crane', 'frame'];
+  'kash', 'clay', 'puja', 'himavat', 'mena', 'gangaGirl', 'umaGirl', 'shiva', 'uma', 'menaAsks', 'children', 'lashed', 'suratha', 'samadhi', 'medhas', 'rides', 'buffalo', 'durga', 'eyes', 'earthen', 'surathaPrays', 'samadhiPrays', 'mansion', 'protima', 'strawed', 'clayed', 'potter', 'pandal', 'lampstand', 'boron', 'crane', 'frame',
+  'lamplit', 'kalika', 'golden', 'asuras', 'kaliWild', 'lies', 'kaliAlone', 'pot', 'scholar', 'scholarMakes', 'plasterer', 'kaliClay', 'liesClay', 'kali', 'clerk', 'page', 'bajra', 'singer', 'prasad', 'girl', 'prasadPrays', 'trolley', 'kalighat', 'hall', 'kaliQuiet'];
 
 /** Going to another time: from where, how far on, and whether it is back. The film itself already stands where it goes. */
 export interface Trip { from: number; t: number; back: boolean }
@@ -115,7 +116,10 @@ const WAY: readonly { to: number; over: number; draw: (p: Painter, m: Moving) =>
   { to: 1096, over: 1.2, draw: then('turns') }, { to: 1118, over: 1.2, draw: then('bed') }, { to: 1134, over: 1.4, draw: then('gates') }, { to: 1150.6, over: 1.4, draw: then('bengal') },
   { to: 1171, over: 1.2, draw: then('autumn') }, { to: 1185.4, over: 1.3, draw: then('sisters') }, { to: 1197.2, over: 1.3, draw: then('taken') }, { to: 1210, over: 1.3, draw: then('kailasa') }, { to: 1220, over: 1.3, draw: then('asks') }, { to: 1233, over: 1.2, draw: then('comesHome') },
   { to: 1253.6, over: 1.3, draw: then('wood') }, { to: 1262, over: 1.2, draw: then('light') }, { to: 1275.2, over: 1.3, draw: then('slays') }, { to: 1299, over: 1.2, draw: then('sandbank') }, { to: 1320, over: 1.2, draw: then('regatta') },
-  { to: 1338.4, over: 1.3, draw: then('maker') }, { to: 1354, over: 1.3, draw: then('nine') }, { to: 1372, over: 1.3, draw: then('nights') }, { to: 1381.2, over: 1.3, draw: then('farewell') }, { to: 1391, over: 1.3, draw: then('into') }, { to: Infinity, over: 0, draw: then('after') },
+  { to: 1338.4, over: 1.3, draw: then('maker') }, { to: 1354, over: 1.3, draw: then('nine') }, { to: 1372, over: 1.3, draw: then('nights') }, { to: 1381.2, over: 1.3, draw: then('farewell') }, { to: 1391, over: 1.3, draw: then('into') }, { to: 1405, over: 1.3, draw: then('after') },
+  { to: 1424, over: 1.3, draw: then('wanes') }, { to: 1443.6, over: 1.3, draw: then('bathes') }, { to: 1457, over: 1.3, draw: then('fury') }, { to: 1473, over: 1.3, draw: then('blood') }, { to: 1491, over: 1.3, draw: then('dances') }, { to: 1504, over: 1.3, draw: then('scholar') }, { to: 1521.4, over: 1.3, draw: then('wall') },
+  { to: 1542, over: 1.3, draw: then('shapes') }, { to: 1557, over: 1.3, draw: then('ledger') }, { to: 1573.6, over: 1.3, draw: then('sings') }, { to: 1587.6, over: 1.3, draw: then('fence') }, { to: 1612, over: 1.3, draw: then('enters') }, { to: 1627, over: 1.3, draw: then('tall') }, { to: 1642.6, over: 1.3, draw: then('oldbed') },
+  { to: 1655.4, over: 1.3, draw: then('pyres') }, { to: Infinity, over: 0, draw: then('given') },
 ];
 
 /** One scene, with a camera of its own. What is seen from near is also touched there. */

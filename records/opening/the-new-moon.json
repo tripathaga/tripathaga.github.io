@@ -1,0 +1,164 @@
+{
+  "id": "the-new-moon",
+  "kind": "event",
+  "at": 1656.6,
+  "from": 1655.4,
+  "said": [
+    1656.6,
+    1660.6
+  ],
+  "name": {
+    "en": "The new Moon",
+    "bn": "নতুন চাঁদ"
+  },
+  "line": {
+    "en": "Then Kali too goes back into the river.",
+    "bn": "তারপর কালীও ফিরে যান গঙ্গায়।"
+  },
+  "lines": [
+    {
+      "said": [
+        1661.8,
+        1665.6
+      ],
+      "line": {
+        "en": "In the evening sky stands a thin new Moon.",
+        "bn": "সন্ধের আকাশে সরু এক ফালি নতুন চাঁদ।"
+      }
+    },
+    {
+      "said": [
+        1666.8,
+        1671.4
+      ],
+      "line": {
+        "en": "Here the journey rests for now. Bengal has more to tell.",
+        "bn": "আপাতত যাত্রা এখানেই থামল। বাংলার গল্প এখনও বাকি।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "image",
+      "kind": "history",
+      "name": {
+        "en": "Kali on her way",
+        "bn": "মায়ের বিদায়"
+      },
+      "says": {
+        "en": "Boro Ma is taken to the river some days after the puja, and let down only at high tide.",
+        "bn": "বড়মাকে গঙ্গায় নেওয়া হয় পুজোর ক’দিন পরে, নামানো হয় শুধু জোয়ারে।"
+      }
+    },
+    {
+      "id": "moon",
+      "name": {
+        "en": "The new Moon",
+        "bn": "নতুন চাঁদ"
+      },
+      "says": {
+        "en": "We drew it lit on the right, as it is when it grows.",
+        "bn": "ডান দিকে আলো, বাড়ন্ত চাঁদ যেমন হয়, তেমনই এঁকেছি।"
+      }
+    },
+    {
+      "id": "men",
+      "name": {
+        "en": "Those who bring her",
+        "bn": "যাঁরা নিয়ে এসেছেন"
+      },
+      "says": {
+        "en": "We drew them waist-deep in her.",
+        "bn": "কোমর-জলে দাঁড়িয়ে, আমাদের আঁকা।"
+      }
+    },
+    {
+      "id": "boats",
+      "name": {
+        "en": "Boats",
+        "bn": "নৌকো"
+      },
+      "says": {
+        "en": "We drew them, with lamps lit.",
+        "bn": "আলো জ্বেলে চলেছে, আমাদের আঁকা।"
+      }
+    },
+    {
+      "id": "flowers",
+      "name": {
+        "en": "Hibiscus and lamps",
+        "bn": "জবা আর প্রদীপ"
+      },
+      "says": {
+        "en": "We drew what floats away with her.",
+        "bn": "যা ভেসে যায়, এঁকেছি আমরা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "What came out of the river goes back into it, as with Durga. The first images of Kali were given to the water in the very night in which they were worshipped, the old story says. Now many wait a few days.",
+      "A day or two after the darkest night a thin Moon can be seen again, in the west, just after sunset.",
+      "The film goes on here, when the next part is ready."
+    ],
+    "bn": [
+      "নদী থেকে যা এসেছিল, নদীতেই ফেরে। দুর্গার বেলাতেও তা-ই। পুরনো গল্পে আছে, প্রথম দিকের কালী পুজোর রাতেই ভাসানো হত। এখন অনেক প্রতিমা ক’দিন থাকে।",
+      "সবচেয়ে অন্ধকার রাতের দু’-এক দিন পরে সূর্য ডুবলেই পশ্চিমে আবার দেখা যায় সরু চাঁদ।",
+      "পরের অংশ তৈরি হলে ছবি এখান থেকেই এগোবে।"
+    ]
+  },
+  "withoutHer": "The image comes from her clay and goes back into her water.",
+  "place": {
+    "world": "earth",
+    "lat": 22.89,
+    "lon": 88.4
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "kali",
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "Boro Ma of Naihati is immersed in Ganga some days after the puja, at high tide. Her jewellery is taken off first.",
+        "bn": "পুজোর ক’দিন পরে জোয়ারের সময় নৈহাটির বড়মাকে গঙ্গায় ভাসানো হয়। আগে খুলে রাখা হয় গয়না।"
+      },
+      "source": {
+        "id": "telegraph-boroma",
+        "ref": {
+          "en": "My Kolkata, The Telegraph, “Naihati’s Boro Maa Kali”",
+          "bn": "My Kolkata, The Telegraph, নৈহাটির বড়মা নিয়ে লেখা"
+        },
+        "url": "https://obeta.ttef.in/my-kolkata/places/naihatis-boro-maa-kali-where-grandeur-meets-devotion/cid/1837252"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "Ward writes of images of Kali that were made, worshipped and destroyed in one night.",
+        "bn": "ওয়ার্ড লিখেছেন এমন কালীমূর্তির কথা, যা এক রাতেই গড়া, পূজিত আর বিসর্জিত।"
+      },
+      "source": {
+        "id": "ward-1815",
+        "ref": {
+          "en": "William Ward, A View of the History, Literature, and Religion of the Hindoos, second edition, volume 2, Serampore 1815, page 122",
+          "bn": "William Ward, A View of the History, Literature, and Religion of the Hindoos, দ্বিতীয় সংস্করণ, দ্বিতীয় খণ্ড, শ্রীরামপুর ১৮১৫, ১২২ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.217398/page/n216"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How many images of Kali go into her each year. We found no count.",
+    "bn": "ফি বছর কত কালীপ্রতিমা গঙ্গায় যায়। কোনও হিসেব পাইনি।"
+  },
+  "ours": {
+    "en": "The evening, the faces and the Moon. In truth the days between the puja and the immersion differ from image to image.",
+    "bn": "সন্ধে, মুখ, চাঁদ আমাদের আঁকা। পুজো আর ভাসানের মাঝে ক’দিন, তা এক এক প্রতিমার এক এক রকম।"
+  },
+  "media": []
+}

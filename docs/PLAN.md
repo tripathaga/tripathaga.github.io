@@ -1,6 +1,6 @@
 # Plan
 
-Last updated 2027-01-01. **Status: on 2026-12-29 the owner chose a film that the visitor moves, and on 2027-01-01 had its opening, F1, built, put live and approved it: "its good now bro", "this vibe only". The film is now the whole site. F2, from the chariot to Haridwar, was published and approved the same day: "Man I love thissss". F3, down the plain to Sita's crossing, with its corrections and the choice of yugas, was approved the same day: "Yes, this is the way", and with it the go for the rest of the journey, in more than one thread. F4, Prayag, and the new background sound of the whole film were approved the same day. F5, Kashi, was approved the same day: "The Kashi looks good now". F6, Patna, is published the same day, and the owner gave the word to go on with the short stretch after it. F7, that stretch, from Jahnu's rock to where she parts, was approved the same day: "Looks cool bro", with the word to start Bengal in a new thread. F8, Durga Puja, the first stretch of Bengal, was approved the same day: "Yes, looks cool". Next, on the owner's word, is Kali Puja, in a new thread.** Where [The film](#the-film) and an older part of this page differ, the film holds.
+Last updated 2027-01-01. **Status: on 2026-12-29 the owner chose a film that the visitor moves, and on 2027-01-01 had its opening, F1, built, put live and approved it: "its good now bro", "this vibe only". The film is now the whole site. F2, from the chariot to Haridwar, was published and approved the same day: "Man I love thissss". F3, down the plain to Sita's crossing, with its corrections and the choice of yugas, was approved the same day: "Yes, this is the way", and with it the go for the rest of the journey, in more than one thread. F4, Prayag, and the new background sound of the whole film were approved the same day. F5, Kashi, was approved the same day: "The Kashi looks good now". F6, Patna, is published the same day, and the owner gave the word to go on with the short stretch after it. F7, that stretch, from Jahnu's rock to where she parts, was approved the same day: "Looks cool bro", with the word to start Bengal in a new thread. F8, Durga Puja, the first stretch of Bengal, was approved the same day: "Yes, looks cool". F9, Kali Puja, made on the owner's word ("Kalipuja bro now"), is published the same day and waits for their verdict.** Where [The film](#the-film) and an older part of this page differ, the film holds.
 
 | Milestone | What you can open on your phone | Status |
 |---|---|---|
@@ -14,7 +14,8 @@ Last updated 2027-01-01. **Status: on 2026-12-29 the owner chose a film that the
 | F6. The film: Patna | On from Kashi, the Buddha crosses her, Ashoka sends his daughter and a branch of the great tree down her, the opium boats, and Chhath from evening to sunrise | Published 2027-01-01. Asked whether Patna is good or what comes next, the owner answered "Do the short stretch" (spelling mended), and said nothing on Patna itself ([record](#f6-record)) |
 | F7. The film: where she parts | Jahnu's rock at Sultanganj, the people who carry her water to Deoghar, the sage Padma whom she followed by mistake, how her great stream went to the east, Farakka, and the first evening of Bengal | Published and **approved 2027-01-01** ([record](#f7-record)) |
 | F8. The film: Durga Puja | Autumn and the clay, the two sisters Ganga and Uma, King Suratha and the merchant, 1803 as a missionary saw it, and today: the eyes, the nine plants, the nights, and the farewell in the river | Published and **approved 2027-01-01** ([record](#f8-record)) |
-| F9 and on. The rest of the film | From Durga Puja to the sea, in the same style, one stretch per thread. Bengal gets several ([what the owner wants there](#bengal-in-the-film)) | Go for the whole way given 2027-01-01. Each stretch starts on the owner's word |
+| F9. The film: Kali Puja | The Moon that thins away and the fourteen lamps, how Kali stepped out of Parvati beside Ganga, her first image in Bengal, Ramprasad of Halisahar, and today: Boro Ma of Naihati, Kalighat on Ganga's old bed, the burning ground, and the farewell | Published 2027-01-01, **waiting for the owner** ([record](#f9-record)) |
+| F10 and on. The rest of the film | From Kali Puja to the sea, in the same style, one stretch per thread. Bengal gets several ([what the owner wants there](#bengal-in-the-film)) | Go for the whole way given 2027-01-01. Each stretch starts on the owner's word |
 | M2. The whole journey | From Vamana's toe to Gangasagar and below | Not started |
 | M3. The time slider | Three stretches of time, the changing land, Kali's sky | Not started |
 | M4. The scriptures along her | Ramayana, Mahabharata, Bhagavatam, the Puranas' tirthas, and the saints | Not started |
@@ -293,18 +294,47 @@ Approved by the owner the same day: "Yes, looks cool. Kalipuja bro now".
 
 **Left out for now**, and to be told: Rama's autumn worship as a story of its own, the kumari puja at Belur, the great old houses of Kolkata, earth from the thresholds of brothels in the clay, Lakshmi Puja, the boats of Taki on the Ichamati, and Durga Puja in Bangladesh.
 
+### F9 record
+
+Bengal's second stretch: Kali Puja. It is 266 seconds long; the film is now 1,672 seconds, almost 28 minutes, with 71 moments. It starts today, goes back to three old times, and comes back to today. Times there: long ago (Kali, 67 seconds), Kali yuga about 450 years ago (the first image, 51 seconds), Kali yuga about 280 years ago (Ramprasad, 70 seconds), and Kali yuga today. The scenes were chosen by us.
+
+**What the checking changed**
+
+- Her connection with Ganga is in the scripture itself: Parvati comes to bathe in Ganga (Markandeya Purana, Durga Saptashati 5), and Kali's story starts there.
+- That Kali puts out her tongue because she stands on Shiva is told in Bengal, and Ward wrote it down in 1815. The Purana does not have it. The film marks it as tradition.
+- The dates of Krishnananda Agamavagisha differ by more than a hundred years. "About 450 years ago" is one of them, and the record says so.
+- That Ramprasad went into Ganga with the image and died is a story handed down. Banglapedia calls it a folk story. So does the record.
+
+**Verified, and how**
+
+- The Purana, the Saptashati, Ward, Thompson and Spencer, and the Bengali life of Ramprasad: on page images. Mitra's book: only in its machine-read text. The web pages: through a tool that summarises, as `docs/SOURCES.md` says for each.
+- That the pictures move, that no words lie over others in both languages and three sizes, and that everything can be reached by keyboard: by browser tests.
+- That nothing pops in: by measuring the picture in small steps from second 1,402 to 1,672, and by frames at 390x844, 360x800, 800x360, 720x405 and 1440x900.
+- Loudness, by recording seconds 1,400 to 1,672 without a loudspeaker: the highest peak is 0.53 of 1.
+- Drawing calls: 40 to 255 in one picture at twelve chosen seconds.
+
+**Not verified**
+
+- How smooth it is on the Galaxy F16, and how it sounds.
+- The new Bengali has been read by no one but its writer.
+- How the yard of Keoratala looks on that night: our drawing is not the real place. For its Kali, with two arms and the Doms as priests, there is one source only, a blog.
+- When exactly Ganga left the old bed at Kalighat. We read of a canal around 1750, not in a document of that time.
+- Ramprasad's years. Writers differ.
+
+**Left out for now**, and to be told: Sati and the places where her body fell, Kalighat among them; the goats given at Kalighat; Kali and the robbers of Bengal; Bamakhepa at Tarapith, which is not on Ganga; Jagaddhatri Puja at Chandannagar.
+
 ### Bengal in the film
 
 On 2027-01-01 the owner wrote: "also Durga Puja, Kali Puja, Sri Ram Krishna, Bengal stories, man. If you know what I mean." Read as: Bengal as it is lived and loved beside her, not only what old texts say. These are examples of the core, not the list. Our proposal to them was several stretches, so that nothing is rushed:
 
 - **Durga Puja:** made, see [F8](#f8-record). Clay from her bank becomes the face of the goddess, and on Dashami the image goes back into her.
-- **Kali Puja:** the night of the new Moon, and the ghats of Kali.
+- **Kali Puja:** made, see [F9](#f9-record). Kali, her first image, Ramprasad, and the night of the new Moon today.
 - **Sri Ramakrishna** at Dakshineswar, with Rani Rashmoni and Sarada Devi.
-- **Bengal's own stories:** Chaitanya at Nabadwip and Halisahar, Ramprasad and his songs, the boatmen's songs, Behula's raft.
+- **Bengal's own stories:** Chaitanya at Nabadwip and Halisahar, the boatmen's songs, Behula's raft.
 
 An order proposed to the owner on 2027-01-01, not yet answered: Kali Puja with Ramprasad; Nabadwip, Katwa and Halisahar with Chaitanya; Dakshineswar and Belur with Rashmoni, Ramakrishna and Sarada; the river's own people (Behula, boatmen, hilsa, lost land); the hard history of the Hooghly (Plassey, the European towns, widow burning, the ships of workers); Ganga Sagar.
 
-Except for Durga Puja, none of these has been checked against a source yet. Where a story does not belong to Ganga herself but to another water, as may be so with Behula, the film has to say so.
+Except for Durga Puja and Kali Puja, none of these has been checked against a source yet. Where a story does not belong to Ganga herself but to another water, as may be so with Behula, the film has to say so.
 
 ### Corrections after F3
 

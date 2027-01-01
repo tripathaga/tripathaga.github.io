@@ -1,0 +1,165 @@
+{
+  "id": "every-drop-a-demon",
+  "kind": "event",
+  "at": 1450.6,
+  "from": 1443.6,
+  "said": [
+    1450.6,
+    1455
+  ],
+  "name": {
+    "en": "Every drop a demon",
+    "bn": "এক ফোঁটায় এক অসুর"
+  },
+  "line": {
+    "en": "Out of her brow springs Kali, with a sword and a garland of heads.",
+    "bn": "কপাল ফুঁড়ে বেরিয়ে এলেন কালী। হাতে খাঁড়া, গলায় মুণ্ডমালা।"
+  },
+  "lines": [
+    {
+      "said": [
+        1445.2,
+        1449.2
+      ],
+      "line": {
+        "en": "The demons march on the golden goddess. Her face turns black with anger.",
+        "bn": "অসুরেরা ধেয়ে এল সোনার দেবীর দিকে। রাগে তাঁর মুখ কালো হয়ে গেল।"
+      }
+    },
+    {
+      "said": [
+        1458.2,
+        1463.2
+      ],
+      "line": {
+        "en": "Then comes Raktabija. From every drop of his blood another like him stands up.",
+        "bn": "এবার এল রক্তবীজ। তার এক ফোঁটা রক্ত মাটিতে পড়লেই উঠে দাঁড়ায় আর একটা রক্তবীজ।"
+      }
+    },
+    {
+      "said": [
+        1466.4,
+        1471.6
+      ],
+      "line": {
+        "en": "Kali opens her mouth and lets no drop touch the ground. So he falls.",
+        "bn": "কালী মুখ মেলে দিলেন। এক ফোঁটাও মাটি ছুঁল না। রক্তবীজ মরল।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "goddess",
+      "kind": "shastra",
+      "name": {
+        "en": "Ambika",
+        "bn": "অম্বিকা"
+      },
+      "says": {
+        "en": "The goddess of light. Kali comes out of her forehead.",
+        "bn": "সেই আলোর দেবী। তাঁর কপাল থেকেই কালী।"
+      }
+    },
+    {
+      "id": "demons",
+      "kind": "shastra",
+      "name": {
+        "en": "The demons",
+        "bn": "অসুরের দল"
+      },
+      "says": {
+        "en": "Chanda and Munda lead them. Kali cuts off both their heads, and is called Chamunda.",
+        "bn": "সামনে চণ্ড আর মুণ্ড। দু’জনেরই মাথা কাটলেন কালী, তাই তাঁর নাম চামুণ্ডা।"
+      }
+    },
+    {
+      "id": "kali",
+      "kind": "shastra",
+      "name": {
+        "en": "Kali",
+        "bn": "কালী"
+      },
+      "says": {
+        "en": "Dark and terrible, with a lolling tongue. She fights for the gods.",
+        "bn": "কালো, ভয়ঙ্কর, জিভ লকলক করছে। দেবতাদের হয়ে লড়ছেন।"
+      }
+    },
+    {
+      "id": "raktabija",
+      "kind": "shastra",
+      "name": {
+        "en": "Raktabija",
+        "bn": "রক্তবীজ"
+      },
+      "says": {
+        "en": "The name means “whose seed is his blood”.",
+        "bn": "নামের মানে, রক্তই যার বীজ।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "In the same war Chanda and Munda come to seize the goddess by her hair. Her face grows dark as ink, and out of her frowning forehead comes Kali, with sword and noose, in a tiger’s skin, her tongue moving, her mouth wide.",
+      "Raktabija cannot be killed by wounding him, for each drop of blood that falls becomes a demon as strong as he. Soon they fill the world. Then the goddess says to Kali: open your mouth wide, and drink. She does, and he falls, without blood.",
+      "We tell a battle from an old text as it stands there. What it means, people have read in many ways."
+    ],
+    "bn": [
+      "সেই যুদ্ধেই চণ্ড আর মুণ্ড এল দেবীকে চুল ধরে টেনে নিয়ে যেতে। রাগে দেবীর মুখ কালির মতো কালো। ভুরু কোঁচকানো কপাল থেকে বেরোলেন কালী: হাতে খড়্গ আর পাশ, পরনে বাঘছাল, জিভ লকলক করছে, মস্ত হাঁ।",
+      "রক্তবীজকে অস্ত্র মেরে লাভ নেই। যত ফোঁটা রক্ত পড়ে, ততগুলো তারই মতো অসুর। দেখতে দেখতে জগৎ ভরে গেল। দেবী কালীকে বললেন, মুখটা বড় করে মেলো, সবটা পান করো। তা-ই হল। রক্তহীন রক্তবীজ লুটিয়ে পড়ল।",
+      "পুরনো শাস্ত্রের যুদ্ধ, যেমন আছে তেমনই বললাম। এর মানে নানা জনে নানা ভাবে করেছেন।"
+    ]
+  },
+  "withoutHer": "The war follows from Parvati’s bath in her; without that bath there is no Kali in this story.",
+  "place": {
+    "world": "unknown"
+  },
+  "time": {
+    "stretch": "before-kali"
+  },
+  "people": [
+    "kali",
+    "ambika",
+    "raktabija"
+  ],
+  "claims": [
+    {
+      "kind": "shastra",
+      "says": {
+        "en": "Ambika’s face becomes dark as ink with anger, and from her forehead comes Kali, with sword and noose and a staff topped by a skull, in a tiger’s skin, her tongue lolling.",
+        "bn": "রাগে অম্বিকার মুখ কালির মতো কালো হয়, কপাল থেকে বেরোন কালী: খড়্গ, পাশ আর নরকপাল-বসানো দণ্ড হাতে, বাঘছাল পরা, লোলজিহ্বা।"
+      },
+      "source": {
+        "id": "markandeya-1904",
+        "ref": {
+          "en": "Markandeya Purana 87.1 to 87.12, page 499 of F. E. Pargiter’s translation, Calcutta 1904",
+          "bn": "মার্কণ্ডেয় পুরাণ ৮৭.১ থেকে ৮৭.১২, এফ. ই. পার্জিটারের অনুবাদের (কলকাতা ১৯০৪) ৪৯৯ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.188841/page/n538"
+      }
+    },
+    {
+      "kind": "shastra",
+      "says": {
+        "en": "Whenever a drop of Raktabija’s blood falls to the ground, another demon of his kind rises. Kali is told to open her mouth and drink the drops.",
+        "bn": "রক্তবীজের রক্তের ফোঁটা মাটিতে পড়লেই তার মতো আর এক অসুর ওঠে। কালীকে বলা হয় মুখ মেলে রক্ত পান করতে।"
+      },
+      "source": {
+        "id": "markandeya-1904",
+        "ref": {
+          "en": "Markandeya Purana 88.39 to 88.59, pages 504 and 505 of F. E. Pargiter’s translation, Calcutta 1904",
+          "bn": "মার্কণ্ডেয় পুরাণ ৮৮.৩৯ থেকে ৮৮.৫৯, এফ. ই. পার্জিটারের অনুবাদের (কলকাতা ১৯০৪) ৫০৪ ও ৫০৫ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.188841/page/n543"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Where the battle was. The text speaks of a golden peak of the great mountain, but gives no place that can be found today.",
+    "bn": "যুদ্ধটা কোথায়। শাস্ত্রে মহাপর্বতের এক সোনার চূড়ার কথা আছে, আজকের কোনও জায়গার নাম নেই।"
+  },
+  "ours": {
+    "en": "The faces, the horns and the clubs are ours. We left out much of the war, and show the blood as small red lights. In the text other goddesses fight beside her. The garland of heads is how Bengal shows her; here the text speaks of a garland of skulls.",
+    "bn": "মুখ, শিং, গদা আমাদের আঁকা। যুদ্ধের অনেকটাই বাদ, রক্ত দেখিয়েছি ছোট ছোট লাল আলোয়। শাস্ত্রে আরও দেবীরা পাশে লড়েন। মুণ্ডমালা বাংলার কালীর সাজ, এখানে শাস্ত্রে আছে নরকপালের মালা।"
+  },
+  "media": []
+}
