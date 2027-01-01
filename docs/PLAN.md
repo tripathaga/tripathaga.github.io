@@ -9,7 +9,7 @@ Last updated 2027-01-01. **Status: on 2026-12-29 the owner chose a film that the
 | M1. Gomukh to Haridwar | One finger down the real river: 3 places, one drawn scene, one sound, one photo | Published 2026-12-29, **removed 2027-01-01** on the owner's word, because the film takes its place ([record](#m1-record)). It can be read at commit `2319337` |
 | F2. The film: from the chariot to Haridwar | Jahnu drinks her, Devprayag, the hands that lift you, and Haridwar with four times that a finger on the sky turns | Published and **approved 2027-01-01** ([record](#f2-record)) |
 | F3. The film: down the plain | A lamp from Haridwar, the wide river, Shantanu and Ganga, Hastinapura with three times, and Sita's crossing | Published, corrected and **approved 2027-01-01** ([record](#f3-record)) |
-| F4. The film: Prayag | The brown and the green water meet, Rama hears them, he and Sita fly home, King Harsha gives everything away, the city of tents, and the bath at dawn | Published 2027-01-01. **Waits for the owner's word** ([record](#f4-record)) |
+| F4. The film: Prayag | The brown and the green water meet, Rama hears them, he and Sita fly home, King Harsha gives everything away, the city of tents, and the bath at dawn | Published and **approved 2027-01-01** ([record](#f4-record)) |
 | F5 and on. The rest of the film | From Prayag to the sea, in the same style, one stretch per thread. Kashi is next | Go given 2027-01-01. Starts after the word on F4 |
 | M2. The whole journey | From Vamana's toe to Gangasagar and below | Not started |
 | M3. The time slider | Three stretches of time, the changing land, Kali's sky | Not started |
@@ -185,7 +185,9 @@ On 2027-01-01 the owner said that the background sound itself should change, and
 - Each part of the film has its own music (`MOODS` in `sound.ts`): its own instrument (plucked string, hammered strings, flute, bowl), its own notes, pace and pitch. The tune is made up as it goes, so it does not loop. It is silent where bells, the plough or the flood are to be heard. The choice of music is ours, and it is not a named raga.
 - Birds call at irregular times instead of in a loop.
 
-**Verified:** by recording all 507 seconds without a loudspeaker, that the voices stay below the limit and that the spectrum changes from scene to scene. By unit tests, that no voice goes on for a minute without a rest, that no two neighbouring parts have the same music, and that it is never silent. By a browser test, that the bell fetches nothing. **Not verified:** how it feels to an ear. Nobody here can listen.
+**Verified:** by recording all 507 seconds without a loudspeaker, that the voices stay below the limit and that the spectrum changes from scene to scene. By unit tests, that no voice goes on for a minute without a rest, that no two neighbouring parts have the same music, and that it is never silent. By a browser test, that the bell fetches nothing. Approved by the owner on 2027-01-01, after listening: "Yep, the sound looks good."
+
+**For the next stretch:** in `src/film/sound.ts`, add its parts to `MOODS` (up to which second, key, instrument, notes, seconds between notes, loudness), and carry the curves in `VOICES` on to the new end: `stream` for quick water, `laps` for the wide slow river. No voice may run for a minute without a rest. A unit test holds all this.
 
 ## What it tells
 
