@@ -1,0 +1,159 @@
+{
+  "id": "where-three-meet",
+  "kind": "place",
+  "at": 497,
+  "from": 487,
+  "said": [
+    493.8,
+    499.2
+  ],
+  "name": {
+    "en": "Where three meet",
+    "bn": "যেখানে তিন মেলে"
+  },
+  "line": {
+    "en": "A third river joins them here, people say, and nobody sees her: Sarasvati.",
+    "bn": "লোকে বলে, এখানে মেশে আরও এক নদী, যাকে দেখা যায় না: সরস্বতী।"
+  },
+  "lines": [
+    {
+      "said": [
+        488.8,
+        493.2
+      ],
+      "line": {
+        "en": "At dawn they go into the water where the rivers meet.",
+        "bn": "ভোরে সবাই মোহনার জলে নামে।"
+      }
+    },
+    {
+      "said": [
+        499.8,
+        505.6
+      ],
+      "line": {
+        "en": "Three go on as one, and she keeps her name: Ganga.",
+        "bn": "তিনে মিলে এক হয়ে চলে। নাম তাঁরই থাকে: গঙ্গা।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "pours",
+      "name": {
+        "en": "Water for the Sun",
+        "bn": "সূর্যকে জল"
+      },
+      "says": {
+        "en": "She lifts the river in a small pot and pours it back before the rising Sun. We drew her.",
+        "bn": "ছোট ঘটিতে নদীর জল তুলে উঠতি সূর্যের সামনে আবার নদীতেই ঢেলে দিচ্ছেন। ছবিটা আমাদের আঁকা।"
+      }
+    },
+    {
+      "id": "bathers",
+      "kind": "history",
+      "name": {
+        "en": "Those who bathe",
+        "bn": "যাঁরা স্নান করছেন"
+      },
+      "says": {
+        "en": "1,400 years ago too they came, from far away.",
+        "bn": "১৪০০ বছর আগেও দূর দূর দেশ থেকে মানুষ আসত।"
+      }
+    },
+    {
+      "id": "third",
+      "kind": "tradition",
+      "name": {
+        "en": "Sarasvati",
+        "bn": "সরস্বতী"
+      },
+      "says": {
+        "en": "She is said to flow under the earth. We drew her as light from below.",
+        "bn": "বলা হয়, মাটির তলা দিয়ে বয়ে আসেন। আমরা এঁকেছি তলা থেকে ওঠা আলো।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Two rivers can be seen here. A third, people say, comes to them from under the earth: the Sarasvati. So the place is called Triveni, the three streams.",
+      "People bathe where the three meet, and hope to be washed clean of what they have done wrong. The monk Xuanzang wrote of it 1,400 years ago: people came together here from far countries.",
+      "From here the three are one river. She is called Ganga, and goes on to the east, to Kashi."
+    ],
+    "bn": [
+      "এখানে দেখা যায় দুটো নদী। লোকে বলে, তৃতীয় জন আসেন মাটির তলা দিয়ে: সরস্বতী। তাই জায়গাটার নাম ত্রিবেণী, তিন ধারা।",
+      "তিন নদীর মোহনায় মানুষ স্নান করে, আর আশা করে সব পাপ ধুয়ে যাবে। হিউয়েন সাঙ ১৪০০ বছর আগেই লিখেছেন, দূর দূর দেশ থেকে মানুষ এখানে এসে জড়ো হয়।",
+      "এখান থেকে তিনে মিলে এক নদী। নাম গঙ্গা। এবার তিনি চলেছেন পুবে, কাশীর দিকে।"
+    ]
+  },
+  "withoutHer": "Here the other two come to her, and the one river that goes on is called Ganga.",
+  "place": {
+    "world": "earth",
+    "lat": 25.43,
+    "lon": 81.88
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "ganga",
+    "yamuna",
+    "sarasvati"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "The district’s page: the brown water of Ganga meets the green water of the Yamuna, and with them the Sarasvati of the old tales, who is not seen and is believed to flow under the earth.",
+        "bn": "জেলার পাতায় আছে: গঙ্গার ঘোলা জল মেশে যমুনার সবুজ জলে, সঙ্গে থাকেন পুরাণের সরস্বতী। তাঁকে দেখা যায় না, বিশ্বাস যে তিনি মাটির তলা দিয়ে বয়ে আসেন।"
+      },
+      "source": {
+        "id": "prayagraj-places",
+        "ref": {
+          "en": "District Prayagraj, Government of Uttar Pradesh, “Places of Interest”",
+          "bn": "প্রয়াগরাজ জেলা, উত্তরপ্রদেশ সরকার, “Places of Interest”"
+        },
+        "url": "https://prayagraj.nic.in/places-of-interest/"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "Xuanzang: people say that bathing in this water washes away all the stain of sin, and they come from far countries. He also writes that some came here to fast and to drown themselves. He tells it as a traveller, and so do we: nobody should follow them.",
+        "bn": "হিউয়েন সাঙ লিখেছেন, লোকে বলে এই জলে স্নান করলে সব পাপ ধুয়ে যায়, আর তারা আসে দূর দূর দেশ থেকে। এও লিখেছেন, কেউ কেউ এখানে উপোস করে জলে ডুবে মরতে আসত। তিনি পথিক হিসেবে যা দেখেছেন বলেছেন, আমরাও তাই বলছি। কেউ যেন তা না করে।"
+      },
+      "source": {
+        "id": "xuanzang-1884",
+        "ref": {
+          "en": "Si-Yu-Ki, Buddhist Records of the Western World, translated by Samuel Beal, London 1884, volume 1, page 234",
+          "bn": "হিউয়েন সাঙের ভ্রমণকথা সি-ইউ-কি, অনুবাদ স্যামুয়েল বিল, লন্ডন ১৮৮৪, প্রথম খণ্ড, পৃষ্ঠা ২৩৪"
+        },
+        "url": "https://archive.org/details/siyukibuddhistre01hsuoft/page/n367"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "The government’s paper on the Kumbh of 2025 also speaks of the unseen Sarasvati, and says that people bathe here to be cleansed of sins.",
+        "bn": "২০২৫-এর কুম্ভ নিয়ে সরকারি লেখাতেও অদেখা সরস্বতীর কথা আছে। আছে, পাপ থেকে শুদ্ধ হতে মানুষ এখানে স্নান করে।"
+      },
+      "source": {
+        "id": "pib-kumbh-2025",
+        "ref": {
+          "en": "Press Information Bureau, Government of India, 26 February 2025, “Mahakumbh 2025”",
+          "bn": "প্রেস ইনফরমেশন ব্যুরো, ভারত সরকার, ২৬ ফেব্রুয়ারি ২০২৫, “Mahakumbh 2025”"
+        },
+        "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/feb/doc2025226509201.pdf"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Whether a river ever flowed here under that name. The land shows two. We have not yet looked into the texts and studies on the Sarasvati.",
+    "bn": "এই নামে কোনও নদী এখানে সত্যিই বইত কি না। মাটিতে দেখা যায় দুটো। সরস্বতী নিয়ে শাস্ত্র আর গবেষণা আমরা এখনও খুঁজে দেখিনি।"
+  },
+  "ours": {
+    "en": "The woman with the pot, the others in the water, and the three threads of light.",
+    "bn": "ঘটি হাতে মহিলা, জলে দাঁড়ানো মানুষ, আর আলোর তিনটে ধারা আমাদের আঁকা।"
+  },
+  "media": []
+}

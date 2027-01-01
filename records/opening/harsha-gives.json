@@ -1,0 +1,270 @@
+{
+  "id": "harsha-gives",
+  "kind": "event",
+  "at": 459.6,
+  "from": 447.9,
+  "said": [
+    458.2,
+    463.6
+  ],
+  "name": {
+    "en": "The king who gave everything",
+    "bn": "যে রাজা সব দিয়ে দিলেন"
+  },
+  "line": {
+    "en": "At last he gives his crown, and begs an old garment from his sister.",
+    "bn": "শেষে মুকুটটাও দিয়ে, বোনের কাছে একটা পুরনো কাপড় চেয়ে নিলেন।"
+  },
+  "lines": [
+    {
+      "said": [
+        449,
+        453.2
+      ],
+      "line": {
+        "en": "Kali yuga, about 1,400 years ago. King Harsha calls people to this sand.",
+        "bn": "কলি যুগ, প্রায় ১৪০০ বছর আগে। রাজা হর্ষ এই বালির চরে লোক ডাকলেন।"
+      }
+    },
+    {
+      "said": [
+        453.6,
+        457.8
+      ],
+      "line": {
+        "en": "For 75 days he gives: to monks, to Brahmans, to the poor, to orphans.",
+        "bn": "৭৫ দিন ধরে তিনি দান করেন, ভিক্ষুদের, ব্রাহ্মণদের, গরিবদের, অনাথদের।"
+      }
+    },
+    {
+      "said": [
+        464,
+        468.6
+      ],
+      "line": {
+        "en": "A monk from China was his guest. That is how we know.",
+        "bn": "চিন থেকে আসা এক ভিক্ষু ছিলেন তাঁর অতিথি। তাঁর সূত্রেই আমরা জানি।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "harsha",
+      "kind": "history",
+      "name": {
+        "en": "Harsha",
+        "bn": "হর্ষ"
+      },
+      "says": {
+        "en": "King of much of north India. He did this every five years.",
+        "bn": "উত্তর ভারতের অনেকটা জুড়ে তাঁর রাজ্য। পাঁচ বছর পর পর এমন করতেন।"
+      }
+    },
+    {
+      "id": "xuanzang",
+      "kind": "history",
+      "name": {
+        "en": "Xuanzang",
+        "bn": "হিউয়েন সাঙ"
+      },
+      "says": {
+        "en": "He came from China to learn in the land of the Buddha.",
+        "bn": "বুদ্ধের দেশে শিখবেন বলে চিন থেকে এসেছিলেন।"
+      }
+    },
+    {
+      "id": "heap",
+      "kind": "history",
+      "name": {
+        "en": "The treasure",
+        "bn": "ধনরত্ন"
+      },
+      "says": {
+        "en": "Gold, silver, pearls, silk. Many scores of thatched halls were full of it.",
+        "bn": "সোনা, রুপো, মুক্তো, রেশম। খড়ের চালের কত ঘর তাতে ভরা ছিল।"
+      }
+    },
+    {
+      "id": "halls",
+      "kind": "history",
+      "name": {
+        "en": "Thatched halls",
+        "bn": "খড়ের ঘর"
+      },
+      "says": {
+        "en": "Built on the sand for these days only, to hold what was to be given.",
+        "bn": "শুধু এই কদিনের জন্য বালির উপর তৈরি, দানের জিনিস রাখতে।"
+      }
+    },
+    {
+      "id": "crowd",
+      "kind": "history",
+      "name": {
+        "en": "The people",
+        "bn": "মানুষ"
+      },
+      "says": {
+        "en": "500,000 had come, says the book: 5 lakh.",
+        "bn": "বইয়ে আছে, ৫ লাখ মানুষ এসেছিল।"
+      }
+    },
+    {
+      "id": "monkeys",
+      "kind": "history",
+      "name": {
+        "en": "Monkeys",
+        "bn": "বানর"
+      },
+      "says": {
+        "en": "Even they came to bathe here, Xuanzang writes.",
+        "bn": "হিউয়েন সাঙ লিখেছেন, ওরাও এখানে স্নান করতে আসত।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "King Harsha ruled much of north India. Every five years he came to the sand where the two rivers meet, and gave away what he had.",
+      "Xuanzang, a Buddhist monk who had come from China to learn, was his guest in about the year 644. On the first day they honoured an image of the Buddha, on the second the Sun, on the third Shiva. Then the gifts began, and went on for weeks: to monks, to Brahmans, to people from far away, to the poor and the orphans.",
+      "When the halls were empty, only the horses, elephants and weapons of the kingdom were left. Then Harsha gave his necklaces, his earrings and the jewel from his head. He begged an ordinary worn garment from his sister, put it on, and was glad. Now it is in a safe place, he said.",
+      "The other kings bought his jewels back from the people and returned them. After a few days he gave them away again."
+    ],
+    "bn": [
+      "উত্তর ভারতের অনেকটা জুড়ে ছিল রাজা হর্ষের রাজ্য। পাঁচ বছর পর পর তিনি দুই নদীর মোহনার এই চরে এসে নিজের যা আছে সব দিয়ে দিতেন।",
+      "হিউয়েন সাঙ চিন থেকে শিখতে আসা এক বৌদ্ধ ভিক্ষু। মোটামুটি ৬৪৪ সালে তিনি হর্ষের অতিথি। প্রথম দিন বুদ্ধের মূর্তির পুজো হল, দ্বিতীয় দিন সূর্যের, তৃতীয় দিন শিবের। তারপর শুরু হল দান, চলল সপ্তাহের পর সপ্তাহ: ভিক্ষুদের, ব্রাহ্মণদের, দূর থেকে আসা মানুষকে, গরিবদের, অনাথদের।",
+      "ঘরগুলো যখন খালি, বাকি শুধু রাজ্য রক্ষার ঘোড়া, হাতি আর অস্ত্র। তখন হর্ষ দিয়ে দিলেন গলার হার, কানের দুল, মাথার মণি। বোনের কাছে একটা সাধারণ পুরনো কাপড় চেয়ে পরলেন, আর ভারি খুশি হলেন। বললেন, এবার সব নিরাপদ জায়গায় রইল।",
+      "অন্য রাজারা লোকের কাছ থেকে তাঁর গয়না কিনে এনে ফেরত দিলেন। কদিন পরে তিনি আবার সব দিয়ে দিলেন।"
+    ]
+  },
+  "withoutHer": "He gave on the sand between Ganga and Yamuna because one gift there was held to be worth more than a thousand elsewhere.",
+  "place": {
+    "world": "earth",
+    "lat": 25.43,
+    "lon": 81.88
+  },
+  "time": {
+    "stretch": "years",
+    "from": "644",
+    "sure": "about"
+  },
+  "people": [
+    "harsha",
+    "xuanzang",
+    "ganga",
+    "yamuna"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "Between the two rivers lies the Arena of Charity. One small coin given there is held to be worth more than a thousand elsewhere. The king comes every five years, and gives for 75 days. This was the sixth time.",
+        "bn": "দুই নদীর মাঝে দানের মাঠ। সেখানে একটা ছোট মুদ্রা দিলে অন্য জায়গায় হাজারটা দেওয়ার চেয়ে বেশি ফল, এমন মনে করা হত। রাজা পাঁচ বছর পর পর এসে ৭৫ দিন দান করেন। এটা ছিল ষষ্ঠ বার।"
+      },
+      "source": {
+        "id": "huili-1914",
+        "ref": {
+          "en": "The Life of Hiuen-Tsiang, by his pupil Hwui Li, translated by Samuel Beal, London 1914, page 184",
+          "bn": "হিউয়েন সাঙের জীবনী, লেখক তাঁর শিষ্য হুই লি, অনুবাদ স্যামুয়েল বিল, লন্ডন ১৯১৪, পৃষ্ঠা ১৮৪"
+        },
+        "url": "https://archive.org/details/lifeofhiuentsian030569mbp/page/n237"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "Many scores of thatched halls held gold, silver and pearls. People had already come, about 500,000 (5 lakh), and with the king the rulers of eighteen kingdoms.",
+        "bn": "অনেকগুলো খড়ের ঘরে রাখা ছিল সোনা, রুপো, মুক্তো। আগেই এসে গিয়েছিল প্রায় ৫ লাখ মানুষ, আর রাজার সঙ্গে আঠারো রাজ্যের রাজা।"
+      },
+      "source": {
+        "id": "huili-1914",
+        "ref": {
+          "en": "The Life of Hiuen-Tsiang, by his pupil Hwui Li, translated by Samuel Beal, London 1914, page 185",
+          "bn": "হিউয়েন সাঙের জীবনী, লেখক তাঁর শিষ্য হুই লি, অনুবাদ স্যামুয়েল বিল, লন্ডন ১৯১৪, পৃষ্ঠা ১৮৫"
+        },
+        "url": "https://archive.org/details/lifeofhiuentsian030569mbp/page/n238"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "On three days they set up images of the Buddha, the Sun and Ishvara (Shiva). Gifts to monks, Brahmans, others and those from far away followed, and for a month to the poor and orphans. The wealth of five years was used up, except horses, elephants and arms.",
+        "bn": "তিন দিনে বসানো হল বুদ্ধ, সূর্য আর ঈশ্বরের (শিব) মূর্তি। তারপর দান: ভিক্ষু, ব্রাহ্মণ, অন্য মতের লোক, দূরের মানুষ, আর এক মাস ধরে গরিব ও অনাথ। ঘোড়া, হাতি আর অস্ত্র বাদে পাঁচ বছরের সব ধন ফুরোল।"
+      },
+      "source": {
+        "id": "huili-1914",
+        "ref": {
+          "en": "The Life of Hiuen-Tsiang, by his pupil Hwui Li, translated by Samuel Beal, London 1914, page 186",
+          "bn": "হিউয়েন সাঙের জীবনী, লেখক তাঁর শিষ্য হুই লি, অনুবাদ স্যামুয়েল বিল, লন্ডন ১৯১৪, পৃষ্ঠা ১৮৬"
+        },
+        "url": "https://archive.org/details/lifeofhiuentsian030569mbp/page/n239"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "He gave away his clothes, necklaces, earrings, bracelets and the jewel of his head. Then he begged an ordinary second-hand garment from his sister. The kings bought his jewels back for him, and he gave them away again.",
+        "bn": "পোশাক, হার, দুল, বালা আর মাথার মণি সব দিয়ে দিলেন। তারপর বোনের কাছে একটা সাধারণ পুরনো কাপড় চাইলেন। রাজারা গয়নাগুলো কিনে ফেরত দিলেন, তিনি আবার দিয়ে দিলেন।"
+      },
+      "source": {
+        "id": "huili-1914",
+        "ref": {
+          "en": "The Life of Hiuen-Tsiang, by his pupil Hwui Li, translated by Samuel Beal, London 1914, page 187",
+          "bn": "হিউয়েন সাঙের জীবনী, লেখক তাঁর শিষ্য হুই লি, অনুবাদ স্যামুয়েল বিল, লন্ডন ১৯১৪, পৃষ্ঠা ১৮৭"
+        },
+        "url": "https://archive.org/details/lifeofhiuentsian030569mbp/page/n240"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The gazetteer of 1911 puts it in 644, and says that the Buddha, Shiva and the Sun were honoured.",
+        "bn": "১৯১১ সালের গেজেটিয়ারে সালটা ৬৪৪। বুদ্ধ, শিব আর সূর্য, তিনজনেরই পুজো হয়েছিল।"
+      },
+      "source": {
+        "id": "allahabad-1911",
+        "ref": {
+          "en": "Allahabad: a Gazetteer, 1911, page 156",
+          "bn": "এলাহাবাদ গেজেটিয়ার, ১৯১১, পৃষ্ঠা ১৫৬"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.47985/page/n166"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "In his own book Xuanzang also writes of the charity on the sand, and that even monkeys and deer come to the river here and bathe.",
+        "bn": "হিউয়েন সাঙের নিজের বইতেও এই দানের কথা আছে। আরও আছে, বানর আর হরিণও নাকি এখানে নদীতে স্নান করতে আসে।"
+      },
+      "source": {
+        "id": "xuanzang-1884",
+        "ref": {
+          "en": "Si-Yu-Ki, Buddhist Records of the Western World, translated by Samuel Beal, London 1884, volume 1, pages 233 and 234",
+          "bn": "হিউয়েন সাঙের ভ্রমণকথা সি-ইউ-কি, অনুবাদ স্যামুয়েল বিল, লন্ডন ১৮৮৪, প্রথম খণ্ড, পৃষ্ঠা ২৩৩ ও ২৩৪"
+        },
+        "url": "https://archive.org/details/siyukibuddhistre01hsuoft/page/n366"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Whether the numbers are right. 500,000 is what his pupil wrote down in China. No Indian account of these days has been found by us. Nor is this said to be the beginning of today’s mela: the book does not say that people came to bathe together.",
+    "bn": "সংখ্যাগুলো ঠিক কি না। ৫ লাখ কথাটা চিনে বসে তাঁর শিষ্যের লেখা। এই দিনগুলোর কোনও ভারতীয় বিবরণ আমরা পাইনি। আজকের মেলার শুরু এখানেই, এমন কথাও বইয়ে নেই।"
+  },
+  "ours": {
+    "en": "The faces, the crowd, and that crown and treasure fly off by themselves. The book speaks of a jewel on his head, and we drew a crown.",
+    "bn": "মানুষের চেহারা, ভিড়, আর মুকুট ও ধনরত্নের নিজে নিজে উড়ে যাওয়া আমাদের কল্পনা। বইয়ে আছে মাথার মণি, আমরা এঁকেছি মুকুট।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "1,400 years ago",
+      "bn": "১৪০০ বছর আগে"
+    },
+    "go": {
+      "en": "To Kali yuga, about 1,400 years ago.",
+      "bn": "কলি যুগে, প্রায় ১৪০০ বছর আগে।"
+    }
+  }
+}

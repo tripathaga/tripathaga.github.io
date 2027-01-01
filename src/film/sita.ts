@@ -41,7 +41,7 @@ export function ferry(p: Painter, m: Moving): void {
   if (edge > left - 200) {
     for (let i = 0; i <= 22; i++) { const q = i / 22, qx = mix(left - 260, edge, q), h = (1 - q ** 3) ** 0.5; out.push(qx, 764 - 26 * h, ...rgb('#dcb880'), 1, qx, 756 + 130 * h, ...rgb('#7a5438'), 1); }
     p.strip('spit', out);
-    for (let i = 0; i < 7; i++) p.plate('folk', { x: edge - 44 - i * 34, y: 772 + (i % 3) * 14, sx: 1, sy: 1 }, { part: [(i * 3 + 1) % FOLK, FOLK], size: i === 1 ? 132 : 112 });
+    for (let i = 0; i < 7; i++) p.plate('folk', { x: edge - 44 - i * 34, y: 772 + (i % 3) * 14, sx: 1, sy: 1 }, { part: [[1, 4, 7, 2, 5, 0, 7][i]!, FOLK], size: i === 1 ? 132 : 112 });
     touchable('guha', edge - 80, 720, 50);
   }
 }

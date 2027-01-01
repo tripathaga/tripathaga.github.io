@@ -246,7 +246,7 @@ function film(first: Painter): void {
       said.style.opacity = String(ease(a, a + 0.9, s) * (1 - ease(b - 0.9, b, s)));
     }
     spoke = line;
-    light.setAttribute('transform', `translate(10 ${((s / LENGTH) * 400).toFixed(1)})`);
+    light.setAttribute('transform', `translate(10 ${((s / LENGTH) * 400).toFixed(2)})`);
     const scene = sceneAt(s);
     if (scene !== now) {
       here.textContent = say(scene.name);

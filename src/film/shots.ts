@@ -11,6 +11,8 @@ import { plain, risen } from './plain.ts';
 import { shantanu } from './shantanu.ts';
 import { hastina } from './hastina.ts';
 import { crossed, ferry, nowadays, prays } from './sita.ts';
+import { flight, meeting, walk } from './prayag.ts';
+import { bathe, gives, tents } from './sand.ts';
 import { days } from './days.ts';
 import { HARIDWAR, RUNS } from './times.ts';
 import { things, touchable, type Moving } from './things.ts';
@@ -42,7 +44,8 @@ const HAZE: Rgb = rgb('#eebf98');
 /** Which plates each part needs, so that they are painted before they are seen. */
 export const NEEDS: readonly PlateName[] = ['foot', 'shell', 'crack', 'vimana', 'moon', 'land', 'man', 'shadow', 'crescent', 'outside', 'rocks', 'far', 'crowd', 'chariot', 'horse',
   'altar', 'jahnu', 'handOld', 'peaks', 'deodar', 'sangam', 'sage', 'woman', 'handNew', 'broad', 'boat', 'low', 'grove', 'maitreya', 'vidura', 'deer', 'town', 'steps', 'gates', 'folk', 'today', 'priest',
-  'dolphin', 'gharial', 'hut', 'melons', 'reeds', 'king', 'kingSpeaks', 'devi', 'archer', 'youth', 'city', 'balarama', 'mound', 'forest', 'ferry', 'sita', 'palms'];
+  'dolphin', 'gharial', 'hut', 'melons', 'reeds', 'king', 'kingSpeaks', 'devi', 'archer', 'youth', 'city', 'balarama', 'mound', 'forest', 'ferry', 'sita', 'palms',
+  'fort', 'trunk', 'walkers', 'ashram', 'pushpaka', 'swan', 'harsha', 'harshaPlain', 'diadem', 'hall', 'heap', 'monkey', 'tents', 'bathers', 'pours'];
 
 /** Going to another time: from where, how far on, and whether it is back. The film itself already stands where it goes. */
 export interface Trip { from: number; t: number; back: boolean }
@@ -92,7 +95,8 @@ const WAY: readonly { to: number; over: number; draw: (p: Painter, m: Moving) =>
   { to: 93.3, over: 0, draw: drinks }, { to: 101.9, over: 1.1, draw: inside }, { to: 108.6, over: 1.2, draw: outside },
   { to: 129.7, over: 1.1, draw: (p, m) => { ride(p, m); if (m.s > 128.3) hold(p, m); } }, { to: 144.9, over: 0, draw: lifted }, { to: HARIDWAR.from, over: 0, draw: ride },
   { to: 209.8, over: 0, draw: leaves }, { to: 238.6, over: 1.4, draw: plain }, { to: 302, over: 0, draw: shantanu }, { to: 343.5, over: 1.2, draw: hastina },
-  { to: 356.6, over: 1.1, draw: ferry }, { to: 367.4, over: 1.4, draw: prays }, { to: 378.2, over: 1.5, draw: crossed }, { to: Infinity, over: 0, draw: nowadays },
+  { to: 356.6, over: 1.1, draw: ferry }, { to: 367.4, over: 1.4, draw: prays }, { to: 378.2, over: 1.5, draw: crossed }, { to: 389.4, over: 1.4, draw: nowadays },
+  { to: 408.9, over: 1.2, draw: meeting }, { to: 428, over: 1.4, draw: walk }, { to: 447.9, over: 1.2, draw: flight }, { to: 469.1, over: 1.2, draw: gives }, { to: 487, over: 1.6, draw: tents }, { to: Infinity, over: 0, draw: bathe },
 ];
 
 /** One scene, with a camera of its own. What is seen from near is also touched there. */

@@ -1,0 +1,196 @@
+{
+  "id": "home-through-the-sky",
+  "kind": "event",
+  "at": 440.4,
+  "from": 428,
+  "said": [
+    434.2,
+    439.6
+  ],
+  "name": {
+    "en": "Home through the sky",
+    "bn": "আকাশপথে ঘরে ফেরা"
+  },
+  "line": {
+    "en": "“Look, Sita,” says Rama. “There is Ganga, who goes by three paths.”",
+    "bn": "রাম বললেন, দেখো সীতা, ওই যে গঙ্গা, তিন পথে যিনি চলেন।"
+  },
+  "lines": [
+    {
+      "said": [
+        429.2,
+        433.6
+      ],
+      "line": {
+        "en": "Fourteen years later they fly home, in a chariot drawn by swans.",
+        "bn": "চোদ্দো বছর পরে তাঁরা ঘরে ফিরছেন, হাঁসে টানা উড়ন্ত রথে।"
+      }
+    },
+    {
+      "said": [
+        440.2,
+        445
+      ],
+      "line": {
+        "en": "In the boat Sita had asked her: bring us home. Now they are nearly there.",
+        "bn": "নৌকোয় সীতা চেয়েছিলেন, আমাদের ঘরে ফিরিয়ো। এবার ঘর আর দূরে নয়।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "chariot",
+      "kind": "shastra",
+      "name": {
+        "en": "The flying chariot",
+        "bn": "উড়ন্ত রথ"
+      },
+      "says": {
+        "en": "It rises into the sky with a great sound. Its name is Pushpaka.",
+        "bn": "প্রচণ্ড শব্দে আকাশে উঠে যায়। এর নাম পুষ্পক।"
+      }
+    },
+    {
+      "id": "swans",
+      "kind": "shastra",
+      "name": {
+        "en": "The swans",
+        "bn": "হাঁস"
+      },
+      "says": {
+        "en": "The text says only that swans are yoked to it. Five of them is our drawing.",
+        "bn": "মূল বইয়ে শুধু আছে, রথে হাঁস জোতা। পাঁচটা হাঁস আমাদের আঁকা।"
+      }
+    },
+    {
+      "id": "sita",
+      "kind": "shastra",
+      "name": {
+        "en": "Sita",
+        "bn": "সীতা"
+      },
+      "says": {
+        "en": "Rama shows her every place they have been, one after another.",
+        "bn": "কোথায় কোথায় তাঁরা ছিলেন, রাম একে একে তাঁকে দেখান।"
+      }
+    },
+    {
+      "id": "below",
+      "kind": "shastra",
+      "name": {
+        "en": "Where the rivers meet",
+        "bn": "দুই নদীর মোহনা"
+      },
+      "says": {
+        "en": "First the lovely Yamuna, then the home of Bharadvaja, then Ganga.",
+        "bn": "আগে সুন্দর যমুনা, তারপর ভরদ্বাজের আশ্রম, তারপর গঙ্গা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Much has happened. Ravana, king of Lanka, carried Sita off, and Rama fought a war and brought her back. Now the fourteen years are over.",
+      "They fly north in a chariot that is drawn by swans. Rama shows Sita the land below. There is the lovely Yamuna. There is the home of Bharadvaja, where they once slept. And there is holy Ganga, the river who goes by three paths.",
+      "They come down and greet the old sage. From here it is not far to Ayodhya, their home."
+    ],
+    "bn": [
+      "মাঝে অনেক কিছু হয়ে গেছে। লঙ্কার রাজা রাবণ সীতাকে হরণ করেন, রাম যুদ্ধ করে তাঁকে ফিরিয়ে আনেন। এবার চোদ্দো বছর শেষ।",
+      "হাঁসে টানা রথে তাঁরা উত্তরে উড়ে চলেছেন। রাম সীতাকে নিচের দেশ দেখাচ্ছেন। ওই যে সুন্দর যমুনা। ওই যে ভরদ্বাজের আশ্রম, যেখানে একদিন রাত কাটিয়েছিলেন। আর ওই যে পুণ্য গঙ্গা, তিন পথে যিনি চলেন।",
+      "তাঁরা নেমে এসে বৃদ্ধ মুনিকে প্রণাম করলেন। এখান থেকে নিজেদের শহর অযোধ্যা আর দূরে নয়।"
+    ]
+  },
+  "withoutHer": "Rama names her from the sky by the name Tripathaga, and it was to her that Sita had prayed to come home.",
+  "place": {
+    "world": "earth",
+    "lat": 25.43,
+    "lon": 81.88
+  },
+  "time": {
+    "stretch": "before-kali",
+    "after": "the-sound-of-two-waters",
+    "before": "never-ask"
+  },
+  "people": [
+    "rama",
+    "sita",
+    "lakshmana",
+    "bharadvaja",
+    "ganga",
+    "yamuna"
+  ],
+  "claims": [
+    {
+      "kind": "shastra",
+      "verse": "अनुज्ञातं तु रामेण तद्विमानमनुत्तमम् ।\nहंसयुक्तं महानादमुत्पपात विहायसम् ॥ १ ॥",
+      "says": {
+        "en": "When Rama gave it leave, that matchless chariot, yoked with swans, flew up into the sky with a great sound.",
+        "bn": "রামের অনুমতি পেয়ে সেই অতুলনীয় হাঁস-জোতা রথ প্রচণ্ড শব্দে আকাশে উঠল।"
+      },
+      "source": {
+        "id": "ramayana-1888-2",
+        "ref": {
+          "en": "Valmiki Ramayana, Yuddha Kanda 123.1, numbered as in the Nirnaya Sagar Press edition, Bombay 1888",
+          "bn": "বাল্মীকি রামায়ণ, যুদ্ধকাণ্ড ১২৩.১, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৮৮৮) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/ramayanaofvalmik02valm/page/n508"
+      }
+    },
+    {
+      "kind": "shastra",
+      "verse": "भरद्वाजाश्रमः श्रीमान्दृश्यते चैष मैथिलि ।\nइयं च दृश्यते गङ्गा पुण्या त्रिपथगा नदी ॥ ५१ ॥",
+      "says": {
+        "en": "There is the glorious home of Bharadvaja, Maithili. And here one sees holy Ganga, the river who goes by three paths.",
+        "bn": "মৈথিলী, ওই দেখা যায় ভরদ্বাজের সুন্দর আশ্রম। আর এই দেখা যায় পুণ্য গঙ্গা, ত্রিপথগা নদী।"
+      },
+      "source": {
+        "id": "ramayana-1888-2",
+        "ref": {
+          "en": "Valmiki Ramayana, Yuddha Kanda 123.51, numbered as in the Nirnaya Sagar Press edition, Bombay 1888",
+          "bn": "বাল্মীকি রামায়ণ, যুদ্ধকাণ্ড ১২৩.৫১, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৮৮৮) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/ramayanaofvalmik02valm/page/n510"
+      }
+    },
+    {
+      "kind": "shastra",
+      "verse": "पूर्णे चतुर्दशे वर्षे पञ्चम्यां लक्ष्मणाग्रजः ।\nभरद्वाजाश्रमं प्राप्य ववन्दे नियतो मुनिम् ॥ १ ॥",
+      "says": {
+        "en": "When the fourteenth year was full, on the fifth day of the Moon, Rama came to the home of Bharadvaja and bowed to the sage.",
+        "bn": "চোদ্দো বছর পূর্ণ হলে, পঞ্চমী তিথিতে, রাম ভরদ্বাজের আশ্রমে এসে মুনিকে প্রণাম করলেন।"
+      },
+      "source": {
+        "id": "ramayana-1888-2",
+        "ref": {
+          "en": "Valmiki Ramayana, Yuddha Kanda 124.1, numbered as in the Nirnaya Sagar Press edition, Bombay 1888",
+          "bn": "বাল্মীকি রামায়ণ, যুদ্ধকাণ্ড ১২৪.১, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৮৮৮) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/ramayanaofvalmik02valm/page/n510"
+      }
+    },
+    {
+      "kind": "shastra",
+      "verse": "त्रेतायां वर्तमानायां कालः कृतसमोऽभवत् ।\nरामे राजनि धर्मज्ञे सर्वभूतसुखावहे ॥ ५२ ॥",
+      "says": {
+        "en": "It was Treta, but while Rama was king the time became like Krita, the first and best age.",
+        "bn": "তখন ত্রেতা চলছে, কিন্তু রাম রাজা হওয়ায় সময়টা হয়ে উঠল কৃতযুগের মতো, চার যুগের প্রথম আর সেরা যুগ।"
+      },
+      "source": {
+        "id": "bhagavata-1950",
+        "ref": {
+          "en": "Bhagavatam 9.10.52, numbered as in the Nirnaya Sagar Press edition, Bombay 1950",
+          "bn": "ভাগবত ৯.১০.৫২, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৯৫০) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/sidc-shrimad-bhagavata-mahapurana-shridhari-tika-shridh/page/n870"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How the chariot looked. Old pictures and temple walls differ, and the verses here say only that it was splendid and that swans were yoked to it.",
+    "bn": "রথটা কেমন দেখতে ছিল। পুরনো ছবি আর মন্দিরের গায়ে নানা রকম আঁকা আছে। এই শ্লোকগুলোয় শুধু আছে, রথটা অপূর্ব আর তাতে হাঁস জোতা।"
+  },
+  "ours": {
+    "en": "The chariot’s shape, the two who ride along at its sides, the clouds and the land below. In the text many more fly with them. That the flight answers Sita’s prayer in the boat is our joining of two places in the Ramayana.",
+    "bn": "রথের চেহারা, দুপাশের দুজন, মেঘ আর নিচের দেশ আমাদের আঁকা। মূল বইয়ে সঙ্গে আরও অনেকে ছিলেন। নৌকোয় সীতার প্রার্থনার সঙ্গে এই ফেরাটাকে আমরা জুড়েছি, রামায়ণের দুই জায়গা থেকে।"
+  },
+  "media": []
+}

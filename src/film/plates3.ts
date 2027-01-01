@@ -6,16 +6,16 @@ import type { Plate } from './plates.ts';
 /** The still drawings of the way from Haridwar down the plain to the boat. */
 
 /** A figure made of parts: first its rim of light, then the dark shape over it. */
-const figure = (b: Brush, dark: string, rim: string, draw: (c: string) => void, dx = -1.5, dy = -1.1): void => {
+export const figure = (b: Brush, dark: string, rim: string, draw: (c: string) => void, dx = -1.5, dy = -1.1): void => {
   for (const s of [1, -0.5]) { b.g.save(); b.g.translate(dx * s, dy * Math.abs(s)); b.g.globalAlpha = s > 0 ? 0.95 : 0.5; draw(rim); b.g.restore(); }
   draw(dark);
 };
-const oval = (b: Brush, x: number, y: number, rx: number, ry: number, c: string, turn = 0): void => { b.g.fillStyle = c; b.g.beginPath(); b.g.ellipse(x, y, rx, ry, turn, 0, 7); b.g.fill(); };
-const soft = (b: Brush, c: string, from: P, ...rest: readonly (readonly [number, number, number, number, number, number])[]): void => { const { g } = b; g.fillStyle = c; g.beginPath(); g.moveTo(...from); for (const q of rest) g.bezierCurveTo(...q); g.closePath(); g.fill(); };
-const curve = (b: Brush, c: string, w: number, a: number, ...p: P[]): void => { b.line(through(p), c, w, a); };
+export const oval = (b: Brush, x: number, y: number, rx: number, ry: number, c: string, turn = 0): void => { b.g.fillStyle = c; b.g.beginPath(); b.g.ellipse(x, y, rx, ry, turn, 0, 7); b.g.fill(); };
+export const soft = (b: Brush, c: string, from: P, ...rest: readonly (readonly [number, number, number, number, number, number])[]): void => { const { g } = b; g.fillStyle = c; g.beginPath(); g.moveTo(...from); for (const q of rest) g.bezierCurveTo(...q); g.closePath(); g.fill(); };
+export const curve = (b: Brush, c: string, w: number, a: number, ...p: P[]): void => { b.line(through(p), c, w, a); };
 
 /** A high crown, tier on tier, as the old sculptors cut them. `y` is the brow. */
-const crown = (b: Brush, x: number, y: number, w: number, h: number, c: string, line: string): void => {
+export const crown = (b: Brush, x: number, y: number, w: number, h: number, c: string, line: string): void => {
   soft(b, c, [x - w, y], [x - w * 1.15, y - h * 0.3, x - w * 0.85, y - h * 0.5, x - w * 0.5, y - h * 0.74], [x - w * 0.3, y - h * 0.86, x - w * 0.2, y - h * 0.9, x, y - h], [x + w * 0.2, y - h * 0.9, x + w * 0.3, y - h * 0.86, x + w * 0.5, y - h * 0.74], [x + w * 0.85, y - h * 0.5, x + w * 1.15, y - h * 0.3, x + w, y], [x + w * 0.4, y - h * 0.1, x - w * 0.4, y - h * 0.1, x - w, y]);
   for (const [u, k] of [[0.06, 1], [0.3, 0.98], [0.52, 0.76], [0.72, 0.5]] as const) curve(b, line, 1.4, 0.95, [x - w * k, y - h * u], [x, y - h * (u + 0.07)], [x + w * k, y - h * u]);
   oval(b, x, y - h * 0.24, w * 0.16, h * 0.08, '#fff3cf');
