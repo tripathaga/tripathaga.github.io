@@ -35,28 +35,28 @@ What the owner asked for on 2026-12-29, in their words: "a whole ass movie", wit
 | The first light, the name | 0 | She who goes by three paths | Bala Kanda 44.6 |
 | Vamana's toe | 5 to 13 | | Bhagavatam 5.17.1, and 8.21.4 beside it |
 | Past Dhruva and the Moon | 13 to 29 | She falls through heaven. | Bhagavatam 5.17.2 to 5.17.4 |
-| Bhagiratha asks | 29 to 40 | He asked for her. | Bala Kanda 42.12 to 43.3 |
+| Bhagiratha asks | 29 to 40 | Only Ganga can set them free. He asks for her. | Bala Kanda 42.12 to 43.3 |
 | In Shiva's hair | 40 to 52 | | Bala Kanda 43.5 to 43.9 |
 | Gomukh | 52 to 61 | She is in the world. | Bala Kanda 43.10, and the Brahmin of Gangotri in Hodgson |
-| She follows Bhagiratha | 61 to 78 | He went ahead, and she followed. | Bala Kanda 43.14 to 43.27 |
+| She follows Bhagiratha | 61 to 78 | Bhagiratha drives ahead, and she follows. | Bala Kanda 43.14 to 43.27 |
 | Jahnu drinks her | 78 to 102 | He drank her, every drop. | Bala Kanda 43.34 to 43.36 |
 | Jahnavi | 102 to 110 | Jahnavi: Jahnu's daughter. | Bala Kanda 43.37 to 43.39 |
 | Devprayag | 110 to 129 | From here, people call her Ganga. | British Garhwal gazetteer, Bhagavatam 5.17.9 |
 | In our hands | 129 to 145 | "Ganga." | Bala Kanda 43.26 and 43.27 |
-| Out of the hills | 145 to 156 | Here she leaves the hills. | Saharanpur gazetteer |
+| Out of the hills | 145 to 156 | At Haridwar she leaves the hills. | Saharanpur gazetteer |
 | Haridwar: Vidura asks Maitreya | 156 to 170 | We work to be happy. Why are we not? | Bhagavatam 3.5.1 and 3.5.2 |
 | Haridwar: the canal opens, 8 April 1854 | 170 to 182 | Part of her was led away, to the fields. | Saharanpur gazetteer, Cautley |
 | Haridwar: this evening | 182 to 196 | Every evening they bring her light. | Uttarakhand Tourism Board |
-| Haridwar: all of them | 196 to 206 | All of them, together. | The three before |
-| Down the plain | 206 to 239 | Where she draws back, melons grow. | Farrukhabad and Bijnor gazetteers, Press Information Bureau 2026 |
-| Shantanu meets her | 239 to 254 | She said: never ask me why. | Adi Parva 98.3 to 98.8 |
-| Seven children | 254 to 269 | Seven times she gave a child to the water. | Adi Parva 98.13 and 99.43 |
-| The eighth | 269 to 283 | The eighth time, he spoke. | Adi Parva 98.16 to 98.19, 99.46 |
-| Given back | 283 to 298 | She gave him back, grown. | Adi Parva 100.23 to 100.34 |
-| Hastinapura: Balarama's plough | 298 to 315 | The city reeled like a boat. | Bhagavatam 10.68.41 to 10.68.54 |
-| Hastinapura: the river came | 315 to 327 | Then the river took it. | Bhagavatam 9.22.40, Lal's excavation report |
-| Hastinapura: today | 327 to 343 | The mound is still here. She has moved away. | Meerut gazetteer, Lal's report |
-| Sita asks her | 343 to 376 | In the middle of the river she asked: bring us home. | Ayodhya Kanda 52.80 to 52.86 |
+| Haridwar: all of them | 196 to 206 | Long ago, in 1854, today: all come to the same water. | The three before |
+| Down the plain | 206 to 239 | Where she draws back, people grow melons in the sand. | Farrukhabad and Bijnor gazetteers, Press Information Bureau 2026 |
+| Shantanu meets her | 239 to 254 | She says yes, if he never stops her and never blames her. | Adi Parva 98.3 to 98.8 |
+| Seven children | 254 to 269 | Seven sons are born. She gives each one to the water. | Adi Parva 98.13 and 99.43 |
+| The eighth | 269 to 283 | The eighth time he cries: do not kill him! | Adi Parva 98.16 to 98.19, 99.46 |
+| Given back | 283 to 298 | He is their son, Bhishma. She gives him back to the king. | Adi Parva 100.23 to 100.34 |
+| Hastinapura: Balarama's plough | 298 to 315 | He drags the city towards Ganga. It reels like a boat. | Bhagavatam 10.68.41 to 10.68.54 |
+| Hastinapura: the river came | 315 to 327 | Long after, the river took the city away. | Bhagavatam 9.22.40, Lal's excavation report |
+| Hastinapura: today | 327 to 343 | Today a mound is left of it. She has moved away. | Meerut gazetteer, Lal's report |
+| Sita asks her | 343 to 376 | In the middle of the river Sita asks Ganga: bring us home. | Ayodhya Kanda 52.80 to 52.86 |
 
 **How it is made.** There are no picture files. The phone paints every drawing itself from our code (`src/film/plates.ts`), and then only moves them. The film is a function of one number, the second it is at, so a finger can move it either way. The moments are records in `records/opening/`, in the same format as all others, with seconds of film where the river has kilometres.
 
@@ -136,8 +136,10 @@ The stretch was chosen by us: from Haridwar down the plain to Shringaverapura, j
 Asked for by the owner on 2027-01-01, for the whole film: softer changes between scenes, words that come without a touch, sound that fits each scene, no words over other words, and that the visitor is guided.
 
 - **Changes.** Scenes now melt into each other at eight joins (out of Gomukh, out of Jahnu, into the gorge, into the hands, to Shantanu, from the mound to the ferry, to Sita, and into the last night) instead of going through white or dark or cutting. The Moon no longer vanishes at once, the white spiral in Shiva's hair no longer leaps when it begins to open, the green flash after Haridwar is gone, the lamps now drift into a sunrise over open water from which the banks come slowly (the owner saw that they popped in), the light over Hastinapura comes slowly, and its lightning is half as strong.
-- **Words.** Every moment says its name by itself for six seconds. Nineteen more lines lead through the long stretches that had none. They are in the records, under `lines`, and each says what its record's story or picture says. How to look around, touch and turn the sky is said where it can be done, until it has been done. Whoever rests for five seconds is told how to go on.
+- **Words.** Every moment says its name by itself for six seconds. More lines lead through the long stretches that had none. They are in the records, under `lines`, and each says what its record's story or picture says. How to look around, touch and turn the sky is said where it can be done, until it has been done. Whoever rests for five seconds is told how to go on.
 - **Sound.** Each voice now comes and goes with its picture. New: a conch and louder bells for the Arati alone, a tanpura where people stand close or speak to her, birds by day, crickets by night, rain in the flood.
+- **Nothing is taken as known.** "This site doesn't know what the users know" (owner, 2027-01-01). Every scene was read as by someone who knows none of the stories, and its lines now say who this is and why it happens: why Bhagiratha asks, why Shiva catches her, why she gives her sons to the water, who the boy is, why Rama leaves.
+- **From Bhishma to Balarama.** Two days and nights pass over Hastinapura as it comes near, and the line says that generations pass. On wide screens the king no longer stands on the water, his son no longer vanishes, and Balarama no longer appears at once. That Bhishma still lives there is read in Bhagavatam 10.68.17, and the generations in 9.22.19 to 9.22.26, on page images.
 - **Overlaps.** The note on battery saver stands between the light and her name. While her name stands at the end, the moment's name is away.
 
 **Verified, and how:** the changes by measuring the picture at every tenth of a second of the film, before and after, as a whole and in small parts, and by looking at strips of every join on the phone size and its middle at 720x405. That no words cover others at the beginning and the end, in both languages and three screen sizes, by a browser test. That names and lines come without a touch, by a browser test. That no moment of silence between lines is longer than 13 seconds, by a unit test. That the voices made here stay below the limit of loudness, by recording all 376 seconds without a loudspeaker; the recorded river is not in that measurement.
@@ -152,6 +154,8 @@ Asked for by the owner on 2027-01-01, for the whole film: softer changes between
 - **Our life beside her:** the first bath of a child, ashes given to the water, boats and nets, lamps at evening, fields after the flood, cities, songs, kings, saints, wars and work.
 
 **A journey through places and through time, both.** The owner said so again on 2027-01-01, for the stretches to come. A story is tied to its place where the place is known. Where the place is only handed down or guessed, it is shown there and says so. Where nobody knows the place, it still has its scene, without one (`place: unknown` in its record, as for Jahnu and Shantanu).
+
+**Yugas.** Said by the owner on 2027-01-01: Hastinapura, the Ramayana and the present are different yugas. The visitor does not drag time by hand there. They choose a yuga, the film goes there smoothly, tells that story from its beginning, and comes back to the present. How we understand it was sent to the owner, with one question: whether the film should go into the story by itself when nobody chooses. Not built yet.
 
 No one person is the centre. Rashmoni is one event among many, as are Parikshit, Karna and Chaitanya.
 

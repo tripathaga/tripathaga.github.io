@@ -12,8 +12,8 @@
     "bn": "ফিরিয়ে দেওয়া"
   },
   "line": {
-    "en": "She gave him back, grown.",
-    "bn": "বড় করে ছেলেকে ফিরিয়ে দিলেন।"
+    "en": "He is their son, Bhishma. She gives him back to the king.",
+    "bn": "এ তাঁদেরই ছেলে, ভীষ্ম। গঙ্গা তাকে রাজার হাতে ফিরিয়ে দিলেন।"
   },
   "lines": [
     {
@@ -149,6 +149,21 @@
           "bn": "মহাভারত, আদিপর্ব ১০০.৩১, নীলকণ্ঠের টীকা সহ সংস্করণের (১৯২৯) ক্রম অনুযায়ী"
         },
         "url": "https://archive.org/details/in.ernet.dli.2015.406634/page/n207"
+      }
+    },
+    {
+      "kind": "shastra",
+      "says": {
+        "en": "The son of Shantanu and Ganga is Bhishma.",
+        "bn": "শান্তনু আর গঙ্গার ছেলে ভীষ্ম।"
+      },
+      "source": {
+        "id": "bhagavata-1950",
+        "ref": {
+          "en": "Bhagavatam 9.22.19, numbered as in the Nirnaya Sagar Press edition, Bombay 1950",
+          "bn": "ভাগবত ৯.২২.১৯, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৯৫০) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/sidc-shrimad-bhagavata-mahapurana-shridhari-tika-shridh/page/n900"
       }
     }
   ],

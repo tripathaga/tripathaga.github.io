@@ -4,17 +4,29 @@
   "at": 105.2,
   "from": 102,
   "said": [
-    103.8,
-    108.2
+    106.2,
+    109.8
   ],
   "name": {
     "en": "Jahnavi",
     "bn": "জাহ্নবী"
   },
   "line": {
-    "en": "Jahnavi: Jahnu’s daughter.",
-    "bn": "জাহ্নবী: জহ্নুর মেয়ে।"
+    "en": "So she is called Jahnavi: Jahnu’s daughter.",
+    "bn": "তাই তাঁর নাম জাহ্নবী: জহ্নুর মেয়ে।"
   },
+  "lines": [
+    {
+      "said": [
+        102.2,
+        105.9
+      ],
+      "line": {
+        "en": "The gods make her his daughter, and he lets her out.",
+        "bn": "দেবতারা গঙ্গাকে তাঁর মেয়ে করে দিলেন। জহ্নু তাঁকে ছেড়ে দিলেন।"
+      }
+    }
+  ],
   "things": [
     {
       "id": "jahnu",

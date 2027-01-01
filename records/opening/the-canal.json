@@ -4,7 +4,7 @@
   "at": 176.5,
   "from": 170.5,
   "said": [
-    174,
+    174.2,
     180
   ],
   "moon": {
@@ -19,6 +19,18 @@
     "en": "Part of her was led away, to the fields.",
     "bn": "গঙ্গার একটা ভাগ নিয়ে যাওয়া হল, মাঠে মাঠে।"
   },
+  "lines": [
+    {
+      "said": [
+        170.7,
+        173.9
+      ],
+      "line": {
+        "en": "1854. Under the East India Company, a canal opens.",
+        "bn": "১৮৫৪ সাল। ইস্ট ইন্ডিয়া কোম্পানির আমলে একটা খাল খুলল।"
+      }
+    }
+  ],
   "things": [
     {
       "id": "gates",

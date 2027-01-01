@@ -4,8 +4,8 @@
   "at": 308,
   "from": 298.5,
   "said": [
-    305.5,
-    311.8
+    307.6,
+    313
   ],
   "moon": {
     "en": "Balarama’s day",
@@ -16,18 +16,28 @@
     "bn": "বলরামের লাঙল"
   },
   "line": {
-    "en": "The city reeled like a boat.",
-    "bn": "শহরটা নৌকোর মতো টলে উঠল।"
+    "en": "He drags the city towards Ganga. It reels like a boat.",
+    "bn": "তিনি শহরটাকে গঙ্গার দিকে টানছেন। শহর নৌকোর মতো টলছে।"
   },
   "lines": [
     {
       "said": [
-        299.6,
-        304
+        298.8,
+        303
       ],
       "line": {
-        "en": "Hastinapura, the city of the Kurus.",
-        "bn": "হস্তিনাপুর, কৌরবদের শহর।"
+        "en": "Generations pass in Hastinapura. Bhishma is old now.",
+        "bn": "হস্তিনাপুরে কেটে যায় কয়েক পুরুষ। ভীষ্ম এখন বৃদ্ধ।"
+      }
+    },
+    {
+      "said": [
+        303.3,
+        307.3
+      ],
+      "line": {
+        "en": "Balarama, Krishna’s elder brother, is angry with the city.",
+        "bn": "কৃষ্ণের দাদা বলরাম শহরের উপর রেগে গেছেন।"
       }
     }
   ],
@@ -59,11 +69,13 @@
   ],
   "story": {
     "en": [
+      "Three generations have gone by in Hastinapura. Bhishma, the boy whom Ganga gave back, still lives there, old by now.",
       "The Kurus of Hastinapura had made Balarama, Krishna’s elder brother, very angry.",
       "With the tip of his plough he tore up the city and dragged it towards Ganga, to throw it in. It reeled like a boat.",
       "The Kurus came running with their families, and he told them not to be afraid. The book says that the city still stands high towards the south, and leans to Ganga."
     ],
     "bn": [
+      "হস্তিনাপুরে তিন পুরুষ কেটে গেছে। গঙ্গা যে ছেলেকে ফিরিয়ে দিয়েছিলেন, সেই ভীষ্ম এখনও সেখানে থাকেন। এখন তিনি বৃদ্ধ।",
       "হস্তিনাপুরের কৌরবেরা কৃষ্ণের দাদা বলরামকে খুব রাগিয়ে দিয়েছিলেন।",
       "লাঙলের ডগা দিয়ে শহরটা উপড়ে তিনি গঙ্গার দিকে টানতে লাগলেন, জলে ফেলবেন বলে। শহর নৌকোর মতো টলতে লাগল।",
       "কৌরবেরা পরিবার নিয়ে ছুটে এলেন। তিনি অভয় দিলেন। বইয়ে আছে, শহরটা আজও গঙ্গার ধারে দক্ষিণ দিকে উঁচু হয়ে আছে।"
@@ -116,6 +128,37 @@
         },
         "url": "https://archive.org/details/sidc-shrimad-bhagavata-mahapurana-shridhari-tika-shridh/page/n1190"
       }
+    },
+    {
+      "kind": "shastra",
+      "verse": "सोऽभिवन्द्याम्बिकापुत्रं भीष्मं द्रोणं च बाह्लिकम् ।\nदुर्योधनं च विधिवद्राममागतमब्रवीत् ॥ १७ ॥",
+      "says": {
+        "en": "When Balarama came, his messenger greeted Ambika’s son Dhritarashtra, Bhishma, Drona, Bahlika and Duryodhana, and told them that he was there. So Bhishma was still living.",
+        "bn": "বলরাম এলে তাঁর দূত অম্বিকার ছেলে ধৃতরাষ্ট্র, ভীষ্ম, দ্রোণ, বাহ্লীক আর দুর্যোধনকে প্রণাম জানিয়ে বললেন, তিনি এসেছেন। অর্থাৎ ভীষ্ম তখনও বেঁচে।"
+      },
+      "source": {
+        "id": "bhagavata-1950",
+        "ref": {
+          "en": "Bhagavatam 10.68.17, numbered as in the Nirnaya Sagar Press edition, Bombay 1950",
+          "bn": "ভাগবত ১০.৬৮.১৭, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৯৫০) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/sidc-shrimad-bhagavata-mahapurana-shridhari-tika-shridh/page/n1188"
+      }
+    },
+    {
+      "kind": "shastra",
+      "says": {
+        "en": "Bhishma is the son of Shantanu and Ganga. After Shantanu the book names his younger son Vichitravirya, then Dhritarashtra, then Duryodhana: three generations.",
+        "bn": "ভীষ্ম শান্তনু আর গঙ্গার ছেলে। শান্তনুর পরে বইয়ে আসে তাঁর ছোট ছেলে বিচিত্রবীর্য, তারপর ধৃতরাষ্ট্র, তারপর দুর্যোধন: তিন পুরুষ।"
+      },
+      "source": {
+        "id": "bhagavata-1950",
+        "ref": {
+          "en": "Bhagavatam 9.22.19 to 9.22.26, numbered as in the Nirnaya Sagar Press edition, Bombay 1950",
+          "bn": "ভাগবত ৯.২২.১৯ থেকে ৯.২২.২৬, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৯৫০) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/sidc-shrimad-bhagavata-mahapurana-shridhari-tika-shridh/page/n900"
+      }
     }
   ],
   "unknown": {
@@ -123,8 +166,8 @@
     "bn": "বইয়ের শহর আর আজকের ঢিবি যে একই জায়গা, সেটা লোকপরম্পরায় জানা। মাটি খুঁড়ে এই কাহিনির প্রমাণ মেলেনি।"
   },
   "ours": {
-    "en": "The look of the city, how far it leans, and how large he stands before it.",
-    "bn": "শহরের চেহারা, কতটা হেলে গেল, আর তার সামনে বলরাম কত বড়, সব আমাদের আঁকা।"
+    "en": "The days and nights that pass over the city, its look, how far it leans, and how large he stands before it.",
+    "bn": "শহরের উপর দিয়ে কেটে যাওয়া দিনরাত, শহরের চেহারা, কতটা হেলে গেল, আর তার সামনে বলরাম কত বড়, সব আমাদের আঁকা।"
   },
   "media": []
 }

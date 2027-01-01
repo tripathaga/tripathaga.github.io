@@ -12,18 +12,28 @@
     "bn": "শান্তনুর দেখা"
   },
   "line": {
-    "en": "She said: never ask me why.",
-    "bn": "বললেন, কখনও জানতে চেয়ো না, কেন।"
+    "en": "She says yes, if he never stops her and never blames her.",
+    "bn": "তিনি রাজি, যদি রাজা কখনও বাধা না দেন, দোষ না ধরেন।"
   },
   "lines": [
     {
       "said": [
-        240.4,
-        244.6
+        239.3,
+        242.7
       ],
       "line": {
-        "en": "King Shantanu used to walk beside her.",
-        "bn": "রাজা শান্তনু গঙ্গার ধারে ঘুরতেন।"
+        "en": "Shantanu is the king of Hastinapura.",
+        "bn": "শান্তনু হস্তিনাপুরের রাজা।"
+      }
+    },
+    {
+      "said": [
+        243,
+        247.3
+      ],
+      "line": {
+        "en": "Ganga comes to him as a woman. He asks her to marry him.",
+        "bn": "গঙ্গা এলেন নারীর রূপে। রাজা তাঁকে বিয়ে করতে চাইলেন।"
       }
     }
   ],

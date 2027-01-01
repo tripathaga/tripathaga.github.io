@@ -4,26 +4,36 @@
   "at": 275,
   "from": 269,
   "said": [
-    271.6,
-    278
+    270.9,
+    274.9
   ],
   "name": {
     "en": "The eighth",
     "bn": "অষ্টম সন্তান"
   },
   "line": {
-    "en": "The eighth time, he spoke.",
-    "bn": "আটবারের বার রাজা আর চুপ থাকতে পারলেন না।"
+    "en": "The eighth time he cries: do not kill him!",
+    "bn": "আটবারের বার রাজা বলে উঠলেন, মেরো না!"
   },
   "lines": [
     {
       "said": [
-        278.6,
+        275.2,
+        279.1
+      ],
+      "line": {
+        "en": "They were gods under a curse. She was setting them free.",
+        "bn": "ওরা শাপ পাওয়া দেবতা। তিনি তাদের মুক্তি দিচ্ছিলেন।"
+      }
+    },
+    {
+      "said": [
+        279.4,
         282.8
       ],
       "line": {
-        "en": "So he kept his son, and lost his wife.",
-        "bn": "ছেলে বাঁচল, কিন্তু স্ত্রীকে হারালেন।"
+        "en": "She takes the eighth son with her, and is gone.",
+        "bn": "অষ্টম ছেলেকে নিয়ে তিনি মিলিয়ে গেলেন।"
       }
     }
   ],

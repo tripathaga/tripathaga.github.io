@@ -5,7 +5,7 @@ import { path, type Painter } from './painter.ts';
 import { TREES } from './plates2.ts';
 import { bird } from './jahnu.ts';
 import { DUSK, river, spot, wrap, type Eye } from './plain.ts';
-import { approach, LATE } from './hastina.ts';
+import { ages, approach, LATE } from './hastina.ts';
 import { touchable, type Moving } from './things.ts';
 
 /** The king and the river. `s` is the second of the whole film. */
@@ -42,9 +42,9 @@ export function shantanu(p: Painter, m: Moving): void {
   const g: At = { x: -look * 36, y: 0, sx: 1, sy: 1 };
   if (dry > 0) { bed(p, eye, dry, time); wall(p, m, g, dry); }
   if (s > 296.5) approach(p, m, g, haze);
-  const stay = 1 - ease(297, 300, s);
-  spit(p, g, tone(rgb('#9a6a5c'), rgb('#3a466a'), rgb('#d9bf8c')), tone(rgb('#4a3038'), rgb('#161f40'), rgb('#8f744c')), 300 * ease(297, 301, s));
-  const slide = -330 * ease(297, 300.4, s);
+  // King and son are left behind with their bank, as far as the picture is wide.
+  const stay = 1 - ease(297, 300, s), slide = -(p.wide + 200) * ease(297, 301, s);
+  spit(p, g, tone(rgb('#9a6a5c'), rgb('#3a466a'), rgb('#d9bf8c')), tone(rgb('#4a3038'), rgb('#161f40'), rgb('#8f744c')), slide);
 
   // He speaks only the eighth time.
   const speaks = Math.max(ease(271, 271.8, s) * (1 - ease(281.6, 282.6, s)), answer('king') * 0.9 * (s < 254 ? 0 : 1));
@@ -54,7 +54,8 @@ export function shantanu(p: Painter, m: Moving): void {
   if (stay > 0.5) touchable('king', kx, 590, 62);
   if (speaks > 0 && s > 270.5 && s < 276) for (let k = 0; k < 3; k++) { const w = ((s - 271) / 2.4 - k * 0.22); if (w > 0 && w < 1) p.ring(kx + 60, 520, 20 + w * 420, 7, '#ffe0a0', (1 - w) * 0.5); }
 
-  if (s < 284) { herself(p, m, g, speaks); } else if (s < 300.5) given(p, m, g, slide);
+  if (s < 284) { herself(p, m, g, speaks); } else if (s < 301) given(p, m, g, slide);
+  ages(p, m);
 }
 
 /** With every child the Moon goes from full to dark and back to full. */
@@ -69,9 +70,10 @@ function trees(p: Painter, eye: Eye, gone: number, time: number, haze: Rgb, much
   for (let i = 33; i >= 0; i--) { const side = i % 2 ? 1 : -1, z = 2.4 + wrap((i / 34) * 11 - gone, 11), at = spot(eye, side * (1150 + hash(i, 42) * 1300), z); if (Math.abs(at.x - 195) > p.wide + 80) continue; p.plate('broad', { x: at.x, y: at.y + 2, sx: side * (1 + Math.sin(time + i) * 0.01), sy: 1 }, { part: [i % TREES, TREES], size: (250 + hash(i, 43) * 120) * at.size, fog: [haze, Math.min(0.9, much + z / 16)], alpha: Math.min(1, (13.4 - z) * 0.6, (z - 2.4) * 3) }); }
 }
 /** The tongue of sand where he stands. */
-function spit(p: Painter, g: At, light: Rgb, dark: Rgb, off: number): void {
-  const left = 195 - p.wide - 20, out: number[] = [];
-  for (let i = 0; i <= 22; i++) { const u = i / 22, x = mix(left, 172 + g.x * 1.1 - off * 1.4, u), k = (1 - u ** 3) ** 0.5; out.push(x, 678 - 16 * k + Math.sin(u * 14) * 2 + off, ...light, 1, x, 680 + 34 * k + Math.sin(u * 9) * 3 + off, ...dark, 1); }
+function spit(p: Painter, g: At, light: Rgb, dark: Rgb, slide: number): void {
+  const left = 195 - p.wide - 20, tip = 172 + g.x * 1.1 + slide, out: number[] = [];
+  if (tip <= left) return;
+  for (let i = 0; i <= 22; i++) { const u = i / 22, x = mix(left, tip, u), k = (1 - u ** 3) ** 0.5; out.push(x, 678 - 16 * k + Math.sin(u * 14) * 2, ...light, 1, x, 680 + 34 * k + Math.sin(u * 9) * 3, ...dark, 1); }
   p.strip('spit', out);
   p.line(out.filter((_, i) => i % 12 === 0).map((x, i) => [x, out[i * 12 + 7]! + 1] as const), 2, '#fff2d0', 0.5);
 }
@@ -162,6 +164,6 @@ function given(p: Painter, { s, time }: Moving, g: At, slide: number): void {
     touchable('devi', x + 20, 430, 76);
   }
   const come = ease(292, 293, s), walk = ease(293.8, 296.6, s), yx = mix(x - 52, 142 + g.x, walk) + slide;
-  if (come > 0 && s < 300) { p.plate('youth', { x: yx, y: 680 - Math.abs(Math.sin(time * 6)) * 4 * (walk > 0 && walk < 1 ? 1 : 0), sx: -1, sy: 1 }, { alpha: come }); touchable('son', yx, 600, 50); }
+  if (come > 0) { p.plate('youth', { x: yx, y: 680 - Math.abs(Math.sin(time * 6)) * 4 * (walk > 0 && walk < 1 ? 1 : 0), sx: -1, sy: 1 }, { alpha: come }); touchable('son', yx, 600, 50); }
   for (let i = 0; i < 4; i++) bird(p, 120 + Math.cos(time * 0.35 + i * 1.5) * (110 + i * 30), 230 + i * 20 + Math.sin(time * 0.4 + i) * 16, 8 + i, time * 4.4 + i * 2, '#4a5458', ease(284, 286, s) * 0.8);
 }
