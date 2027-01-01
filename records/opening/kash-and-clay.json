@@ -1,0 +1,174 @@
+{
+  "id": "kash-and-clay",
+  "kind": "place",
+  "at": 1160,
+  "from": 1151,
+  "said": [
+    1158,
+    1162.8
+  ],
+  "name": {
+    "en": "Autumn",
+    "bn": "শরৎ"
+  },
+  "line": {
+    "en": "Men cut soft clay from the bank. Boats have carried it to the image makers for generations.",
+    "bn": "পাড় থেকে নরম মাটি কাটা হয়। কত পুরুষ ধরে নৌকোয় সেই মাটি গেছে প্রতিমা গড়ার পাড়ায়।"
+  },
+  "lines": [
+    {
+      "said": [
+        1152.6,
+        1157
+      ],
+      "line": {
+        "en": "Autumn. White kash grass opens along her banks, and the rain is over.",
+        "bn": "শরৎকাল। বৃষ্টি শেষ, তাঁর পাড়ে পাড়ে কাশফুল ফুটেছে।"
+      }
+    },
+    {
+      "said": [
+        1163.8,
+        1168.4
+      ],
+      "line": {
+        "en": "Out of it they will make the goddess Durga. For Bengal she is a daughter, coming home.",
+        "bn": "এই মাটিতেই গড়া হবে মা দুর্গা। বাংলার কাছে তিনি ঘরের মেয়ে, বাপের বাড়ি আসছেন।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "kash",
+      "kind": "history",
+      "name": {
+        "en": "Kash",
+        "bn": "কাশফুল"
+      },
+      "says": {
+        "en": "A tall wild grass. When it turns white, Bengal knows that Durga Puja is near.",
+        "bn": "লম্বা বুনো ঘাস। সাদা হয়ে ফুটলেই বাংলা বোঝে, পুজো এসে গেছে।"
+      }
+    },
+    {
+      "id": "cutters",
+      "name": {
+        "en": "Cutting the clay",
+        "bn": "মাটি কাটা"
+      },
+      "says": {
+        "en": "We drew these men with their spades. The clay must be fat and sticky, with little sand.",
+        "bn": "কোদাল হাতে এই মানুষগুলো আমাদের আঁকা। মাটি হতে হয় এঁটেল, বালি কম।"
+      }
+    },
+    {
+      "id": "clay",
+      "kind": "history",
+      "name": {
+        "en": "A boat full of clay",
+        "bn": "মাটি-বোঝাই নৌকো"
+      },
+      "says": {
+        "en": "The image makers have a name for it: nauka mati, boat clay.",
+        "bn": "কারিগররা একে বলেন নৌকা মাটি।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Every autumn Bengal makes the goddess Durga out of river clay, worships her for some days, and gives her back to the river. Much of the clay comes from the bank at Uluberia, below Kolkata, where it has little sand.",
+      "In May 2026 the makers said that the boats had stopped. The state had begun to act against illegal digging of sand and soil, and many who had always cut clay had no licence. We did not find out how it was settled.",
+      "In the Bengali Ramayana of Krittibas it is Rama himself who calls the goddess in autumn, and he says that autumn is the wrong season for it. That is why this worship is still called akal bodhan, the waking at an unusual time."
+    ],
+    "bn": [
+      "ফি বছর শরতে বাংলা নদীর মাটি দিয়ে মা দুর্গাকে গড়ে, ক’দিন পুজো করে, তারপর নদীতেই ফিরিয়ে দেয়। অনেকটা মাটি আসে কলকাতার ভাটিতে উলুবেড়িয়ার পাড় থেকে, সে মাটিতে বালি কম।",
+      "২০২৬-এর মে মাসে কারিগররা বলেছিলেন, নৌকোয় মাটি আসা বন্ধ হয়ে গেছে। বেআইনি বালি আর মাটি কাটার বিরুদ্ধে তখন রাজ্য সরকার কড়া হয়েছিল, আর পুরুষানুক্রমে যাঁরা মাটি কাটেন তাঁদের অনেকেরই লাইসেন্স ছিল না। শেষে কী হল, আমরা জানতে পারিনি।",
+      "কৃত্তিবাসের রামায়ণে শরৎকালে দেবীকে ডাকেন স্বয়ং রাম, আর নিজেই বলেন সময়টা ঠিক নয়। তাই এই পুজোর আর এক নাম অকালবোধন, অসময়ে জাগানো।"
+    ]
+  },
+  "withoutHer": "The goddess is made of her bank, and goes back into her water.",
+  "place": {
+    "world": "earth",
+    "lat": 22.47,
+    "lon": 88.1
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "ganga",
+    "durga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "Kash blooms every year at the end of the rains, on river banks among other places. In Bengal it announces autumn and Durga Puja.",
+        "bn": "প্রতি বছর বর্ষার শেষে কাশ ফোটে, নদীর পাড়েও। বাংলায় সে শরৎ আর দুর্গাপুজোর খবর আনে।"
+      },
+      "source": {
+        "id": "outlook-kash",
+        "ref": {
+          "en": "Outlook Traveller, “Did You Know About Bengal’s Kaash Phool, The Harbinger Of Autumn?”",
+          "bn": "আউটলুক ট্রাভেলার, “Did You Know About Bengal’s Kaash Phool, The Harbinger Of Autumn?”"
+        },
+        "url": "https://www.outlooktraveller.com/experiences/nature/did-you-know-about-bengals-kaash-phool-the-harbinger-of-autumn"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The clay for the images is brought from the riverside at Uluberia, because it has less sand.",
+        "bn": "প্রতিমার মাটি আনা হয় উলুবেড়িয়ার নদীর পাড় থেকে, কারণ তাতে বালি কম।"
+      },
+      "source": {
+        "id": "sahapedia-kumortuli",
+        "ref": {
+          "en": "Sahapedia, “Kolkata’s Potters’ Colony: Kumortuli”",
+          "bn": "সহপিডিয়া, “Kolkata’s Potters’ Colony: Kumortuli”"
+        },
+        "url": "https://www.sahapedia.org/kolkatas-potters-colony-kumortuli"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "Clay that comes by boat is called nauka mati. In May 2026 it had stopped arriving, after the state acted against illegal digging.",
+        "bn": "নৌকোয় যে মাটি আসে তার নাম নৌকা মাটি। বেআইনি মাটি কাটার বিরুদ্ধে সরকার নামার পর ২০২৬-এর মে মাসে তা আসা বন্ধ হয়েছিল।"
+      },
+      "source": {
+        "id": "federal-clay-2026",
+        "ref": {
+          "en": "Shubham Ghosh, The Federal, 31 May 2026",
+          "bn": "শুভম ঘোষ, The Federal, ৩১ মে ২০২৬"
+        },
+        "url": "https://thefederal.com/category/states/east/west-bengal/durga-puja-clay-crisis-kumartuli-idol-makers-bengal-244983"
+      }
+    },
+    {
+      "kind": "tradition",
+      "verse": "অকালে শরতে কৈল চণ্ডীর বোধন",
+      "says": {
+        "en": "In autumn, out of season, he made the awakening of Chandi.",
+        "bn": "শরৎকালে, অসময়ে, তিনি চণ্ডীর বোধন করলেন।"
+      },
+      "source": {
+        "id": "krittibas-1959",
+        "ref": {
+          "en": "Ramayana of Krittibas, edition with a foreword by Gopal Haldar, page 348",
+          "bn": "কৃত্তিবাসের রামায়ণ, গোপাল হালদারের ভূমিকা-সহ সংস্করণ, পৃষ্ঠা ৩৪৮"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.302457/page/n364"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "When the first image of Durga was made from her clay. We found no document for it.",
+    "bn": "তাঁর মাটি দিয়ে প্রথম কবে দুর্গাপ্রতিমা গড়া হয়। এমন কোনও দলিল আমরা পাইনি।"
+  },
+  "ours": {
+    "en": "The bank, the grass, the men and the boat are drawn. It is no particular place.",
+    "bn": "পাড়, কাশ, মানুষ আর নৌকো আমাদের আঁকা। বিশেষ কোনও জায়গা নয়।"
+  },
+  "media": []
+}

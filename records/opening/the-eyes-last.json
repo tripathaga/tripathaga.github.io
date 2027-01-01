@@ -1,0 +1,155 @@
+{
+  "id": "the-eyes-last",
+  "kind": "event",
+  "at": 1335,
+  "from": 1320,
+  "said": [
+    1333.2,
+    1337.8
+  ],
+  "name": {
+    "en": "The eyes",
+    "bn": "চোখ আঁকা"
+  },
+  "line": {
+    "en": "Then her eyes are painted. With that, people say, she comes alive.",
+    "bn": "তারপর আঁকা হয় চোখ। লোকে বলে, তখনই মূর্তি প্রাণ পায়।"
+  },
+  "lines": [
+    {
+      "said": [
+        1322.8,
+        1327
+      ],
+      "line": {
+        "en": "Today. In the lanes of the image makers straw is bound on a frame of bamboo.",
+        "bn": "আজকের দিন। কুমোরপাড়ার গলিতে বাঁশের কাঠামোয় খড় বাঁধা হচ্ছে।"
+      }
+    },
+    {
+      "said": [
+        1328,
+        1332.2
+      ],
+      "line": {
+        "en": "Clay from the river’s bank goes over the straw, and colour over the clay.",
+        "bn": "খড়ের উপর পড়ে নদীর পাড়ের মাটি, মাটির উপর রং।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "image",
+      "kind": "history",
+      "name": {
+        "en": "Straw, clay, colour",
+        "bn": "খড়, মাটি, রং"
+      },
+      "says": {
+        "en": "First sticky clay with rice husk, then a finer clay, then paint.",
+        "bn": "আগে তুষ-মেশানো এঁটেল মাটি, তারপর মিহি বেলে মাটি, তারপর রং।"
+      }
+    },
+    {
+      "id": "eyes",
+      "kind": "history",
+      "name": {
+        "en": "Chokkhudaan",
+        "bn": "চোখ আঁকা, চক্ষুদান"
+      },
+      "says": {
+        "en": "The word means the gift of eyes. Some masters do nothing else.",
+        "bn": "চক্ষুদান মানে চোখ দেওয়া। কোনও কোনও কারিগর শুধু এইটুকুই করেন।"
+      }
+    },
+    {
+      "id": "potter",
+      "name": {
+        "en": "The image maker",
+        "bn": "প্রতিমাশিল্পী"
+      },
+      "says": {
+        "en": "We drew him with a thin brush. The best known work at Kumartuli, in Kolkata.",
+        "bn": "সরু তুলি হাতে তাঁকে আমরা এঁকেছি। এঁদের সবচেয়ে নামকরা পাড়া কলকাতার কুমোরটুলি।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Kumartuli, the potters’ quarter of Kolkata, lies beside the river, where clay was easy to get. A frame of bamboo and wood comes first, then straw bound into the shape of bodies, then clay with rice husk, then a finer clay that dries for days, then colour.",
+      "The eyes are a rite of their own, chokkhudaan. By custom they are painted on Mahalaya, the new Moon about a week before the great days."
+    ],
+    "bn": [
+      "কলকাতার কুমোরটুলি নদীর ধারেই, যাতে মাটি পেতে সুবিধে হয়। আগে বাঁশ আর কাঠের কাঠামো, তারপর খড় বেঁধে শরীরের আদল, তারপর তুষ-মেশানো মাটি, তারপর মিহি মাটি, শুকোতে লাগে ক’দিন, তারপর রং।",
+      "চোখ আঁকাটা আলাদা এক আচার, চক্ষুদান। প্রথা হল মহালয়ার দিন চোখ আঁকা, বড় পুজোর হপ্তাখানেক আগের অমাবস্যায়।"
+    ]
+  },
+  "withoutHer": "Her clay is the body of the goddess.",
+  "place": {
+    "world": "earth",
+    "lat": 22.6,
+    "lon": 88.36
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "durga",
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "The frame is tied with straw, covered with sticky clay and rice husk, then with a finer clay that dries five to six days, and is then coloured. Drawing the eyes is called chokkhudaan.",
+        "bn": "কাঠামোয় খড় বেঁধে তার উপর তুষ-মেশানো এঁটেল মাটি, তারপর বেলে মাটি, পাঁচ-ছ’দিন শুকোয়, তারপর রং। চোখ আঁকার নাম চক্ষুদান।"
+      },
+      "source": {
+        "id": "sahapedia-kumortuli",
+        "ref": {
+          "en": "Sahapedia, “Kolkata’s Potters’ Colony: Kumortuli”",
+          "bn": "সহপিডিয়া, “Kolkata’s Potters’ Colony: Kumortuli”"
+        },
+        "url": "https://www.sahapedia.org/kolkatas-potters-colony-kumortuli"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The first potters settled where river clay was easy to get. With the painting of the eyes on Mahalaya the clay images are finally brought to life.",
+        "bn": "প্রথম কুমোররা বসতি করেন এমন জায়গায়, যেখানে নদীর মাটি সহজে মেলে। মহালয়ার দিন চোখ আঁকা হলে মাটির মূর্তি শেষে প্রাণ পায়।"
+      },
+      "source": {
+        "id": "pari-kumartuli",
+        "ref": {
+          "en": "Sinchita Maji, “Journey through Kumartuli”, People’s Archive of Rural India, 2016",
+          "bn": "সিঞ্চিতা মাজি, “Journey through Kumartuli”, People’s Archive of Rural India, ২০১৬"
+        },
+        "url": "https://wagtail.ruralindiaonline.org/en/articles/journey-through-kumartuli/"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How many workshops still keep to the day of Mahalaya for the eyes.",
+    "bn": "আজও ক’টা কারখানায় মহালয়ার দিন ধরেই চোখ আঁকা হয়।"
+  },
+  "ours": {
+    "en": "The workshop is drawn, and no particular one. Months of work pass here in a few seconds.",
+    "bn": "কারখানাটা আমাদের আঁকা, বিশেষ কোনওটা নয়। কয়েক মাসের কাজ এখানে কয়েক সেকেন্ডে।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "today",
+      "bn": "আজ"
+    },
+    "go": {
+      "en": "And back to today. It is still Kali yuga.",
+      "bn": "আবার আজকের দিনে। এখনও কলি যুগ।"
+    }
+  }
+}

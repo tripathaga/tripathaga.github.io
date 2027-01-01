@@ -1,0 +1,189 @@
+{
+  "id": "puja-nights",
+  "kind": "event",
+  "at": 1363,
+  "from": 1354,
+  "said": [
+    1361.2,
+    1366.4
+  ],
+  "name": {
+    "en": "The nights of the puja",
+    "bn": "পুজোর রাত"
+  },
+  "line": {
+    "en": "Lamps, smoke and drums. The rich and the poor stand before her side by side.",
+    "bn": "আলো, ধোঁয়া, ঢাক। বড়লোক-গরিব সবাই পাশাপাশি তাঁর সামনে দাঁড়িয়ে।"
+  },
+  "lines": [
+    {
+      "said": [
+        1355.6,
+        1360
+      ],
+      "line": {
+        "en": "For three days and nights all Bengal is out in the streets.",
+        "bn": "তিন দিন তিন রাত সারা বাংলা রাস্তায়।"
+      }
+    },
+    {
+      "said": [
+        1367.4,
+        1371.4
+      ],
+      "line": {
+        "en": "The daughter is home.",
+        "bn": "মেয়ে ঘরে এসেছে।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "pandal",
+      "name": {
+        "en": "The pandal",
+        "bn": "প্যান্ডেল"
+      },
+      "says": {
+        "en": "We drew one of the houses of bamboo and cloth that stand only for these days.",
+        "bn": "বাঁশ আর কাপড়ের ঘর, দাঁড়িয়ে থাকে শুধু এই ক’দিন। একটা আমরা এঁকেছি।"
+      }
+    },
+    {
+      "id": "image",
+      "kind": "history",
+      "name": {
+        "en": "Durga and her children",
+        "bn": "ছেলেমেয়ে নিয়ে মা দুর্গা"
+      },
+      "says": {
+        "en": "She is killing the demon, and she is also Uma on a visit with her family.",
+        "bn": "অসুর বধ করছেন, আবার তিনিই উমা, ছেলেমেয়ে নিয়ে বাপের বাড়ি এসেছেন।"
+      }
+    },
+    {
+      "id": "crowd",
+      "kind": "history",
+      "name": {
+        "en": "Everybody",
+        "bn": "সবাই"
+      },
+      "says": {
+        "en": "UNESCO writes that walls of class, religion and origin fall when people walk about to look.",
+        "bn": "ইউনেস্কোর কথায়, ঠাকুর দেখতে বেরোলে জাত-ধর্ম, ধনী-গরিবের বেড়া ভেঙে যায়।"
+      }
+    },
+    {
+      "id": "drums",
+      "kind": "history",
+      "name": {
+        "en": "The dhak",
+        "bn": "ঢাক"
+      },
+      "says": {
+        "en": "Groups of drummers play for days.",
+        "bn": "ঢাকিরা দল বেঁধে ক’দিন ধরে বাজান।"
+      }
+    },
+    {
+      "id": "smoke",
+      "name": {
+        "en": "Dhunuchi",
+        "bn": "ধুনুচি"
+      },
+      "says": {
+        "en": "A clay pot of glowing coconut husk and resin. We drew a dancer who holds it.",
+        "bn": "জ্বলন্ত ছোবড়া আর ধুনো-ভরা মাটির পাত্র। তা-ই হাতে একজন নাচছেন, আমরা এঁকেছি।"
+      }
+    },
+    {
+      "id": "lamps",
+      "name": {
+        "en": "The lamps",
+        "bn": "প্রদীপ"
+      },
+      "says": {
+        "en": "We drew them for the evening worship.",
+        "bn": "সন্ধ্যারতির প্রদীপ, আমাদের আঁকা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "In Kolkata alone there are some 3,500 pujas, in old houses and in the lanes. People walk from one to the next all night.",
+      "In December 2021 UNESCO put Durga Puja in Kolkata on its list of living heritage."
+    ],
+    "bn": [
+      "শুধু কলকাতাতেই পুজো হয় সাড়ে তিন হাজারের মতো, পুরনো বাড়িতে আর পাড়ায় পাড়ায়। সারা রাত মানুষ একটা থেকে আর একটায় হাঁটেন।",
+      "২০২১-এর ডিসেম্বরে ইউনেস্কো কলকাতার দুর্গাপুজোকে মানবতার জীবন্ত ঐতিহ্যের তালিকায় নেয়।"
+    ]
+  },
+  "withoutHer": "She who is worshipped here is made of Ganga’s clay, and will go back into her.",
+  "place": {
+    "world": "earth",
+    "lat": 22.6,
+    "lon": 88.36
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "durga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "Durga Puja is known for its installations and pavilions, its drummers and its crowds. During the event the divides of class, religion and ethnicity collapse, as people walk around to look.",
+        "bn": "দুর্গাপুজোর পরিচয় তার মণ্ডপ, ঢাক আর ভিড়ে। এই ক’দিন সবাই যখন ঘুরে ঘুরে দেখেন, শ্রেণি, ধর্ম, জাতির বিভেদ ভেঙে যায়।"
+      },
+      "source": {
+        "id": "unesco-durga-puja",
+        "ref": {
+          "en": "UNESCO, “Durga Puja in Kolkata”, Representative List, 2021",
+          "bn": "ইউনেস্কো, “Durga Puja in Kolkata”, ২০২১"
+        },
+        "url": "https://ich.unesco.org/en/RL/durga-puja-in-kolkata-00703"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The inscription was decided in December 2021.",
+        "bn": "তালিকায় নেওয়ার সিদ্ধান্ত হয় ২০২১-এর ডিসেম্বরে।"
+      },
+      "source": {
+        "id": "pib-durga-2021",
+        "ref": {
+          "en": "Press Information Bureau, Government of India, December 2021",
+          "bn": "প্রেস ইনফরমেশন ব্যুরো, ভারত সরকার, ডিসেম্বর ২০২১"
+        },
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1781868"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "About 3,500 pujas were held in Kolkata in 2025.",
+        "bn": "২০২৫-এ কলকাতায় পুজো হয়েছিল প্রায় সাড়ে তিন হাজার।"
+      },
+      "source": {
+        "id": "millennium-post-2025",
+        "ref": {
+          "en": "Millennium Post, October 2025",
+          "bn": "Millennium Post, অক্টোবর ২০২৫"
+        },
+        "url": "https://www.millenniumpost.in/bengal/idol-immersions-executed-with-strict-vigil-629773"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How many people are out on these nights. The figures differ widely and we give none.",
+    "bn": "এই ক’রাতে কত মানুষ পথে নামেন। হিসেব একেক জায়গায় একেক রকম, তাই আমরা কোনওটা দিইনি।"
+  },
+  "ours": {
+    "en": "The pandal, the dancers and the faces are drawn, in no particular lane.",
+    "bn": "মণ্ডপ, নাচ, মুখ, সব আমাদের আঁকা। বিশেষ কোনও পাড়া নয়।"
+  },
+  "media": []
+}

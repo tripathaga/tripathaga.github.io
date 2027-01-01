@@ -1,0 +1,184 @@
+{
+  "id": "image-on-two-boats",
+  "kind": "event",
+  "at": 1309,
+  "from": 1299,
+  "said": [
+    1307,
+    1312.2
+  ],
+  "name": {
+    "en": "A stranger looks on",
+    "bn": "এক বিদেশির চোখে"
+  },
+  "line": {
+    "en": "More than 2,000 people from about twenty villages have brought their images to the river.",
+    "bn": "প্রায় কুড়িটা গ্রামের দু’হাজারেরও বেশি মানুষ প্রতিমা নিয়ে এসেছেন নদীতে।"
+  },
+  "lines": [
+    {
+      "said": [
+        1301.8,
+        1306
+      ],
+      "line": {
+        "en": "Bengal in 1803. William Ward, a missionary from England, comes by at five in the afternoon.",
+        "bn": "১৮০৩ সালের বাংলা। বিকেল পাঁচটা। এসে পৌঁছলেন ইংল্যান্ডের মিশনারি উইলিয়াম ওয়ার্ড।"
+      }
+    },
+    {
+      "said": [
+        1313,
+        1317.4
+      ],
+      "line": {
+        "en": "He thinks it all wrong. But he writes it down: the dancing, the boats, the farewell.",
+        "bn": "সবটাই তাঁর চোখে ভুল। তবু লিখে রাখেন: নাচ, নৌকো, বিদায়।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "house",
+      "name": {
+        "en": "A rich man’s house",
+        "bn": "বড়লোকের বাড়ি"
+      },
+      "says": {
+        "en": "We drew it. Ward tells of a great house in Calcutta, full of light and music at Durga’s festival.",
+        "bn": "আমাদের আঁকা। ওয়ার্ড কলকাতার এক বড় বাড়ির কথা লিখেছেন, পুজোয় আলো আর গানবাজনায় ভরা।"
+      }
+    },
+    {
+      "id": "crowd",
+      "kind": "history",
+      "name": {
+        "en": "Twenty villages",
+        "bn": "কুড়িটা গ্রাম"
+      },
+      "says": {
+        "en": "Men, women and children, he writes, more than 2,000.",
+        "bn": "মেয়ে-পুরুষ, ছেলেপুলে মিলিয়ে দু’হাজারের উপর, লিখেছেন তিনি।"
+      }
+    },
+    {
+      "id": "image",
+      "kind": "history",
+      "name": {
+        "en": "Between two boats",
+        "bn": "দুই নৌকোর মাঝে"
+      },
+      "says": {
+        "en": "Two boats are tied side by side with the image on them. Then she is let down into the water.",
+        "bn": "পাশাপাশি বাঁধা দু’টো নৌকোয় প্রতিমা। সেখান থেকেই জলে নামানো হয়।"
+      }
+    },
+    {
+      "id": "ward",
+      "name": {
+        "en": "William Ward",
+        "bn": "উইলিয়াম ওয়ার্ড"
+      },
+      "says": {
+        "en": "A printer and missionary at Serampore. We drew him in a boat; his note does not say how he came.",
+        "bn": "শ্রীরামপুরের মুদ্রাকর ও মিশনারি। নৌকোটা আমাদের আঁকা, কীসে এসেছিলেন তা লেখেননি।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "On 26 September 1803 William Ward noted what he had seen at a place he spells Bulagur. Some twenty villages had gathered to give their images to the river at the end of the Durga festival.",
+      "His book tells more: two boats lashed together for one image, twenty or thirty images on the water at once, people who embrace and share sweets afterwards, and the words with which she is asked to come again next year. It also tells of the great houses of Calcutta, where the rich spent heavily on lights and dancers.",
+      "Ward had come to make Christians of these people, and he judges them harshly. He saw much and understood only part. So we take from him what he saw, and leave his verdict to him."
+    ],
+    "bn": [
+      "১৮০৩ সালের ২৬ সেপ্টেম্বর উইলিয়াম ওয়ার্ড লিখে রাখেন কী দেখলেন। জায়গার নাম লিখেছেন Bulagur। দুর্গাপুজোর শেষে গোটা কুড়ি গ্রামের মানুষ জড়ো হয়েছেন প্রতিমা ভাসাতে।",
+      "তাঁর বইয়ে আরও আছে: এক প্রতিমার জন্য পাশাপাশি বাঁধা দুই নৌকো, একসঙ্গে জলে কুড়ি-তিরিশটা প্রতিমা, ভাসানের পরে কোলাকুলি আর মিষ্টিমুখ, আর সেই কথা, সামনের বছর আবার এসো। আছে কলকাতার বড় বাড়ির কথাও, ধনীরা যেখানে আলো আর নাচে ঢালতেন অঢেল টাকা।",
+      "ওয়ার্ড এসেছিলেন এই মানুষদের খ্রিস্টান করতে, তাঁর বিচার কড়া। দেখেছেন অনেক, বুঝেছেন খানিকটা। তাই যা দেখেছেন সেটুকু আমরা নিই, রায়টা তাঁরই থাক।"
+    ]
+  },
+  "withoutHer": "The festival ends in her water.",
+  "place": {
+    "world": "unknown"
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1803-09-26",
+    "sure": "day"
+  },
+  "people": [
+    "ward",
+    "ganga",
+    "durga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "About five in the afternoon he came to Bulagur. People of about twenty villages, more than 2,000 with women and children, were gathered to put their images into the river at the end of the Durga festival. There was dancing.",
+        "bn": "বিকেল পাঁচটা নাগাদ তিনি Bulagur পৌঁছন। প্রায় কুড়িটা গ্রামের মানুষ, মেয়ে আর বাচ্চা ধরে দু’হাজারের বেশি, দুর্গাপুজোর শেষে প্রতিমা নদীতে দিতে জড়ো হয়েছিলেন। নাচ চলছিল।"
+      },
+      "source": {
+        "id": "ward-1815",
+        "ref": {
+          "en": "William Ward, A View of the History, Literature, and Religion of the Hindoos, second edition, volume 2, Serampore 1815, note on page 95, dated 26 September 1803",
+          "bn": "William Ward, A View of the History, Literature, and Religion of the Hindoos, দ্বিতীয় সংস্করণ, দ্বিতীয় খণ্ড, শ্রীরামপুর ১৮১৫, ৯৫ পৃষ্ঠার টীকা, তারিখ ২৬ সেপ্টেম্বর ১৮০৩"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.217398/page/n189"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The image is carried out on two boats lashed together and let down into the water. Sometimes twenty or thirty are there at once. Afterwards people embrace, and eat sweets.",
+        "bn": "পাশাপাশি বাঁধা দু’টো নৌকোয় প্রতিমা নিয়ে গিয়ে জলে নামানো হয়। কখনও কুড়ি-তিরিশটা একসঙ্গে। তারপর কোলাকুলি, মিষ্টিমুখ।"
+      },
+      "source": {
+        "id": "ward-1815",
+        "ref": {
+          "en": "The same book, pages 95 and 96",
+          "bn": "একই বই, ৯৫ ও ৯৬ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.217398/page/n190"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "He describes a great house in Calcutta at night during the festival, crowded and brightly lit, with dancers and singers.",
+        "bn": "পুজোর রাতে কলকাতার এক বড় বাড়ির বর্ণনা দিয়েছেন তিনি: ভিড়, আলো, নাচ, গান।"
+      },
+      "source": {
+        "id": "ward-1815",
+        "ref": {
+          "en": "The same book, page 94. No year is given there",
+          "bn": "একই বই, ৯৪ পৃষ্ঠা। সেখানে সাল নেই"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.217398/page/n188"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Where Bulagur was. It may be Balagarh on the Hooghly, but we have not confirmed it.",
+    "bn": "Bulagur কোথায়। হয়তো হুগলির বলাগড়, তবে আমরা নিশ্চিত হতে পারিনি।"
+  },
+  "ours": {
+    "en": "The evening, the faces, the house on the bank and his boat are ours. Ward tells of the house, the two boats and the twenty villages in different places of his book; we put them into one picture.",
+    "bn": "সন্ধে, মুখ, পাড়ের বাড়ি, তাঁর নৌকো, সব আমাদের আঁকা। বাড়ি, জোড়া নৌকো আর কুড়ি গ্রামের কথা ওয়ার্ডের বইয়ে আলাদা আলাদা জায়গায় আছে, আমরা এক ছবিতে এনেছি।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "1803",
+      "bn": "১৮০৩"
+    },
+    "go": {
+      "en": "To Kali yuga, a little over 220 years ago, when a company from Britain ruled here.",
+      "bn": "চলুন কলি যুগে, দু’শো কুড়ি বছরের কিছু আগে, যখন এখানে ব্রিটেনের এক কোম্পানির রাজত্ব।"
+    }
+  }
+}

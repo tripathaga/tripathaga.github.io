@@ -1,0 +1,116 @@
+{
+  "id": "nine-plants",
+  "kind": "event",
+  "at": 1346,
+  "from": 1338.4,
+  "said": [
+    1345,
+    1350.4
+  ],
+  "name": {
+    "en": "Nine plants",
+    "bn": "নবপত্রিকা"
+  },
+  "line": {
+    "en": "Nine plants tied in one bundle are bathed in Ganga and dressed in a sari. They too are Durga.",
+    "bn": "একসঙ্গে বাঁধা ন’রকম গাছকে গঙ্গায় স্নান করিয়ে শাড়ি পরানো হয়। এঁরাও দুর্গা।"
+  },
+  "lines": [
+    {
+      "said": [
+        1339.6,
+        1344
+      ],
+      "line": {
+        "en": "Early on the seventh day of the Moon drums go down to the river.",
+        "bn": "সপ্তমীর ভোর। ঢাক বাজিয়ে সবাই চলেছে নদীতে।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "drums",
+      "kind": "history",
+      "name": {
+        "en": "The dhak",
+        "bn": "ঢাক"
+      },
+      "says": {
+        "en": "The big drum of Bengal, with feathers at its end. When it sounds, the festival has begun.",
+        "bn": "বাংলার বড় ঢাক, পিছনে পালকের সাজ। ঢাকে কাঠি পড়লেই পুজো শুরু।"
+      }
+    },
+    {
+      "id": "women",
+      "name": {
+        "en": "On the way",
+        "bn": "পথে"
+      },
+      "says": {
+        "en": "We drew them with a conch and a plate of offerings.",
+        "bn": "হাতে শাঁখ আর পুজোর থালা, এভাবেই এঁকেছি আমরা।"
+      }
+    },
+    {
+      "id": "plants",
+      "kind": "history",
+      "name": {
+        "en": "Kola Bou",
+        "bn": "কলাবউ"
+      },
+      "says": {
+        "en": "A young banana tree stands in the middle, so people fondly call her the banana bride.",
+        "bn": "মাঝখানে কচি কলাগাছ, তাই আদর করে লোকে বলে কলাবউ।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "On Saptami, the seventh day, the nabapatrika is taken to the water: nine plants bound together, with a young banana tree for the body. She is bathed, wrapped in a sari, and set beside the image. Along Ganga whole lanes come with their drums.",
+      "So before the clay goddess receives her guests, the goddess of leaves has been to the river."
+    ],
+    "bn": [
+      "সপ্তমীর সকালে নবপত্রিকা যায় জলে: ন’রকম গাছ একসঙ্গে বাঁধা, মাঝে কচি কলাগাছ। স্নান করিয়ে শাড়ি পরিয়ে তাঁকে বসানো হয় প্রতিমার পাশে। গঙ্গার ঘাটে ঘাটে ঢাক নিয়ে আসে পাড়ার পর পাড়া।",
+      "মাটির দেবী অতিথি নেওয়ার আগে তাই পাতার দেবী নদী ঘুরে আসেন।"
+    ]
+  },
+  "withoutHer": "They are bathed in her before the festival can go on.",
+  "place": {
+    "world": "earth",
+    "lat": 22.6,
+    "lon": 88.36
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "durga",
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "On Maha Saptami, in October 2026, the Kolabou or nabapatrika was bathed at the ghats of Ganga, with dhak drums in procession.",
+        "bn": "২০২৬-এর অক্টোবরে মহাসপ্তমীতে গঙ্গার ঘাটে কলাবউ বা নবপত্রিকার স্নান হয়, সঙ্গে ঢাকের মিছিল।"
+      },
+      "source": {
+        "id": "outlook-saptami-2026",
+        "ref": {
+          "en": "Outlook India, 17 October 2026",
+          "bn": "Outlook India, ১৭ অক্টোবর ২০২৬"
+        },
+        "url": "https://www.outlookindia.com/national/in-photos-from-kolabou-snan-to-dhaak-processions-bengal-marks-maha-saptami"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How old this rite is. Some think that it is older than the clay image; we have not checked that.",
+    "bn": "এই আচার কত পুরনো। কেউ কেউ বলেন মাটির প্রতিমার চেয়েও পুরনো, আমরা সেটা যাচাই করিনি।"
+  },
+  "ours": {
+    "en": "The dawn, the steps and the people are drawn. We show one bundle; in truth there are very many that morning.",
+    "bn": "ভোর, ঘাট, মানুষজন আমাদের আঁকা। আমরা দেখিয়েছি একটা, আসলে সেদিন সকালে অনেক থাকে।"
+  },
+  "media": []
+}

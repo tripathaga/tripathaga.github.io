@@ -1,0 +1,179 @@
+{
+  "id": "bhasan",
+  "kind": "event",
+  "at": 1387,
+  "from": 1372,
+  "said": [
+    1385.2,
+    1389.8
+  ],
+  "name": {
+    "en": "She goes back",
+    "bn": "ভাসান"
+  },
+  "line": {
+    "en": "Into the water with her. Clay goes back to clay.",
+    "bn": "জলে নামানো হল তাঁকে। মাটি ফিরে গেল মাটিতে।"
+  },
+  "lines": [
+    {
+      "said": [
+        1373.6,
+        1378.4
+      ],
+      "line": {
+        "en": "The tenth day. Women wipe her face with a betel leaf and hold sweets to her lips, as for a daughter who must go.",
+        "bn": "দশমী। পানপাতায় মুখ মুছিয়ে, মিষ্টি মুখে দিয়ে বিদায়, যেমন করে মেয়েকে শ্বশুরবাড়ি পাঠায়।"
+      }
+    },
+    {
+      "said": [
+        1379.4,
+        1384.2
+      ],
+      "line": {
+        "en": "They colour one another with red sindur. Then she is carried to the river.",
+        "bn": "একে অন্যকে সিঁদুর মাখায় তারা। তারপর প্রতিমা চলে নদীর দিকে।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "image",
+      "kind": "history",
+      "name": {
+        "en": "She leaves",
+        "bn": "বিদায়"
+      },
+      "says": {
+        "en": "Her face is wiped, she is fed, and then she must go.",
+        "bn": "মুখ মোছানো হল, মিষ্টি খাওয়ানো হল, এবার যেতে হবে।"
+      }
+    },
+    {
+      "id": "mother",
+      "kind": "history",
+      "name": {
+        "en": "Boron",
+        "bn": "বরণ"
+      },
+      "says": {
+        "en": "The farewell. “She is more like a daughter at home,” one woman said, “who goes to her in-laws’ place.”",
+        "bn": "বিদায়ের আচার। এক মহিলা বলেছিলেন, মা যেন ঘরের মেয়ে, ক’দিন পরে শ্বশুরবাড়ি ফিরে যান।"
+      }
+    },
+    {
+      "id": "sindur",
+      "kind": "history",
+      "name": {
+        "en": "Sindur khela",
+        "bn": "সিঁদুর খেলা"
+      },
+      "says": {
+        "en": "Red powder is the sign of a married woman. Today they play with it.",
+        "bn": "সিঁদুর সধবার চিহ্ন। আজ তা নিয়েই খেলা।"
+      }
+    },
+    {
+      "id": "colours",
+      "name": {
+        "en": "Colour in the water",
+        "bn": "জলে রং"
+      },
+      "says": {
+        "en": "We drew how the clay softens and the colour runs out.",
+        "bn": "মাটি গলছে, রং ধুয়ে যাচ্ছে, এভাবেই এঁকেছি আমরা।"
+      }
+    },
+    {
+      "id": "men",
+      "name": {
+        "en": "Those who carry her",
+        "bn": "যারা বয়ে আনে"
+      },
+      "says": {
+        "en": "We drew them waist-deep, letting her down.",
+        "bn": "কোমর-জলে দাঁড়িয়ে তারা প্রতিমা নামাচ্ছে, আমাদের আঁকা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "On Dashami the three days are over. The women of the house or the lane say goodbye to her one by one and then put sindur on each other. In the evening she goes to the ghat with drums.",
+      "The songs say that Uma goes home to Shiva’s mountain. UNESCO puts it plainly: the image is given back to the river from which its clay came."
+    ],
+    "bn": [
+      "দশমীতে তিন দিন ফুরোয়। বাড়ির, পাড়ার মেয়েরা একে একে তাঁকে বরণ করেন, তারপর একে অন্যকে সিঁদুর মাখান। সন্ধেয় ঢাক বাজিয়ে তিনি চলেন ঘাটে।",
+      "গান বলে, উমা ফিরে যায় শিবের পাহাড়ে। ইউনেস্কোর কথায়, মাটি যে নদীর, প্রতিমা সেই নদীতেই ফেরে।"
+    ]
+  },
+  "withoutHer": "She takes back her own clay.",
+  "place": {
+    "world": "earth",
+    "lat": 22.6,
+    "lon": 88.36
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "durga",
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "Women covered the face of the image with betel leaf, offered sweets and put sindur on its forehead and cheeks. One said: she is more like a daughter at home.",
+        "bn": "মেয়েরা পানপাতায় প্রতিমার মুখ ঢাকেন, মিষ্টি দেন, কপালে-গালে সিঁদুর দেন। একজন বলেন, মা যেন ঘরের মেয়ে।"
+      },
+      "source": {
+        "id": "ians-dashami-2024",
+        "ref": {
+          "en": "IANS, 12 October 2024",
+          "bn": "IANS, ১২ অক্টোবর ২০২৪"
+        },
+        "url": "https://ianslive.in/women-in-bengal-bids-farewell-to-maa-durga-with-vermillion--20241012175405"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "In October 2026 women in white saris with red borders smeared sindur on one another. Images were immersed in the Hooghly and other waters.",
+        "bn": "২০২৬-এর অক্টোবরে লালপাড় সাদা শাড়ি পরা মেয়েরা একে অন্যকে সিঁদুর মাখান। হুগলি ও অন্য জলাশয়ে প্রতিমা ভাসানো হয়।"
+      },
+      "source": {
+        "id": "deccan-dashami-2026",
+        "ref": {
+          "en": "Press Trust of India in Deccan Chronicle, 21 October 2026",
+          "bn": "ডেকান ক্রনিকলে প্রেস ট্রাস্ট অফ ইন্ডিয়া, ২১ অক্টোবর ২০২৬"
+        },
+        "url": "https://www.deccanchronicle.com/amp/nation/bengals-grand-durga-puja-farewell-women-smear-sindoor-as-goddess-embarks-on-her-final-journey-1997590"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "On the tenth day the images are immersed in the river from which the clay came.",
+        "bn": "দশমীতে প্রতিমা ভাসানো হয় সেই নদীতে, যেখান থেকে মাটি এসেছিল।"
+      },
+      "source": {
+        "id": "unesco-durga-puja",
+        "ref": {
+          "en": "UNESCO, “Durga Puja in Kolkata”, Representative List, 2021",
+          "bn": "ইউনেস্কো, “Durga Puja in Kolkata”, ২০২১"
+        },
+        "url": "https://ich.unesco.org/en/RL/durga-puja-in-kolkata-00703"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Whether widows too may join the play with sindur, and since when. We have not looked that up.",
+    "bn": "সিঁদুর খেলায় বিধবারাও যোগ দিতে পারেন কি না, পারলে কবে থেকে। সেটা আমরা খুঁজে দেখিনি।"
+  },
+  "ours": {
+    "en": "The faces, the red in the air, and what is seen under the water are drawn.",
+    "bn": "মুখ, হাওয়ায় লাল রং, জলের তলার দৃশ্য, সব আমাদের আঁকা।"
+  },
+  "media": []
+}

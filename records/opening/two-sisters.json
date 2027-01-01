@@ -1,0 +1,334 @@
+{
+  "id": "two-sisters",
+  "kind": "event",
+  "at": 1181,
+  "from": 1171,
+  "said": [
+    1179,
+    1184.2
+  ],
+  "name": {
+    "en": "Two sisters",
+    "bn": "দুই বোন"
+  },
+  "line": {
+    "en": "The elder is Ganga. The younger is Uma.",
+    "bn": "বড় মেয়ে গঙ্গা। ছোট মেয়ে উমা।"
+  },
+  "lines": [
+    {
+      "said": [
+        1173.8,
+        1178.2
+      ],
+      "line": {
+        "en": "The Mountain, Himalaya, and his wife Mena have two daughters.",
+        "bn": "পর্বতরাজ হিমালয় আর তাঁর স্ত্রী মেনা। তাঁদের দুই মেয়ে।"
+      }
+    },
+    {
+      "said": [
+        1186,
+        1190.8
+      ],
+      "line": {
+        "en": "The gods ask for Ganga. For the good of the three worlds her father lets her go.",
+        "bn": "দেবতারা এসে গঙ্গাকে চাইলেন। তিন লোকের ভালর জন্য বাবা তাঁকে দিয়ে দিলেন।"
+      }
+    },
+    {
+      "said": [
+        1191.8,
+        1196.6
+      ],
+      "line": {
+        "en": "She goes up to heaven, and flows there as a river. Uma stays.",
+        "bn": "তিনি চলে গেলেন স্বর্গে, সেখানে নদী হয়ে বইলেন। রইল উমা।"
+      }
+    },
+    {
+      "said": [
+        1198.2,
+        1202.8
+      ],
+      "line": {
+        "en": "Uma grows up, and marries the god Shiva. He lives far away, on a mountain of snow.",
+        "bn": "উমা বড় হল। বিয়ে হল শিবের সঙ্গে। তাঁর ঘর অনেক দূরে, বরফের পাহাড়ে।"
+      }
+    },
+    {
+      "said": [
+        1203.8,
+        1209
+      ],
+      "line": {
+        "en": "Her mother hears that he is as poor as a beggar. She worries.",
+        "bn": "মা শোনেন, জামাই নাকি ভিখিরির মতো গরিব। ভাবনায় তাঁর ঘুম নেই।"
+      }
+    },
+    {
+      "said": [
+        1211.2,
+        1215.6
+      ],
+      "line": {
+        "en": "Autumn comes, and the mother says: “Mountain, go and bring my daughter home.”",
+        "bn": "শরৎ এলেই মা বলেন, “যাও গিরি, আমার মেয়েকে নিয়ে এসো।”"
+      }
+    },
+    {
+      "said": [
+        1216.6,
+        1220.4
+      ],
+      "line": {
+        "en": "And Uma comes, with her children, for three days only.",
+        "bn": "আর উমা আসে, ছেলেমেয়ে নিয়ে। মোটে তিন দিনের জন্য।"
+      }
+    },
+    {
+      "said": [
+        1221.2,
+        1225.4
+      ],
+      "line": {
+        "en": "That visit is Durga Puja: Uma is Durga, and Bengal is her mother’s house.",
+        "bn": "সেই আসাই দুর্গাপুজো। উমাই দুর্গা, আর বাংলা তাঁর বাপের বাড়ি।"
+      }
+    },
+    {
+      "said": [
+        1226.2,
+        1230.4
+      ],
+      "line": {
+        "en": "“This time,” her mother says, “I shall not send her back.”",
+        "bn": "মা বলেন, “এবার আমার উমা এলে, আর উমা পাঠাব না।”"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "mountain",
+      "kind": "shastra",
+      "name": {
+        "en": "Himalaya",
+        "bn": "হিমালয়"
+      },
+      "says": {
+        "en": "The king of mountains, and father of both.",
+        "bn": "পর্বতের রাজা, দু’জনেরই বাবা।"
+      }
+    },
+    {
+      "id": "mena",
+      "kind": "shastra",
+      "name": {
+        "en": "Mena",
+        "bn": "মেনা"
+      },
+      "says": {
+        "en": "Their mother. In Bengal’s songs she waits all year for her daughter.",
+        "bn": "দু’জনের মা। বাংলার গানে তিনি সারা বছর মেয়ের পথ চেয়ে থাকেন।"
+      }
+    },
+    {
+      "id": "ganga",
+      "kind": "shastra",
+      "name": {
+        "en": "Ganga, the elder",
+        "bn": "গঙ্গা, বড় মেয়ে"
+      },
+      "says": {
+        "en": "The river you have been following, before she was on earth.",
+        "bn": "যাঁর সঙ্গে আপনি চলেছেন। তখনও পৃথিবীতে নামেননি।"
+      }
+    },
+    {
+      "id": "uma",
+      "kind": "shastra",
+      "name": {
+        "en": "Uma, the younger",
+        "bn": "উমা, ছোট মেয়ে"
+      },
+      "says": {
+        "en": "She has many names. Parvati, Gauri and Durga are some of them.",
+        "bn": "তাঁর অনেক নাম। পার্বতী, গৌরী, দুর্গা তারই কয়েকটা।"
+      }
+    },
+    {
+      "id": "gods",
+      "kind": "shastra",
+      "name": {
+        "en": "The gods",
+        "bn": "দেবতারা"
+      },
+      "says": {
+        "en": "They ask her father for the elder girl.",
+        "bn": "বাবার কাছে বড় মেয়েকে চাইছেন।"
+      }
+    },
+    {
+      "id": "shiva",
+      "kind": "shastra",
+      "name": {
+        "en": "Shiva",
+        "bn": "শিব"
+      },
+      "says": {
+        "en": "Uma’s husband. Later he catches Ganga in his hair.",
+        "bn": "উমার স্বামী। পরে ইনিই গঙ্গাকে জটায় ধরবেন।"
+      }
+    },
+    {
+      "id": "kash",
+      "name": {
+        "en": "Kash",
+        "bn": "কাশফুল"
+      },
+      "says": {
+        "en": "We drew the white grass of autumn along her banks.",
+        "bn": "তাঁর পাড়ে শরতের সাদা কাশ, আমাদের আঁকা।"
+      }
+    },
+    {
+      "id": "children",
+      "name": {
+        "en": "Uma’s children",
+        "bn": "উমার ছেলেমেয়ে"
+      },
+      "says": {
+        "en": "We drew the four who stand beside her in Bengal: Lakshmi, Sarasvati, Ganesha and Kartika.",
+        "bn": "লক্ষ্মী, সরস্বতী, গণেশ, কার্তিক। বাংলায় যে চারজন তাঁর পাশে থাকেন, আমরা তাঁদেরই এঁকেছি।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "The Ramayana says it in a few verses. Himalaya and Mena had two daughters beyond compare, Ganga the elder and Uma the younger. The gods asked for Ganga, and he gave her to them for the good of the three worlds. Uma lived through a hard penance, and her father gave her to Shiva.",
+      "The rest is Bengal’s. In the songs called agamani, the coming, a mother begs her husband to fetch their married daughter. In those called vijaya the three days are over and she must let her go. The poet Ramprasad Sen wrote such songs in the 1700s.",
+      "So Durga comes each autumn to the land where her own elder sister flows."
+    ],
+    "bn": [
+      "রামায়ণে কথাটা অল্প ক’টা শ্লোকে। হিমালয় আর মেনার দুই মেয়ে, রূপে যাঁদের তুলনা নেই: বড় গঙ্গা, ছোট উমা। দেবতারা গঙ্গাকে চাইলেন, তিন লোকের ভালর জন্য হিমালয় তাঁকে দিলেন। উমা কঠোর তপস্যা করলেন, বাবা তাঁর বিয়ে দিলেন শিবের সঙ্গে।",
+      "বাকিটা বাংলার নিজের। আগমনী গানে মা স্বামীকে সাধেন, বিয়ে-হওয়া মেয়েকে একবার নিয়ে এসো। বিজয়ার গানে তিন দিন ফুরোয়, মেয়েকে ছেড়ে দিতে হয়। আঠারো শতকে এমন গান বেঁধেছেন রামপ্রসাদ সেন।",
+      "তাই ফি শরতে দুর্গা আসেন সেই দেশে, যেখান দিয়ে বয়ে চলেছেন তাঁর নিজের দিদি।"
+    ]
+  },
+  "withoutHer": "She is the elder of the two sisters.",
+  "place": {
+    "world": "unknown"
+  },
+  "time": {
+    "stretch": "before-kali"
+  },
+  "people": [
+    "ganga",
+    "uma",
+    "himalaya",
+    "mena",
+    "shiva"
+  ],
+  "claims": [
+    {
+      "kind": "shastra",
+      "verse": "तस्यां गङ्गेयमभवज्ज्येष्ठा हिमवतः सुता ।\nउमा नाम द्वितीयाभूत्कन्या तस्यैव राघव ॥",
+      "says": {
+        "en": "Of her was born to Himavat this Ganga as the eldest daughter. A second daughter of his was named Uma.",
+        "bn": "তাঁরই গর্ভে হিমবানের বড় মেয়ে এই গঙ্গা। দ্বিতীয় মেয়ের নাম উমা।"
+      },
+      "source": {
+        "id": "ramayana-1888",
+        "ref": {
+          "en": "Valmiki Ramayana, Bala Kanda 35.15, numbered as in the Nirnaya Sagar Press edition, Bombay 1888. Her mother Mena is named in 35.14",
+          "bn": "বাল্মীকি রামায়ণ, বালকাণ্ড ৩৫.১৫, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৮৮৮) ক্রম অনুযায়ী। মা মেনার নাম আছে ৩৫.১৪-তে"
+        },
+        "url": "https://archive.org/details/tbad-ramayana-purva-khanda-part-1-tilaka-rama-valmiki-k/page/n111"
+      }
+    },
+    {
+      "kind": "shastra",
+      "says": {
+        "en": "The gods asked for the elder. Himavat gave her for the good of the three worlds, and they took her away. Uma did hard penance, and he gave her to Rudra, who is Shiva.",
+        "bn": "দেবতারা বড় মেয়েকে চাইলেন। তিন লোকের ভালর জন্য হিমবান তাঁকে দিলেন, তাঁরা নিয়ে গেলেন। উমা কঠোর তপস্যা করলেন, হিমবান তাঁকে দিলেন রুদ্রকে, অর্থাৎ শিবকে।"
+      },
+      "source": {
+        "id": "ramayana-1888",
+        "ref": {
+          "en": "Valmiki Ramayana, Bala Kanda 35.16 to 35.22, in the same edition",
+          "bn": "বাল্মীকি রামায়ণ, বালকাণ্ড ৩৫.১৬ থেকে ৩৫.২২, একই সংস্করণ"
+        },
+        "url": "https://archive.org/details/tbad-ramayana-purva-khanda-part-1-tilaka-rama-valmiki-k/page/n112"
+      }
+    },
+    {
+      "kind": "tradition",
+      "verse": "গিরি এবার আমার উমা এলে, আর উমা পাঠাব না।\nবলে বলবে লোকে মন্দ কারো কথা শুনব না।।\nযদি এসে মৃত্যুঞ্জয়, উমা নেবার কথা কয়।\nএবারে মায়ে-ঝিয়ে করবো ঝগড়া, জামাই বলে মানব না।।",
+      "says": {
+        "en": "Mountain, when my Uma comes this time, I will not send her away again. If people speak ill of me, I will not listen. If Shiva comes and speaks of taking her, mother and daughter will quarrel with him together.",
+        "bn": "গিরি, এবার উমা এলে তাকে আর পাঠাব না। লোকে মন্দ বললেও শুনব না। শিব এসে নিয়ে যাওয়ার কথা বললে মায়ে-ঝিয়ে মিলে ঝগড়া করব।"
+      },
+      "source": {
+        "id": "sakta-padabali",
+        "ref": {
+          "en": "Ramprasad Sen, 1700s, in Sakta Padabali, edited by Dhrubakumar Mukhopadhyay, page 49",
+          "bn": "রামপ্রসাদ সেন, আঠারো শতক। শাক্ত পদাবলী, ধ্রুবকুমার মুখোপাধ্যায় সম্পাদিত, পৃষ্ঠা ৪৯"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.302950/page/n63"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "In a song of the coming, the mother tells the Mountain to go and bring Gauri. The son-in-law, she says, is a beggar.",
+        "bn": "একটা আগমনী গানে মা গিরিকে বলেন গৌরীকে আনতে। জামাই তো ভিখিরি, বলেন তিনি।"
+      },
+      "source": {
+        "id": "thompson-spencer-1923",
+        "ref": {
+          "en": "E. J. Thompson and A. M. Spencer, Bengali Religious Lyrics, Sakta, Calcutta 1923, song XCII",
+          "bn": "E. J. Thompson ও A. M. Spencer, Bengali Religious Lyrics, Sakta, কলকাতা ১৯২৩, গান ৯২"
+        },
+        "url": "https://archive.org/details/bengalireligious00thom/page/n101"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "The songs of agamani and vijaya tell of Uma’s coming to her parents for three days, and of her leaving.",
+        "bn": "আগমনী আর বিজয়ার গানে আছে তিন দিনের জন্য উমার বাপের বাড়ি আসা, আর ফিরে যাওয়া।"
+      },
+      "source": {
+        "id": "banglapedia-agamani",
+        "ref": {
+          "en": "Banglapedia, “Agamani-Vijaya”",
+          "bn": "বাংলাপিডিয়া, “Agamani-Vijaya”"
+        },
+        "url": "https://en.banglapedia.org/index.php/Agamani-vijaya"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Which yuga this was; these verses do not say. Other texts call the mother and the daughters by other names, and tell Ganga’s birth in another way.",
+    "bn": "এটা কোন যুগের কথা, এই শ্লোকগুলোয় নেই। অন্য শাস্ত্রে মা-মেয়েদের অন্য নামও আছে, গঙ্গার জন্মের কথাও অন্যরকম।"
+  },
+  "ours": {
+    "en": "The faces, the house in the hills, and how Ganga rises to heaven are ours. So is the boat on which Uma comes, and the light that Ganga shows as her sister passes. The film puts an old text and much younger songs one after the other.",
+    "bn": "মুখগুলো, পাহাড়ের ঘর, গঙ্গার স্বর্গে ওঠা, সব আমাদের আঁকা। উমার নৌকো আর বোনকে দেখে গঙ্গার আলোও তাই। ছবিতে পুরনো শাস্ত্র আর অনেক পরের গান পরপর জুড়ে দেওয়া।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Long ago",
+      "bn": "বহু আগে"
+    },
+    "when": {
+      "en": "Ganga and Uma",
+      "bn": "গঙ্গা ও উমা"
+    },
+    "go": {
+      "en": "To the time before Ganga came to earth, when she had a little sister.",
+      "bn": "চলুন সেই সময়ে, গঙ্গা তখনও পৃথিবীতে নামেননি, আর তাঁর একটা ছোট বোন ছিল।"
+    }
+  }
+}

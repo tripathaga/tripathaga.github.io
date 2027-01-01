@@ -7,15 +7,18 @@ const read = <T extends { id: string }>(folder: string) => readdirSync(folder).f
 const parts = (all: { f: string; r: { id: string } }[]) => `export const open = { ${all.map(({ f, r }) => `${JSON.stringify(r.id)}: () => import('${f}')`).join(', ')} };
 export { default as media } from '/records/media.json';`;
 
+/** From here on the film comes as a file of its own (`EDGE` in src/film/shots.ts), and its further words with it. */
+const LATER = 388;
 /** The records, in the order of the film. A page starts with their names and lines; the rest comes when opened. */
 function records(): Plugin {
   return {
     name: 'records',
-    resolveId: (asked) => (asked === 'virtual:opening' ? `\0${asked}` : undefined),
+    resolveId: (asked) => (asked === 'virtual:opening' || asked === 'virtual:later' ? `\0${asked}` : undefined),
     load(asked) {
-      if (asked !== '\0virtual:opening') return undefined;
+      if (asked !== '\0virtual:opening' && asked !== '\0virtual:later') return undefined;
       const all = read<SceneRecord>('records/opening').sort((a, b) => a.r.at - b.r.at);
-      const scenes = all.map(({ r: { id, kind, at, from, said, lines, things, age, name, line } }) => ({ id, kind, at, from, ...(said ? { said } : {}), ...(lines ? { lines } : {}), ...(things ? { things } : {}), ...(age ? { age } : {}), name, line }));
+      if (asked === '\0virtual:later') return `export const words = ${JSON.stringify(Object.fromEntries(all.filter(({ r }) => r.from >= LATER).map(({ r: { id, lines, things } }) => [id, { lines, things }])))};`;
+      const scenes = all.map(({ r: { id, kind, at, from, said, lines, things, age, name, line } }) => ({ id, kind, at, from, ...(said ? { said } : {}), ...(lines && from < LATER ? { lines } : {}), ...(things && from < LATER ? { things } : {}), ...(age ? { age } : {}), name, line }));
       return `export const scenes = ${JSON.stringify(scenes)};\n${parts(all)}`;
     },
   };

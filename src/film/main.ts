@@ -12,6 +12,7 @@ import { Reel } from './reel.ts';
 import { LENGTH } from './length.ts';
 import { EDGE, fetchLater, NEEDS, shoot } from './shots.ts';
 import { Sound } from './sound.ts';
+import { learn, spoken } from './spoken.ts';
 import { backAt, type Place, placeAt, PLACES, timeAt } from './times.ts';
 import { things } from './things.ts';
 import { Touch } from './touch.ts';
@@ -134,7 +135,7 @@ function film(first: Painter, at: number, complete: boolean): void {
   };
   /** The rest of the way comes when the beginning is painted. Whoever is already waiting for it goes on. */
   async function more(): Promise<void> {
-    try { await fetchLater(); } catch { preparing = window.setTimeout(() => void more(), 4000); return; }
+    try { await fetchLater(learn); } catch { preparing = window.setTimeout(() => void more(), 4000); return; }
     if (all) return;
     const waiting = reel.s >= EDGE;
     [all, reel.length] = [true, LENGTH];
@@ -214,7 +215,7 @@ function film(first: Painter, at: number, complete: boolean): void {
   const wave = (n: number, h: number) => `M10 0 ${Array.from({ length: n }, (_, i) => `Q${i % 2 ? 15 : 5} ${(h * (i + 0.5)) / n} 10 ${(h * (i + 1)) / n}`).join(' ')}`;
   find('whole').append(draw('svg', { viewBox: '0 0 20 400', 'aria-hidden': 'true' }, draw('path', { d: wave(7, 400), class: 'bed' }), draw('path', { d: wave(7, 400) }), light));
   let now: Scene | null = null;
-  const note = find('calm'), spoken = scenes.flatMap((x) => [...(x.said ? [{ said: x.said, line: x.line, more: false }] : []), ...(x.lines ?? []).map((y) => ({ ...y, more: true }))]);
+  const note = find('calm');
   let [spoke, rested]: [typeof spoken[number] | undefined, number] = [undefined, performance.now()];
   const start = reel.s, tip = find('tip');
   let [looked, shown, chose] = [false, -1, false];
@@ -361,5 +362,5 @@ else if (asked <= EDGE) film(painter, asked, false);
 else {
   // Whoever is sent straight to a later place waits for it at the first light.
   const first = painter;
-  fetchLater().then(() => { film(first, asked, true); }, () => { film(first, asked, false); });
+  fetchLater(learn).then(() => { film(first, asked, true); }, () => { film(first, asked, false); });
 }

@@ -47,7 +47,8 @@ export const NEEDS: readonly PlateName[] = ['foot', 'shell', 'crack', 'vimana', 
   'houses', 'parasol', 'harishchandra', 'queen', 'queenGlad', 'rohita', 'gods', 'ramananda', 'kabirLies', 'kabirSits', 'poet', 'pyre', 'wood', 'tends', 'gateway',
   'bay', 'raja', 'rajaPlain', 'asks', 'mother', 'buyer', 'keeper', 'loom', 'talkers', 'embrace', 'arch', 'emperor', 'courtiers', 'reciter', 'pair', 'doors',
   'buddha', 'buddhaReach', 'monks', 'nun', 'cottage', 'stakes', 'tower', 'labour', 'ashoka', 'ashokaLifts', 'ashokaParts', 'bodhi', 'branch', 'vase', 'ship', 'rack', 'climber', 'store', 'patela', 'drum', 'keepers', 'cane', 'lifts', 'liftsRed', 'liftsGold', 'skyline', 'roofs',
-  'rock', 'blocks', 'carving', 'bearers', 'palmTrees', 'nouka', 'bhagiLooks', 'bhagiPrays', 'padma', 'sluice', 'bangla'];
+  'rock', 'blocks', 'carving', 'bearers', 'palmTrees', 'nouka', 'bhagiLooks', 'bhagiPrays', 'padma', 'sluice', 'bangla',
+  'kash', 'clay', 'puja', 'himavat', 'mena', 'gangaGirl', 'umaGirl', 'shiva', 'uma', 'menaAsks', 'children', 'lashed', 'suratha', 'samadhi', 'medhas', 'rides', 'buffalo', 'durga', 'eyes', 'earthen', 'surathaPrays', 'samadhiPrays', 'mansion', 'protima', 'strawed', 'clayed', 'potter', 'pandal', 'lampstand', 'boron', 'crane', 'frame'];
 
 /** Going to another time: from where, how far on, and whether it is back. The film itself already stands where it goes. */
 export interface Trip { from: number; t: number; back: boolean }
@@ -96,8 +97,8 @@ type Later = typeof import('./later.ts');
 let later: Later | null = null;
 /** Until the later stretches have come, the film goes only this far: just before today's Shringverpur melts into Prayag. */
 export const EDGE = 387.9;
-export async function fetchLater(): Promise<void> { later = await import('./later.ts'); add(later); }
-const then = (name: Exclude<keyof Later, 'plates' | 'even' | 'larger'>) => (p: Painter, m: Moving): void => { later?.[name](p, m); };
+export async function fetchLater(learn?: (words: Later['words']) => void): Promise<void> { const first = !later; later = await import('./later.ts'); add(later); if (first) learn?.(later.words); }
+const then = (name: Exclude<keyof Later, 'plates' | 'even' | 'larger' | 'words'>) => (p: Painter, m: Moving): void => { later?.[name](p, m); };
 
 /** What follows what after the chariot. Around `to` one scene melts into the next, from `over` seconds before it to as many after. */
 const WAY: readonly { to: number; over: number; draw: (p: Painter, m: Moving) => void }[] = [
@@ -111,7 +112,10 @@ const WAY: readonly { to: number; over: number; draw: (p: Painter, m: Moving) =>
   { to: 766.1, over: 1.2, draw: then('east') }, { to: 782, over: 1.3, draw: then('village') }, { to: 797.5, over: 1.3, draw: then('builders') }, { to: 830.1, over: 1.2, draw: then('crosses') }, { to: 845.5, over: 1.3, draw: then('remorse') }, { to: 861, over: 1.3, draw: then('daughter') },
   { to: 873, over: 1.3, draw: then('branch') }, { to: 886.6, over: 1.3, draw: then('ship') }, { to: 901.1, over: 1.2, draw: then('parts') }, { to: 920, over: 1.3, draw: then('godown') }, { to: 940.1, over: 1.2, draw: then('fleet') }, { to: 965, over: 1.5, draw: then('evening') }, { to: 985.8, over: 1.4, draw: then('dawn') },
   { to: 1000, over: 1.3, draw: then('rock') }, { to: 1010, over: 1.3, draw: then('stone') }, { to: 1030, over: 1.3, draw: then('carry') }, { to: 1043.5, over: 1.2, draw: then('fork') }, { to: 1056, over: 1.3, draw: then('led') }, { to: 1068, over: 1.3, draw: then('mistakes') }, { to: 1081, over: 1.3, draw: then('calls') },
-  { to: 1096, over: 1.2, draw: then('turns') }, { to: 1118, over: 1.2, draw: then('bed') }, { to: 1134, over: 1.4, draw: then('gates') }, { to: Infinity, over: 0, draw: then('bengal') },
+  { to: 1096, over: 1.2, draw: then('turns') }, { to: 1118, over: 1.2, draw: then('bed') }, { to: 1134, over: 1.4, draw: then('gates') }, { to: 1150.6, over: 1.4, draw: then('bengal') },
+  { to: 1171, over: 1.2, draw: then('autumn') }, { to: 1185.4, over: 1.3, draw: then('sisters') }, { to: 1197.2, over: 1.3, draw: then('taken') }, { to: 1210, over: 1.3, draw: then('kailasa') }, { to: 1220, over: 1.3, draw: then('asks') }, { to: 1233, over: 1.2, draw: then('comesHome') },
+  { to: 1253.6, over: 1.3, draw: then('wood') }, { to: 1262, over: 1.2, draw: then('light') }, { to: 1275.2, over: 1.3, draw: then('slays') }, { to: 1299, over: 1.2, draw: then('sandbank') }, { to: 1320, over: 1.2, draw: then('regatta') },
+  { to: 1338.4, over: 1.3, draw: then('maker') }, { to: 1354, over: 1.3, draw: then('nine') }, { to: 1372, over: 1.3, draw: then('nights') }, { to: 1381.2, over: 1.3, draw: then('farewell') }, { to: 1391, over: 1.3, draw: then('into') }, { to: Infinity, over: 0, draw: then('after') },
 ];
 
 /** One scene, with a camera of its own. What is seen from near is also touched there. */

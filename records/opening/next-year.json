@@ -1,0 +1,169 @@
+{
+  "id": "next-year",
+  "kind": "event",
+  "at": 1397,
+  "from": 1391,
+  "said": [
+    1396.8,
+    1400.6
+  ],
+  "name": {
+    "en": "Come again next year",
+    "bn": "আসছে বছর"
+  },
+  "line": {
+    "en": "“Next year, again!” they call.",
+    "bn": "সবাই বলে, “আসছে বছর, আবার হবে!”"
+  },
+  "lines": [
+    {
+      "said": [
+        1391.4,
+        1396
+      ],
+      "line": {
+        "en": "Paint and cloth foul her water. So in Kolkata the frames are pulled out again at once.",
+        "bn": "রং আর কাপড়ে জল নোংরা হয়। তাই কলকাতায় সঙ্গে সঙ্গেই কাঠামো তুলে ফেলা হয়।"
+      }
+    },
+    {
+      "said": [
+        1401.4,
+        1405.6
+      ],
+      "line": {
+        "en": "Here the journey rests for now. Bengal has more to tell.",
+        "bn": "আপাতত যাত্রা এখানেই থামল। বাংলার গল্প এখনও বাকি।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "crane",
+      "kind": "history",
+      "name": {
+        "en": "The crane",
+        "bn": "ক্রেন"
+      },
+      "says": {
+        "en": "In 2025 a floating crane of the port cleared the water here. In 2026 workers with trolleys pulled out the frames.",
+        "bn": "২০২৫-এ এখানে জল সাফ করেছিল বন্দরের ভাসমান ক্রেন। ২০২৬-এ ট্রলি নিয়ে কাঠামো টেনে তুলেছেন মজুরেরা।"
+      }
+    },
+    {
+      "id": "frame",
+      "kind": "history",
+      "name": {
+        "en": "The frame",
+        "bn": "কাঠামো"
+      },
+      "says": {
+        "en": "Wood, bamboo and straw. The clay is already gone.",
+        "bn": "কাঠ, বাঁশ আর খড়। মাটি ততক্ষণে ধুয়ে গেছে।"
+      }
+    },
+    {
+      "id": "flowers",
+      "name": {
+        "en": "Flowers",
+        "bn": "ফুল"
+      },
+      "says": {
+        "en": "We drew what is left on the water for a while.",
+        "bn": "জলে খানিকক্ষণ যা পড়ে থাকে, এঁকেছি আমরা।"
+      }
+    },
+    {
+      "id": "kash",
+      "name": {
+        "en": "Kash",
+        "bn": "কাশফুল"
+      },
+      "says": {
+        "en": "We drew it here once more. By now its white is blowing away.",
+        "bn": "আর একবার আঁকলাম। এখন সাদা উড়ে যাচ্ছে হাওয়ায়।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "In 2025 there were about 3,500 pujas in Kolkata, and most of their images went into the river at 18 ghats. The port took frames, cloth and plastic out again, with a floating crane. In 2026 workers with trolleys did it. What the city can lift, it lifts. The clay stays in her, and some of the colour.",
+      "Then everyone embraces and eats sweets, and calls the words that end each Durga Puja: asche bochhor abar hobe, next year it will be again.",
+      "The film goes on here, when the next part is ready."
+    ],
+    "bn": [
+      "২০২৫-এ কলকাতায় পুজো হয়েছিল প্রায় সাড়ে তিন হাজার, বেশির ভাগ প্রতিমা ভাসানো হয় ১৮টা ঘাটে। ভাসমান ক্রেন দিয়ে কাঠামো, কাপড়, প্লাস্টিক তুলে নেয় বন্দর। ২০২৬-এ সে কাজ করেছেন ট্রলি নিয়ে মজুরেরা। যতটা তোলা যায় শহর তোলে। মাটি থেকে যায় তাঁরই জলে, খানিকটা রংও।",
+      "তারপর কোলাকুলি, মিষ্টিমুখ, আর সেই ডাক, যা দিয়ে প্রতি বছর পুজো শেষ হয়: আসছে বছর আবার হবে।",
+      "পরের অংশ তৈরি হলে যাত্রা আবার শুরু হবে এখান থেকে।"
+    ]
+  },
+  "withoutHer": "What people give her, she has to carry.",
+  "place": {
+    "world": "earth",
+    "lat": 22.6,
+    "lon": 88.36
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "ganga",
+    "durga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "About 3,500 pujas were held in Kolkata in 2025. Most images go to 18 ghats. To fight the pollution of the river the port removed images, frames, cloth and plastic, with a crane on a pontoon at two ghats.",
+        "bn": "২০২৫-এ কলকাতায় প্রায় সাড়ে তিন হাজার পুজো হয়। বেশির ভাগ প্রতিমা যায় ১৮টা ঘাটে। দূষণ ঠেকাতে বন্দর জল থেকে তোলে প্রতিমা, কাঠামো, কাপড়, প্লাস্টিক, দু’টো ঘাটে ভাসমান ক্রেন দিয়ে।"
+      },
+      "source": {
+        "id": "millennium-post-2025",
+        "ref": {
+          "en": "Millennium Post, October 2025",
+          "bn": "Millennium Post, অক্টোবর ২০২৫"
+        },
+        "url": "https://www.millenniumpost.in/bengal/idol-immersions-executed-with-strict-vigil-629773"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "In October 2026 trolleys and labourers removed the structures of the images swiftly. Police stood at 28 ghats along the Hooghly.",
+        "bn": "২০২৬-এর অক্টোবরে ট্রলি আর মজুর দিয়ে তাড়াতাড়ি তোলা হয় প্রতিমার কাঠামো। হুগলির ২৮টা ঘাটে ছিল পুলিশ।"
+      },
+      "source": {
+        "id": "millennium-post-2026",
+        "ref": {
+          "en": "Millennium Post, 23 October 2026",
+          "bn": "Millennium Post, ২৩ অক্টোবর ২০২৬"
+        },
+        "url": "https://www.millenniumpost.in/bengal/security-tightened-across-city-ghats-for-idol-immersions-680654"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The chant at the immersion is “asche bochhor abar hobe”: it will happen again next year.",
+        "bn": "ভাসানের সময় সবাই বলেন, “আসছে বছর আবার হবে”।"
+      },
+      "source": {
+        "id": "pti-dashami-2015",
+        "ref": {
+          "en": "Press Trust of India in Business Standard, 23 October 2015",
+          "bn": "বিজনেস স্ট্যান্ডার্ডে প্রেস ট্রাস্ট অফ ইন্ডিয়া, ২৩ অক্টোবর ২০১৫"
+        },
+        "url": "https://www.business-standard.com/article/pti-stories/durga-puja-festival-ends-with-immersion-of-idols-115102300869_1.html"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How much paint and metal still stays in her after the frames are out.",
+    "bn": "কাঠামো তুলে নেওয়ার পরেও কতটা রং আর ধাতু তাঁর জলে থেকে যায়।"
+  },
+  "ours": {
+    "en": "The morning and the last flowers are drawn. So is the crane, after what was told of 2025.",
+    "bn": "সকাল আর শেষ ফুলগুলো আমাদের আঁকা। ক্রেনটাও, ২০২৫-এর বিবরণ মেনে।"
+  },
+  "media": []
+}

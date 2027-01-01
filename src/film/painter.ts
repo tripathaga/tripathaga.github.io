@@ -298,6 +298,8 @@ export class Painter {
     gl.enable(gl.SCISSOR_TEST);
     gl.scissor(0, from, canvas.width, canvas.height - from);
   }
+  /** The other half of `over`: nothing is drawn above this level of the drawing. */
+  below(y: number): void { this.under((y - 422) * this.camera.size + 422 + this.camera.y); }
   /** Goes near to one point of the drawing, until it stands in the middle of the picture. */
   near(x: number, y: number, size: number, much = 1): void { this.camera = { x: (195 - x) * size * much, y: (422 - y) * size * much, size }; }
   /** A line through some points, as wide as asked. */

@@ -1,0 +1,323 @@
+{
+  "id": "king-and-merchant",
+  "kind": "event",
+  "at": 1280,
+  "from": 1233,
+  "said": [
+    1276.2,
+    1281
+  ],
+  "name": {
+    "en": "The king and the merchant",
+    "bn": "রাজা আর বণিক"
+  },
+  "line": {
+    "en": "The two go down to a river. Out of the earth of its bank they make her image.",
+    "bn": "দু’জনে গেলেন এক নদীর ধারে। পাড়ের মাটি দিয়ে গড়লেন দেবীর মূর্তি।"
+  },
+  "lines": [
+    {
+      "said": [
+        1235.8,
+        1240
+      ],
+      "line": {
+        "en": "King Suratha has lost his kingdom. He goes into the forest, alone.",
+        "bn": "রাজা সুরথ রাজ্য হারিয়েছেন। একা একা চলে এলেন বনে।"
+      }
+    },
+    {
+      "said": [
+        1241,
+        1246.4
+      ],
+      "line": {
+        "en": "There he meets Samadhi, a merchant. His own wife and sons have thrown him out for his money.",
+        "bn": "সেখানে দেখা সমাধির সঙ্গে। তিনি বণিক। টাকার লোভে স্ত্রী-ছেলেরাই তাঁকে তাড়িয়ে দিয়েছে।"
+      }
+    },
+    {
+      "said": [
+        1247.6,
+        1253
+      ],
+      "line": {
+        "en": "They ask a sage: “Why do we still love those who hurt us?” He tells them of the great Goddess.",
+        "bn": "এক মুনিকে তাঁরা শুধোলেন, “যারা কষ্ট দিল, তাদের জন্যই মন কাঁদে কেন?” মুনি শোনালেন মহাদেবীর কথা।"
+      }
+    },
+    {
+      "said": [
+        1254.2,
+        1259.8
+      ],
+      "line": {
+        "en": "A demon in a buffalo’s shape had beaten the gods. Their anger became one light, and the light a woman.",
+        "bn": "মহিষের রূপ ধরে এক অসুর দেবতাদের হারিয়ে দিয়েছিল। তাঁদের রাগ থেকে বেরোল এক আলো, আলো হয়ে উঠল এক নারী।"
+      }
+    },
+    {
+      "said": [
+        1261.2,
+        1266
+      ],
+      "line": {
+        "en": "Each god gave her a weapon. The Mountain gave her a lion to ride.",
+        "bn": "এক এক দেবতা দিলেন এক একটা অস্ত্র। হিমালয় দিলেন চড়ার জন্য সিংহ।"
+      }
+    },
+    {
+      "said": [
+        1267,
+        1273.8
+      ],
+      "line": {
+        "en": "The demon changed his shape again and again. She set her foot on him and struck him down.",
+        "bn": "অসুর বারবার রূপ বদলাল। শেষে পায়ের নীচে চেপে দেবী তাকে বধ করলেন।"
+      }
+    },
+    {
+      "said": [
+        1282,
+        1287
+      ],
+      "line": {
+        "en": "For three years they pray there, with flowers, incense and fire.",
+        "bn": "তিন বছর ধরে সেখানেই চলল পুজো, ফুল, ধূপ আর আগুন দিয়ে।"
+      }
+    },
+    {
+      "said": [
+        1288,
+        1292
+      ],
+      "line": {
+        "en": "She comes. The king asks for his kingdom back.",
+        "bn": "দেবী এলেন। রাজা চাইলেন, রাজ্য ফিরে পাই যেন।"
+      }
+    },
+    {
+      "said": [
+        1292.8,
+        1296.4
+      ],
+      "line": {
+        "en": "The merchant asks only to be free of “I” and “mine”.",
+        "bn": "বণিক চাইলেন শুধু জ্ঞান, যাতে “আমি” আর “আমার” ঘোচে।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "king",
+      "kind": "shastra",
+      "name": {
+        "en": "King Suratha",
+        "bn": "রাজা সুরথ"
+      },
+      "says": {
+        "en": "He goes on worrying about the city that is no longer his.",
+        "bn": "যে শহর আর তাঁর নয়, তার কথাই ভেবে চলেছেন।"
+      }
+    },
+    {
+      "id": "merchant",
+      "kind": "shastra",
+      "name": {
+        "en": "Samadhi",
+        "bn": "সমাধি"
+      },
+      "says": {
+        "en": "A merchant from a rich family. He longs for the sons who drove him out.",
+        "bn": "ধনী ঘরের বণিক। যে ছেলেরা তাড়াল, তাদের জন্যই মন পোড়ে।"
+      }
+    },
+    {
+      "id": "sage",
+      "kind": "shastra",
+      "name": {
+        "en": "The sage Medhas",
+        "bn": "মেধস মুনি"
+      },
+      "says": {
+        "en": "He answers the two men with a long story.",
+        "bn": "দুই মানুষের প্রশ্নের উত্তর দেন লম্বা এক গল্পে।"
+      }
+    },
+    {
+      "id": "gods",
+      "kind": "shastra",
+      "name": {
+        "en": "The gods",
+        "bn": "দেবতারা"
+      },
+      "says": {
+        "en": "Light comes out of each of them and runs together.",
+        "bn": "প্রত্যেকের শরীর থেকে তেজ বেরিয়ে এক হয়ে যাচ্ছে।"
+      }
+    },
+    {
+      "id": "mahisha",
+      "kind": "shastra",
+      "name": {
+        "en": "Mahisha",
+        "bn": "মহিষাসুর"
+      },
+      "says": {
+        "en": "The buffalo demon. He also turns into a lion, a man with a sword, and an elephant.",
+        "bn": "মহিষ-রূপী অসুর। কখনও সিংহ, কখনও খড়্গ হাতে মানুষ, কখনও হাতি।"
+      }
+    },
+    {
+      "id": "goddess",
+      "kind": "shastra",
+      "name": {
+        "en": "The Goddess",
+        "bn": "দেবী"
+      },
+      "says": {
+        "en": "This is the moment that every image of Durga in Bengal shows.",
+        "bn": "বাংলার দুর্গাপ্রতিমায় এই মুহূর্তটাই গড়া হয়।"
+      }
+    },
+    {
+      "id": "image",
+      "kind": "shastra",
+      "name": {
+        "en": "The image of earth",
+        "bn": "মাটির মূর্তি"
+      },
+      "says": {
+        "en": "Made by two men who had lost everything, from the sand-bank of a river.",
+        "bn": "সব-হারানো দু’জন মানুষের গড়া, নদীর চরের মাটি দিয়ে।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "This is the story inside the Markandeya Purana that is also called the Devi Mahatmya, or Chandi. A king who lost his city and a merchant thrown out by his family meet in a forest. Both are ashamed that they still care for those who hurt them. A sage tells them whose power binds the world like that, and then tells her battles.",
+      "When he has finished, the two go to the sand-bank of a river, make her image out of earth, and worship it for three years with flowers, incense, fire and water. They also offer blood from their own limbs. She grants each his wish: to the king his kingdom, to the merchant the knowledge that loosens “mine” and “I”.",
+      "An image of river earth, flowers, smoke and fire: that is what Bengal still does each autumn."
+    ],
+    "bn": [
+      "মার্কণ্ডেয় পুরাণের ভিতরের এই অংশের নাম দেবীমাহাত্ম্য, বা চণ্ডী। রাজ্য-হারানো এক রাজা আর ঘর থেকে তাড়ানো এক বণিকের দেখা হয় বনে। যারা কষ্ট দিল তাদের জন্যই মন কাঁদে, এতে দু’জনেই অবাক। কার মায়ায় জগৎ এমন বাঁধা, মুনি সেটা বলেন, তারপর বলেন দেবীর যুদ্ধের কথা।",
+      "গল্প শেষ হলে দু’জনে যান এক নদীর চরে। মাটি দিয়ে দেবীর মূর্তি গড়ে তিন বছর পুজো করেন ফুল, ধূপ, আগুন আর জল দিয়ে। নিজেদের শরীরের রক্তও দেন। দেবী যার যা চাওয়া তাই দেন: রাজাকে রাজ্য, বণিককে সেই জ্ঞান যাতে “আমার” আর “আমি”-র বাঁধন খোলে।",
+      "নদীর মাটির মূর্তি, ফুল, ধোঁয়া, আগুন: বাংলা আজও ফি শরতে তা-ই করে।"
+    ]
+  },
+  "withoutHer": "The first image in the story is made of a river’s bank. In Bengal that river is Ganga.",
+  "place": {
+    "world": "unknown"
+  },
+  "time": {
+    "stretch": "before-kali"
+  },
+  "people": [
+    "suratha",
+    "samadhi",
+    "medhas",
+    "durga",
+    "mahisha"
+  ],
+  "claims": [
+    {
+      "kind": "shastra",
+      "verse": "तौ तस्मिन्पुलिने देव्याः कृत्वा मूर्तिं महीमयीम् ।\nअर्हणां चक्रतुस्तस्याः पुष्पधूपाग्नितर्पणैः ॥",
+      "says": {
+        "en": "On that sand-bank the two made an image of the Goddess out of earth, and worshipped her with flowers, incense, fire and offerings of water.",
+        "bn": "সেই চরে দু’জনে মাটি দিয়ে দেবীর মূর্তি গড়লেন, আর ফুল, ধূপ, আগুন ও তর্পণ দিয়ে তাঁর পুজো করলেন।"
+      },
+      "source": {
+        "id": "saptashati-1893",
+        "ref": {
+          "en": "Durga Saptashati 13.7, Shri Venkateshvar Press, Bombay 1893, page 100",
+          "bn": "দুর্গাসপ্তশতী ১৩.৭, শ্রীবেঙ্কটেশ্বর প্রেস, বোম্বাই ১৮৯৩, পৃষ্ঠা ১০০"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.405347/page/n128"
+      }
+    },
+    {
+      "kind": "shastra",
+      "says": {
+        "en": "King Suratha loses his kingdom and rides alone into the forest. The merchant Samadhi has been driven out by his wife and sons, and both still care for those at home.",
+        "bn": "রাজা সুরথ রাজ্য হারিয়ে একা বনে যান। বণিক সমাধিকে তাড়িয়েছে তাঁর স্ত্রী ও ছেলেরা। দু’জনেরই মন তবু ঘরের মানুষদের জন্য কাঁদে।"
+      },
+      "source": {
+        "id": "markandeya-1904",
+        "ref": {
+          "en": "Markandeya Purana, canto 81, pages 466 and 467 of F. E. Pargiter’s translation, Calcutta 1904",
+          "bn": "মার্কণ্ডেয় পুরাণ, ৮১ অধ্যায়, এফ. ই. পার্জিটারের অনুবাদের (কলকাতা ১৯০৪) ৪৬৬ ও ৪৬৭ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.188841/page/n505"
+      }
+    },
+    {
+      "kind": "shastra",
+      "says": {
+        "en": "The energies of all the gods unite and become a woman. Each gives her a weapon, and Himavat gives her a lion.",
+        "bn": "সব দেবতার তেজ এক হয়ে এক নারী হয়। প্রত্যেকে তাঁকে অস্ত্র দেন, হিমবান দেন সিংহ।"
+      },
+      "source": {
+        "id": "markandeya-1904",
+        "ref": {
+          "en": "Markandeya Purana, canto 82, pages 473 and 474 of the same translation",
+          "bn": "মার্কণ্ডেয় পুরাণ, ৮২ অধ্যায়, একই অনুবাদের ৪৭৩ ও ৪৭৪ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.188841/page/n512"
+      }
+    },
+    {
+      "kind": "shastra",
+      "says": {
+        "en": "Mahisha changes his shape again and again. At last she leaps on him, presses his neck with her foot, strikes him with her spear, and cuts off his head.",
+        "bn": "মহিষ বারবার রূপ বদলায়। শেষে দেবী লাফিয়ে উঠে পা দিয়ে তার গলা চেপে ধরেন, শূলে বেঁধেন, তারপর মাথা কেটে ফেলেন।"
+      },
+      "source": {
+        "id": "markandeya-1904",
+        "ref": {
+          "en": "Markandeya Purana 83.32 to 83.40, pages 480 and 481 of the same translation",
+          "bn": "মার্কণ্ডেয় পুরাণ ৮৩.৩২ থেকে ৮৩.৪০, একই অনুবাদের ৪৮০ ও ৪৮১ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.188841/page/n520"
+      }
+    },
+    {
+      "kind": "shastra",
+      "says": {
+        "en": "After three years she comes. The king chooses a kingdom, the merchant the knowledge that frees him from “mine” and “I”. She gives both, and vanishes.",
+        "bn": "তিন বছর পরে দেবী আসেন। রাজা চান রাজ্য, বণিক চান সেই জ্ঞান যাতে “আমার” আর “আমি” ঘোচে। দু’টোই দিয়ে দেবী মিলিয়ে যান।"
+      },
+      "source": {
+        "id": "markandeya-1904",
+        "ref": {
+          "en": "Markandeya Purana, canto 93, pages 522 and 523 of the same translation",
+          "bn": "মার্কণ্ডেয় পুরাণ, ৯৩ অধ্যায়, একই অনুবাদের ৫২২ ও ৫২৩ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.188841/page/n561"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Which river it was. The text does not name it, and does not say that it was Ganga.",
+    "bn": "কোন নদী। শাস্ত্রে নাম নেই, গঙ্গা ছিলেন এমন কথাও নেই।"
+  },
+  "ours": {
+    "en": "The forest, the fire, the faces, and which weapon is in which hand are ours. The text tells a long war; we show one fight. That they offered their own blood is not shown.",
+    "bn": "বন, আগুন, মুখ, কোন হাতে কোন অস্ত্র, সব আমাদের আঁকা। শাস্ত্রে যুদ্ধ অনেক লম্বা, আমরা দেখিয়েছি একটা। নিজেদের রক্ত দেওয়ার কথাটা ছবিতে নেই।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Another age",
+      "bn": "আর এক কাল"
+    },
+    "when": {
+      "en": "King Suratha",
+      "bn": "রাজা সুরথ"
+    },
+    "go": {
+      "en": "To a lost king in a forest, in a time long before our four yugas.",
+      "bn": "চলুন এক রাজ্যহারা রাজার কাছে, আমাদের চার যুগের অনেক আগের সময়ে।"
+    }
+  }
+}
