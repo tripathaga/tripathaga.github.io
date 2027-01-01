@@ -1,6 +1,6 @@
 # Plan
 
-Last updated 2027-01-01. **Status: on 2026-12-29 the owner chose a film that the visitor moves, and on 2027-01-01 had its opening, F1, built, put live and approved it: "its good now bro", "this vibe only". The film is now the whole site. F2, from the chariot to Haridwar, was published and approved the same day: "Man I love thissss". F3, down the plain to Sita's crossing, with its corrections and the choice of yugas, was approved the same day: "Yes, this is the way", and with it the go for the rest of the journey, in more than one thread. F4, Prayag, and the new background sound of the whole film were approved the same day. F5, Kashi, was approved the same day: "The Kashi looks good now". F6, Patna, is published the same day, and the owner gave the word to go on with the short stretch after it. F7, that stretch, from Jahnu's rock to where she parts, is published the same day and waits for the owner's word.** Where [The film](#the-film) and an older part of this page differ, the film holds.
+Last updated 2027-01-01. **Status: on 2026-12-29 the owner chose a film that the visitor moves, and on 2027-01-01 had its opening, F1, built, put live and approved it: "its good now bro", "this vibe only". The film is now the whole site. F2, from the chariot to Haridwar, was published and approved the same day: "Man I love thissss". F3, down the plain to Sita's crossing, with its corrections and the choice of yugas, was approved the same day: "Yes, this is the way", and with it the go for the rest of the journey, in more than one thread. F4, Prayag, and the new background sound of the whole film were approved the same day. F5, Kashi, was approved the same day: "The Kashi looks good now". F6, Patna, is published the same day, and the owner gave the word to go on with the short stretch after it. F7, that stretch, from Jahnu's rock to where she parts, was approved the same day: "Looks cool bro", with the word to start Bengal in a new thread.** Where [The film](#the-film) and an older part of this page differ, the film holds.
 
 | Milestone | What you can open on your phone | Status |
 |---|---|---|
@@ -12,7 +12,7 @@ Last updated 2027-01-01. **Status: on 2026-12-29 the owner chose a film that the
 | F4. The film: Prayag | The brown and the green water meet, Rama hears them, he and Sita fly home, King Harsha gives everything away, the city of tents, and the bath at dawn | Published and **approved 2027-01-01** ([record](#f4-record)) |
 | F5. The film: Kashi | The curve of ghats at dawn, King Harishchandra at the burning ground, Kabir on the dark steps, the poet for whom she climbed, the fires of Manikarnika, and the night of the lamps | Published 2027-01-01. The owner: "The stories feel rushed. The first 3. The modern world is OK". The three old stories were then given two to three times their length, and approved the same day: "The Kashi looks good now" ([record](#f5-record)) |
 | F6. The film: Patna | On from Kashi, the Buddha crosses her, Ashoka sends his daughter and a branch of the great tree down her, the opium boats, and Chhath from evening to sunrise | Published 2027-01-01. Asked whether Patna is good or what comes next, the owner answered "Do the short stretch" (spelling mended), and said nothing on Patna itself ([record](#f6-record)) |
-| F7. The film: where she parts | Jahnu's rock at Sultanganj, the people who carry her water to Deoghar, the sage Padma whom she followed by mistake, how her great stream went to the east, Farakka, and the first evening of Bengal | Published 2027-01-01, waits for the owner's word ([record](#f7-record)) |
+| F7. The film: where she parts | Jahnu's rock at Sultanganj, the people who carry her water to Deoghar, the sage Padma whom she followed by mistake, how her great stream went to the east, Farakka, and the first evening of Bengal | Published and **approved 2027-01-01** ([record](#f7-record)) |
 | F8 and on. The rest of the film | From the beginning of Bengal to the sea, in the same style, one stretch per thread. Bengal gets several ([what the owner wants there](#bengal-in-the-film)) | Go for the whole way given 2027-01-01. Each stretch starts on the owner's word |
 | M2. The whole journey | From Vamana's toe to Gangasagar and below | Not started |
 | M3. The time slider | Three stretches of time, the changing land, Kali's sky | Not started |
@@ -258,6 +258,8 @@ On 2027-01-01 the owner answered our proposal with "Do the short stretch" (spell
 - Whether the figure of Ganga at Sultanganj still leans as in 1880, and how it looks: no photograph was used.
 - Whether India and Bangladesh have agreed on anything since 12 December 2026. **The line on the treaty will grow old. Look at it again at every later stretch.**
 - How much water goes each way at Farakka today.
+
+Approved by the owner the same day: "Looks cool bro. Close the thread bro. Start a new thread for Bengal".
 
 **Left out for now**, and to be told: Vidyapati and Ganga, the sage Kandara in Krittibas, the hills of Rajmahal, Gaur, the people who lose their land to her in Malda and Murshidabad, and the Padma's own life in Bangladesh: her boatmen, her fish and her songs.
 
