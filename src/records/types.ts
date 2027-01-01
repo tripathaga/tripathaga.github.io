@@ -32,8 +32,8 @@ export interface Scene extends Named {
   said?: [number, number];
   /** More lines over the picture, one at a time, that lead the visitor through the moment. Each says what its story says. */
   lines?: { said: [number, number]; line: Both }[];
-  /** Its time, in a word or two, where one place is shown at several times. */
-  moon?: Both;
+  /** Where one place is shown at several times and this one begins here: its name in a word or two, and what is said on the way to it. */
+  age?: { name: Both; go: Both };
   /** What can be touched in its picture, and what it then says in one line. */
   things?: Touchable[];
 }

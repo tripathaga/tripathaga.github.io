@@ -5,12 +5,8 @@
   "from": 327.5,
   "said": [
     331.6,
-    338
+    337
   ],
-  "moon": {
-    "en": "Today",
-    "bn": "আজ"
-  },
   "name": {
     "en": "The mound today",
     "bn": "আজকের ঢিবি"
@@ -153,5 +149,27 @@
     "en": "The shape of the mound, the open cut and its colours, the small temple and the people. We have not been there, and drew this from words.",
     "bn": "ঢিবির আকার, খোলা গর্ত আর তার রং, ছোট মন্দির, মানুষজন আমাদের আঁকা। আমরা সেখানে যাইনি, পড়ে এঁকেছি।"
   },
-  "media": []
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Today",
+      "bn": "আজ"
+    },
+    "go": {
+      "en": "And back to today.",
+      "bn": "আবার আজকের দিনে।"
+    }
+  },
+  "lines": [
+    {
+      "said": [
+        337.6,
+        342.4
+      ],
+      "line": {
+        "en": "Further down the river we go back once more, to Treta, the second age.",
+        "bn": "নদী ধরে আরও নিচে গিয়ে আমরা আবার পিছনে ফিরব, দ্বিতীয় যুগ ত্রেতায়।"
+      }
+    }
+  ]
 }

@@ -7,10 +7,6 @@
     162.5,
     168.5
   ],
-  "moon": {
-    "en": "In the Bhagavatam",
-    "bn": "ভাগবতের কালে"
-  },
   "name": {
     "en": "Vidura asks Maitreya",
     "bn": "বিদুরের প্রশ্ন"
@@ -26,8 +22,8 @@
         162
       ],
       "line": {
-        "en": "Long ago at Haridwar, a man named Vidura asks a sage:",
-        "bn": "বহু কাল আগে হরিদ্বারে বিদুর নামে একজন এক ঋষিকে জিজ্ঞেস করলেন:"
+        "en": "As Dvapara, the third age, ends, a man named Vidura asks a sage:",
+        "bn": "তৃতীয় যুগ দ্বাপর তখন ফুরোচ্ছে। বিদুর নামে একজন এক ঋষিকে জিজ্ঞেস করলেন:"
       }
     }
   ],
@@ -71,11 +67,13 @@
   "story": {
     "en": [
       "At the gate of Ganga sat the sage Maitreya. Vidura, of the royal family of the Kurus, came up to him. An old book tells of it, the Bhagavatam.",
+      "The old books count four ages, or yugas: Krita, Treta, Dvapara and Kali. When Vidura came here he had just heard that Krishna was gone from the earth. The same book says that Kali, the age we live in, began on the day Krishna left. So he asks at the turn of the ages.",
       "His first question was this: everybody works to be happy, and the work brings neither happiness nor an end to pain. What should we do?",
       "It is still a good question to ask beside a river."
     ],
     "bn": [
       "গঙ্গার দ্বারে বসে ছিলেন ঋষি মৈত্রেয়। কুরু রাজবংশের বিদুর তাঁর কাছে এলেন। এ কথা আছে ভাগবতে।",
+      "পুরনো বইয়ে চার যুগ: কৃত (যাকে সত্যযুগও বলে), ত্রেতা, দ্বাপর আর কলি। বিদুর যখন এখানে আসেন, তার ঠিক আগেই শুনেছেন, কৃষ্ণ আর পৃথিবীতে নেই। ওই বইয়েই আছে, কৃষ্ণ যেদিন চলে গেলেন, সেদিনই শুরু হল কলিযুগ, আমরা এখন যে যুগে আছি। বিদুরের প্রশ্ন তাই দুই যুগের সন্ধিক্ষণে।",
       "তাঁর প্রথম প্রশ্ন: সবাই সুখের জন্য খাটে, কিন্তু তাতে না মেলে সুখ, না কাটে দুঃখ। তাহলে কী করা উচিত?",
       "নদীর ধারে বসে আজও এই প্রশ্নটা করা যায়।"
     ]
@@ -125,15 +123,73 @@
         },
         "url": "https://archive.org/details/sidc-shrimad-bhagavata-mahapurana-shridhari-tika-shridh/page/n213"
       }
+    },
+    {
+      "kind": "shastra",
+      "verse": "विदुरोऽप्युद्धवाच्छ्रुत्वा कृष्णस्य परमात्मनः ।\nक्रीडयोपात्तदेहस्य कर्माणि श्लाघितानि च ॥ ३३ ॥\nदेहन्यासं च तस्यैवं धीराणां धैर्यवर्धनम् ।",
+      "says": {
+        "en": "Vidura heard from Uddhava of Krishna’s praised deeds, and of how he laid down his body. Some days later he came to the river of heaven, where the sage was.",
+        "bn": "উদ্ধবের কাছে বিদুর শুনলেন কৃষ্ণের কীর্তির কথা, আর তাঁর দেহত্যাগের কথা। কয়েক দিন পরে তিনি এলেন স্বর্গনদীর কাছে, যেখানে সেই ঋষি ছিলেন।"
+      },
+      "source": {
+        "id": "bhagavata-1950",
+        "ref": {
+          "en": "Bhagavatam 3.4.33 to 3.4.36, numbered as in the Nirnaya Sagar Press edition, Bombay 1950",
+          "bn": "ভাগবত ৩.৪.৩৩ থেকে ৩.৪.৩৬, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৯৫০) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/sidc-shrimad-bhagavata-mahapurana-shridhari-tika-shridh/page/n213"
+      }
+    },
+    {
+      "kind": "shastra",
+      "verse": "कृतं त्रेता द्वापरं च कलिश्चेति चतुर्युगम् ।",
+      "says": {
+        "en": "Krita, Treta, Dvapara and Kali: these are the four ages.",
+        "bn": "কৃত, ত্রেতা, দ্বাপর আর কলি, এই চার যুগ।"
+      },
+      "source": {
+        "id": "bhagavata-1950",
+        "ref": {
+          "en": "Bhagavatam 3.11.18, numbered as in the Nirnaya Sagar Press edition, Bombay 1950",
+          "bn": "ভাগবত ৩.১১.১৮, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৯৫০) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/sidc-shrimad-bhagavata-mahapurana-shridhari-tika-shridh/page/n244"
+      }
+    },
+    {
+      "kind": "shastra",
+      "verse": "यस्मिन्कृष्णो दिवं यातस्तस्मिन्नेव तदाहनि ।\nप्रतिपन्नं कलियुगमिति प्राहुः पुराविदः ॥ ३३ ॥",
+      "says": {
+        "en": "On the very day when Krishna went to heaven, Kali yuga set in. So say those who know the old times.",
+        "bn": "যেদিন কৃষ্ণ স্বর্গে গেলেন, ঠিক সেই দিনই কলিযুগ শুরু হল। পুরাকালের কথা যাঁরা জানেন, তাঁরা এ কথা বলেন।"
+      },
+      "source": {
+        "id": "bhagavata-1950",
+        "ref": {
+          "en": "Bhagavatam 12.2.33, numbered as in the Nirnaya Sagar Press edition, Bombay 1950",
+          "bn": "ভাগবত ১২.২.৩৩, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৯৫০) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/sidc-shrimad-bhagavata-mahapurana-shridhari-tika-shridh/page/n1471"
+      }
     }
   ],
   "unknown": {
-    "en": "The day and the exact spot are not told.",
-    "bn": "কোন দিন, ঠিক কোন জায়গায়, বলা নেই।"
+    "en": "The day and the exact spot are not told. By the verse on Kali, the new age had begun a few days before. We call it the end of Dvapara, because that is the world Vidura comes from.",
+    "bn": "কোন দিন, ঠিক কোন জায়গায়, বলা নেই। কলির শ্লোকটা ধরলে নতুন যুগ কয়েক দিন আগেই শুরু হয়ে গেছে। আমরা একে দ্বাপরের শেষ বলেছি, কারণ বিদুর সেই যুগেরই মানুষ।"
   },
   "ours": {
     "en": "The tree, the deer, the morning, and how the two men look. The line on the picture is our short form of the question.",
     "bn": "গাছ, হরিণ, সকালবেলা, আর দুজনের চেহারা আমাদের আঁকা। ছবির উপরের লাইনটা প্রশ্নটার ছোট রূপ, আমাদের ভাষায়।"
   },
-  "media": []
+  "media": [],
+  "age": {
+    "name": {
+      "en": "End of Dvapara",
+      "bn": "দ্বাপরের শেষ"
+    },
+    "go": {
+      "en": "Back, to the last days of Dvapara, the third age.",
+      "bn": "ফিরে চলা, তৃতীয় যুগ দ্বাপরের শেষ দিনগুলোয়।"
+    }
+  }
 }

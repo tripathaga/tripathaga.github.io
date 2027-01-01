@@ -10,8 +10,9 @@ import { ghat } from './ghat.ts';
 import { plain, risen } from './plain.ts';
 import { shantanu } from './shantanu.ts';
 import { hastina } from './hastina.ts';
-import { crossed, ferry, prays } from './sita.ts';
-import { HARIDWAR } from './times.ts';
+import { crossed, ferry, nowadays, prays } from './sita.ts';
+import { days } from './days.ts';
+import { HARIDWAR, RUNS } from './times.ts';
 import { things, touchable, type Moving } from './things.ts';
 
 /**
@@ -43,17 +44,34 @@ export const NEEDS: readonly PlateName[] = ['foot', 'shell', 'crack', 'vimana', 
   'altar', 'jahnu', 'handOld', 'peaks', 'deodar', 'sangam', 'sage', 'woman', 'handNew', 'broad', 'boat', 'low', 'grove', 'maitreya', 'vidura', 'deer', 'town', 'steps', 'gates', 'folk', 'today', 'priest',
   'dolphin', 'gharial', 'hut', 'melons', 'reeds', 'king', 'kingSpeaks', 'devi', 'archer', 'youth', 'city', 'balarama', 'mound', 'forest', 'ferry', 'sita', 'palms'];
 
-export function shoot(p: Painter, m: Moving): void {
+/** Going to another time: from where, how far on, and whether it is back. The film itself already stands where it goes. */
+export interface Trip { from: number; t: number; back: boolean }
+export function shoot(p: Painter, m: Moving, trip?: Trip | null): void {
   p.begin();
   things.length = 0;
+  let [dark, grain] = [0.35, 0.15];
+  if (trip) {
+    const k = ease(0.34, 0.66, trip.t);
+    if (k < 1) picture(p, { ...m, s: trip.from });
+    if (k > 0) { if (k < 1) p.keep(); things.length = 0; picture(p, m); if (k < 1) p.lay(1 - k); }
+    things.length = 0;
+    days(p, m, trip.t, trip.back);
+  } else {
+    [dark, grain] = picture(p, m);
+    const run = RUNS.find((x) => m.s > x.from && m.s < x.to);
+    if (run) days(p, m, (m.s - run.from) / (run.to - run.from), run.back);
+    glints(p, m.time);
+  }
+  p.finish(dark, grain);
+}
+/** The film at one second. Says how dark the edges of the picture are, and how strong its grain. */
+function picture(p: Painter, m: Moving): [number, number] {
   const film = m.s;
   // The way after the chariot is counted in seconds of the whole film.
   if (film >= 86.4) {
     const k = WAY.findIndex((x) => film < x.to + x.over), now = WAY[k]!, next = WAY[k + 1];
     join(p, next && now.over ? ease(now.to - now.over, now.to + now.over, film) : 0, () => { now.draw(p, m); }, () => { next?.draw(p, m); });
-    glints(p, m.time);
-    p.finish(mix(0.4, 0.3, ease(106, 109, film)) + 0.06 * ease(182, 185, film) * (1 - ease(217, 222, film)) + 0.06 * ease(240, 245, film) * (1 - ease(280, 284, film)), 0.15);
-    return;
+    return [mix(0.4, 0.3, ease(106, 109, film)) + 0.06 * ease(182, 185, film) * (1 - ease(217, 222, film)) + 0.06 * ease(240, 245, film) * (1 - ease(280, 284, film)), 0.15];
   }
   const falling = film > FALLS.from && film < FALLS.to;
   if (falling) fall(p, m);
@@ -66,8 +84,7 @@ export function shoot(p: Painter, m: Moving): void {
     if (s > 46) light(p, m);
     if (s > 33.5) hair(p, m);
   }, () => { valley(p, m); });
-  glints(p, m.time);
-  p.finish(0.46 - 0.14 * ease(15, 20, film) + 0.1 * ease(34, 38, s) - 0.1 * ease(50, 56, s), 0.12 + 0.05 * ease(55, 58, s));
+  return [0.46 - 0.14 * ease(15, 20, film) + 0.1 * ease(34, 38, s) - 0.1 * ease(50, 56, s), 0.12 + 0.05 * ease(55, 58, s)];
 }
 
 /** What follows what after the chariot. Around `to` one scene melts into the next, from `over` seconds before it to as many after. */
@@ -75,7 +92,7 @@ const WAY: readonly { to: number; over: number; draw: (p: Painter, m: Moving) =>
   { to: 93.3, over: 0, draw: drinks }, { to: 101.9, over: 1.1, draw: inside }, { to: 108.6, over: 1.2, draw: outside },
   { to: 129.7, over: 1.1, draw: (p, m) => { ride(p, m); if (m.s > 128.3) hold(p, m); } }, { to: 144.9, over: 0, draw: lifted }, { to: HARIDWAR.from, over: 0, draw: ride },
   { to: 209.8, over: 0, draw: leaves }, { to: 238.6, over: 1.4, draw: plain }, { to: 302, over: 0, draw: shantanu }, { to: 343.5, over: 1.2, draw: hastina },
-  { to: 356.6, over: 1.1, draw: ferry }, { to: 367.4, over: 1.4, draw: prays }, { to: Infinity, over: 0, draw: crossed },
+  { to: 356.6, over: 1.1, draw: ferry }, { to: 367.4, over: 1.4, draw: prays }, { to: 378.2, over: 1.5, draw: crossed }, { to: Infinity, over: 0, draw: nowadays },
 ];
 
 /** One scene, with a camera of its own. What is seen from near is also touched there. */

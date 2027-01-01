@@ -1,6 +1,7 @@
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { LENGTH } from '../src/film/length.ts';
+import { PLACES } from '../src/film/times.ts';
 import { faults, skyOfDay } from '../src/records/check.ts';
 import type { Medium, SceneRecord } from '../src/records/types.ts';
 
@@ -38,6 +39,10 @@ describe('records', () => {
       expect(b, id).toBeLessThanOrEqual(next);
       before = b;
     }
+  });
+
+  it('every time that can be chosen has its name in a record, and no other record has one', () => {
+    expect(scenes.filter(({ r }) => r.age).map(({ r }) => r.id)).toEqual(PLACES.flatMap((x) => x.ages.map((y) => y.id)));
   });
 
   it('pictures and sounds are Verified, credited, in both languages, on this site and within their sizes', () => {

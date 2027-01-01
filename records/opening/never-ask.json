@@ -22,8 +22,8 @@
         242.7
       ],
       "line": {
-        "en": "Shantanu is the king of Hastinapura.",
-        "bn": "শান্তনু হস্তিনাপুরের রাজা।"
+        "en": "Back to Dvapara, the third age. Shantanu is king of Hastinapura.",
+        "bn": "আবার দ্বাপর, তৃতীয় যুগ। হস্তিনাপুরের রাজা শান্তনু।"
       }
     },
     {
@@ -119,6 +119,22 @@
         },
         "url": "https://archive.org/details/in.ernet.dli.2015.406634/page/n200"
       }
+    },
+    {
+      "kind": "shastra",
+      "verse": "द्वापरे समनुप्राप्ते तृतीये युगपर्यये ।\nजातः पराशराद्योगी वासव्यां कलया हरेः ॥ १४ ॥",
+      "says": {
+        "en": "When Dvapara had come, the third of the ages, the sage Vyasa was born of Vasavi. She is the woman whom Shantanu married after Ganga had left (9.22.20 and 9.22.21). So his story belongs to Dvapara.",
+        "bn": "তৃতীয় যুগ দ্বাপর যখন এল, বাসবীর গর্ভে জন্মালেন ব্যাসদেব। গঙ্গা চলে যাওয়ার পর শান্তনু এঁকেই বিয়ে করেন (৯.২২.২০ ও ৯.২২.২১)। তাই শান্তনুর গল্প দ্বাপরের।"
+      },
+      "source": {
+        "id": "bhagavata-1950",
+        "ref": {
+          "en": "Bhagavatam 1.4.14, numbered as in the Nirnaya Sagar Press edition, Bombay 1950",
+          "bn": "ভাগবত ১.৪.১৪, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৯৫০) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/sidc-shrimad-bhagavata-mahapurana-shridhari-tika-shridh/page/n62"
+      }
     }
   ],
   "unknown": {
@@ -129,5 +145,15 @@
     "en": "The evening, the Moon, and that she stands up out of its light. The line on the picture is her condition in our short words.",
     "bn": "সন্ধ্যা, চাঁদ, আর চাঁদের আলো থেকে তাঁর উঠে আসা আমাদের আঁকা। ছবির লাইনটা তাঁর শর্ত, আমাদের ছোট করে বলা।"
   },
-  "media": []
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Dvapara yuga",
+      "bn": "দ্বাপর যুগ"
+    },
+    "go": {
+      "en": "Back to Dvapara yuga, the third age.",
+      "bn": "ফিরে চলা দ্বাপরে, তৃতীয় যুগে।"
+    }
+  }
 }

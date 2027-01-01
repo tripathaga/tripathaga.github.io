@@ -43,7 +43,7 @@ export function wholeWay(wishes: Wishes, top: Node[] = []): void {
     make('div', { class: 'head' }, title, ...(wishes.share ? [closeButton(() => { menu.close(); })] : [])),
     ...top, make('div', { class: 'line' }, line, list), ...share,
     h('What this is'),
-    p('This is how Ganga came down to us and where she goes, drawn as one film. You move it: pull down and she takes you along, touch and she stops, pull up and it goes back. Where one place is shown at several times, draw the sky aside or touch a moon.'),
+    p('This is how Ganga came down to us and where she goes, drawn as one film. You move it: pull down and she takes you along, touch and she stops, pull up and it goes back. Where one place is shown at several times, choose a time: she takes you there, its story plays, and you come back to today.'),
     p('So far it goes from heaven down the plain, to where Sita crosses. The rest of the way to the sea, with all its people and times, is still being made.'),
     ...kinds(),
     h('What is drawn, and what is told'),
