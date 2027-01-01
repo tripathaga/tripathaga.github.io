@@ -12,8 +12,8 @@
     "bn": "সাতটি সন্তান"
   },
   "line": {
-    "en": "Seven times she gave a child to the water.",
-    "bn": "সাতবার সন্তানকে জলে দিলেন।"
+    "en": "Seven sons are born. She gives each one to the water.",
+    "bn": "সাতটি ছেলে হল। প্রত্যেককে তিনি জলে দিলেন।"
   },
   "lines": [
     {
@@ -22,8 +22,8 @@
         268
       ],
       "line": {
-        "en": "The king said nothing. He was afraid to lose her.",
-        "bn": "রাজা কিছু বলতেন না। তাঁকে হারানোর ভয় ছিল।"
+        "en": "The king says nothing. He is afraid to lose her.",
+        "bn": "রাজা কিছু বলেন না। তাঁকে হারানোর ভয়।"
       }
     }
   ],

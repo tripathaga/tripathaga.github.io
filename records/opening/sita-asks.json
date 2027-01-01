@@ -12,18 +12,28 @@
     "bn": "সীতার প্রার্থনা"
   },
   "line": {
-    "en": "In the middle of the river she asked: bring us home.",
-    "bn": "মাঝগঙ্গায় বললেন, আমাদের ঘরে ফিরিয়ো।"
+    "en": "In the middle of the river Sita asks Ganga: bring us home.",
+    "bn": "মাঝনদীতে সীতা গঙ্গাকে বললেন, আমাদের ঘরে ফিরিয়ো।"
   },
   "lines": [
     {
       "said": [
-        346.2,
-        351.4
+        345.6,
+        350
       ],
       "line": {
-        "en": "Rama, Sita and Lakshmana cross her, on their way to the forest.",
-        "bn": "রাম, সীতা আর লক্ষ্মণ গঙ্গা পেরোচ্ছেন, বনে যাওয়ার পথে।"
+        "en": "Prince Rama must live in the forest for fourteen years.",
+        "bn": "রাজপুত্র রামকে চোদ্দো বছর বনে থাকতে হবে।"
+      }
+    },
+    {
+      "said": [
+        350.3,
+        354.8
+      ],
+      "line": {
+        "en": "His wife Sita and his brother Lakshmana go with him.",
+        "bn": "সঙ্গে চলেছেন স্ত্রী সীতা আর ভাই লক্ষ্মণ।"
       }
     },
     {
@@ -32,8 +42,8 @@
         369.2
       ],
       "line": {
-        "en": "And she called her by her old name.",
-        "bn": "আর ডাকলেন গঙ্গার পুরনো নামে।"
+        "en": "And she calls her by her old name:",
+        "bn": "আর ডাকলেন তাঁর পুরনো নামে:"
       }
     }
   ],

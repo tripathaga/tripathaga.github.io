@@ -11,21 +11,21 @@
     "en": "She could not find the way out.",
     "bn": "গঙ্গা বেরোনোর পথ পেলেন না।"
   },
-  "said": [
-    46.6,
-    51
-  ],
   "lines": [
     {
       "said": [
-        41.4,
-        45.6
+        40.6,
+        46
       ],
       "line": {
-        "en": "She fell into Shiva’s hair, as vast as the Himalaya.",
-        "bn": "গঙ্গা পড়লেন শিবের জটায়, সে জটা হিমালয়ের মতো বিশাল।"
+        "en": "Only Shiva can bear her fall. He catches her in his hair.",
+        "bn": "গঙ্গার নেমে আসা সইতে পারেন শুধু শিব। তিনি তাঁকে জটায় ধরলেন।"
       }
     }
+  ],
+  "said": [
+    46.6,
+    51
   ],
   "things": [
     {

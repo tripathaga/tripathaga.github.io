@@ -14,11 +14,21 @@
   "lines": [
     {
       "said": [
-        8.2,
-        12.4
+        4.8,
+        8.3
       ],
       "line": {
-        "en": "His toe cracks the shell of the universe, and she comes in.",
+        "en": "Vishnu strides across the worlds, as Vamana.",
+        "bn": "বামন হয়ে বিষ্ণু সব লোক জুড়ে পা ফেলছেন।"
+      }
+    },
+    {
+      "said": [
+        8.7,
+        12.6
+      ],
+      "line": {
+        "en": "His toe cracks the shell of the universe, and Ganga comes in.",
         "bn": "তাঁর পায়ের আঙুলে ব্রহ্মাণ্ডের খোলা ফাটল, আর গঙ্গা ভিতরে এলেন।"
       }
     }

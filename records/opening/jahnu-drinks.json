@@ -18,12 +18,22 @@
   "lines": [
     {
       "said": [
-        79.2,
-        83.4
+        78.6,
+        82.6
       ],
       "line": {
-        "en": "Ahead of her, Jahnu is offering a sacrifice.",
-        "bn": "সামনে জহ্নু যজ্ঞ করছেন।"
+        "en": "On her way, great-souled Jahnu is offering a sacrifice.",
+        "bn": "পথে মহাত্মা জহ্নু যজ্ঞ করছেন।"
+      }
+    },
+    {
+      "said": [
+        83.2,
+        87.6
+      ],
+      "line": {
+        "en": "She floods it all. Jahnu is angry.",
+        "bn": "গঙ্গা সব ভাসিয়ে দিলেন। জহ্নু রেগে গেলেন।"
       }
     },
     {

@@ -59,6 +59,16 @@ export function approach(p: Painter, m: Moving, g: At, haze: Rgb): void {
   groves(p, g, time, fog, k, base, alpha);
   pool(p, m, 1, ease(296.8, 298.6, s), mix(516, EDGE, u));
 }
+/** Generations go by: twice the night passes over the city, and its lamps are lit and put out. */
+export function ages(p: Painter, { s, time, look }: Moving): void {
+  if (s <= 298.6 || s >= 302.6) return;
+  const turn = (s - 298.6) / 2, night = Math.sin(turn * Math.PI) ** 2, day = (turn + 0.5) % 1, u = ease(296.5, 303, s), k = mix(0.26, 1, u), base = mix(506, BANK, u), w = p.wide;
+  p.veil(rgb('#0a1233'), night * 0.66);
+  for (let i = 0; i < 70; i++) p.glow(195 + (hash(i, 81) - 0.5) * w * 2.1, hash(i, 82) ** 1.2 * 320, 1.4 + hash(i, 83) * 1.8, '#e6ecff', night * (0.4 + 0.4 * Math.sin(time * 2 + i)));
+  for (let i = 0; i < 34; i++) { const x = 195 - look * 30 + (hash(i, 84) - 0.5) * CITY.wide * 0.9 * k; p.glow(x, base - (26 + hash(i, 85) * 120) * k, 15 * k + 3, '#ffb860', night * (0.45 + 0.3 * hash(i, 86))); }
+  // The Sun and the Moon cross the sky in turn.
+  for (const [moon, v] of [[false, day], [true, turn % 1]] as const) { const x = 195 + (v - 0.5) * Math.min(w, 420) * 2.1, y = 330 - Math.sin(v * Math.PI) * 190, a = Math.sin(v * Math.PI) ** 1.5 * (moon ? night : 1 - night) * ease(298.6, 299, s) * (1 - ease(302.2, 302.6, s)); p.glow(x, y, moon ? 110 : 190, moon ? '#cfdcff' : '#ffe6a8', 0.55 * a); p.glow(x, y, moon ? 20 : 30, '#fffbe8', a); }
+}
 const reel = (s: number, time: number): number => ease(304.6, 307, s) * (0.14 + 0.085 * Math.sin(time * 1.25)) * (1 - 0.72 * ease(311.4, 314, s));
 const sway = (x: number, a: number, time: number): readonly [number, number] => [0, a * (x - 430) + Math.sin(time * 1.9 + x * 0.016) * 42 * a];
 
@@ -68,10 +78,11 @@ function ploughed(p: Painter, m: Moving, g: At): void {
   p.glow(195 + g.x, 330, 300, '#fff0c0', 0.55 * ease(302, 304.5, s));
   for (let i = 0; i < 9; i++) bird(p, 195 + Math.cos(time * 0.5 + i * 0.9) * (90 + i * 22), 170 + i * 16 + Math.sin(time * 0.7 + i) * 24, 8 + (i % 3), time * 7 + i * 2, '#4a3a3c', ease(304, 306, s) * 0.85);
   approach(p, m, g, rgb('#f2dcaa'));
+  ages(p, m);
   // Her water rises against the bank.
   swell(p, time, EDGE + 12, 5 + pulls * 9, ['#dff0e4', '#3f8f9c'], 0.55 * ease(302, 304.5, s));
   touchable('city', 268 + g.x, 470, 72);
-  const come = ease(302.4, 304.6, s), x = mix(-300, 96, come) + g.x * 1.15 - pulls * (7 + Math.sin(time * 2.6) * 6), out: number[] = [];
+  const come = ease(302.4, 304.6, s), x = mix(195 - p.wide - 320, 96, come) + g.x * 1.15 - pulls * (7 + Math.sin(time * 2.6) * 6), out: number[] = [];
   for (let i = 0; i <= 20; i++) { const u = i / 20, xx = mix(195 - p.wide - 30, x + 190, u), h = (1 - u ** 4) ** 0.5; out.push(xx, 650 - 22 * h, ...rgb('#d0a878'), 1, xx, 654 + 40 * h, ...rgb('#7c573a'), 1); }
   p.strip('spit', out);
   p.glow(x + 20, 500, 220, '#fff2d0', 0.45 * come);

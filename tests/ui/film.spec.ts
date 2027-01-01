@@ -40,7 +40,7 @@ test('a pull, and she carries the visitor on; a touch stops her; a pull back goe
 
 test('three depths, and "Back to her" returns to the same moment', async ({ page }) => {
   await film(page, '/#bhagiratha-asks');
-  await expect(page.locator('#said')).toHaveText('He asked for her.');
+  await expect(page.locator('#said')).toHaveText('Only Ganga can set them free. He asks for her.');
   const before = await second(page);
   await page.locator('#here').click();
   await expect(reading(page)).toContainText('Gokarna');

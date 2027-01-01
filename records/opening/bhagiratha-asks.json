@@ -4,17 +4,29 @@
   "at": 35.5,
   "from": 29.3,
   "said": [
-    33.1,
-    38.9
+    34,
+    39.6
   ],
   "name": {
     "en": "Bhagiratha asks",
     "bn": "ভগীরথের ডাক"
   },
   "line": {
-    "en": "He asked for her.",
-    "bn": "তিনি গঙ্গাকে চেয়েছিলেন।"
+    "en": "Only Ganga can set them free. He asks for her.",
+    "bn": "গঙ্গাই পারেন তাঁদের মুক্তি দিতে। ভগীরথ তাঁকে চাইছেন।"
   },
+  "lines": [
+    {
+      "said": [
+        29.6,
+        33.7
+      ],
+      "line": {
+        "en": "King Bhagiratha. His forefathers were burnt to ash.",
+        "bn": "রাজা ভগীরথ। তাঁর পূর্বপুরুষেরা পুড়ে ছাই হয়ে গেছেন।"
+      }
+    }
+  ],
   "things": [
     {
       "id": "bhagiratha",
