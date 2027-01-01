@@ -27,10 +27,20 @@ h2, #title, #said, #here, #end p, #hint, .moments { font-family: Tiro, Georgia, 
 #title { top: 62%; }
 #title p { margin: 0; }
 #title .mark { font: 400 clamp(46px, 14vw, 84px)/1.35 Wordmark, serif; }
+#title #calm { margin: 12px auto 0; max-width: 20em; font: 400 15px/1.4 Anek, system-ui, sans-serif; opacity: .9; text-wrap: balance; }
+#title:has(#calm:not([hidden])) { top: 54%; }
 #title .line { font-family: Wordmark, Tiro, serif; font-size: 20px; }
 #said { bottom: calc(var(--bottom) + 72px); text-wrap: balance; font-size: 25px; line-height: 1.25; text-shadow: 0 1px 3px rgb(0 0 0 / .8), 0 0 18px rgb(0 0 0 / .8); }
 #hint { bottom: calc(var(--bottom) + 54px); font-size: 17px; display: grid; justify-items: center; gap: 2px; animation: come 1.2s; }
 body:not(.title) #hint { top: 12%; bottom: auto; text-shadow: 0 1px 10px #000; }
+#tip { position: absolute; top: 12%; left: 40px; right: 56px; margin: 0; text-align: center; font-family: Tiro, Georgia, serif; text-shadow: 0 1px 10px #000, 0 0 3px #000; pointer-events: none; animation: come 1.2s; }
+/* What was touched says who it is. */
+#answer { position: absolute; left: 50%; transform: translateX(-50%); bottom: calc(var(--bottom) + 62px); width: max-content; max-width: min(330px, calc(100% - 96px)); min-height: 48px; padding: 10px 20px 11px; display: grid; gap: 1px; justify-items: center; text-align: center; text-wrap: balance; border-radius: 22px; background: rgb(8 12 28 / .72); box-shadow: 0 0 0 1px rgb(255 226 160 / .35); animation: come .4s; z-index: 1; }
+#answer strong { font: 400 22px/1.25 Tiro, Georgia, serif; color: var(--gold); }
+#answer > span { line-height: 1.35; }
+#answer .kind { color: var(--conch); opacity: .85; font-size: 14px; }
+#answer:not([hidden]) ~ #said, .ended #answer { visibility: hidden; }
+#steps { top: var(--top); left: var(--left); min-height: 48px; padding: 0 8px; font-size: 15px; text-decoration: underline; text-underline-offset: 4px; }
 #hint svg { width: 20px; animation: down 2.4s infinite ease-in-out; }
 @keyframes come { from { opacity: 0; } }
 @keyframes down { from { transform: translateY(-9px); opacity: 0; } 40% { opacity: 1; } to { transform: translateY(10px); opacity: 0; } }
@@ -84,7 +94,7 @@ body:not(.title) #hint { top: 12%; bottom: auto; text-shadow: 0 1px 10px #000; }
 #paper h3 { font: 600 16px/1.4 Anek, system-ui, sans-serif; margin: 8px 0 2px; }
 #paper.verse .ways { margin-top: auto !important; padding-top: 14px; justify-content: center; }
 #paper.verse .back { border: 1px solid var(--conch); border-radius: 24px; padding: 0 26px; }
-.reading .quiet, .reading #said, .reading #hint, .reading #end, .reading #title { visibility: hidden; }
+.reading .quiet, .reading #said, .reading #hint, .reading #end, .reading #title, .reading #tip, .reading #answer { visibility: hidden; }
 
 /* Her line, and below it what a visitor should know. */
 #menu { margin: 0; width: 100%; max-width: none; height: 100%; max-height: none; border: 0; padding: var(--top) calc(20px + env(safe-area-inset-right)) calc(28px + var(--bottom)) calc(20px + env(safe-area-inset-left)); background: linear-gradient(#070b18, #0f2436 55%, #1a0f16); color: var(--conch); overflow-y: auto; }
@@ -117,7 +127,7 @@ body:not(.title) #hint { top: 12%; bottom: auto; text-shadow: 0 1px 10px #000; }
 /* Without WebGL the list of her moments is the site. */
 .no-film { overflow: auto; }
 .no-film main { inset: 0 0 auto; }
-.no-film #view, .no-film #title, .no-film #bell, .no-film #here, .no-film #whole, .no-film #hint { display: none; }
+.no-film #view, .no-film #title, .no-film #bell, .no-film #here, .no-film #whole, .no-film #steps, .no-film #hint { display: none; }
 .no-film #language { opacity: 1; pointer-events: auto; z-index: 1; }
 .no-film #menu { position: static; display: block; height: auto; }
 .no-film #paper { position: fixed; z-index: 6; }
@@ -128,6 +138,8 @@ body:not(.title) #hint { top: 12%; bottom: auto; text-shadow: 0 1px 10px #000; }
 @keyframes unroll-side { from { transform: translateX(40%); opacity: 0; } }
 @media (max-height: 480px) {
   #title { top: 46%; }
+  #title:has(#calm:not([hidden])) { top: 40%; }
+  #title #calm { margin-top: 2px; max-width: none; }
   #title .mark { font-size: 46px; }
   #hint { bottom: 6px; }
   #hint svg { height: 30px; }

@@ -5,6 +5,9 @@ import { grain, paintPlate, PLATES, type PlateName } from './plates.ts';
 import * as S from './shaders.ts';
 
 type Path = readonly (readonly [number, number, number])[];
+/** How the eye falls: how far, how steeply it looks down, how long the stars are drawn out, and how far it has moved aside. */
+export interface Fall { fallen: number; tilt: number; streak: number; time: number; aside: number }
+const LENS = 520;
 const NOFOG: readonly [Rgb, number] = [[0, 0, 0], 0];
 const BLACK: Rgb = [0, 0, 0];
 
@@ -42,7 +45,7 @@ export class Painter {
     this.gl = gl;
     const make = (s: { v: string; f: string; inputs: readonly (readonly [string, number])[] }) => new Program(gl, s.v, s.f, s.inputs);
     this.p = {
-      flat: make(S.FLAT), sky: make(S.SKY), plate: make(S.PLATE), glow: make(S.GLOW), stroke: make(S.STROKE), stars: make(S.STARS), her: make(S.HER),
+      flat: make(S.FLAT), sky: make(S.SKY), plate: make(S.PLATE), glow: make(S.GLOW), stroke: make(S.STROKE), rush: make(S.RUSH), her: make(S.HER),
       hair: make(S.HAIR), coil: make(S.COIL), cave: make(S.CAVE), ice: make(S.ICE), ground: make(S.GROUND), water: make(S.WATER), ripple: make(S.RIPPLE), spray: make(S.SPRAY), paper: make(S.PAPER),
     };
     this.m = this.meshes();
@@ -65,8 +68,12 @@ export class Painter {
       const a = [r.next(), r.next() * 6.2832, 0.4 + r.next() * 0.6, r.next(), r.next(), fine];
       ribbon(hair, 25, (k) => [...a, k / 24]);
     }
-    const stars: number[] = [];
-    for (let i = 0; i < 1100; i++) stars.push(r.next() * 2 - 1, r.next() * 900, 0.35 + r.next() * 0.65, r.next() ** 4, r.next() < 0.2 ? 1 : 0, r.next());
+    const stars: number[] = [], stream: number[] = [];
+    for (let i = 0; i < 2600; i++) {
+      const a = r.next() * 6.2832, far = 3.2 + 60 * r.next() ** 1.7, one = [Math.cos(a) * far, r.next() * 150, Math.sin(a) * far, r.next() ** 2.2];
+      ribbon(stars, 2, (k) => [...one, k]);
+    }
+    for (let i = 0; i < 260; i++) { const one = [r.next(), r.next(), r.next(), r.next()]; ribbon(stream, 41, (k) => [...one, k / 40]); }
     const cave: number[] = [];
     for (let i = 0; i <= 120; i++) cave.push((i / 120) * 6.2832, 0, (i / 120) * 6.2832, 1);
     const ice: number[] = [];
@@ -88,7 +95,7 @@ export class Painter {
     return {
       box: mesh(gl, [0, 0, 1, 0, 0, 1, 1, 1], 2, true),
       full: mesh(gl, [-1, -1, 1, -1, -1, 1, 1, 1], 2, true),
-      her: threads(200, 48), coil: threads(90, 190), hair: mesh(gl, hair, 8), stars: mesh(gl, stars, 6), cave: mesh(gl, cave, 2, true), ice: mesh(gl, ice, 5),
+      her: threads(200, 48), coil: threads(90, 190), hair: mesh(gl, hair, 8), stars: mesh(gl, stars, 6), stream: mesh(gl, stream, 6), cave: mesh(gl, cave, 2, true), ice: mesh(gl, ice, 5),
       flow: marks(420, true, 1), cracks: marks(520, false, 1), ripple: mesh(gl, ripple, 3), water: mesh(gl, water, 2, true), spray: mesh(gl, spray, 4),
       slopes: [3, 8, 13].map((seed) => this.slope(seed)),
     };
@@ -184,11 +191,31 @@ export class Painter {
     if (alpha <= 0.003) return;
     this.start(this.p.glow, this.m.box, at).set('uBox', x, y, size, size * tall).set('uColour', ...rgb(colour), alpha).set('uCore', core).draw(this.m.box);
   }
-  stars(scroll: number, time: number, alpha: number): void {
-    const { gl } = this;
+  /** The sky she falls through, seen in depth, and she herself in it. */
+  rush(which: 'stars' | 'stream', o: Fall & { alpha: number; axis?: readonly [number, number, number]; part?: number }): void {
+    if (o.alpha <= 0.003) return;
+    const m = this.m[which], [x, z, wide] = o.axis ?? [0, 0, 0];
+    this.start(this.p.rush, m).set('uFall', o.fallen, o.tilt, o.streak, o.time).set('uAxis', x, z, wide, which === 'stream' ? 1 : 0).set('uEye', o.aside, LENS, o.alpha, this.middle).draw(m, o.part ?? 1);
+  }
+  get middle(): number { return this.high * 0.94; }
+  /** Where a point of that depth stands in the picture: its place, how large one unit is there, and how far off. Not seen when `far` is small. */
+  point(o: Fall, x: number, y: number, z: number): { x: number; y: number; size: number; far: number } {
+    const c = Math.cos(o.tilt), s = Math.sin(o.tilt), far = z * c - y * s, size = LENS / Math.max(far, 0.05);
+    return { x: 195 + (x - o.aside) * size, y: this.middle - (y * c + z * s) * size, size, far };
+  }
+  /** A ring of light. */
+  ring(x: number, y: number, r: number, w: number, colour: string, alpha: number): void {
     if (alpha <= 0.003) return;
-    this.start(this.p.stars, this.m.stars).set('uMove', scroll, time, alpha, 0);
-    gl.drawArrays(gl.POINTS, 0, this.m.stars.count);
+    const c = rgb(colour), out: number[] = [];
+    for (let i = 0; i <= 40; i++) { const a = (i / 40) * 6.2832, [u, v] = [Math.cos(a), Math.sin(a)]; out.push(x + u * (r - w), y + v * (r - w), ...c, 0, x + u * r, y + v * r, ...c, alpha); }
+    this.light(out);
+  }
+  /** Like `strip`, but it adds light instead of laying on paint. */
+  light(points: readonly number[], alpha = 1): void {
+    const { gl } = this;
+    gl.blendFunc(gl.ONE, gl.ONE);
+    this.strip('light', points, alpha);
+    gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
   }
   her(way: Path, o: { time: number; alpha: number; curl?: number; part?: number; come?: number; whole?: boolean; width?: number; at?: At }): void {
     if (o.alpha <= 0.003 || (o.come ?? 1) <= 0) return;
@@ -254,5 +281,6 @@ export class Painter {
     gl.blendFunc(gl.DST_COLOR, gl.SRC_COLOR);
     gl.bindTexture(gl.TEXTURE_2D, this.paper);
     this.p.paper.use(this.m.full).set('uView', this.wide, this.high, this.sharp).set('uPaper', much * 1.9, rim, 256 * Math.max(0.6, this.sharp * 0.6)).draw(this.m.full);
+    gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
   }
 }

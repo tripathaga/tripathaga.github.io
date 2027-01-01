@@ -1,11 +1,11 @@
 {
   "id": "she-follows",
   "kind": "event",
-  "at": 62,
-  "from": 55.6,
+  "at": 67.5,
+  "from": 61.1,
   "said": [
-    59.5,
-    66.5
+    65.0,
+    72.0
   ],
   "name": {
     "en": "She follows Bhagiratha",
@@ -15,6 +15,32 @@
     "en": "He went ahead, and she followed.",
     "bn": "তিনি আগে আগে চললেন, গঙ্গা চললেন পিছনে।"
   },
+  "things": [
+    {
+      "id": "horses",
+      "kind": "shastra",
+      "name": {
+        "en": "Bhagiratha’s chariot",
+        "bn": "ভগীরথের রথ"
+      },
+      "says": {
+        "en": "He drove ahead, and she came after him.",
+        "bn": "তিনি চললেন আগে আগে, গঙ্গা এলেন পিছনে।"
+      }
+    },
+    {
+      "id": "people",
+      "kind": "shastra",
+      "name": {
+        "en": "Those who came to her",
+        "bn": "যাঁরা গঙ্গার কাছে এলেন"
+      },
+      "says": {
+        "en": "They touched the water, and held it pure.",
+        "bn": "তাঁরা সেই জল ছুঁলেন, পবিত্র জেনে।"
+      }
+    }
+  ],
   "story": {
     "en": [
       "Bhagiratha got into his chariot and drove ahead. She came behind him, wherever he went, loud and full of fish and turtles.",

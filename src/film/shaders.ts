@@ -78,19 +78,46 @@ void main() {
   f: `${LINE_F} varying vec4 vColour; void main() { gl_FragColor = vColour * line(); }`,
 };
 
-/** Stars. */
-export const STARS = {
-  inputs: [['aAt', 2], ['aStar', 4]] as const,
-  v: `attribute vec2 aAt; attribute vec4 aStar; // depth, size, warmth, seed
-uniform vec4 uMove; varying vec4 vColour; // scroll, time, alpha, stretch
+/**
+ * The fall, in depth. The eye hangs at the middle and everything that lies along the way down rushes up past it.
+ * Two kinds of line: a star, which is drawn out by its own speed, and a thread of her, which reaches from far above to far below.
+ */
+export const RUSH = {
+  inputs: [['aPlace', 4], ['aGo', 1], ['aSide', 1]] as const,
+  v: `${LINE_V}
+attribute vec4 aPlace; attribute float aGo; attribute float aSide;
+uniform vec4 uFall; uniform vec4 uAxis; uniform vec4 uEye; varying vec4 vColour; // fallen, tilt, streak, time; her middle, her width, 1 for her; sideways, lens, strength, height of the middle
+vec3 world(float go) {
+  if (uAxis.w < 0.5) return vec3(aPlace.x, mod(aPlace.y + uFall.x, 150.0) - 130.0 - go * uFall.z, aPlace.z);
+  float y = 24.0 - 190.0 * go * go, a = aPlace.x * 6.2832 + y * 0.16 + uFall.x * 0.05;
+  float along = y - uFall.x;
+  float r = uAxis.z * (0.25 + 0.75 * aPlace.y) * (1.0 + 0.3 * sin(along * 0.23 + aPlace.w * 6.0));
+  return vec3(uAxis.x + cos(a) * r + sin(along * 0.07) * 0.9, y, uAxis.y + sin(a) * r + cos(along * 0.055) * 0.7);
+}
+vec3 seen(vec3 p) { float c = cos(uFall.y), s = sin(uFall.y); return vec3(p.x - uEye.x, p.y * c + p.z * s, p.z * c - p.y * s); }
 void main() {
-  float y = mod(aAt.y - uMove.x * aStar.x, 900.0) - 28.0;
-  gl_Position = screen(vec2(195.0 + aAt.x * uView.x, y));
-  gl_PointSize = (aStar.y * 2.0 + 0.4) * uView.z + 1.0;
-  float a = (0.2 + 0.8 * aStar.y * aStar.y) * (0.82 + 0.18 * sin(uMove.y * (1.0 + aStar.w * 2.0) + aStar.w * 40.0));
-  vColour = vec4(mix(vec3(0.72, 0.83, 1.0), vec3(1.0, 0.89, 0.72), aStar.z) * a * uMove.z, 0.0);
+  vec3 a = seen(world(aGo)), b = seen(world(aGo + 0.02));
+  float d = a.z;
+  vec2 way = b.xy * a.z - a.xy * b.z; way.y = -way.y;
+  float width = (uAxis.w < 0.5 ? 0.012 + aPlace.w * aPlace.w * 0.05 : 0.005 + aPlace.w * aPlace.w * 0.02) * uEye.y / max(d, 0.6);
+  // What lies behind the eye is left undivided, so that the card itself cuts the line where it passes.
+  vec2 aside = widen(vec2(0.0), way, aSide, min(width, 9.0));
+  gl_Position = vec4((uEye.y * a.x + aside.x * d) / uView.x, (uEye.y * a.y - aside.y * d) / uView.y + (1.0 - uEye.w / uView.y) * d, 0.0, d);
+  float light;
+  vec3 c;
+  if (uAxis.w < 0.5) {
+    light = (0.4 + 0.6 * aPlace.w) * smoothstep(130.0, 70.0, -world(0.0).y) * mix(1.0, 0.25, aGo) * smoothstep(0.3, 2.0, d);
+    c = fract(aPlace.w * 17.0) < 0.2 ? vec3(1.0, 0.86, 0.66) : vec3(0.74, 0.85, 1.0);
+  } else {
+    // Light runs down in her, faster than the eye falls.
+    float run = 0.5 + 0.5 * sin((a.z * 0.22 - uFall.w * (5.0 + aPlace.z * 6.0)) + aPlace.w * 40.0);
+    light = (0.22 + 0.9 * run * run * run) * smoothstep(0.5, 3.0, d) * smoothstep(0.0, 0.1, 1.0 - aGo);
+    float pick = fract(aPlace.w * 13.7);
+    c = pick < 0.45 ? vec3(1.0, 0.965, 0.863) : pick < 0.65 ? vec3(0.957, 0.824, 0.478) : vec3(0.624, 0.847, 0.9);
+  }
+  vColour = vec4(c * light * uEye.z, 0.0);
 }`,
-  f: 'varying vec4 vColour; void main() { float r = length(gl_PointCoord - 0.5) * 2.0; gl_FragColor = vColour * clamp(1.6 - 1.6 * r, 0.0, 1.0); }',
+  f: `${LINE_F} varying vec4 vColour; void main() { gl_FragColor = vColour * line(); }`,
 };
 
 /** Her: a bundle of threads of light along a path of eight points, each with its width. */
@@ -121,6 +148,9 @@ void main() {
   float a = uHow.z * (0.35 + 0.65 * (1.0 - abs(aThread.x))) * mix(ends, 1.0, uShow.y) * (uShow.y > 0.5 || uShow.x > 0.999 ? step(s, come + 0.02) : 1.0 - smoothstep(come * 0.8, come, s));
   float pick = fract(aThread.w * 13.7);
   vec3 c = pick < 0.4 ? vec3(1.0, 0.965, 0.863) : pick < 0.65 ? vec3(0.957, 0.824, 0.478) : pick < 0.9 ? vec3(0.624, 0.847, 0.878) : vec3(0.914, 0.706, 0.298);
+  // Light runs along every thread, each at its own pace: she is never still.
+  float run = 0.5 + 0.5 * sin(s * (9.0 + aThread.w * 12.0) - uHow.x * (4.0 + aThread.y * 5.0) + aThread.w * 50.0);
+  a *= 0.55 + 1.1 * run * run * run;
   vColour = vec4(c * a, 0.0);
 }`,
   f: `${LINE_F} varying vec4 vColour; void main() { gl_FragColor = vColour * line(); }`,
@@ -193,7 +223,8 @@ void main() {
   gl_Position = screen(widen(p, at(l + 0.01) - at(l - 0.01), aSide, (0.5 + aThread.w * 0.8) * clamp(pow(r / 200.0, 0.5), 0.35, 2.2)));
   float pick = fract(aThread.w * 9.1);
   vec3 c = pick < 0.4 ? vec3(1.0, 0.953, 0.816) : pick < 0.7 ? vec3(0.957, 0.812, 0.47) : vec3(0.56, 0.83, 0.88);
-  vColour = vec4(c * uLook.z * smoothstep(0.0, 0.05, aGo) * (1.0 - smoothstep(0.97, 1.0, aGo)), 0.0);
+  float run = 0.5 + 0.5 * sin(l * 9.0 + uLook.w * (5.0 + aThread.y * 4.0) + aThread.w * 30.0);
+  vColour = vec4(c * (0.5 + 1.2 * run * run * run) * uLook.z * smoothstep(0.0, 0.05, aGo) * (1.0 - smoothstep(0.97, 1.0, aGo)), 0.0);
 }`,
   f: `${LINE_F} varying vec4 vColour; void main() { gl_FragColor = vColour * line(); }`,
 };

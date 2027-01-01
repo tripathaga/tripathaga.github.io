@@ -1,8 +1,8 @@
 {
   "id": "past-dhruva-and-the-moon",
   "kind": "event",
-  "at": 18.5,
-  "from": 13.6,
+  "at": 17,
+  "from": 12.8,
   "name": {
     "en": "Past Dhruva and the Moon",
     "bn": "ধ্রুব আর চাঁদ পেরিয়ে"
@@ -11,6 +11,56 @@
     "en": "She falls through heaven.",
     "bn": "স্বর্গের ভিতর দিয়ে গঙ্গা নামছেন।"
   },
+  "things": [
+    {
+      "id": "dhruva",
+      "kind": "shastra",
+      "name": {
+        "en": "Dhruva",
+        "bn": "ধ্রুব"
+      },
+      "says": {
+        "en": "He takes her on his head, with the deepest devotion.",
+        "bn": "গভীর ভক্তিতে তিনি গঙ্গাকে মাথায় নেন।"
+      }
+    },
+    {
+      "id": "rishis",
+      "kind": "shastra",
+      "name": {
+        "en": "The seven rishis",
+        "bn": "সপ্তর্ষি"
+      },
+      "says": {
+        "en": "They carry her in their matted hair.",
+        "bn": "তাঁরা জটায় গঙ্গাকে বয়ে নিয়ে যান।"
+      }
+    },
+    {
+      "id": "vimanas",
+      "kind": "shastra",
+      "name": {
+        "en": "The chariots of the gods",
+        "bn": "দেবতাদের বিমান"
+      },
+      "says": {
+        "en": "They crowd her way down in their thousands of crores.",
+        "bn": "হাজার হাজার কোটি বিমানে ভরে আছে গঙ্গার নামার পথ।"
+      }
+    },
+    {
+      "id": "moon",
+      "kind": "shastra",
+      "name": {
+        "en": "The Moon",
+        "bn": "চাঁদ"
+      },
+      "says": {
+        "en": "She floods it on her way down.",
+        "bn": "নামার পথে গঙ্গা চাঁদকে ভাসিয়ে দেন।"
+      }
+    }
+  ],
   "story": {
     "en": [
       "First she comes to Dhruva, who stands still at the top of the sky. He takes her on his head, every day, with tears in his eyes.",
@@ -74,8 +124,12 @@
     "bn": "ভাগবতে আছে, সেখান থেকে তিনি চার ধারায় ভাগ হন। ব্রহ্মার পুরী আর চার ধারা এই ছবিতে নেই।"
   },
   "ours": {
-    "en": "The seven stars have the shape they have in our sky, and point to Dhruva as they do there. How near the Moon comes, and the order you meet them in, are ours.",
-    "bn": "সাতটি তারা আকাশে যেমন, তেমনই সাজানো, আর সত্যিকারের মতোই ধ্রুবর দিকে দেখিয়ে দেয়। চাঁদ কতটা কাছে আসে আর কাকে কখন দেখবেন, সেটা আমাদের সাজানো।"
+    "en": "The seven stars have the shape they have in our sky. How the chariots look, how near they and the Moon come, and the flowers are ours. So are the clouds between heaven and earth.",
+    "bn": "সাতটি তারা আকাশে যেমন, তেমনই সাজানো। বিমানগুলো দেখতে কেমন, সেগুলো আর চাঁদ কতটা কাছে আসে, আর ফুলগুলো আমাদের ভাবা। স্বর্গ আর পৃথিবীর মাঝের মেঘও তাই।"
   },
-  "media": []
+  "media": [],
+  "said": [
+    14,
+    17.2
+  ]
 }

@@ -20,7 +20,7 @@ test('a pull, and she carries the visitor on; a touch stops her; a pull back goe
   expect(pulled).toBeGreaterThan(1.5);
   await expect.poll(() => second(page), { timeout: 30_000 }).toBeGreaterThan(pulled + 2);
   await expect(page.locator('#title')).toBeHidden();
-  await page.mouse.click(60, 200);
+  await page.mouse.click(14, 250);
   await page.waitForTimeout(400);
   const stopped = await second(page);
   await page.waitForTimeout(1000);
@@ -31,7 +31,7 @@ test('a pull, and she carries the visitor on; a touch stops her; a pull back goe
   await expect.poll(() => second(page), { timeout: 15_000 }).toBeLessThan(stopped - 1);
   // A touch sets a resting film going again. Drawn in software the page may still be gliding when it comes: then it only stops, so touch again.
   await expect(async () => {
-    await page.mouse.click(60, 200);
+    await page.mouse.click(14, 250);
     const from = await second(page);
     await page.waitForTimeout(1500);
     expect(await second(page)).toBeGreaterThan(from);
@@ -72,7 +72,7 @@ test('everything works by keyboard', async ({ page }) => {
   await page.keyboard.press('Enter');
   await expect(page.locator('#menu .moments li')).toHaveCount(8);
   await page.getByRole('button', { name: 'Gomukh' }).click();
-  await expect.poll(() => second(page)).toBeCloseTo(51.8, 0);
+  await expect.poll(() => second(page)).toBeCloseTo(57.3, 0);
 });
 
 for (const address of ['/', '/bn/']) test(`fits the screen, with room for a thumb: ${address}`, async ({ page }) => {
@@ -129,7 +129,7 @@ test.describe('once', () => {
     await page.locator('#bell').click();
     await page.locator('#whole').click();
     await page.locator('#menu .moments button').nth(5).click();
-    await expect.poll(() => second(page)).toBeGreaterThan(50);
+    await expect.poll(() => second(page)).toBeGreaterThan(55);
     await page.locator('#here').click();
     await page.locator('#paper .do').click();
     for (const link of await page.locator('#paper a, #menu a[target]').all()) {
@@ -182,7 +182,37 @@ test.describe('once', () => {
     await expect(reading(page)).toContainText('as vast as the Himalaya');
   });
 
-  test('with reduced motion a pull goes to the next moment, and nothing moves by itself', async ({ page }) => {
+  /** How much of the picture changes from one look to the next, from 0 to 1. */
+  const changes = async (page: Page, apart: number): Promise<number> => {
+    const look = async () => (await page.locator('#view').screenshot({ type: 'png' })).toString('base64');
+    const [a, , b] = [await look(), await page.waitForTimeout(apart), await look()];
+    return page.evaluate(async (two) => {
+      const [x, y] = await Promise.all(two.map(async (one) => {
+        const bytes = Uint8Array.from(atob(one), (c) => c.charCodeAt(0)), picture = await createImageBitmap(new Blob([bytes], { type: 'image/png' }));
+        const g = new OffscreenCanvas(60, 130).getContext('2d')!;
+        g.drawImage(picture, 0, 0, 60, 130);
+        return g.getImageData(0, 0, 60, 130).data;
+      }));
+      let n = 0;
+      for (let k = 0; k < x!.length; k += 4) if (Math.abs(x![k]! - y![k]!) + Math.abs(x![k + 1]! - y![k + 1]!) > 16) n++;
+      return n / (x!.length / 4);
+    }, [a, b]);
+  };
+  for (const reducedMotion of ['no-preference', 'reduce'] as const) test(`it is a film: the picture moves while she carries (${reducedMotion})`, async ({ page }) => {
+    await page.emulateMedia({ reducedMotion });
+    for (const moment of ['past-dhruva-and-the-moon', 'in-shivas-hair', 'she-follows']) {
+      await page.goto('about:blank');
+      await film(page, `/#${moment}`);
+      await page.waitForSelector('body[data-ready]', { state: 'attached', timeout: 60_000 });
+      await pull(page, 0.1);
+      const from = await second(page);
+      await page.mouse.move(2, 2);
+      expect(await changes(page, 900), moment).toBeGreaterThan(0.12);
+      await expect.poll(() => second(page), { timeout: 30_000 }).toBeGreaterThan(from + 1);
+    }
+  });
+
+  test('whoever asked for less movement is offered still pictures, and then nothing moves by itself', async ({ page }) => {
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.addInitScript(() => {
       const draw = WebGLRenderingContext.prototype.drawArrays;
@@ -190,17 +220,50 @@ test.describe('once', () => {
       WebGLRenderingContext.prototype.drawArrays = function (...a) { (window as unknown as { drawn: number }).drawn++; draw.apply(this, a); };
     });
     await film(page);
+    await expect(page.locator('#calm')).toBeVisible();
+    await page.getByRole('button', { name: 'Show still pictures instead' }).click();
     await pull(page, 0.3);
     await expect.poll(() => second(page)).toBe(9.5);
     await pull(page, 0.3);
-    await expect.poll(() => second(page)).toBe(18.5);
+    await expect.poll(() => second(page)).toBe(17);
     await pull(page, -0.3);
     await expect.poll(() => second(page)).toBe(9.5);
-    await page.waitForTimeout(1500);
+    await page.waitForTimeout(2500);
     const drawn = () => page.evaluate(() => (window as unknown as { drawn: number }).drawn);
     const now = await drawn();
     await page.waitForTimeout(1000);
     expect(await drawn()).toBe(now);
+  });
+
+  test('what is touched in the picture answers, and leads to what is told of it', async ({ page }) => {
+    await film(page, '/#bhagiratha-asks');
+    const answer = page.locator('#answer');
+    await expect(answer).toBeHidden();
+    await page.mouse.click(185, 545);
+    await expect(answer).toContainText('Arms raised, among five fires');
+    await expect(answer).toContainText('The text says');
+    await answer.click();
+    await expect(reading(page)).toContainText('Gokarna');
+    await page.keyboard.press('Escape');
+    // The same by keyboard.
+    await page.goto('about:blank');
+    await film(page, '/#in-shivas-hair');
+    await page.locator('#view').focus();
+    await page.keyboard.press('t');
+    await expect(answer).toContainText('Ganga, caught');
+    await page.keyboard.press('t');
+    await expect(answer).toContainText('The young Moon');
+  });
+
+  test('a finger drawn sideways looks aside, and she goes on', async ({ page }) => {
+    await film(page, '/#past-dhruva-and-the-moon');
+    await page.mouse.click(40, 60);
+    await page.mouse.move(300, 300);
+    await page.mouse.down();
+    for (let x = 290; x > 60; x -= 20) await page.mouse.move(x, 300);
+    const held = await second(page);
+    await expect.poll(() => second(page), { timeout: 30_000 }).toBeGreaterThan(held + 0.5);
+    await page.mouse.up();
   });
 
   test('the film comes back after the phone has taken its drawing away', async ({ page }) => {
@@ -212,8 +275,8 @@ test.describe('once', () => {
       lose.restoreContext();
     });
     await page.waitForTimeout(500);
-    await page.mouse.click(60, 200);
-    await expect.poll(() => second(page), { timeout: 30_000 }).toBeGreaterThan(41);
+    await page.mouse.click(14, 250);
+    await expect.poll(() => second(page), { timeout: 30_000 }).toBeGreaterThan(46.5);
   });
 
   test('the Bengali film has no English left in it', async ({ page }) => {

@@ -5,7 +5,7 @@ Last updated 2027-01-01. **Status: on 2026-12-29 the owner chose a film that the
 | Milestone | What you can open on your phone | Status |
 |---|---|---|
 | M0. Plan and sources | These documents | Done |
-| F1. The film: the opening | From the first thread of light and Vamana's toe to Bhagiratha's chariot, one shot, moved by your finger. It is the home page | Published 2027-01-01. **Waits for your verdict** ([record](#f1-record)) |
+| F1. The film: the opening | From the first thread of light and Vamana's toe to Bhagiratha's chariot, one shot, moved by your finger. It is the home page | Published 2027-01-01. **Made again the same day, after your first verdict**: it now moves, and answers. Waits for your verdict ([record](#f1-record)) |
 | M1. Gomukh to Haridwar | One finger down the real river: 3 places, one drawn scene, one sound, one photo | Published 2026-12-29, now at `/river/` ([record](#m1-record)). Verdict: the feeling of riding is right, but stories must be seen, not read |
 | F2 and on. The rest of the film | The next stretch of the river, with its times. To be chosen with you | Not started |
 | M2. The whole journey | From Vamana's toe to Gangasagar and below | Not started |
@@ -42,14 +42,24 @@ What the owner asked for on 2026-12-29, in their words: "a whole ass movie", wit
 
 ### F1 record
 
+**The owner's first verdict, 2027-01-01:** loves the art, but "There IS no movement", "I don't want a slideshow". The likely cause: their phone asks sites for less movement (battery saver, or "Remove animations"), and the film obeyed by stepping from picture to picture. Beneath that lay our own mistake: we had judged it by still screenshots. What changed:
+
+- The film always moves. A device that asks for less movement gets one line at the title, and a button for still pictures.
+- The fall through the sky is made in real depth, 18 seconds of it: stars rush past, and after them Dhruva, the seven rishis, the gods' chariots (Bhagavatam 5.17.4) and the Moon. The film is now 77.5 seconds.
+- A finger drawn sideways looks aside while she goes on.
+- Twelve things in the pictures answer a touch: they stir, ring if the sound is on, and say one line, which leads to the story and the verse. They are data in the records.
+- More moves in every scene: light runs along her, the foot comes down and the ground trembles, fires, birds and clouds stand around Bhagiratha, the hair turns nearly twice as fast, drops fall from the icicles.
+
+
 **Verified, and how**
 
 - Every verse shown, on page images of two old printed editions (see [SOURCES.md](SOURCES.md#on-the-site)). That her water becomes the river of heaven in another way in 8.21.4 is shown beside 5.17.1.
-- Pull, let go, stop, go back, keyboard, reduced motion, a phone without WebGL, the drawing surface lost and given back: by browser tests at 360x800, 800x360 and 1440x900.
+- That the picture really changes while she carries, in three scenes, with and without the device's setting for less movement: by a test that compares pictures 0.9 seconds apart. Also watched as strips of frames from the built site.
+- Pull, let go, stop, go back, look aside, touch a thing, keyboard, still pictures, a phone without WebGL, the drawing surface lost and given back: by browser tests at 360x800, 800x360 and 1440x900.
 - No request to another site, nothing stored, no permission asked, silence until the bell is tapped: by tests on the built site, in both languages.
-- Sizes, compressed: film page first screen 37 KB, code 37 KB at most, everything 146 KB in English and 248 KB in Bengali. The river page 404 KB and 506 KB, as before.
-- All drawings are painted 2.6 seconds after opening on a processor slowed four times.
-- The sound never comes near distortion and follows the scenes: measured in an offline recording of all 72 seconds.
+- Sizes, compressed: film page first screen 37 KB, code 44 KB at most, everything 150 KB in English and 250 KB in Bengali. The river page 404 KB and 506 KB, as before.
+- In the first version all drawings were painted 2.6 seconds after opening on a processor slowed four times. One more drawing has come since; not measured again.
+- The sound never comes near distortion and follows the scenes: measured in an offline recording of the first version. The moments have since moved with the longer film and the bells are new; that was not measured again.
 - Looked at on screenshots at all three sizes.
 
 **Not verified**
@@ -90,7 +100,7 @@ Six things in the brief need a decision or a different wording. Details and link
 - **Sideways: look around.** The same finger. Two fingers bring you closer or higher.
 - **Tap a name** to read. **Tap the thin river line** at the screen's edge to jump: it is the whole river, small, with you on it.
 - She never carries you past a place by herself. Going on is always your touch.
-- With a keyboard: arrow keys, Enter and Escape. With reduced motion set, she does not carry you, and places change with a fade.
+- With a keyboard: arrow keys, Enter and Escape. With reduced motion set, she does not carry you over the real land, and places change with a fade. The film always moves.
 
 ### Quiet
 

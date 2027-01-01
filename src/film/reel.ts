@@ -12,14 +12,19 @@ export class Reel {
   /** She is carrying the visitor by herself. */
   carried = false;
   held = false;
+  /** A finger or a key is turning the eye aside. */
+  looking = false;
   /** How far the finger has turned her round in the hair. */
   spin = 0;
   /** What the wheel has asked for and the film has not yet gone. */
   private owed = 0;
 
+    /** From -1 to 1: how far the visitor looks aside. */
+  look = 0;
+
   constructor(public s: number, readonly length: number, public still = false) {}
 
-  get moving(): boolean { return this.held || this.carried || this.speed !== 0 || this.owed !== 0; }
+  get moving(): boolean { return this.held || this.looking || this.look !== 0 || this.carried || this.speed !== 0 || this.owed !== 0; }
 
   /** In the hair a pull turns her round and hardly brings her on. */
   private go(by: number): void {
@@ -40,6 +45,9 @@ export class Reel {
     this.speed = 0;
   }
 
+  /** Looking aside. Let go, the eye comes back to the middle by itself. */
+  turn(by: number): void { this.look = clamp(this.look + by, -1, 1); }
+
   hold(): void { this.held = true; this.rest(); }
 
   /** Letting go. After a pull forward she carries the visitor on. After a pull back she waits with them. */
@@ -56,7 +64,8 @@ export class Reel {
 
   /** Moves on by some seconds. Says whether anything moved. */
   tick(seconds: number): boolean {
-    if (this.held || !this.moving) return false;
+    if (!this.held && !this.looking && this.look !== 0) this.look = Math.abs(this.look) < 0.004 ? 0 : this.look * Math.exp(-seconds / 1.1);
+    if (this.held || !(this.carried || this.speed !== 0 || this.owed !== 0)) return this.look !== 0;
     const aim = this.carried ? CARRY : 0;
     this.speed += (aim - this.speed) * (1 - Math.exp(-seconds / 0.55));
     if (!this.carried && Math.abs(this.speed) < 0.02) this.speed = 0;

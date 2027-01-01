@@ -40,6 +40,11 @@ export function faults(value: unknown, verified: ReadonlySet<string>, media: Rea
     if (!verified.has(c.source.id)) found.push(`${at}: source ${c.source.id} is not Verified in docs/SOURCES.md`);
     if (c.kind === 'shastra' && !/\d/.test(c.source.ref.en)) found.push(`${at}: no verse number`);
   }
+  for (const x of r.things ?? []) {
+    both(x.name, `thing ${x.id}`);
+    both(x.says, `thing ${x.id} says`);
+    if (x.kind ? !r.claims?.some((c) => c.kind === x.kind) : !/drew|drawing/.test(x.says?.en ?? '')) found.push(`thing ${x.id}: no claim of this record supports it, and it does not say that it is our drawing`);
+  }
   for (const m of r.media ?? []) {
     if (!media[m]) found.push(`media: ${m} is not in media.json`);
     else if (!verified.has(m)) found.push(`media: ${m} is not Verified in docs/SOURCES.md`);

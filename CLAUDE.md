@@ -2,7 +2,7 @@
 
 Read this first, then `docs/PLAN.md` for status and open questions, and `docs/SOURCES.md` before touching any fact, number, picture or sound.
 
-**Status: the opening of the film (F1, the home page) is published and waits for the owner's verdict (2027-01-01).** M1, the real land from Gomukh to Haridwar, is at `/river/`. Later milestones each wait for their own go.
+**Status: the opening of the film (F1, the home page) is published. The owner loved the art and asked for real movement and things to touch; that second version waits for their verdict (2027-01-01).** M1, the real land from Gomukh to Haridwar, is at `/river/`. Later milestones each wait for their own go.
 
 ## What it is
 
@@ -84,7 +84,7 @@ No panel opens by itself. Closing returns the visitor exactly where they were: s
 - TypeScript, Vite and WebGL 1 through our own small painter (`src/land/painter.ts`), because Khagola's `gl.ts` has no depth. A static site on GitHub Pages. No backend, no accounts.
 - `npm run check` (types, lint, unit tests and records), `npm run test:ui` (builds, then browser tests of the built site). The workflow runs both and publishes `dist/`.
 - `scripts/land.py` makes the land and river files. How the journey is shown along the way (hour, distance, turn) is in `src/journey/way.ts`.
-- The film: `src/film/`. `shots.ts` is the whole film as a function of the second it is at, `plates.ts` paints the drawings on the phone, `painter.ts` and `shaders.ts` show them, `reel.ts` and `hands.ts` move it. Its moments are records in `records/opening/`. No cuts, no picture files, at most one line of words at a time.
+- The film: `src/film/`. `shots.ts` is the whole film as a function of the second it is at, `fall.ts` its fall through the sky in depth, `things.ts` and `touch.ts` what answers a finger (each thing's words are in its record, under `things`), `plates.ts` paints the drawings on the phone, `painter.ts` and `shaders.ts` show them, `reel.ts` and `hands.ts` move it. Its moments are records in `records/opening/`. No cuts, no picture files, at most one line of words at a time.
 - Screenshots: a card that is wholly opaque over the river made Chromium's software drawing lose the picture. Keep it slightly clear.
 - Records are data files checked against one schema by a test.
 - Every text the visitor sees goes through one translation function and has its Bengali, written as people in West Bengal speak, not word for word. A test fails without it. English at `/`, Bengali at `/bn/`. The real land is at `/river/` and `/bn/river/`.
@@ -104,7 +104,8 @@ No panel opens by itself. Closing returns the visitor exactly where they were: s
 - Target phone: Samsung Galaxy F16 in Chrome (MediaTek Dimensity 6300, Mali-G57 MC2, 1080x2340). The laptops have only integrated graphics. Aim for 30 frames a second or better.
 - Draw only when something moves. Stop when the tab is hidden. Cap the pixel ratio at 2.
 - Everything also works by keyboard and is readable by a screen reader. A plain list of all places and records serves visitors without WebGL.
-- With reduced motion set, she does not carry the visitor by herself, and arrivals change without movement.
+- The film always moves, also when the device asks for less movement (owner, 2027-01-01: "The pictures should move"). Such a device gets one line at the title about battery saver, and a button for still pictures. On `/river/` she then does not carry the visitor by herself.
+- Judge the film by watching it move, in a strip of frames from the built site, never by single pictures alone.
 - Every change to the look needs screenshots at 360x800, 800x360 and 1440x900. Emulation is not a phone: say so, and give the owner a short checklist for theirs.
 - Keep within the download sizes in `docs/PLAN.md`. A test holds the limit for the first screen.
 

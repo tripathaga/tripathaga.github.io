@@ -7,7 +7,12 @@ const TAP = 8;
 
 interface Wishes {
   wake: () => void;
-  tap: () => void;
+  /** A touch on that place of the screen, or from the keyboard, without a place. */
+  tap: (at?: { x: number; y: number }) => void;
+  /** The finger is there now. */
+  trace: (x: number, y: number, first: boolean) => void;
+  /** The keyboard touches the next thing in the picture. */
+  next: () => void;
   read: () => void;
   /** To the next moment or the one before, for visitors who asked for less movement. */
   step: (way: 1 | -1) => void;
@@ -26,6 +31,11 @@ export class Hands {
   private finger = -1;
   private from = 0;
   private y = 0;
+  private x = 0;
+  private fromX = 0;
+  /** The finger goes sideways: it turns the eye, and the film goes on as it did. */
+  private aside = false;
+  private before = { speed: 0, carried: false };
   private pulled = false;
   private trail: { at: number; y: number }[] = [];
   /** Forward is a pull downward, as she falls. A visitor who begins with a push upward keeps that way for the visit. */
@@ -37,7 +47,7 @@ export class Hands {
     for (const end of ['pointerup', 'pointercancel'] as const) view.addEventListener(end, (e) => { this.up(e); });
     view.addEventListener('wheel', (e) => { this.wheel(e); }, { passive: false });
     view.addEventListener('keydown', (e) => { this.press(e); });
-    view.addEventListener('keyup', (e) => { if (e.key.startsWith('Arrow')) this.letGo(); });
+    view.addEventListener('keyup', (e) => { this.reel.looking = false; if (e.key.startsWith('Arrow')) this.letGo(); this.wishes.wake(); });
     view.addEventListener('blur', () => { this.key = 0; });
     view.addEventListener('contextmenu', (e) => { e.preventDefault(); });
   }
@@ -47,24 +57,35 @@ export class Hands {
     this.view.setPointerCapture(e.pointerId);
     this.finger = e.pointerId;
     this.from = this.y = e.clientY;
-    this.pulled = false;
+    this.fromX = this.x = e.clientX;
+    this.pulled = this.aside = false;
+    this.before = { speed: this.reel.speed, carried: this.reel.carried };
     this.trail = [{ at: e.timeStamp, y: e.clientY }];
     this.moved = this.reel.moving;
     this.reel.hold();
+    this.wishes.trace(e.clientX, e.clientY, true);
     this.wishes.wake();
   }
 
   private move(e: PointerEvent): void {
     if (e.pointerId !== this.finger) { if (e.pointerType === 'mouse') this.wishes.stir(); return; }
+    const [across, down] = [Math.abs(e.clientX - this.fromX), Math.abs(e.clientY - this.from)];
     if (!this.pulled) {
-      if (Math.abs(e.clientY - this.from) < TAP) return;
+      if (Math.max(across, down) < TAP) return;
       this.pulled = true;
-      if (this.sign === 0) this.sign = this.reel.s < 0.3 && e.clientY < this.from ? -1 : 1;
+      if (across > down * 1.3) {
+        this.aside = this.reel.looking = true;
+        this.reel.release(this.before.speed, this.before.carried);
+      } else if (this.sign === 0) this.sign = this.reel.s < 0.3 && e.clientY < this.from ? -1 : 1;
     }
     const dy = e.clientY - this.y;
+    // What the finger holds goes with it.
+    this.reel.turn(((this.x - e.clientX) / this.view.clientWidth) * 2);
     this.y = e.clientY;
+    this.x = e.clientX;
+    this.wishes.trace(e.clientX, e.clientY, false);
     this.trail.push({ at: e.timeStamp, y: e.clientY });
-    if (!this.reel.still) this.reel.push(this.film(dy));
+    if (!this.reel.still && !this.aside) this.reel.push(this.film(dy));
     this.wishes.wake();
   }
 
@@ -73,9 +94,11 @@ export class Hands {
   private up(e: PointerEvent): void {
     if (e.pointerId !== this.finger) return;
     this.finger = -1;
+    this.reel.looking = false;
+    if (this.aside) { this.wishes.stir(); this.wishes.wake(); return; }
     if (!this.pulled) {
       this.reel.release(0, false);
-      if (e.type === 'pointerup') this.wishes.tap();
+      if (e.type === 'pointerup') this.wishes.tap({ x: e.clientX, y: e.clientY });
       this.wishes.wake();
       return;
     }
@@ -118,6 +141,8 @@ export class Hands {
     else if (e.key === 'PageUp' || e.key === 'ArrowLeft') this.wishes.step(-1);
     else if (e.key === ' ') { this.moved = this.reel.moving; this.reel.rest(); this.wishes.tap(); }
     else if (e.key === 'Enter') this.wishes.read();
+    else if (/^[ad]$/i.test(e.key)) { this.reel.looking = true; this.reel.turn(e.key.toLowerCase() === 'a' ? -0.12 : 0.12); }
+    else if (/^t$/i.test(e.key)) this.wishes.next();
     else return;
     e.preventDefault();
     this.wishes.wake();

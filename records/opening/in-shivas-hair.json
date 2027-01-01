@@ -1,8 +1,8 @@
 {
   "id": "in-shivas-hair",
   "kind": "event",
-  "at": 40.5,
-  "from": 34.8,
+  "at": 46.0,
+  "from": 40.3,
   "name": {
     "en": "In Shiva’s hair",
     "bn": "শিবের জটায়"
@@ -11,6 +11,31 @@
     "en": "She could not find the way out.",
     "bn": "গঙ্গা বেরোনোর পথ পেলেন না।"
   },
+  "things": [
+    {
+      "id": "caught",
+      "kind": "shastra",
+      "name": {
+        "en": "Ganga, caught",
+        "bn": "আটকে পড়া গঙ্গা"
+      },
+      "says": {
+        "en": "She tries every way, for years upon years.",
+        "bn": "কত দিকে চেষ্টা করছেন, বছরের পর বছর।"
+      }
+    },
+    {
+      "id": "crescent",
+      "name": {
+        "en": "The young Moon",
+        "bn": "বাঁকা চাঁদ"
+      },
+      "says": {
+        "en": "Shiva wears it. These verses do not speak of it. We drew it.",
+        "bn": "শিবের মাথায় থাকে। এই শ্লোকগুলোয় এর কথা নেই, আমরা এঁকেছি।"
+      }
+    }
+  ],
   "story": {
     "en": [
       "She came down on him with all her force. I will sweep Shiva along, she thought, down to the world below.",

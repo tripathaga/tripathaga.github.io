@@ -20,7 +20,12 @@ export const WORDS: Readonly<Record<string, string>> = {
 
   // The film.
   'How Ganga came down: a drawn film that your finger moves, from Vamana’s toe through Shiva’s hair to Gomukh and Bhagiratha’s chariot. Every moment says where it is told.': 'গঙ্গা কীভাবে নেমে এলেন: আঁকা ছবির একটা সিনেমা, চলে আপনার আঙুলে। বামনের পা থেকে শিবের জটা হয়ে গোমুখ, তারপর ভগীরথের রথের পিছনে। কোন কথা কোথায় আছে, সব জায়গায় বলা আছে।',
-  'The film of how she came down. Hold the down arrow to go on and the up arrow to go back. Left and right go to the moment before and the next. Space stops and starts her. Enter reads about the moment you are at.': 'গঙ্গার নেমে আসার ছবি। নিচের তিরচিহ্ন ধরে রাখলে এগোয়, উপরেরটায় পিছোয়। বাঁ আর ডান তিরচিহ্নে আগের বা পরের মুহূর্ত। স্পেস টিপলে থামে, আবার চলে। যেখানে আছেন সেখানকার কথা পড়তে এন্টার টিপুন।',
+  'The film of how she came down. Hold the down arrow to go on and the up arrow to go back. Left and right go to the moment before and the next. Space stops and starts her. A and D look aside. T touches something in the picture. Enter reads about the moment you are at.': 'গঙ্গার নেমে আসার ছবি। নিচের তিরচিহ্ন ধরে রাখলে এগোয়, উপরেরটায় পিছোয়। বাঁ আর ডান তিরচিহ্নে আগের বা পরের মুহূর্ত। স্পেস টিপলে থামে, আবার চলে। A আর D টিপলে পাশে তাকানো যায়। T টিপলে ছবির কিছু একটা ছোঁয়া হয়। যেখানে আছেন সেখানকার কথা পড়তে এন্টার টিপুন।',
+  'Drag sideways to look around. Touch what shines.': 'পাশে টেনে চারপাশ দেখুন। যা জ্বলছে, ছুঁয়ে দেখুন।',
+  'For the smoothest film, switch off battery saver and “Remove animations” on your device.': 'ছবিটা সবচেয়ে ভালো চলবে ফোনের ব্যাটারি সেভার আর “অ্যানিমেশন সরান” বন্ধ রাখলে।',
+  'Touch what shines': 'যা জ্বলছে, ছুঁয়ে দেখুন',
+  'Show still pictures instead': 'বরং স্থির ছবি দেখান',
+  'Let the pictures move': 'ছবি চলতে দিন',
   'Pull down, then let go': 'নিচে টানুন, তারপর ছেড়ে দিন',
   'She flows on.': 'গঙ্গা বয়ে চলেছেন।',
   'Go with her over the real land, from Gomukh to Haridwar': 'আসল পাহাড়ের উপর দিয়ে তাঁর সঙ্গে চলুন, গোমুখ থেকে হরিদ্বার',

@@ -1,11 +1,11 @@
 {
   "id": "bhagiratha-asks",
   "kind": "event",
-  "at": 30,
-  "from": 23.8,
+  "at": 35.5,
+  "from": 29.3,
   "said": [
-    27.6,
-    33.4
+    33.1,
+    38.9
   ],
   "name": {
     "en": "Bhagiratha asks",
@@ -15,6 +15,20 @@
     "en": "He asked for her.",
     "bn": "তিনি গঙ্গাকে চেয়েছিলেন।"
   },
+  "things": [
+    {
+      "id": "bhagiratha",
+      "kind": "shastra",
+      "name": {
+        "en": "Bhagiratha",
+        "bn": "ভগীরথ"
+      },
+      "says": {
+        "en": "Arms raised, among five fires, he eats once a month.",
+        "bn": "হাত তুলে, পাঁচ আগুনের মাঝে দাঁড়িয়ে, খান মাসে একবার।"
+      }
+    }
+  ],
   "story": {
     "en": [
       "The sons of King Sagara had been burnt to ash, and only her water could set them free. Bhagiratha, born long after them, left his kingdom to his ministers and went to Gokarna to ask for her.",
@@ -95,8 +109,8 @@
     "bn": "বইয়ে গোকর্ণ নামটা আছে, কিন্তু সেটা কোথায় ছিল বলা নেই। আজ একাধিক জায়গার নাম গোকর্ণ।"
   },
   "ours": {
-    "en": "The dry river bed, the evening light and his small figure alone in it. The raised arms are the text’s. We show one moment for what took thousands of years.",
-    "bn": "শুকনো নদীখাত, সন্ধ্যার আলো আর তার মধ্যে একা ছোট্ট মানুষটি আমাদের আঁকা। হাত তুলে থাকার কথাটা বইয়ের। যা হতে হাজার হাজার বছর লেগেছিল, আমরা তার একটি মুহূর্ত দেখিয়েছি।"
+    "en": "The dry river bed, the evening light and his small figure alone in it. The raised arms and the fires are the text’s. We drew four of its five fires. We show one moment for what took thousands of years.",
+    "bn": "শুকনো নদীখাত, সন্ধ্যার আলো আর তার মধ্যে একা ছোট্ট মানুষটি আমাদের আঁকা। হাত তুলে থাকা আর আগুনের কথাটা বইয়ের। পাঁচটির মধ্যে চারটি আগুন আমরা এঁকেছি। যা হতে হাজার হাজার বছর লেগেছিল, আমরা তার একটি মুহূর্ত দেখিয়েছি।"
   },
   "media": []
 }

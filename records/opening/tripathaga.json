@@ -11,6 +11,19 @@
     "en": "She who goes by three paths.",
     "bn": "তিন পথে যিনি বয়ে চলেন।"
   },
+  "things": [
+    {
+      "id": "thread",
+      "name": {
+        "en": "A thread of light",
+        "bn": "আলোর সুতো"
+      },
+      "says": {
+        "en": "She is not in the worlds yet. We drew this light in her place.",
+        "bn": "গঙ্গা এখনও জগতে আসেননি। তাঁর জায়গায় এই আলোটুকু আমাদের আঁকা।"
+      }
+    }
+  ],
   "story": {
     "en": [
       "It is one of Ganga’s own names. She flows above, on earth and below, and so she is called the one who goes by three paths.",

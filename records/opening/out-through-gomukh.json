@@ -1,11 +1,11 @@
 {
   "id": "out-through-gomukh",
   "kind": "place",
-  "at": 51.8,
-  "from": 46.5,
+  "at": 57.3,
+  "from": 52.0,
   "said": [
-    49.8,
-    53.6
+    55.3,
+    59.1
   ],
   "name": {
     "en": "Gomukh",
@@ -15,6 +15,20 @@
     "en": "She is in the world.",
     "bn": "গঙ্গা এলেন পৃথিবীতে।"
   },
+  "things": [
+    {
+      "id": "ice",
+      "kind": "tradition",
+      "name": {
+        "en": "The icicles",
+        "bn": "বরফের ঝুরি"
+      },
+      "says": {
+        "en": "Mahadeva’s hair, said a Brahmin of Gangotri in 1817.",
+        "bn": "এ মহাদেবের জটা, ১৮১৭ সালে বলেছিলেন গঙ্গোত্রীর এক ব্রাহ্মণ।"
+      }
+    }
+  ],
   "story": {
     "en": [
       "Shiva was pleased with Bhagiratha a second time, and let her go.",

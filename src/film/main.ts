@@ -1,7 +1,7 @@
 import { scenes } from 'virtual:opening';
 import type { Scene } from '../records/types.ts';
 import { say, t } from '../text/t.ts';
-import { make, draw } from '../ui/make.ts';
+import { kindMark, make, draw } from '../ui/make.ts';
 import { Smooth } from '../ui/smooth.ts';
 import { ease } from './brush.ts';
 import { Hands } from './hands.ts';
@@ -10,6 +10,8 @@ import { close, isReading, read, whenClosed } from './read.ts';
 import { Reel } from './reel.ts';
 import { LENGTH, NEEDS, shoot } from './shots.ts';
 import { Sound } from './sound.ts';
+import { things } from './things.ts';
+import { Touch } from './touch.ts';
 import { openWhole, RIVER, wholeWay } from './whole.ts';
 
 const find = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
@@ -32,15 +34,27 @@ function withoutFilm(): void {
 function film(first: Painter): void {
   let painter = first;
   const shared = scenes.find((x) => `#${x.id}` === location.hash);
-  const reel = new Reel(shared?.at ?? 0, LENGTH, calm.matches);
+  const reel = new Reel(shared?.at ?? 0, LENGTH);
   const smooth = location.hash === '#smooth' ? new Smooth() : null;
   const sound = new Sound(find<HTMLButtonElement>('bell'), find('bell-word'));
   const points = [...scenes.map((x) => x.at), LENGTH];
   const hands = new Hands(canvas, reel, {
     wake: () => { wake(); },
     stir: () => { stir(); },
-    tap: () => {
+    trace: (x, y, first) => { touch.trace(...inPicture(x, y), first); },
+    next: () => {
+      const seen = [...new Set(things.filter((x) => Math.abs(x.x - 195) < painter.wide && x.y > 0 && x.y < 844).map((x) => x.id))];
+      const id = seen[(seen.indexOf(answered) + 1) % seen.length];
+      if (id) answer(id);
+    },
+    tap: (at) => {
       if (isReading()) { close(); return; }
+      if (at) {
+        const [x, y] = inPicture(at.x, at.y), apart = (q: typeof things[number]) => Math.hypot(q.x - x, q.y - y) / Math.max(34, q.r);
+        const found = [...things].sort((a, b) => apart(a) - apart(b))[0];
+        if (found && apart(found) < 1.1) { answer(found.id, hands.moved); return; }
+      }
+      clearTimeout(after);
       if (!hands.moved) reel.carry();
       stir();
     },
@@ -50,6 +64,35 @@ function film(first: Painter): void {
       if (next !== undefined) go(next);
     },
   });
+
+  const touch = new Touch();
+  /** From the glass of the screen into the picture. */
+  const inPicture = (x: number, y: number): [number, number] => {
+    const box = canvas.getBoundingClientRect(), unit = (painter.wide * 2) / box.width;
+    return [195 - painter.wide + (x - box.left) * unit, (y - box.top) * unit];
+  };
+  /** What was touched answers: it stirs, it sounds, and it says who it is. Then the film goes on, if it was going. */
+  const answers = new Map<string, number>(), word = find<HTMLButtonElement>('answer');
+  let [answered, after, gone] = ['', 0, 0];
+  function answer(id: string, goOn = false): void {
+    const scene = scenes.find((x) => x.things?.some((y) => y.id === id)), thing = scene?.things?.find((y) => y.id === id);
+    if (!scene || !thing) return;
+    answered = id;
+    answers.set(id, 1);
+    touchedOne = true;
+    reel.rest();
+    sound.ring(id);
+    word.replaceChildren(make('strong', {}, say(thing.name)), make('span', {}, say(thing.says)), ...(thing.kind ? [kindMark(thing.kind)] : []));
+    word.onclick = () => { clearTimeout(after); void read(scene.id); };
+    word.hidden = false;
+    told.textContent = `${say(thing.name)}. ${say(thing.says)}`;
+    clearTimeout(after);
+    clearTimeout(gone);
+    if (goOn) after = window.setTimeout(() => { if (!isReading() && !reel.moving) { reel.carry(); wake(); } }, 3800);
+    gone = window.setTimeout(() => { word.hidden = true; }, 6500);
+    wake();
+  }
+  let touchedOne = false;
 
   // The few quiet things that a touch brings. They go by themselves while the film moves, and stay while it rests.
   let quiet = 0;
@@ -97,7 +140,7 @@ function film(first: Painter): void {
   function frame(now: number): void {
     asked = 0;
     if (document.hidden) return;
-    const moving = reel.moving || hands.key !== 0;
+    const moving = reel.moving || hands.key !== 0 || touch.alive || answers.size > 0;
     // At rest only water, stars and dust move, and half as many pictures do for it. After a while they rest too.
     if (!moving && !dirty && last && now - last < 31) { asked = requestAnimationFrame(frame); return; }
     const ms = last ? now - last : 16, seconds = Math.min(0.1, ms / 1000);
@@ -106,13 +149,15 @@ function film(first: Painter): void {
     movedBefore = moving;
     last = now;
     dirty = false;
-    if (!calm.matches) clock += seconds;
+    if (!reel.still) clock += seconds;
+    for (const [id, much] of answers) { const left = much - seconds / 2.4; if (left > 0) answers.set(id, left); else answers.delete(id); }
     if (hands.key) reel.push(hands.key * 4.5 * seconds);
     if (reel.tick(seconds) || hands.key) touched = now;
-    shoot(painter, { s: reel.s, time: clock, spin: reel.spin, rich });
+    shoot(painter, { s: reel.s, time: clock, spin: reel.spin, rich, look: reel.look, answer: (id) => answers.get(id) ?? 0 });
+    touch.draw(painter, seconds);
     sound.at(reel.s, reel.speed);
     tell();
-    if (reel.moving || now - touched < (calm.matches ? 300 : 45_000)) asked = requestAnimationFrame(frame);
+    if (reel.moving || answers.size > 0 || touch.alive || now - touched < (reel.still ? 300 : 90_000)) asked = requestAnimationFrame(frame);
   }
 
   // The words over the picture, and the place on her line.
@@ -121,7 +166,8 @@ function film(first: Painter): void {
   const wave = (n: number, h: number) => `M10 0 ${Array.from({ length: n }, (_, i) => `Q${i % 2 ? 15 : 5} ${(h * (i + 0.5)) / n} 10 ${(h * (i + 1)) / n}`).join(' ')}`;
   find('whole').append(draw('svg', { viewBox: '0 0 20 400', 'aria-hidden': 'true' }, draw('path', { d: wave(7, 400), class: 'bed' }), draw('path', { d: wave(7, 400) }), light));
   let now: Scene | null = null;
-  const start = reel.s;
+  const start = reel.s, tip = find('tip');
+  let looked = false;
   function tell(): void {
     const { s } = reel;
     const name = 1 - ease(1.2, 3.4, s);
@@ -144,6 +190,9 @@ function film(first: Painter): void {
       now = scene;
     }
     if (Math.abs(s - start) > 0.3 || reel.held) hint.hidden = true;
+    if (reel.look !== 0) looked = true;
+    tip.hidden = reel.still || s < 14 || s > 21 || (looked && touchedOne);
+    if (!tip.hidden) tip.textContent = looked ? t('Touch what shines') : t('Drag sideways to look around. Touch what shines.');
     const over = s > LENGTH - 0.1;
     if (over === end.hidden) { end.hidden = !over; body.classList.toggle('ended', over); stir(); }
   }
@@ -152,6 +201,8 @@ function film(first: Painter): void {
   let going = 0;
   function go(s: number): void {
     close();
+    clearTimeout(after);
+    word.hidden = true;
     reel.rest();
     clearTimeout(going);
     canvas.classList.add('gone');
@@ -191,8 +242,13 @@ function film(first: Painter): void {
   body.addEventListener('focusin', () => { stir(); });
   whenClosed(() => { stir(); wake(); });
 
-  calm.addEventListener('change', () => { reel.still = calm.matches; reel.rest(); wake(); });
-  document.addEventListener('visibilitychange', () => { reel.rest(); sound.hide(document.hidden); wake(); });
+  // The film moves only as the visitor moves it. Whoever has asked their device for less movement is also offered its moments as still pictures.
+  const steps = find<HTMLButtonElement>('steps');
+  const offer = () => { steps.hidden = !calm.matches && !reel.still; find('calm').hidden = !calm.matches || reel.still; steps.textContent = reel.still ? t('Let the pictures move') : t('Show still pictures instead'); };
+  steps.addEventListener('click', () => { reel.still = !reel.still; reel.rest(); offer(); stir(); wake(); });
+  calm.addEventListener('change', offer);
+  offer();
+  document.addEventListener('visibilitychange', () => { reel.rest(); clearTimeout(after); sound.hide(document.hidden); wake(); });
   window.addEventListener('hashchange', () => { const x = scenes.find((y) => `#${y.id}` === location.hash); if (x) go(x.at); });
   canvas.addEventListener('webglcontextlost', (e) => { e.preventDefault(); cancelAnimationFrame(asked); asked = -1; });
   canvas.addEventListener('webglcontextrestored', () => { painter = new Painter(canvas); asked = 0; size(); prepare(); wake(); });

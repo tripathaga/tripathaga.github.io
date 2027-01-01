@@ -12,20 +12,23 @@ const at = (curve: Curve, s: number): number => {
   return a[1] + ((b[1] - a[1]) * (s - a[0])) / (b[0] - a[0]);
 };
 
+/** How high each thing rings, in turns a second. Sa, and the notes that go well with it. */
+const RINGS: Readonly<Record<string, number>> = { thread: 440, foot: 220, dhruva: 660, rishis: 880, vimanas: 550, moon: 330, bhagiratha: 275, caught: 440, crescent: 990, ice: 1320, horses: 247, people: 495 };
+
 /** Her voices, made here from noise and a few low notes. */
 const VOICES = {
   /** One deep note in the dark, fullest where the toe touches. */
-  note: [[0, 0.1], [4, 0.14], [8.2, 0.34], [10, 0.5], [14, 0.16], [20, 0.07], [26, 0.03], [34, 0.08], [37, 0.2], [44, 0.16], [50, 0.04], [56, 0]],
+  note: [[0, 0.1], [4, 0.14], [8.2, 0.34], [10, 0.5], [12, 0.16], [25.5, 0.07], [31.5, 0.03], [39.5, 0.08], [42.5, 0.2], [49.5, 0.16], [55.5, 0.04], [61.5, 0]],
   /** Thin water falling a long way off. */
-  fall: [[8.4, 0], [10, 0.2], [13, 0.3], [18, 0.12], [24, 0.07], [28, 0.05], [33.5, 0.3], [35.5, 0.05], [37, 0]],
+  fall: [[8.4, 0], [10, 0.2], [13, 0.34], [17, 0.42], [26, 0.4], [29.2, 0.12], [29.5, 0.07], [33.5, 0.05], [39, 0.3], [41, 0.05], [42.5, 0]],
   /** The dry wind where he stands. */
-  wind: [[20, 0], [26, 0.34], [31, 0.28], [34.5, 0.1], [37, 0]],
+  wind: [[25.5, 0], [31.5, 0.34], [36.5, 0.28], [40, 0.1], [42.5, 0]],
   /** Water heard from inside. */
-  within: [[34, 0], [37, 0.5], [44, 0.5], [47, 0.6], [51, 0.3], [54, 0]],
+  within: [[39.5, 0], [42.5, 0.5], [49.5, 0.5], [52.5, 0.6], [56.5, 0.3], [59.5, 0]],
   /** The ice opens: a roar. */
-  roar: [[45.5, 0], [49, 0.14], [52, 0.42], [54.6, 0.5], [57, 0.24], [63, 0.16], [72, 0.08]],
+  roar: [[51, 0], [54.5, 0.14], [57.5, 0.42], [60.1, 0.5], [62.5, 0.24], [68.5, 0.16], [77.5, 0.08]],
 } as const satisfies Record<string, Curve>;
-const RIVER: Curve = [[53.5, 0], [57, 0.5], [66, 0.75], [72, 0.8]];
+const RIVER: Curve = [[59, 0], [62.5, 0.5], [71.5, 0.75], [77.5, 0.8]];
 
 export interface Voices { set: (s: number, speed: number, when: number) => void; out: GainNode }
 
@@ -89,7 +92,7 @@ export function voices(ctx: BaseAudioContext): Voices {
       // Faster is brighter and a little louder, in either direction.
       const rush = Math.min(1, Math.max(0, Math.abs(speed) - 1) / 8);
       for (const [name, g] of Object.entries(level) as [keyof typeof VOICES, GainNode][]) g.gain.setTargetAtTime(at(VOICES[name], s) * (1 + 0.35 * rush), when, 0.16);
-      bright.frequency.setTargetAtTime(1900 + 1500 * rush + 700 * ease(28, 34, s), when, 0.2);
+      bright.frequency.setTargetAtTime(1900 + 1500 * rush + 700 * ease(33.5, 39.5, s), when, 0.2);
       body.frequency.setTargetAtTime(900 + 900 * rush, when, 0.2);
     },
   };
@@ -138,14 +141,30 @@ export class Sound {
     this.all.set(s, speed, this.ctx.currentTime);
     this.stream.gain.setTargetAtTime(at(RIVER, s), this.ctx.currentTime, 0.3);
     // The real river is fetched only when it is nearly there.
-    if (s > 48 && !this.river) {
+    if (s > 53.5 && !this.river) {
       this.river = new Audio(media['rishikesh-bank']!.file);
       this.river.loop = true;
       this.ctx.createMediaElementSource(this.river).connect(this.stream);
     }
     if (this.river) {
-      if (s > 48 && this.river.paused) this.river.play().catch(() => undefined);
-      if (s < 47 && !this.river.paused) this.river.pause();
+      if (s > 53.5 && this.river.paused) this.river.play().catch(() => undefined);
+      if (s < 52.5 && !this.river.paused) this.river.pause();
+    }
+  }
+
+  /** What was touched rings once: a bell of its own height, with a slow end. */
+  ring(id: string): void {
+    const { ctx, all } = this, low = RINGS[id];
+    if (!this.on || !ctx || !all || !low) return;
+    for (const [times, loud, long] of [[1, 0.2, 2.6], [2.01, 0.11, 1.8], [2.99, 0.06, 1.1], [5.4, 0.03, 0.5]] as const) {
+      const o = ctx.createOscillator(), g = ctx.createGain(), now = ctx.currentTime;
+      o.frequency.value = low * times;
+      g.gain.setValueAtTime(0, now);
+      g.gain.linearRampToValueAtTime(loud, now + 0.008);
+      g.gain.exponentialRampToValueAtTime(0.0001, now + long);
+      o.connect(g).connect(all.out);
+      o.start(now);
+      o.stop(now + long);
     }
   }
 

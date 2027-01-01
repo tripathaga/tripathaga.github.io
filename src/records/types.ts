@@ -37,7 +37,10 @@ export interface Scene extends Named {
   from: number;
   /** From when to when its line is written over the picture. Most need none. */
   said?: [number, number];
+  /** What can be touched in its picture, and what it then says in one line. */
+  things?: Touchable[];
 }
+export interface Touchable { id: string; name: Both; says: Both; /** Left out when the thing is only our drawing, and then its line says so. */ kind?: Kind }
 
 interface Told {
   story: { en: string[]; bn: string[] };

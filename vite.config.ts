@@ -15,7 +15,7 @@ function records(): Plugin {
     load(asked) {
       if (asked === '\0virtual:opening') {
         const all = read<SceneRecord>('records/opening').sort((a, b) => a.r.at - b.r.at);
-        const scenes = all.map(({ r: { id, kind, at, from, said, name, line } }) => ({ id, kind, at, from, ...(said ? { said } : {}), name, line }));
+        const scenes = all.map(({ r: { id, kind, at, from, said, things, name, line } }) => ({ id, kind, at, from, ...(said ? { said } : {}), ...(things ? { things } : {}), name, line }));
         return `export const scenes = ${JSON.stringify(scenes)};\n${parts(all)}`;
       }
       if (asked !== '\0virtual:records') return undefined;

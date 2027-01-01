@@ -200,6 +200,36 @@ function crowd(b: Brush): void {
   all.forEach(([body, pose], i) => { person(b, 64 + i * 128, 250, 205, body, '#1c0f1a', { ...pose, rim: '#ffcf94', shift: [0.022, -0.012] }); });
 }
 
+/** The flying chariots of the gods: four, side by side on one plate. */
+export const VIMANAS = 4;
+function vimana(b: Brush): void {
+  const { g } = b;
+  for (let i = 0; i < VIMANAS; i++) {
+    const cx = 128 + i * 256, floor = 190, tiers = 2 + (i % 3), half = 62 + (i % 2) * 16;
+    b.glow(cx, 150, 100, '#ffb95e', 0.5);
+    const draw = (c: string) => {
+      // A hull like a lotus, and on it a pavilion of several roofs.
+      g.fillStyle = c;
+      g.beginPath(); g.moveTo(cx - half - 24, floor - 8); g.quadraticCurveTo(cx - half * 0.6, floor + 42, cx, floor + 44); g.quadraticCurveTo(cx + half * 0.6, floor + 42, cx + half + 24, floor - 8); g.lineTo(cx + half, floor); g.lineTo(cx - half, floor); g.closePath(); g.fill();
+      let y = floor - 62, w = half + 8;
+      for (let k = 0; k < tiers; k++) {
+        g.beginPath(); g.moveTo(cx - w, y); g.quadraticCurveTo(cx - w * 0.55, y - 8, cx - w * 0.5, y - 22); g.lineTo(cx + w * 0.5, y - 22); g.quadraticCurveTo(cx + w * 0.55, y - 8, cx + w, y); g.closePath(); g.fill();
+        y -= 24; w *= 0.66;
+      }
+      g.beginPath(); g.ellipse(cx, y - 4, w * 0.55, 13, 0, 0, 7); g.fill();
+      b.line([[cx, y - 14], [cx, y - 34]], c, 2.4);
+      for (const s of [-1, 1]) for (const k of [0.35, 0.98]) b.line([[cx + s * half * k, floor], [cx + s * half * k, floor - 64]], c, 4);
+      g.beginPath(); g.moveTo(cx, y - 34); g.quadraticCurveTo(cx + 15, y - 36, cx + 29, y - 25); g.quadraticCurveTo(cx + 14, y - 26, cx, y - 20); g.fill();
+    };
+    g.save(); g.translate(0, -2.2); draw('#ffe0a0'); g.restore();
+    draw('#2c2146');
+    g.fillStyle = '#ffcf7a'; g.globalAlpha = 0.75; g.fillRect(cx - half * 0.9, floor - 58, half * 1.8, 54); g.globalAlpha = 1;
+    for (const s of [-0.62, 0, 0.62]) person(b, cx + s * half, floor, 47, i % 2 ? 'woman' : 'man', '#2c1a30', { arms: s ? 'pray' : 'up', top: i % 2 ? 'bun' : 'knot' });
+    for (const s of [-1, 1]) b.line([[cx + s * half * 0.98, floor], [cx + s * half * 0.98, floor - 62]], '#2c2146', 4);
+    for (let k = -4; k <= 4; k++) { g.fillStyle = '#ffe2a0'; g.beginPath(); g.arc(cx + k * half * 0.22, floor + 15 - Math.abs(k) * 1.6, 2.6, 0, 7); g.fill(); }
+  }
+}
+
 /** His chariot, seen by her who follows it. */
 const DARK = '#1b0f18', RIM = '#ffcf94';
 function chariot(b: Brush): void {
@@ -292,6 +322,7 @@ export const PLATES = {
   far: { box: (w) => [195 - w * 1.1, 150, w * 2.2, 420], paint: far },
   crowd: { box: () => [0, 0, 1024, 256], paint: crowd },
   rocks: { box: () => [0, 0, 512, 128], paint: rocks },
+  vimana: { box: () => [0, 0, 1024, 256], paint: vimana },
   chariot: { box: () => [-56, -150, 112, 156], paint: chariot },
   horse: { box: () => [-22, -100, 60, 106], paint: horse },
   man: { box: () => [-16, -74, 32, 78], paint: man },
@@ -301,13 +332,18 @@ export const PLATES = {
 export type PlateName = keyof typeof PLATES;
 
 /** Those whose size does not follow the screen: their sides are powers of two, so that they can be drawn small without flicker. */
-const EVEN: Partial<Record<PlateName, number>> = { crowd: 1, rocks: 1 };
+const EVEN: Partial<Record<PlateName, number>> = { crowd: 1, rocks: 1, vimana: 1 };
+/** How far the picture goes sideways when the visitor looks aside. */
+export const LOOK = 90;
+const SCENERY: ReadonlySet<PlateName> = new Set(['land', 'outside', 'far']);
 /** Those that are also shown larger than they are painted. */
-const LARGER: Partial<Record<PlateName, number>> = { chariot: 1.6, horse: 1.6, man: 1.6, crack: 1.2, foot: 1.15 };
+const LARGER: Partial<Record<PlateName, number>> = { chariot: 1.6, horse: 1.6, man: 1.6, crack: 1.2, foot: 1.15, moon: 2 };
 
 export function paintPlate(name: PlateName, wide: number, sharp: number): { canvas: HTMLCanvasElement; box: readonly [number, number, number, number] } {
   const plate: Plate = PLATES[name];
-  const box = plate.box(wide);
+  // Scenery reaches further than the screen, so that the visitor can look aside.
+  const reach = SCENERY.has(name) ? wide + LOOK : wide;
+  const box = plate.box(reach);
   const scale = EVEN[name] ?? Math.min(sharp * (LARGER[name] ?? 1), 4000 / box[2], 4000 / box[3]);
   const canvas = document.createElement('canvas');
   canvas.width = Math.ceil(box[2] * scale);
@@ -315,7 +351,7 @@ export function paintPlate(name: PlateName, wide: number, sharp: number): { canv
   const g = canvas.getContext('2d', { willReadFrequently: true })!;
   g.scale(canvas.width / box[2], canvas.height / box[3]);
   g.translate(-box[0], -box[1]);
-  plate.paint(new Brush(g), wide);
+  plate.paint(new Brush(g), reach);
   return { canvas, box };
 }
 

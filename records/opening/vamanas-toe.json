@@ -11,6 +11,20 @@
     "en": "Where she comes into the worlds.",
     "bn": "এখান দিয়েই গঙ্গা জগতে এলেন।"
   },
+  "things": [
+    {
+      "id": "foot",
+      "kind": "shastra",
+      "name": {
+        "en": "Vamana’s foot",
+        "bn": "বামনের পা"
+      },
+      "says": {
+        "en": "The nail of his toe broke the shell of the worlds, and she came in.",
+        "bn": "তাঁর নখে ব্রহ্মাণ্ডের খোলা ফেটে গেল, আর গঙ্গা ভিতরে এলেন।"
+      }
+    }
+  ],
   "story": {
     "en": [
       "Vishnu came to King Bali as Vamana, a small Brahmin, and then he grew until his steps covered the worlds.",
