@@ -1,5 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { Reel } from '../src/film/reel.ts';
+import { LENGTH } from '../src/film/length.ts';
+import { at, MOODS, VOICES } from '../src/film/sound.ts';
 import { backAt, HARIDWAR, HASTINAPURA, PLACES, RUNS, timeAt } from '../src/film/times.ts';
 
 describe('the film', () => {
@@ -54,4 +56,19 @@ describe('the film', () => {
     expect(backAt(300, HASTINAPURA, 0)).toBe('stay'); expect(backAt(314.1, HASTINAPURA, 0)).toBe('back');
   });
   it('as still pictures nobody is carried', () => { const r = new Reel(5, 72, true); r.release(5, true); r.carry(); r.glide(3); roll(r, 3); expect(r.s).toBe(5); });
+});
+
+describe('the sound', () => {
+  const every = Array.from({ length: LENGTH }, (_, s) => s);
+  it('no voice goes on through place after place: each rests within a minute', () => {
+    for (const [name, curve] of Object.entries(VOICES)) {
+      let heard = 0;
+      for (const s of every) { heard = at(curve, s) > 0.02 ? heard + 1 : 0; expect(heard, `${name} at ${s}`).toBeLessThan(60); }
+    }
+  });
+  it('no two parts of the film that follow each other have the same music', () => {
+    const [a, b] = [MOODS.slice(0, -1), MOODS.slice(1)];
+    a.forEach((x, i) => { expect([x.tone, x.key, x.notes, x.loud], `up to ${x.to}`).not.toEqual([b[i]!.tone, b[i]!.key, b[i]!.notes, b[i]!.loud]); expect(x.to).toBeLessThan(b[i]!.to); });
+  });
+  it('it is never silent', () => { for (const s of every) expect(Object.values(VOICES).reduce((sum, c) => sum + at(c, s), 0) + MOODS.find((x) => s < x.to)!.loud * 0.3, `at ${s}`).toBeGreaterThan(0.08); });
 });

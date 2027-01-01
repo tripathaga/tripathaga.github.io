@@ -1,10 +1,9 @@
-import { media } from 'virtual:opening';
 import { t } from '../text/t.ts';
 import { ease } from './brush.ts';
 
 /** How loud each voice is at each moment: `[second of the film, loudness]`, and in between a straight line. */
 type Curve = readonly (readonly [number, number])[];
-const at = (curve: Curve, s: number): number => {
+export const at = (curve: Curve, s: number): number => {
   const k = curve.findIndex(([x]) => x > s);
   if (k === 0) return curve[0]![1];
   if (k < 0) return curve.at(-1)![1];
@@ -19,13 +18,13 @@ const RINGS: Readonly<Record<string, number>> = { thread: 440, foot: 220, dhruva
   fort: 196, boats: 247, sound: 294, rama: 330, lakshmana: 262, ashram: 392, below: 440, swans: 880, chariot: 587, harsha: 220, xuanzang: 330, heap: 990, halls: 247, crowd: 495, monkeys: 784, tents: 392, lights: 880, pilgrims: 495, pours: 660, bathers: 440, third: 990 };
 
 /** Her voices, made here from noise and a few low notes. */
-const VOICES = {
+export const VOICES = {
   /** One deep note in the dark, fullest where the toe touches. */
   note: [[0, 0.1], [4, 0.14], [8.2, 0.34], [10, 0.5], [12, 0.16], [25.5, 0.07], [31.5, 0.03], [39.5, 0.08], [42.5, 0.2], [49.5, 0.16], [55.5, 0.04], [61.5, 0], [86, 0], [89, 0.3], [93, 0.3], [95, 0.14], [100, 0.1], [103, 0.24], [108, 0], [129, 0], [132, 0.16], [141, 0.16], [145, 0], [194.5, 0], [198, 0.14], [206, 0.16], [212, 0.16], [220, 0], [243, 0], [247, 0.2], [254, 0.14], [269, 0.2], [272, 0.42], [276, 0.14], [283, 0], [303, 0], [306, 0.34], [312, 0.1], [316, 0.1], [325, 0.16], [328, 0], [366, 0], [369, 0.16], [373, 0.34], [376, 0.34], [379.6, 0], [432, 0], [436, 0.14], [445, 0.1], [447, 0], [493, 0], [498, 0.28], [507, 0.26]],
   /** Thin water falling a long way off, and the rain of the last night of Hastinapura. */
   fall: [[8.4, 0], [10, 0.2], [13, 0.34], [17, 0.42], [26, 0.4], [29.2, 0.12], [29.5, 0.07], [33.5, 0.05], [39, 0.3], [41, 0.05], [42.5, 0], [314.6, 0], [317, 0.24], [325, 0.24], [328, 0]],
   /** The dry wind where he stands. */
-  wind: [[25.5, 0], [31.5, 0.34], [36.5, 0.28], [40, 0.1], [42.5, 0], [108, 0], [112, 0.16], [124, 0.12], [128, 0], [158, 0], [161, 0.07], [169, 0.07], [171.5, 0], [283, 0], [286, 0.16], [292, 0], [314.4, 0], [317, 0.3], [326, 0.28], [328.6, 0.1], [340, 0.1], [343.6, 0], [427, 0], [430, 0.3], [444, 0.26], [448, 0.04], [466, 0.04], [469, 0]],
+  wind: [[25.5, 0], [31.5, 0.34], [36.5, 0.28], [40, 0.1], [42.5, 0], [108, 0], [112, 0.16], [124, 0.12], [128, 0], [158, 0], [161, 0.07], [169, 0.07], [171.5, 0], [283, 0], [286, 0.16], [292, 0], [314.4, 0], [317, 0.3], [326, 0.28], [328.6, 0.1], [340, 0.1], [343.6, 0], [427, 0], [430, 0.3], [444, 0.26], [448, 0.04], [466, 0.04], [469, 0], [471.5, 0.16], [484, 0.16], [487, 0]],
   /** Water heard from inside. */
   within: [[39.5, 0], [42.5, 0.5], [49.5, 0.5], [52.5, 0.6], [56.5, 0.3], [59.5, 0], [84.6, 0], [86, 0.4], [87.5, 0.1], [92, 0], [94, 0.36], [100, 0.34], [102, 0], [143.5, 0], [145, 0.4], [147, 0]],
   /** The ice opens: a roar. */
@@ -33,17 +32,38 @@ const VOICES = {
   /** Inside Jahnu: his heart. */
   heart: [[92.5, 0], [94.5, 0.6], [99.5, 0.6], [101.5, 0]],
   /** The bells of the evening. */
-  bells: [[181.4, 0], [183.6, 0.8], [194.4, 0.8], [197.6, 0.05], [205, 0.05], [207.5, 0], [470.5, 0], [473, 0.14], [484, 0.14], [488, 0]],
+  bells: [[181.4, 0], [183.6, 0.8], [194.4, 0.8], [197.6, 0.05], [205, 0.05], [207.5, 0], [470.5, 0], [473, 0.24], [484, 0.24], [488, 0]],
   /** The conch that is blown with them. */
   conch: [[182.6, 0], [184, 0.6], [193, 0.6], [195, 0], [486.5, 0], [489, 0.4], [493, 0.4], [495, 0]],
   /** A tanpura, where two people stand near to each other, or someone speaks to her. */
   strings: [[129, 0], [132, 0.3], [142, 0.3], [144.6, 0], [157.5, 0], [160, 0.32], [168.8, 0.32], [171.6, 0], [194.6, 0], [198, 0.34], [205, 0.3], [210, 0.14], [216, 0.14], [221, 0], [245, 0], [248, 0.3], [253, 0.26], [268, 0.12], [270.6, 0], [291.4, 0], [293.6, 0.3], [296.6, 0.24], [299, 0], [355.6, 0], [358, 0.34], [376, 0.3], [379, 0], [411, 0], [413, 0.2], [427, 0.28], [440, 0.3], [446, 0.2], [448, 0], [458, 0], [461, 0.3], [467, 0.26], [469.5, 0], [492, 0], [496, 0.3], [507, 0.3]],
+  /** Quick water over stones, in the mountains and down to Haridwar. */
+  stream: [[59, 0], [62.5, 0.4], [71.5, 0.6], [84, 0.6], [86.5, 0], [103, 0], [106, 0.45], [112, 0.6], [127, 0.6], [130.2, 0], [143.5, 0], [147, 0.5], [155, 0.34], [161, 0.2], [169, 0.2], [172, 0.3], [180, 0.28], [183, 0], [195, 0], [198, 0.14], [204, 0.14], [207, 0], [396, 0], [399, 0.34], [406, 0.34], [410, 0], [412, 0], [416, 0.26], [426, 0.16], [428.6, 0]],
+  /** The wide slow river of the plain, as it laps at a bank or a boat. */
+  laps: [[206, 0], [209, 0.3], [217, 0.3], [222, 0.5], [235, 0.45], [239, 0], [243, 0], [247, 0.2], [265, 0.24], [280, 0.2], [284, 0], [292, 0], [294.6, 0.4], [301, 0.3], [303, 0], [342.6, 0], [345.5, 0.45], [356, 0.42], [359, 0.26], [374, 0.26], [377.4, 0], [378.6, 0], [382, 0.45], [396, 0.4], [400, 0.24], [408, 0.2], [410, 0], [449, 0], [452, 0.12], [466, 0.1], [469, 0], [486, 0], [489, 0.36], [498, 0.45], [507, 0.45]],
   /** Birds by day, on her banks. */
   birds: [[109, 0], [112, 0.14], [126, 0.12], [129, 0], [146, 0], [149, 0.2], [160, 0.28], [168.8, 0.28], [171.6, 0.1], [181, 0.1], [183, 0], [220.4, 0], [224, 0.26], [234, 0.22], [238.6, 0], [284, 0], [286.5, 0.14], [302, 0.14], [305.5, 0], [326.4, 0], [328.8, 0.3], [341, 0.26], [355, 0.22], [357.4, 0], [387, 0], [390, 0.24], [405, 0.24], [408, 0.06], [411, 0.12], [417, 0.1], [420, 0], [448, 0], [451, 0.14], [466, 0.14], [469, 0], [487.5, 0], [491, 0.26], [507, 0.26]],
   /** Crickets by night. */
-  crickets: [[206, 0], [209, 0.2], [216, 0.2], [219.6, 0], [242.5, 0], [246.5, 0.16], [280, 0.16], [283.6, 0], [298.6, 0], [299.6, 0.14], [300.6, 0], [301.6, 0.14], [302.6, 0], [366.6, 0], [369.4, 0.16], [376, 0.16], [378.6, 0], [418, 0], [422, 0.18], [427, 0.18], [429, 0], [469.5, 0], [473, 0.08], [483, 0.06], [487, 0]],
+  crickets: [[206, 0], [209, 0.2], [216, 0.2], [219.6, 0], [242.5, 0], [246.5, 0.16], [280, 0.16], [283.6, 0], [298.6, 0], [299.6, 0.14], [300.6, 0], [301.6, 0.14], [302.6, 0], [366.6, 0], [369.4, 0.16], [376, 0.16], [378.6, 0], [418, 0], [422, 0.18], [427, 0.18], [429, 0], [469.5, 0], [473, 0.14], [483, 0.1], [487, 0]],
 } as const satisfies Record<string, Curve>;
-const RIVER: Curve = [[59, 0], [62.5, 0.5], [71.5, 0.75], [84, 0.8], [86.5, 0], [103, 0], [106, 0.5], [112, 0.75], [128.4, 0.75], [130.8, 0.1], [142, 0.1], [147, 0.6], [155, 0.4], [161, 0.26], [169, 0.26], [172, 0.42], [181, 0.4], [184, 0.18], [195, 0.18], [198, 0.24], [206, 0.24], [212, 0.12], [222, 0.5], [236, 0.45], [246, 0.16], [282, 0.16], [285, 0.3], [288, 0.04], [292, 0.06], [294, 0.6], [303, 0.4], [326, 0.3], [329, 0.05], [342, 0.05], [345, 0.45], [355.5, 0.42], [358, 0.28], [376, 0.28], [380, 0.45], [389, 0.45], [398, 0.55], [405.5, 0.5], [410, 0.06], [414, 0.08], [418, 0.3], [427, 0.22], [430, 0.05], [440, 0.16], [446, 0.1], [450, 0.12], [468, 0.1], [471, 0.08], [485, 0.12], [488, 0.4], [498, 0.5], [507, 0.5]];
+
+/** What plays the tune: a plucked string, hammered strings, a flute, a bowl that is struck. */
+type Tone = 'veena' | 'santoor' | 'flute' | 'bowl';
+/** The music of one part of the film, up to second `to`: the notes it may take, in half tones above its own Sa, and about how many seconds lie between them. */
+interface Mood { to: number; key: number; tone: Tone; notes: readonly number[]; each: number; loud: number }
+const BRIGHT = [0, 2, 4, 7, 9, 12, 14, 16], CALM = [0, 2, 5, 7, 9, 12, 14], DAWN = [0, 1, 4, 7, 8, 12, 13], SAD = [0, 3, 5, 7, 10, 12], EVENING = [0, 2, 4, 6, 7, 11, 12];
+/** Each place has its own. `key` moves the whole ground, the tanpura and the deep note with it. Where bells, a flood or a plough are to be heard, the music is silent. */
+export const MOODS: readonly Mood[] = [
+  { to: 29, key: 0, tone: 'bowl', notes: CALM, each: 3.4, loud: 0.5 }, { to: 52, key: 0, tone: 'flute', notes: EVENING, each: 2.6, loud: 0.4 }, { to: 60, key: 0, tone: 'bowl', notes: CALM, each: 3, loud: 0 },
+  { to: 84, key: 2, tone: 'santoor', notes: BRIGHT, each: 0.42, loud: 0.5 }, { to: 102, key: -2, tone: 'bowl', notes: SAD, each: 2.8, loud: 0.5 }, { to: 128.5, key: 2, tone: 'santoor', notes: CALM, each: 0.5, loud: 0.5 },
+  { to: 144.5, key: -3, tone: 'flute', notes: CALM, each: 1.9, loud: 0.5 }, { to: 156, key: 2, tone: 'santoor', notes: BRIGHT, each: 0.6, loud: 0.45 }, { to: 169, key: -1, tone: 'veena', notes: CALM, each: 1.1, loud: 0.5 },
+  { to: 195.5, key: 0, tone: 'bowl', notes: CALM, each: 3, loud: 0 }, { to: 206, key: 0, tone: 'flute', notes: EVENING, each: 2, loud: 0.42 }, { to: 220, key: -3, tone: 'bowl', notes: CALM, each: 2.4, loud: 0.5 },
+  { to: 239, key: 3, tone: 'flute', notes: BRIGHT, each: 1.5, loud: 0.5 }, { to: 267, key: -2, tone: 'veena', notes: SAD, each: 1.3, loud: 0.55 }, { to: 283, key: -2, tone: 'bowl', notes: SAD, each: 2.6, loud: 0.5 },
+  { to: 302, key: 0, tone: 'veena', notes: CALM, each: 0.9, loud: 0.5 }, { to: 327, key: 0, tone: 'bowl', notes: SAD, each: 3, loud: 0 }, { to: 343, key: -4, tone: 'flute', notes: SAD, each: 2.2, loud: 0.45 },
+  { to: 378, key: 1, tone: 'veena', notes: DAWN, each: 1.2, loud: 0.5 }, { to: 389, key: 3, tone: 'santoor', notes: CALM, each: 0.7, loud: 0.45 }, { to: 409, key: -1, tone: 'santoor', notes: BRIGHT, each: 0.55, loud: 0.5 },
+  { to: 428, key: -3, tone: 'veena', notes: EVENING, each: 1.3, loud: 0.5 }, { to: 447.5, key: -3, tone: 'flute', notes: BRIGHT, each: 1.4, loud: 0.5 }, { to: 469, key: 2, tone: 'veena', notes: CALM, each: 0.7, loud: 0.5 },
+  { to: 487, key: -2, tone: 'bowl', notes: EVENING, each: 2.2, loud: 0.55 }, { to: Infinity, key: 0, tone: 'flute', notes: DAWN, each: 1.9, loud: 0.5 },
+];
 
 export interface Voices { set: (s: number, speed: number, when: number) => void; out: GainNode }
 
@@ -76,9 +96,14 @@ export function voices(ctx: BaseAudioContext, later: (make: () => void) => void 
     o.start();
   };
 
-  const level = { note: gain(0), fall: gain(0), wind: gain(0), within: gain(0), roar: gain(0), heart: gain(0), bells: gain(0), conch: gain(0), strings: gain(0), birds: gain(0), crickets: gain(0) };
+  const level = { note: gain(0), fall: gain(0), wind: gain(0), within: gain(0), roar: gain(0), heart: gain(0), bells: gain(0), conch: gain(0), strings: gain(0), stream: gain(0), laps: gain(0), birds: gain(0), crickets: gain(0) };
+  const music = gain(1);
+  music.connect(out);
   for (const g of Object.values(level)) g.connect(out);
 
+  /** What is tuned to the Sa of the place: each with its value when Sa is A. */
+  const ground: [AudioParam, number][] = [];
+  let key = 0;
   // A phone cannot sound the lowest of these, so the note has higher ones above it.
   for (const [f, loud, each] of [[55, 0.5, 11], [82.5, 0.3, 7], [110.3, 0.34, 9], [165, 0.2, 6], [220.6, 0.15, 13], [331, 0.05, 5]] as const) {
     const o = ctx.createOscillator(), g = gain(loud * 0.7);
@@ -86,6 +111,7 @@ export function voices(ctx: BaseAudioContext, later: (make: () => void) => void 
     sway(g.gain, loud * 0.28, each);
     o.connect(g).connect(level.note);
     o.start();
+    ground.push([o.frequency, f]);
   }
   const bright = filter('bandpass', 1900, 0.5);
   hiss(1, filter('highpass', 500), bright, gain(0.8)).connect(level.fall);
@@ -102,7 +128,7 @@ export function voices(ctx: BaseAudioContext, later: (make: () => void) => void 
   hiss(0.37, filter('lowpass', 190), gain(2)).connect(level.roar);
 
   /** A sound that comes again and again, worked out once. Half the usual fineness is enough for these, and takes a phone half the time. */
-  const again = (seconds: number, to: AudioNode, sound: (t: number) => number): void => { later(() => {
+  const again = (seconds: number, to: AudioNode, sound: (t: number) => number, tuned = false): void => { later(() => {
     const rate = 22050;
     const made = ctx.createBuffer(1, Math.round(rate * seconds), rate), d = made.getChannelData(0);
     // What is still sounding at the end sounds on into the beginning.
@@ -112,7 +138,34 @@ export function voices(ctx: BaseAudioContext, later: (make: () => void) => void 
     source.loop = true;
     source.start();
     source.connect(to);
+    if (tuned) { source.playbackRate.value = 2 ** (key / 12); ground.push([source.playbackRate, 1]); }
   }); };
+  /** Running water is many small bubbles, each a short note that climbs. No two seconds are the same. */
+  const bubbles = (seconds: number, to: AudioNode, many: number, low: number, high: number, long: number, loud: number): void => { later(() => {
+    const rate = 22050, made = ctx.createBuffer(1, Math.round(rate * seconds), rate), d = made.getChannelData(0);
+    for (let n = 0; n < many * seconds; n++) {
+      const from = Math.floor(Math.random() * d.length), f = low * (high / low) ** Math.random(), lasts = long * (0.4 + Math.random()), a = loud * Math.random() ** 2, size = Math.floor(lasts * rate);
+      for (let i = 0; i < size; i++) { const v = i / size; d[(from + i) % d.length]! += a * Math.sin(6.2832 * f * (1 + 0.25 * v) * (i / rate)) * Math.exp(-4 * v) * Math.min(1, v * 12) * (1 - v); }
+    }
+    const source = ctx.createBufferSource();
+    source.buffer = made;
+    source.loop = true;
+    source.start();
+    source.connect(to);
+  }); };
+  // Two rounds of different length, so that together they do not come back to the same place for minutes.
+  bubbles(7.3, level.stream, 110, 420, 2600, 0.05, 0.3);
+  bubbles(10.9, level.stream, 50, 260, 900, 0.09, 0.34);
+  const over = filter('bandpass', 1300, 0.5), rushes = gain(0.5);
+  sway(rushes.gain, 0.12, 4.3);
+  hiss(0.9, over, rushes).connect(level.stream);
+  bubbles(13.7, level.laps, 5, 190, 620, 0.16, 0.5);
+  for (const [f, loud, each, other] of [[380, 0.75, 4.9, 7.7], [620, 0.34, 3.1, 8.3]] as const) {
+    const wash = gain(loud * 0.95);
+    sway(wash.gain, loud * 0.46, each);
+    sway(wash.gain, loud * 0.34, other);
+    hiss(0.7, filter('lowpass', f), filter('highpass', 120), wash).connect(level.laps);
+  }
   // As fast as the picture beats. A phone hears the higher part of it.
   const thump = (t: number, f: number) => (t < 0 ? 0 : (Math.sin(6.2832 * f * t) + 0.5 * Math.sin(6.2832 * f * 2 * t)) * Math.exp(-t * 15) * Math.min(1, t * 200));
   again(6.2832 / 5.4, level.heart, (t) => thump(t, 62) * 0.8 + thump(t - 0.2, 78) * 0.5);
@@ -124,15 +177,54 @@ export function voices(ctx: BaseAudioContext, later: (make: () => void) => void 
   again(9, level.conch, (t) => { if (t > 4.4) return 0; const swell = Math.min(1, t / 0.9) * Math.min(1, (4.4 - t) / 1.1), x = 294 * t - 9 * Math.exp(-t * 3.5); return swell * (wave(x) * 0.5 + wave(x * 2) * 0.3 + wave(x * 3) * 0.14 + wave(x * 4) * 0.07) * 0.5; });
   // Four strings, one after another: the fifth, the octave twice, and the low one.
   const string = (t: number, f: number) => { if (t < 0 || t > 5) return 0; let a = 0; for (let n = 1; n < 8; n++) a += (wave(f * n * t) / n ** 0.8) * Math.exp(-t * (0.5 + 0.16 * n)) * (n < 3 ? 1 : 0.55 + 0.45 * wave(t * 0.31 * n)); return a * Math.min(1, t * 60) * 0.2; };
-  again(5.2, level.strings, (t) => string(t, 164.8) + string(t - 1.2, 220) + string(t - 2.3, 220.4) + string(t - 3.5, 110));
-  // Small calls, each a few quick notes that slide.
-  const calls = [[0.3, 2900, 700, 3], [1.9, 3700, -900, 2], [2.7, 2500, 500, 4], [4.6, 3300, 800, 2], [5.4, 2900, 700, 3], [7.6, 4100, -1100, 5], [9.3, 2400, 300, 2]] as const;
-  again(11, level.birds, (t) => { for (const [from, f, by, n] of calls) { const u = t - from, k = Math.floor(u / 0.17), v = u - k * 0.17; if (u >= 0 && k < n && v < 0.11) return wave(f * v + (by * v * v) / 0.22) * Math.sin((v / 0.11) * 3.1416) ** 2 * (0.3 + 0.1 * (k % 2)); } return 0; });
+  again(5.2, level.strings, (t) => string(t, 164.8) + string(t - 1.2, 220) + string(t - 2.3, 220.4) + string(t - 3.5, 110), true);
   again(1.7, level.crickets, (t) => { const v = (t % 0.85) * 1000, k = v % 42; return t > 1.7 || v > 330 || k > 26 ? 0 : wave(4150 * t) * Math.sin((k / 26) * 3.1416) * 0.16; });
+
+  /** One note of the tune, `f` turns a second, at the moment `when`. */
+  const play = (tone: Tone, f: number, when: number, loud: number, to: AudioNode): void => {
+    const long = { veena: 2.6, santoor: 1.5, flute: 1.9, bowl: 5 }[tone];
+    const parts = { veena: [[1, 0.5], [2, 0.3], [3, 0.16], [4, 0.1], [5, 0.05]], santoor: [[2, 0.4], [4.01, 0.16], [6.03, 0.07]], flute: [[2, 0.5], [4, 0.08], [6, 0.03]], bowl: [[1, 0.4], [2.71, 0.16], [5.1, 0.05]] }[tone];
+    for (const [n, part] of parts as [number, number][]) {
+      const o = ctx.createOscillator(), g = ctx.createGain(), a = part * loud * 0.42;
+      o.frequency.setValueAtTime(f * n * (tone === 'flute' ? 0.97 : 1), when);
+      if (tone === 'flute') o.frequency.linearRampToValueAtTime(f * n, when + 0.16);
+      g.gain.setValueAtTime(0, when);
+      if (tone === 'flute') { g.gain.linearRampToValueAtTime(a, when + 0.28); g.gain.setValueAtTime(a, when + long * 0.45); g.gain.linearRampToValueAtTime(0, when + long); }
+      else { g.gain.linearRampToValueAtTime(a, when + 0.006); g.gain.exponentialRampToValueAtTime(0.0001, when + long / (1 + 0.25 * (n - 1))); }
+      o.connect(g).connect(to);
+      o.start(when);
+      o.stop(when + long + 0.05);
+    }
+  };
+  /** A bird: a few quick notes that slide. */
+  const chirp = (when: number): void => {
+    const f = 2400 + 1700 * Math.random(), by = (Math.random() - 0.4) * 1500, many = 2 + Math.floor(Math.random() * 4), o = ctx.createOscillator(), g = ctx.createGain();
+    g.gain.setValueAtTime(0, when);
+    for (let k = 0; k < many; k++) {
+      const from = when + k * 0.17;
+      o.frequency.setValueAtTime(f, from);
+      o.frequency.linearRampToValueAtTime(f + by, from + 0.11);
+      g.gain.setValueAtTime(0, from);
+      g.gain.linearRampToValueAtTime(0.34, from + 0.05);
+      g.gain.linearRampToValueAtTime(0, from + 0.11);
+    }
+    o.connect(g).connect(level.birds);
+    o.start(when);
+    o.stop(when + many * 0.17);
+  };
+  let step = 3, note = 0, bird = 0;
 
   return {
     out,
     set(s, speed, when) {
+      const mood = MOODS.find((x) => s < x.to)!;
+      if (mood.key !== key) { key = mood.key; for (const [param, a] of ground) param.setTargetAtTime(a * 2 ** (key / 12), when, 0.5); }
+      // The tune is made up as it goes, a little ahead of the ear: it walks up and down the notes of the place, rests now and then, and never comes round again.
+      for (note = Math.max(note, when); note < when + 0.6; note += mood.each * (Math.random() < 0.2 ? 2.4 : 0.75 + 0.5 * Math.random())) {
+        step = Math.max(0, Math.min(mood.notes.length - 1, step + [-2, -1, -1, 1, 1, 2][Math.floor(Math.random() * 6)]!));
+        if (mood.loud) play(mood.tone, 220 * 2 ** ((mood.key + mood.notes[step]!) / 12), note, mood.loud * (0.6 + 0.4 * Math.random()), music);
+      }
+      for (bird = Math.max(bird, when); bird < when + 0.6; bird += 0.9 + 3 * Math.random()) if (at(VOICES.birds, s) > 0.02) chirp(bird);
       // Faster is brighter and a little louder, in either direction.
       const rush = Math.min(1, Math.max(0, Math.abs(speed) - 1) / 8);
       for (const [name, g] of Object.entries(level) as [keyof typeof VOICES, GainNode][]) g.gain.setTargetAtTime(at(VOICES[name], s) * (1 + 0.35 * rush), when, 0.16);
@@ -142,15 +234,15 @@ export function voices(ctx: BaseAudioContext, later: (make: () => void) => void 
   };
 }
 
-/** Nothing is made or fetched before the bell is tapped. The same bell silences it. */
+/** Every sound is made here, on the phone. Nothing is fetched, and nothing is made before the bell is tapped. The same bell silences it. */
 export class Sound {
   on = false;
   private ctx: AudioContext | null = null;
   private all: Voices | null = null;
-  private river: HTMLAudioElement | null = null;
-  private stream: GainNode | null = null;
   private s = 0;
   private told = 0;
+  /** The music goes on while the picture rests. */
+  private beat = 0;
 
   constructor(private readonly bell: HTMLButtonElement, private readonly word: HTMLElement) {
     bell.addEventListener('click', () => { this.turn(!this.on); });
@@ -160,20 +252,19 @@ export class Sound {
     this.on = on;
     this.bell.setAttribute('aria-pressed', String(on));
     this.word.textContent = t(on ? 'Sound is on' : 'Sound is off');
-    if (!on) { this.river?.pause(); void this.ctx?.suspend(); return; }
+    clearInterval(this.beat);
+    if (!on) { void this.ctx?.suspend(); return; }
     if (!this.ctx) {
       try { this.ctx = new AudioContext(); } catch { this.turn(false); return; }
       // One after another, so that the picture does not stand still meanwhile.
       let wait = 0;
       this.all = voices(this.ctx, (make) => { setTimeout(make, wait); wait += 90; });
-      this.stream = this.ctx.createGain();
-      this.stream.gain.value = 0;
       const soft = this.ctx.createDynamicsCompressor();
       this.all.out.connect(soft);
-      this.stream.connect(soft);
       soft.connect(this.ctx.destination);
     }
     void this.ctx.resume();
+    this.beat = window.setInterval(() => { if (!document.hidden && performance.now() - this.told > 300) this.at(this.s, 0); }, 300);
     this.told = 0;
     this.at(this.s, 0);
   }
@@ -182,20 +273,9 @@ export class Sound {
   at(s: number, speed: number): void {
     this.s = s;
     const now = performance.now();
-    if (!this.on || !this.ctx || !this.all || !this.stream || now - this.told < 80) return;
+    if (!this.on || !this.ctx || !this.all || now - this.told < 80) return;
     this.told = now;
     this.all.set(s, speed, this.ctx.currentTime);
-    this.stream.gain.setTargetAtTime(at(RIVER, s), this.ctx.currentTime, 0.3);
-    // The real river is fetched only when it is nearly there.
-    if (s > 53.5 && !this.river) {
-      this.river = new Audio(media['rishikesh-bank']!.file);
-      this.river.loop = true;
-      this.ctx.createMediaElementSource(this.river).connect(this.stream);
-    }
-    if (this.river) {
-      if (s > 53.5 && this.river.paused) this.river.play().catch(() => undefined);
-      if (s < 52.5 && !this.river.paused) this.river.pause();
-    }
   }
 
   /** What was touched rings once: a bell of its own height, with a slow end. */
@@ -217,6 +297,6 @@ export class Sound {
   /** Nothing sounds from a tab that is not looked at. */
   hide(hidden: boolean): void {
     if (!this.on) return;
-    if (hidden) { this.river?.pause(); void this.ctx?.suspend(); } else void this.ctx?.resume();
+    if (hidden) void this.ctx?.suspend(); else void this.ctx?.resume();
   }
 }
