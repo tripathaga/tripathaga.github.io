@@ -1,0 +1,211 @@
+{
+  "id": "kabir-on-the-steps",
+  "kind": "event",
+  "at": 568.6,
+  "from": 556.1,
+  "said": [
+    566.8,
+    571
+  ],
+  "name": {
+    "en": "Kabir on the dark steps",
+    "bn": "অন্ধকার ঘাটে কবীর"
+  },
+  "line": {
+    "en": "The teacher’s foot touches him. “Ram, Ram!” he cries. That word is what the boy came for.",
+    "bn": "গুরুর পা গায়ে ঠেকল। চমকে বললেন, “রাম, রাম!” এই কথাটুকুর জন্যই ছেলেটির আসা।"
+  },
+  "lines": [
+    {
+      "said": [
+        557.8,
+        562
+      ],
+      "line": {
+        "en": "Kali yuga, about 500 years ago. In the dark, a young weaver lies down on the steps.",
+        "bn": "কলি যুগ, প্রায় ৫০০ বছর আগে। অন্ধকারে ঘাটের সিঁড়িতে শুয়ে পড়ল এক তরুণ তাঁতি।"
+      }
+    },
+    {
+      "said": [
+        562.4,
+        566.4
+      ],
+      "line": {
+        "en": "He longs to learn from Ramananda, who comes here to bathe. But would he be taken?",
+        "bn": "রামানন্দ এখানে স্নানে আসেন। তাঁর কাছে সে শিখতে চায়। কিন্তু তিনি কি তাকে নেবেন?"
+      }
+    },
+    {
+      "said": [
+        571.4,
+        575.6
+      ],
+      "line": {
+        "en": "He went back to his loom, and sang. His name is Kabir, and people sing him still.",
+        "bn": "সে ফিরে গেল তাঁতে, আর গান বাঁধল। নাম তার কবীর। আজও মানুষ তাঁর গান গায়।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "kabir",
+      "kind": "tradition",
+      "name": {
+        "en": "Kabir",
+        "bn": "কবীর"
+      },
+      "says": {
+        "en": "A weaver from a Muslim home in Banaras.",
+        "bn": "বেনারসের এক মুসলমান তাঁতি ঘরের ছেলে।"
+      }
+    },
+    {
+      "id": "ramananda",
+      "kind": "history",
+      "name": {
+        "en": "Ramananda",
+        "bn": "রামানন্দ"
+      },
+      "says": {
+        "en": "A teacher who lived and taught at Panchaganga Ghat, in the 14th or 15th century.",
+        "bn": "চতুর্দশ বা পঞ্চদশ শতকে পঞ্চগঙ্গা ঘাটে থাকতেন আর শেখাতেন।"
+      }
+    },
+    {
+      "id": "name",
+      "kind": "tradition",
+      "name": {
+        "en": "“Ram, Ram”",
+        "bn": "“রাম, রাম”"
+      },
+      "says": {
+        "en": "Said in surprise. Kabir kept it as his teacher’s gift, and it was enough.",
+        "bn": "চমকে বলা কথা। কবীর সেটাকেই গুরুর দান বলে রেখে দিলেন। তাতেই হল।"
+      }
+    },
+    {
+      "id": "threads",
+      "name": {
+        "en": "Threads of light",
+        "bn": "আলোর সুতো"
+      },
+      "says": {
+        "en": "He wove cloth, and he wove songs. The threads are our drawing.",
+        "bn": "তিনি কাপড় বুনতেন, গানও বুনতেন। সুতোগুলো আমাদের আঁকা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Kabir was a weaver in Banaras. He grew up in a Muslim home, and he loved the name of Ram. People mocked him because he had no teacher.",
+      "He wanted Ramananda, and saw that it would not be easy. So, people tell, he lay down on the steps where Ramananda used to come and bathe. The teacher’s foot touched him, and out of surprise came the words that were in him always: Ram, Ram. Now I have my word from you, said Kabir, and so I am your pupil.",
+      "Hindus were dismayed and Muslims were dismayed. Ramananda called him, listened, and took him in his arms. Kabir went home to his loom."
+    ],
+    "bn": [
+      "কবীর ছিলেন বেনারসের তাঁতি। বড় হয়েছেন মুসলমান ঘরে, আর ভালোবাসতেন রামের নাম। গুরু নেই বলে লোকে তাঁকে খোঁটা দিত।",
+      "তিনি চাইতেন রামানন্দকে, আর বুঝতেন ব্যাপারটা সহজ নয়। লোকে বলে, যে ঘাটে রামানন্দ স্নানে আসতেন, তার সিঁড়িতে তাই তিনি শুয়ে রইলেন। গুরুর পা গায়ে ঠেকল, আর চমকে উঠে মুখ দিয়ে বেরোল যে কথা সব সময় তাঁর ভিতরে: রাম, রাম। কবীর বললেন, আপনার মুখ থেকে মন্ত্র পেয়ে গেছি, তাহলে আমি আপনার শিষ্য।",
+      "হিন্দুরাও খুশি হলেন না, মুসলমানেরাও না। রামানন্দ তাঁকে ডেকে সব শুনলেন, তারপর বুকে টেনে নিলেন। কবীর ফিরে গেলেন নিজের তাঁতে।"
+    ]
+  },
+  "withoutHer": "The teacher comes to this step before light only because she is at the foot of it.",
+  "place": {
+    "world": "earth",
+    "lat": 25.31,
+    "lon": 83.01
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1450",
+    "sure": "about"
+  },
+  "people": [
+    "kabir",
+    "ramananda"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "He lay down on the steps of a bathing ghat to which Ramananda came. The teacher stepped on him and cried “Ram, Ram”, and Kabir took it as the mantra.",
+        "bn": "রামানন্দ যে স্নানের ঘাটে আসতেন, কবীর তার সিঁড়িতে শুয়ে ছিলেন। গায়ে পা পড়ায় গুরু বলে ওঠেন “রাম, রাম”, আর কবীর সেটাই মন্ত্র বলে নেন।"
+      },
+      "source": {
+        "id": "westcott-1907",
+        "ref": {
+          "en": "G. H. Westcott, Kabir and the Kabir Panth, Cawnpore 1907, page 9",
+          "bn": "জি. এইচ. ওয়েস্টকট, Kabir and the Kabir Panth, কানপুর ১৯০৭, পৃষ্ঠা ৯"
+        },
+        "url": "https://archive.org/details/kabirkabirpanth00westuoft/page/n28"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "Hindus and Muslims were both dismayed. Ramananda embraced him, and Kabir went back to his loom.",
+        "bn": "হিন্দু মুসলমান দু পক্ষই অখুশি হন। রামানন্দ তাঁকে বুকে নেন, কবীর ফেরেন নিজের তাঁতে।"
+      },
+      "source": {
+        "id": "westcott-1907",
+        "ref": {
+          "en": "G. H. Westcott, Kabir and the Kabir Panth, Cawnpore 1907, page 10",
+          "bn": "জি. এইচ. ওয়েস্টকট, Kabir and the Kabir Panth, কানপুর ১৯০৭, পৃষ্ঠা ১০"
+        },
+        "url": "https://archive.org/details/kabirkabirpanth00westuoft/page/n29"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "Ramanand lived and taught at Panchganga Ghat in the 14th or 15th century.",
+        "bn": "রামানন্দ চতুর্দশ বা পঞ্চদশ শতকে পঞ্চগঙ্গা ঘাটে থাকতেন ও শিক্ষা দিতেন।"
+      },
+      "source": {
+        "id": "benares-1909",
+        "ref": {
+          "en": "Benares: a Gazetteer, 1909, page 92",
+          "bn": "বেনারস গেজেটিয়ার, ১৯০৯, পৃষ্ঠা ৯২"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.47993/page/n102"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "Kabir was a weaver of Benares and a pupil of Ramanand.",
+        "bn": "কবীর ছিলেন বেনারসের তাঁতি আর রামানন্দের শিষ্য।"
+      },
+      "source": {
+        "id": "benares-1909",
+        "ref": {
+          "en": "Benares: a Gazetteer, 1909, page 93",
+          "bn": "বেনারস গেজেটিয়ার, ১৯০৯, পৃষ্ঠা ৯৩"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.47993/page/n103"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Almost nothing of his life is certain. His followers say that he lived from 1398 to 1518, which would be 120 years. Only the second date is thought likely. On which step or ghat it happened no old source that we read says: we put it at Panchaganga, because Ramananda lived there.",
+    "bn": "তাঁর জীবনের প্রায় কিছুই নিশ্চিত করে জানা যায় না। অনুগামীরা বলেন, তিনি ছিলেন ১৩৯৮ থেকে ১৫১৮, মানে ১২০ বছর। তার মধ্যে দ্বিতীয় সালটাই শুধু সম্ভব বলে মনে করা হয়। কোন ঘাটে এটা ঘটেছিল, আমাদের পড়া বইয়ে লেখা নেই। রামানন্দ পঞ্চগঙ্গায় থাকতেন বলে আমরা ঘটনাটা সেখানে রেখেছি।"
+  },
+  "ours": {
+    "en": "The steps, the lamp, the gate, their faces, and how dark it was. And the cloth of light over her water.",
+    "bn": "সিঁড়ি, প্রদীপ, তোরণ, তাঁদের চেহারা, আর অন্ধকার কতটা, সবই আমাদের আঁকা। জলের উপর আলোর কাপড়টাও।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "about 500 years ago",
+      "bn": "প্রায় ৫০০ বছর আগে"
+    },
+    "go": {
+      "en": "To Kali yuga, about 500 years ago, to a young weaver.",
+      "bn": "চলুন কলি যুগে, প্রায় ৫০০ বছর আগে, এক তরুণ তাঁতির কাছে।"
+    }
+  }
+}

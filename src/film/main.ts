@@ -10,7 +10,7 @@ import { Painter } from './painter.ts';
 import { close, isReading, read, whenClosed } from './read.ts';
 import { Reel } from './reel.ts';
 import { LENGTH } from './length.ts';
-import { NEEDS, shoot } from './shots.ts';
+import { EDGE, fetchLater, NEEDS, shoot } from './shots.ts';
 import { Sound } from './sound.ts';
 import { backAt, type Place, placeAt, PLACES, timeAt } from './times.ts';
 import { things } from './things.ts';
@@ -36,10 +36,9 @@ function withoutFilm(): void {
   find<HTMLDialogElement>('menu').show();
 }
 
-function film(first: Painter): void {
-  let painter = first;
-  const shared = scenes.find((x) => `#${x.id}` === location.hash);
-  const reel = new Reel(shared?.at ?? 0, LENGTH);
+function film(first: Painter, at: number, complete: boolean): void {
+  let painter = first, [all, wanted] = [complete, !complete && at > EDGE ? at : 0];
+  const reel = new Reel(Math.min(at, all ? LENGTH : EDGE), all ? LENGTH : EDGE);
   const smooth = location.hash === '#smooth' ? new Smooth() : null;
   const sound = new Sound(find<HTMLButtonElement>('bell'), find('bell-word'));
   const points = [...scenes.map((x) => x.at), LENGTH];
@@ -131,8 +130,17 @@ function film(first: Painter): void {
   let preparing = 0;
   const prepare = () => {
     clearTimeout(preparing);
-    preparing = window.setTimeout(() => { if (asked === -1 || painter.ready(NEEDS)) prepare(); else body.dataset['ready'] = ''; }, 24);
+    preparing = window.setTimeout(() => { if (asked === -1 || painter.ready(NEEDS)) prepare(); else if (all) body.dataset['ready'] = ''; else void more(); }, 24);
   };
+  /** The rest of the way comes when the beginning is painted. Whoever is already waiting for it goes on. */
+  async function more(): Promise<void> {
+    try { await fetchLater(); } catch { preparing = window.setTimeout(() => void more(), 4000); return; }
+    if (all) return;
+    const waiting = reel.s >= EDGE;
+    [all, reel.length] = [true, LENGTH];
+    prepare();
+    if (wanted) { go(wanted); wanted = 0; } else if (waiting) { reel.carry(); wake(); }
+  }
   const size = () => { painter.resize(wide * ratio, high * ratio, high * most); };
   const resize = () => {
     [wide, high] = [canvas.clientWidth, canvas.clientHeight];
@@ -290,6 +298,7 @@ function film(first: Painter): void {
     reel.rest();
     clearTimeout(going);
     canvas.classList.add('gone');
+    wanted = !all && s > EDGE ? s : 0;
     going = window.setTimeout(() => {
       reel.jump(s);
       reel.spin = 0;
@@ -346,4 +355,11 @@ function film(first: Painter): void {
 
 let painter: Painter | null = null;
 try { painter = new Painter(canvas); } catch (e) { console.warn(e); }
-if (painter) film(painter); else withoutFilm();
+const asked = scenes.find((x) => `#${x.id}` === location.hash)?.at ?? 0;
+if (!painter) withoutFilm();
+else if (asked <= EDGE) film(painter, asked, false);
+else {
+  // Whoever is sent straight to a later place waits for it at the first light.
+  const first = painter;
+  fetchLater().then(() => { film(first, asked, true); }, () => { film(first, asked, false); });
+}

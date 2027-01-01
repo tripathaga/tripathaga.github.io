@@ -70,13 +70,13 @@ test('everything works by keyboard', async ({ page }) => {
   await expect(page.locator('#view')).toBeFocused();
   await page.locator('#whole').focus();
   await page.keyboard.press('Enter');
-  await expect(page.locator('#menu .moments li')).toHaveCount(32);
+  await expect(page.locator('#menu .moments li')).toHaveCount(38);
   await page.getByRole('button', { name: 'Gomukh' }).click();
   await expect.poll(() => second(page)).toBeCloseTo(57.3, 0);
 });
 
 for (const address of ['/', '/bn/']) test(`fits the screen, with room for a thumb: ${address}`, async ({ page }) => {
-  await film(page, `${address}#where-three-meet`);
+  await film(page, `${address}#night-of-lamps`);
   const small = (within: string) => page.evaluate((where) => [...document.querySelectorAll<HTMLElement>(`${where} button, ${where} a[id], ${where} .moments a`)].filter((e) => e.checkVisibility()).map((e) => [e.id || e.textContent, e.getBoundingClientRect()] as const).filter(([, r]) => r.width < 44 || r.height < 44).map(([id, r]) => `${id} ${r.width}x${r.height}`), within);
   const wide = () => page.evaluate(() => document.documentElement.scrollWidth <= innerWidth && [...document.querySelectorAll('#paper, #menu')].every((e) => e.scrollWidth <= e.clientWidth));
   await page.locator('#view').focus();
@@ -127,7 +127,7 @@ for (const address of ['/', '/bn/']) test(`no words lie over others, at the begi
   await page.locator('#view').focus();
   await page.keyboard.press('ArrowRight');
   await expect.poll(() => second(page), { timeout: 20_000 }).toBe(384);
-  for (let i = 0; i < 7; i++) { await page.keyboard.press('ArrowRight'); await page.waitForTimeout(500); expect(await over(), `moment ${i} after the crossing`).toEqual([]); }
+  for (let i = 0; i < 13; i++) { await page.keyboard.press('ArrowRight'); await page.waitForTimeout(500); expect(await over(), `moment ${i} after the crossing`).toEqual([]); }
   await expect(page.locator('#end')).toBeVisible();
   await page.waitForTimeout(600);
   expect(await over(), 'at the end').toEqual([]);
@@ -136,6 +136,25 @@ for (const address of ['/', '/bn/']) test(`no words lie over others, at the begi
 /** What belongs to the film whatever the screen: once, on the phone. */
 test.describe('once', () => {
   test.skip(({ viewport }) => viewport!.width !== 360);
+
+  test('waits for the later stretches when the network is slow, and then goes on', async ({ page }) => {
+    let arrive = (): void => {};
+    const held = new Promise<void>((done) => { arrive = done; });
+    await page.route(/\/later-.*\.js$/, async (r) => { await held; await r.continue(); });
+    await film(page, '/#shringverpur-today');
+    await pull(page, 0.1);
+    await expect.poll(() => second(page), { timeout: 40_000 }).toBeGreaterThan(387.5);
+    await page.waitForTimeout(1500);
+    expect(await second(page)).toBeLessThan(388.1);
+    arrive();
+    await expect.poll(() => second(page), { timeout: 40_000 }).toBeGreaterThan(390);
+  });
+  test('fetches the later stretches again when they failed, and opens where it was asked', async ({ page }) => {
+    let times = 0;
+    await page.route(/\/later-.*\.js$/, (r) => (times++ ? r.continue() : r.abort()));
+    await film(page, '/#kashi');
+    await expect.poll(() => second(page), { timeout: 50_000 }).toBeGreaterThan(507);
+  });
 
   for (const address of ['/', '/bn/']) test(`asks nothing, stores nothing and speaks only to this site: ${address}`, async ({ page, context }) => {
     const elsewhere: string[] = [], refused: string[] = [];
@@ -211,7 +230,7 @@ test.describe('once', () => {
       HTMLCanvasElement.prototype.getContext = function (this: HTMLCanvasElement, kind: string) { return kind === '2d' ? get.call(this, kind) : null; } as typeof get;
     });
     await page.goto('/');
-    await expect(page.locator('#menu .moments li')).toHaveCount(32);
+    await expect(page.locator('#menu .moments li')).toHaveCount(38);
     await page.locator('#menu .moments button').nth(4).click();
     await expect(reading(page)).toContainText('as vast as the Himalaya');
   });
@@ -236,6 +255,7 @@ test.describe('once', () => {
     'to Haridwar': ['past-dhruva-and-the-moon', 'in-shivas-hair', 'she-follows', 'jahnu-drinks', 'devprayag', 'this-evening'],
     'down the plain': ['down-the-plain', 'the-seven', 'given-back', 'balaramas-plough', 'the-river-takes-the-city', 'sita-asks', 'shringverpur-today'],
     'at Prayag': ['prayag', 'the-sound-of-two-waters', 'home-through-the-sky', 'harsha-gives', 'city-of-tents', 'where-three-meet'],
+    'at Kashi': ['kashi', 'harishchandra', 'kabir-on-the-steps', 'ganga-lahari', 'fires-of-manikarnika', 'night-of-lamps'],
   })) test(`it is a film: the picture moves while she carries, ${part} (${reducedMotion})`, async ({ page }) => {
     await page.emulateMedia({ reducedMotion });
     for (const moment of moments) {

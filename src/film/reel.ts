@@ -22,7 +22,7 @@ export class Reel {
     /** From -1 to 1: how far the visitor looks aside. */
   look = 0;
 
-  constructor(public s: number, readonly length: number, public still = false) {}
+  constructor(public s: number, public length: number, public still = false) {}
 
   get moving(): boolean { return this.held || this.looking || this.look !== 0 || this.carried || this.speed !== 0 || this.owed !== 0; }
 

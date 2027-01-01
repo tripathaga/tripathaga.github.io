@@ -53,6 +53,8 @@ body:not(.title) #hint { top: 12%; bottom: auto; text-shadow: 0 1px 10px #000; }
 #times span { font: 400 16px/1.2 Tiro, Georgia, serif; white-space: nowrap; text-shadow: 0 1px 8px #1c1230, 0 0 3px #1c1230; }
 #times small { display: block; font-size: 14px; text-align: center; }
 #times [aria-current] span { color: var(--gold); }
+/* Four times do not fit beside each other on a phone in one line each, so the second line may break. */
+@media (max-width: 480px) { #times { width: 100%; padding: 0 5px; } #times div { max-width: 100%; } #times button { flex: 0 1 auto; min-width: 72px; padding: 6px 2px 2px; align-content: start; } #times small { white-space: normal; text-wrap: balance; } }
 #times { transition: opacity .5s; }
 body:not(.choose):not(.awake) #times, .called #times { opacity: 0; pointer-events: none; }
 body:has(#times:not([hidden])) #tip, body:not(.title):has(#times:not([hidden])) #hint { top: calc(var(--top) + 138px); }
@@ -158,6 +160,7 @@ body:has(#times:not([hidden])) #tip, body:not(.title):has(#times:not([hidden])) 
   #title .mark { font-size: 46px; }
   #hint { bottom: 6px; }
   #times { top: var(--top); }
+  #steps { top: calc(var(--top) + 62px); }
   body:has(#times:not([hidden])) #tip, body:not(.title):has(#times:not([hidden])) #hint { top: calc(var(--top) + 76px); }
   #hint svg { height: 30px; }
   #said { bottom: calc(var(--bottom) + 46px); font-size: 22px; }

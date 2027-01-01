@@ -141,7 +141,7 @@ export class Painter {
     this.sharp = canvas.height / tall;
     this.sharpest = Math.max(0.5, sharpest / tall);
     if (Math.abs(this.wide - this.paintedFor) > 2) {
-      for (const [name, picture] of this.plates) if (PLATES[name].box.length > 0 || this.sharpest > 2.2) { gl.deleteTexture(picture.texture); this.plates.delete(name); }
+      for (const [name, picture] of this.plates) if (PLATES[name]!.box.length > 0 || this.sharpest > 2.2) { gl.deleteTexture(picture.texture); this.plates.delete(name); }
       this.paintedFor = this.wide;
     }
   }
@@ -149,7 +149,7 @@ export class Painter {
 
   /** Paints one plate that is not painted yet. Says whether there was one. */
   ready(names: readonly PlateName[]): boolean {
-    const name = names.find((n) => !this.plates.has(n));
+    const name = names.find((n) => PLATES[n] && !this.plates.has(n));
     if (!name) return false;
     this.plate_(name);
     return true;

@@ -1,6 +1,6 @@
 # Plan
 
-Last updated 2027-01-01. **Status: on 2026-12-29 the owner chose a film that the visitor moves, and on 2027-01-01 had its opening, F1, built, put live and approved it: "its good now bro", "this vibe only". The film is now the whole site. F2, from the chariot to Haridwar, was published and approved the same day: "Man I love thissss". F3, down the plain to Sita's crossing, with its corrections and the choice of yugas, was approved the same day: "Yes, this is the way", and with it the go for the rest of the journey, in more than one thread. F4, Prayag, and the new background sound of the whole film were approved the same day. Kashi is next, in its own thread.** Where [The film](#the-film) and an older part of this page differ, the film holds.
+Last updated 2027-01-01. **Status: on 2026-12-29 the owner chose a film that the visitor moves, and on 2027-01-01 had its opening, F1, built, put live and approved it: "its good now bro", "this vibe only". The film is now the whole site. F2, from the chariot to Haridwar, was published and approved the same day: "Man I love thissss". F3, down the plain to Sita's crossing, with its corrections and the choice of yugas, was approved the same day: "Yes, this is the way", and with it the go for the rest of the journey, in more than one thread. F4, Prayag, and the new background sound of the whole film were approved the same day. F5, Kashi, was published the same day and waits for the owner's word.** Where [The film](#the-film) and an older part of this page differ, the film holds.
 
 | Milestone | What you can open on your phone | Status |
 |---|---|---|
@@ -10,7 +10,8 @@ Last updated 2027-01-01. **Status: on 2026-12-29 the owner chose a film that the
 | F2. The film: from the chariot to Haridwar | Jahnu drinks her, Devprayag, the hands that lift you, and Haridwar with four times that a finger on the sky turns | Published and **approved 2027-01-01** ([record](#f2-record)) |
 | F3. The film: down the plain | A lamp from Haridwar, the wide river, Shantanu and Ganga, Hastinapura with three times, and Sita's crossing | Published, corrected and **approved 2027-01-01** ([record](#f3-record)) |
 | F4. The film: Prayag | The brown and the green water meet, Rama hears them, he and Sita fly home, King Harsha gives everything away, the city of tents, and the bath at dawn | Published and **approved 2027-01-01** ([record](#f4-record)) |
-| F5 and on. The rest of the film | From Prayag to the sea, in the same style, one stretch per thread. Kashi is next | Go given 2027-01-01. Starts after the word on F4 |
+| F5. The film: Kashi | The curve of ghats at dawn, King Harishchandra at the burning ground, Kabir on the dark steps, the poet for whom she climbed, the fires of Manikarnika, and the night of the lamps | Published 2027-01-01, waits for the owner's word ([record](#f5-record)) |
+| F6 and on. The rest of the film | From Kashi to the sea, in the same style, one stretch per thread | Go given 2027-01-01. Starts after the word on F5 |
 | M2. The whole journey | From Vamana's toe to Gangasagar and below | Not started |
 | M3. The time slider | Three stretches of time, the changing land, Kali's sky | Not started |
 | M4. The scriptures along her | Ramayana, Mahabharata, Bhagavatam, the Puranas' tirthas, and the saints | Not started |
@@ -65,6 +66,12 @@ What the owner asked for on 2026-12-29, in their words: "a whole ass movie", wit
 | The king who gave everything | 448 to 469 | At last he gives his crown, and begs an old garment from his sister. | Hwui Li, Xuanzang, Allahabad gazetteer |
 | A city of tents | 469 to 487 | Every winter, in the month of Magha, people come to live here and bathe each day. | Allahabad gazetteer, Press Information Bureau 2025, Newslaundry |
 | Where three meet | 487 to 507 | A third river joins them here, people say, and nobody sees her: Sarasvati. | The district's page, as tradition |
+| Kashi | 507 to 531 | Here she turns round and flows north, back towards the mountains. | Kashi Khanda 30.1 to 30.16, Benares gazetteer, the district's page |
+| The king who kept his word | 531 to 556 | Then the gods come down. Flowers fall, and the boy stands up, alive. | Markandeya Purana 7.1, 8.4, 8.24, 8.103 to 8.114, 8.171 to 8.183 and 8.237 to 8.247 |
+| Kabir on the dark steps | 556 to 577 | The teacher's foot touches him. "Ram, Ram!" he cries. That word is what the boy came for. | Westcott 1907, as tradition, Benares gazetteer |
+| The poet for whom she climbed | 577 to 598 | He sings to Ganga as a child to its mother. With each verse she climbs one step. | Ganga Lahari 24, its editor of 1956, as tradition, Krishnamachariar 1937 |
+| The fires of Manikarnika | 598 to 615 | Whoever dies in Kashi goes free, says the old book of this city. | Kashi Khanda 30.10 to 30.14, Benares gazetteer, The National 2022 |
+| The night of the lamps | 615 to 636 | In 2026 there were about 11 lakh lamps, 1.1 million. The night is called Dev Deepavali. | Akashvani News 2026 |
 
 **How it is made.** There are no picture files. The phone paints every drawing itself from our code (`src/film/plates.ts`), and then only moves them. The film is a function of one number, the second it is at, so a finger can move it either way. The moments are records in `records/opening/`, in the same format as all others, with seconds of film where the river has kilometres.
 
@@ -159,6 +166,30 @@ The stretch was chosen by us: Prayag alone, from the two colours of the water to
 - How old the Kumbh at Prayag is, and what the texts say of the Sarasvati there. Not looked into, and the records say so.
 - Left out for now: Akbar's own time at Prayag, the undying tree in the fort, the pillar, and 1857. They can come as more times of this place.
 
+### F5 record
+
+The stretch was chosen by us: Kashi alone, from the turn to the north at dawn to the night of the lamps. It ends there because fires and lamps burn on the same bank, and after it she leaves the city for the east. The film is now 636 seconds. Kashi has four times to choose: Treta yuga (King Harishchandra), Kali yuga about 500 years ago (Kabir), Kali yuga about 350 years ago (the poet Jagannatha), Kali yuga today.
+
+**Verified, and how**
+
+- Every verse shown, and every page of the books and the gazetteer named in the records: on page images. The pages of the district, the Ministry of Tourism, Akashvani and The National: on the pages themselves.
+- That the pictures move while she carries, in all six scenes, and that no words lie over others at each new moment in both languages and three sizes: by browser tests.
+- That nothing pops in and the joins are soft: by measuring the picture at every tenth of a second of the stretch in small parts, and by strips of frames. Played from the built site on the phone size, the first half in English and the second in Bengali, and looked at in the other sizes.
+- That the voices stay below the limit of loudness: by recording the new stretch without a loudspeaker.
+- Size: the code had grown past its limit of 120 KB. So the stretches from Prayag on are now a file of their own (28 KB), which comes when the beginning is painted. Code to start: 99 KB in English, 102 in Bengali. Everything before any tap: 240 and 341 KB. Browser tests show that the film waits there when the network is slow, and tries again when the file did not come.
+- Drawing calls: 150 to 310 in one picture on the phone size, fewer than the tents of Prayag.
+
+**Not verified**
+
+- **How smooth it is on the Galaxy F16.** The night of the lamps works out its many flames on the phone for every picture.
+- **How it sounds.** Nobody has listened to it. New is the crackle of fires.
+- The new Bengali has been read by no one but its writer.
+- The Kashi Khanda was read in a Hindi translation, not in Sanskrit, so none of its verses is shown.
+- That the burning ground of Harishchandra lay on her bank: the chapter does not name her, and the record says so. On which ghat Kabir lay, and whether Lavangi lived: nobody knows, and the records say so.
+- How many ghats there are: 88 by the district, 84 by Akashvani. Both are given.
+
+**Left out for now**, and to be told: Chaitanya at Kashi, Tulsidas, Ravidas, Trailanga Swami, Dashashvamedha, who built the ghats (Ahilyabai and others), the temples broken and built again and the mosque at Panchaganga, 1781 and Chet Singh, the weavers, Sarnath, and the state of her water here. They can come as more times of this place.
+
 ### Corrections after F3
 
 Asked for by the owner on 2027-01-01, for the whole film: softer changes between scenes, words that come without a touch, sound that fits each scene, no words over other words, and that the visitor is guided.
@@ -200,13 +231,13 @@ On 2027-01-01 the owner said that the background sound itself should change, and
 
 **Yugas.** The owner, 2027-01-01: Hastinapura, the Ramayana and the present are different yugas. "One can choose a yuga and the story will smoothly go there and restart again and then come back to present", and "not manually". Built the same day and approved ("Yes, this is the way"):
 
-- Today is home. At Haridwar, Hastinapura, Shringaverapura and Prayag the film arrives today, and a small moon stands for each time. Under it stand its yuga and which part of it, because today is Kali yuga too (owner, 2027-01-01): Dvapara in its last days, Kali in 1854, Kali today; Dvapara, Kali in its early days, Kali today; Treta, Kali today; and at Prayag Treta, Kali 1,400 years ago, Kali today.
+- Today is home. At Haridwar, Hastinapura, Shringaverapura, Prayag and Kashi the film arrives today, and a small moon stands for each time. Under it stand its yuga and which part of it, because today is Kali yuga too (owner, 2027-01-01): Dvapara in its last days, Kali in 1854, Kali today; Dvapara, Kali in its early days, Kali today; Treta, Kali today; at Prayag Treta, Kali 1,400 years ago, Kali today; and at Kashi Treta, Kali 500 and 350 years ago, Kali today.
 - One tap, and days and nights fly by over the picture while it melts into that time. The story plays from its beginning. When it is over the film comes back to today by itself. The same tap starts the story again.
 - Who chooses nothing is taken through the times in order, in the same way. This was our recommended answer to the one open question, not yet confirmed by the owner.
 - The phone's screen does not go dark while the film is open (owner, 2027-01-01), by the browser's own wake lock. It asks nothing. Ten minutes after the last touch or movement it lets go, and a phone that saves its battery may refuse.
 - Dragging the sky to change the time is gone. A sideways finger looks around there, as everywhere.
 - After Sita's prayer it returns to today's Shringverpur, a new moment.
-- Which yuga each story belongs to was read on page images of the Bhagavatam: 9.10.52 (Rama, Treta), 1.4.14 with 9.22.21 (Shantanu, Dvapara), 12.2.33 with 3.4.33 to 3.4.36 (Vidura, when Dvapara has just ended). The stories before Haridwar carry no yuga, because we have not read one for them.
+- Which yuga each story belongs to was read on page images of the Bhagavatam: 9.10.52 (Rama, Treta), 1.4.14 with 9.22.21 (Shantanu, Dvapara), 12.2.33 with 3.4.33 to 3.4.36 (Vidura, when Dvapara has just ended), and in Markandeya Purana 7.1 (Harishchandra, Treta). The stories before Haridwar carry no yuga, because we have not read one for them.
 - Not verified: how it feels and runs on the owner's phone, and the platform at Shringverpur, which we know from the district's page in words only.
 
 No one person is the centre. Rashmoni is one event among many, as are Parikshit, Karna and Chaitanya.

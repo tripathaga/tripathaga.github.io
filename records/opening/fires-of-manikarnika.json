@@ -1,0 +1,187 @@
+{
+  "id": "fires-of-manikarnika",
+  "kind": "place",
+  "at": 606.5,
+  "from": 598.5,
+  "said": [
+    604.8,
+    609
+  ],
+  "name": {
+    "en": "The fires of Manikarnika",
+    "bn": "মণিকর্ণিকার আগুন"
+  },
+  "line": {
+    "en": "Whoever dies in Kashi goes free, says the old book of this city.",
+    "bn": "এই শহরের পুরনো পুঁথি বলে, কাশীতে যে মরে, সে মুক্তি পায়।"
+  },
+  "lines": [
+    {
+      "said": [
+        600.2,
+        604.4
+      ],
+      "line": {
+        "en": "Today, still in Kali yuga. At Manikarnika the dead are burned day and night.",
+        "bn": "আজকের দিন, এখনও কলি যুগ। মণিকর্ণিকা ঘাটে দিনরাত চিতা জ্বলে।"
+      }
+    },
+    {
+      "said": [
+        609.4,
+        613.8
+      ],
+      "line": {
+        "en": "The Doms tend the fires. Everyone needs them, yet many still keep away from them.",
+        "bn": "আগুন সামলান ডোমেরা। সবারই তাঁদের লাগে, তবু অনেকে আজও তাঁদের এড়িয়ে চলে।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "fires",
+      "kind": "history",
+      "name": {
+        "en": "The fires",
+        "bn": "চিতার আগুন"
+      },
+      "says": {
+        "en": "The flame for them is said to have been kept alive for ages. Ashes go to her.",
+        "bn": "লোকে বলে, এ আগুন যুগ যুগ ধরে নেভেনি। ছাই যায় তাঁর জলে।"
+      }
+    },
+    {
+      "id": "wood",
+      "name": {
+        "en": "Wood",
+        "bn": "কাঠ"
+      },
+      "says": {
+        "en": "It is stacked high beside the ghat, ready for the fires. We drew it.",
+        "bn": "ঘাটের পাশে উঁচু করে সাজানো, চিতার জন্য তৈরি। এটা আমাদের আঁকা।"
+      }
+    },
+    {
+      "id": "doms",
+      "kind": "history",
+      "name": {
+        "en": "Those who tend the fires",
+        "bn": "যাঁরা আগুন সামলান"
+      },
+      "says": {
+        "en": "The Doms. In 2022 one told a reporter: about 250 rupees for a cremation.",
+        "bn": "ডোমেরা। ২০২২ সালে এক জন সাংবাদিককে বলেন, এক দাহে মেলে মোটামুটি ২৫০ টাকা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Kashi has two burning ghats, and this is one of them. People bring their dead here from near and far. They are burned beside her, and the ashes are given to her. Here nobody hides death.",
+      "The Kashi Khanda says that whoever dies in Kashi is free at once, whatever he has done, because here the word that carries across is taught. The word is called taraka. The place has its name from a jewelled earring of Shiva, says the same book. Others say that it was Parvati’s.",
+      "The Doms do the work, in heat and smoke, day and night. Without them nobody here is burned. Still they were called untouchable, and many of them say that they are shunned to this day and earn little."
+    ],
+    "bn": [
+      "কাশীতে শ্মশানঘাট দুটো, মণিকর্ণিকা তার একটা। কাছের দূরের মানুষ মৃতদের এখানে নিয়ে আসে। তাঁর পাশেই দাহ হয়, ছাই দেওয়া হয় তাঁর জলে। এখানে মৃত্যুকে কেউ লুকোয় না।",
+      "কাশীখণ্ড বলে, যে যা-ই করে থাকুক, কাশীতে মরলে তখনই মুক্তি, কারণ এখানে পার হওয়ার মন্ত্র শোনানো হয়। তার নাম তারক। ওই পুঁথিতেই আছে, শিবের কানের মণি থেকে জায়গাটার নাম। কেউ কেউ বলে, মণিটা ছিল পার্বতীর।",
+      "কাজটা করেন ডোমেরা, আঁচে আর ধোঁয়ায়, দিনরাত। তাঁরা না থাকলে এখানে কারও দাহ হয় না। তবু তাঁদের বলা হত অস্পৃশ্য। তাঁদের অনেকে বলেন, আজও লোকে দূরে সরিয়ে রাখে, আর রোজগারও সামান্য।"
+    ]
+  },
+  "withoutHer": "The dead are burned at her side so that she may take what is left of them.",
+  "place": {
+    "world": "earth",
+    "lat": 25.31,
+    "lon": 83.01
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "ganga",
+    "shiva"
+  ],
+  "claims": [
+    {
+      "kind": "shastra",
+      "says": {
+        "en": "Whoever gives up the body in Kashi, with effort or without, is freed by the teaching of the taraka.",
+        "bn": "চেষ্টায় হোক বা বিনা চেষ্টায়, কাশীতে যে দেহ ছাড়ে, তারক মন্ত্রের উপদেশে সে মুক্ত হয়।"
+      },
+      "source": {
+        "id": "kashi-khanda-tripathi",
+        "ref": {
+          "en": "Skanda Purana, Kashi Khanda 30.10 to 30.14, read in the Hindi translation of Narayanpati Tripathi and numbered as there",
+          "bn": "স্কন্দপুরাণ, কাশীখণ্ড ৩০.১০ থেকে ৩০.১৪, নারায়ণপতি ত্রিপাঠীর হিন্দি অনুবাদে পড়া, ক্রম সেই বই অনুযায়ী"
+        },
+        "url": "https://archive.org/details/rfLV_kashi-khanda-trans.-by-tripathi-narayan-pati-sharma-shri-venkateshvar-press-bombay/page/n323"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The burning ghat is here, and the ashes are given to the stream. The name is said to come from an earring of Parbati.",
+        "bn": "শ্মশানঘাট এখানেই, ছাই দেওয়া হয় স্রোতে। বলা হয়, নামটা এসেছে পার্বতীর কানের গয়না থেকে।"
+      },
+      "source": {
+        "id": "benares-1909",
+        "ref": {
+          "en": "Benares: a Gazetteer, 1909, page 243",
+          "bn": "বেনারস গেজেটিয়ার, ১৯০৯, পৃষ্ঠা ২৪৩"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.47993/page/n257"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The dead are burned day and night, from a flame said to have been kept for ages. About 40 Dom families work there. One of them names about 250 rupees for a cremation. They speak of poverty and of being shunned.",
+        "bn": "দিনরাত দাহ হয়, আগুন আসে এমন শিখা থেকে যা নাকি যুগ যুগ ধরে জ্বলছে। প্রায় ৪০টা ডোম পরিবার সেখানে কাজ করে। এক জন বলেন, এক দাহে মেলে মোটামুটি ২৫০ টাকা। তাঁরা বলেন অভাবের কথা, আর দূরে সরিয়ে রাখার কথা।"
+      },
+      "source": {
+        "id": "national-2022",
+        "ref": {
+          "en": "The National, 28 October 2022, on the cremators of Varanasi",
+          "bn": "দ্য ন্যাশনাল, ২৮ অক্টোবর ২০২২, বারাণসীর দাহকর্মীদের নিয়ে"
+        },
+        "url": "https://www.thenationalnews.com/weekend/2022/10/28/making-a-living-from-the-dead-the-sad-plight-of-varanasis-traditional-cremators/"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "In the government’s telling Vishnu dug the pool here, and an earring fell into it.",
+        "bn": "সরকারি পাতার কাহিনি: বিষ্ণু এখানে পুষ্করিণী খুঁড়েছিলেন, আর তাতে পড়ে যায় একটা কানের গয়না।"
+      },
+      "source": {
+        "id": "incredible-manikarnika",
+        "ref": {
+          "en": "Ministry of Tourism, Government of India, Incredible India, “Manikarnika Ghat”",
+          "bn": "পর্যটন মন্ত্রক, ভারত সরকার, ইনক্রেডিবল ইন্ডিয়া, “Manikarnika Ghat”"
+        },
+        "url": "https://incredibleindia.gov.in/en/uttar-pradesh/varanasi/manikarnika-ghat"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How long the flame has really burned. And what the ashes, the wood and the city’s drains do to her water here: we have not looked into that yet, and it must be told.",
+    "bn": "শিখাটা আসলে কত দিনের। আর ছাই, কাঠ ও শহরের নালা এখানে তাঁর জলের কী করে: সেটা আমরা এখনও খুঁজে দেখিনি, কিন্তু বলতেই হবে।"
+  },
+  "ours": {
+    "en": "The fires, the wood and everybody here. We show no dead. Please take no photographs of families at a burning ghat.",
+    "bn": "আগুন, কাঠ আর এখানকার সবাই আমাদের আঁকা। কোনও মৃতদেহ আমরা দেখাইনি। শ্মশানঘাটে শোকের বাড়ির মানুষের ছবি দয়া করে তুলবেন না।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "today",
+      "bn": "আজ"
+    },
+    "go": {
+      "en": "And back to today. It is still Kali yuga.",
+      "bn": "আবার আজকের দিনে। এখনও কলি যুগ।"
+    }
+  }
+}

@@ -3,7 +3,7 @@ import { ease, hash } from './brush.ts';
 import { around, blend, HERE, rgb, within, type At, type Rgb } from './gl.ts';
 import { between, path, type Painter } from './painter.ts';
 import { clouds, fall, fallenAt, FALLS } from './fall.ts';
-import { CROWD, LOOK, MAN, TOE, type PlateName } from './plates.ts';
+import { add, CROWD, LOOK, MAN, TOE, type PlateName } from './plates.ts';
 import { altar, drinks, hold, inside, lifted, outside } from './jahnu.ts';
 import { ride } from './ride.ts';
 import { ghat } from './ghat.ts';
@@ -11,8 +11,6 @@ import { plain, risen } from './plain.ts';
 import { shantanu } from './shantanu.ts';
 import { hastina } from './hastina.ts';
 import { crossed, ferry, nowadays, prays } from './sita.ts';
-import { flight, meeting, walk } from './prayag.ts';
-import { bathe, gives, tents } from './sand.ts';
 import { days } from './days.ts';
 import { HARIDWAR, RUNS } from './times.ts';
 import { things, touchable, type Moving } from './things.ts';
@@ -45,7 +43,8 @@ const HAZE: Rgb = rgb('#eebf98');
 export const NEEDS: readonly PlateName[] = ['foot', 'shell', 'crack', 'vimana', 'moon', 'land', 'man', 'shadow', 'crescent', 'outside', 'rocks', 'far', 'crowd', 'chariot', 'horse',
   'altar', 'jahnu', 'handOld', 'peaks', 'deodar', 'sangam', 'sage', 'woman', 'handNew', 'broad', 'boat', 'low', 'grove', 'maitreya', 'vidura', 'deer', 'town', 'steps', 'gates', 'folk', 'today', 'priest',
   'dolphin', 'gharial', 'hut', 'melons', 'reeds', 'king', 'kingSpeaks', 'devi', 'archer', 'youth', 'city', 'balarama', 'mound', 'forest', 'ferry', 'sita', 'palms',
-  'fort', 'trunk', 'walkers', 'ashram', 'pushpaka', 'swan', 'harsha', 'harshaPlain', 'diadem', 'hall', 'heap', 'monkey', 'tents', 'bathers', 'pours'];
+  'fort', 'trunk', 'walkers', 'ashram', 'pushpaka', 'swan', 'harsha', 'harshaPlain', 'diadem', 'hall', 'heap', 'monkey', 'tents', 'bathers', 'pours',
+  'houses', 'parasol', 'harishchandra', 'queen', 'queenGlad', 'rohita', 'gods', 'ramananda', 'kabirLies', 'kabirSits', 'poet', 'pyre', 'wood', 'tends', 'gateway'];
 
 /** Going to another time: from where, how far on, and whether it is back. The film itself already stands where it goes. */
 export interface Trip { from: number; t: number; back: boolean }
@@ -90,13 +89,21 @@ function picture(p: Painter, m: Moving): [number, number] {
   return [0.46 - 0.14 * ease(15, 20, film) + 0.1 * ease(34, 38, s) - 0.1 * ease(50, 56, s), 0.12 + 0.05 * ease(55, 58, s)];
 }
 
+type Later = typeof import('./later.ts');
+let later: Later | null = null;
+/** Until the later stretches have come, the film goes only this far: just before today's Shringverpur melts into Prayag. */
+export const EDGE = 387.9;
+export async function fetchLater(): Promise<void> { later = await import('./later.ts'); add(later); }
+const then = (name: Exclude<keyof Later, 'plates' | 'even' | 'larger'>) => (p: Painter, m: Moving): void => { later?.[name](p, m); };
+
 /** What follows what after the chariot. Around `to` one scene melts into the next, from `over` seconds before it to as many after. */
 const WAY: readonly { to: number; over: number; draw: (p: Painter, m: Moving) => void }[] = [
   { to: 93.3, over: 0, draw: drinks }, { to: 101.9, over: 1.1, draw: inside }, { to: 108.6, over: 1.2, draw: outside },
   { to: 129.7, over: 1.1, draw: (p, m) => { ride(p, m); if (m.s > 128.3) hold(p, m); } }, { to: 144.9, over: 0, draw: lifted }, { to: HARIDWAR.from, over: 0, draw: ride },
   { to: 209.8, over: 0, draw: leaves }, { to: 238.6, over: 1.4, draw: plain }, { to: 302, over: 0, draw: shantanu }, { to: 343.5, over: 1.2, draw: hastina },
   { to: 356.6, over: 1.1, draw: ferry }, { to: 367.4, over: 1.4, draw: prays }, { to: 378.2, over: 1.5, draw: crossed }, { to: 389.4, over: 1.4, draw: nowadays },
-  { to: 408.9, over: 1.2, draw: meeting }, { to: 428, over: 1.4, draw: walk }, { to: 447.9, over: 1.2, draw: flight }, { to: 469.1, over: 1.2, draw: gives }, { to: 487, over: 1.6, draw: tents }, { to: Infinity, over: 0, draw: bathe },
+  { to: 408.9, over: 1.2, draw: then('meeting') }, { to: 428, over: 1.4, draw: then('walk') }, { to: 447.9, over: 1.2, draw: then('flight') }, { to: 469.1, over: 1.2, draw: then('gives') }, { to: 487, over: 1.6, draw: then('tents') }, { to: 507.2, over: 1.6, draw: then('bathe') },
+  { to: 531.1, over: 1.2, draw: then('kashi') }, { to: 556.1, over: 1.2, draw: then('burning') }, { to: 577.1, over: 1.2, draw: then('steps') }, { to: 598.5, over: 1.2, draw: then('verses') }, { to: Infinity, over: 0, draw: then('tonight') },
 ];
 
 /** One scene, with a camera of its own. What is seen from near is also touched there. */

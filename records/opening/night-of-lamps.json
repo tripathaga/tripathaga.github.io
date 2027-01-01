@@ -1,0 +1,136 @@
+{
+  "id": "night-of-lamps",
+  "kind": "event",
+  "at": 627,
+  "from": 615.4,
+  "said": [
+    620.6,
+    625.2
+  ],
+  "name": {
+    "en": "The night of the lamps",
+    "bn": "প্রদীপের রাত"
+  },
+  "line": {
+    "en": "In 2026 there were about 11 lakh lamps, 1.1 million. The night is called Dev Deepavali.",
+    "bn": "২০২৬ সালে জ্বলেছিল প্রায় ১১ লাখ প্রদীপ। এ রাতের নাম দেব দীপাবলি।"
+  },
+  "lines": [
+    {
+      "said": [
+        615.8,
+        620.2
+      ],
+      "line": {
+        "en": "Once a year, at the full Moon of the month of Kartik, every ghat is lit.",
+        "bn": "বছরে এক রাত, কার্তিক পূর্ণিমায়, আলো জ্বলে সব ঘাটে।"
+      }
+    },
+    {
+      "said": [
+        625.6,
+        630
+      ],
+      "line": {
+        "en": "People set lamps on her water too, and she carries them away.",
+        "bn": "মানুষ প্রদীপ ভাসায় তাঁর জলেও। তিনি সেগুলো বয়ে নিয়ে যান।"
+      }
+    },
+    {
+      "said": [
+        630.6,
+        635.4
+      ],
+      "line": {
+        "en": "Burning ground and festival, one bank, one river. And she goes on, towards the sea.",
+        "bn": "একই পাড়ে শ্মশান আর উৎসব, একই নদী। আর তিনি চলেছেন, সাগরের দিকে।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "lamps",
+      "kind": "history",
+      "name": {
+        "en": "Lamps of clay",
+        "bn": "মাটির প্রদীপ"
+      },
+      "says": {
+        "en": "Each is a little clay, oil and a wick, and somebody set it there.",
+        "bn": "একটু মাটি, তেল আর সলতে। প্রতিটাই কেউ না কেউ বসিয়েছে।"
+      }
+    },
+    {
+      "id": "diya",
+      "name": {
+        "en": "A lamp for her",
+        "bn": "তাঁর জন্য প্রদীপ"
+      },
+      "says": {
+        "en": "Somebody asked for something, and let it go. We drew these.",
+        "bn": "কেউ কিছু চেয়ে ভাসিয়ে দিয়েছে। এগুলো আমাদের আঁকা।"
+      }
+    },
+    {
+      "id": "boats",
+      "name": {
+        "en": "Boats",
+        "bn": "নৌকো"
+      },
+      "says": {
+        "en": "Lakhs of people come to see this night, many from the water. We drew the boats.",
+        "bn": "এ রাত দেখতে আসে লাখ লাখ মানুষ, অনেকে দেখে জল থেকে। নৌকোগুলো আমাদের আঁকা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Fifteen days after the Diwali of the new Moon comes the full Moon of Kartik. In Kashi that night is Dev Deepavali, the Diwali of the gods. Lamps of clay are set on the steps of all the ghats.",
+      "On 24 November 2026 there were about 11 lakh, more than a million. Lakhs of people came, lamps were swung before Ganga, and the steps shone in her twice over.",
+      "A little way up the bank the other fires burn on, this night as on all nights. She passes both."
+    ],
+    "bn": [
+      "অমাবস্যার দীপাবলির পনেরো দিন পরে আসে কার্তিক পূর্ণিমা। কাশীতে সে রাত দেব দীপাবলি, দেবতাদের দীপাবলি। সব ঘাটের সিঁড়িতে সিঁড়িতে সাজানো হয় মাটির প্রদীপ।",
+      "২০২৬ সালের ২৪ নভেম্বর জ্বলেছিল প্রায় ১১ লাখ প্রদীপ। এসেছিল লাখ লাখ মানুষ। গঙ্গার আরতি হল, আর তাঁর জলে সিঁড়ির আলো ফুটল আরেক বার।",
+      "একটু দূরেই অন্য আগুনগুলোও জ্বলে, সব রাতের মতো এ রাতেও। তিনি বয়ে যান দুয়েরই পাশ দিয়ে।"
+    ]
+  },
+  "withoutHer": "The lamps are set along her steps and on her water, and they are lit for her.",
+  "place": {
+    "world": "earth",
+    "lat": 25.31,
+    "lon": 83.01
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "Dev Deepawali at Varanasi on 24 November 2026: about 11 lakh earthen lamps on all 84 ghats, the Ganga Aarti, and lakhs of visitors.",
+        "bn": "২৪ নভেম্বর ২০২৬, বারাণসীর দেব দীপাবলি: ৮৪টা ঘাট জুড়ে প্রায় ১১ লাখ মাটির প্রদীপ, গঙ্গা আরতি, আর লাখ লাখ দর্শনার্থী।"
+      },
+      "source": {
+        "id": "newsonair-2026",
+        "ref": {
+          "en": "Akashvani News, Government of India, 24 November 2026",
+          "bn": "আকাশবাণী সংবাদ, ভারত সরকার, ২৪ নভেম্বর ২০২৬"
+        },
+        "url": "https://newsonair.gov.in/varanasi-celebrates-dev-deepawali-with-religious-fervour-on-kartik-purnima/"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Who counted the lamps, and how. And since when the night is kept in this way: we have not looked into that yet.",
+    "bn": "প্রদীপ কে গুনেছে, কীভাবে। আর কবে থেকে এ রাত এভাবে পালন হচ্ছে, তা আমরা এখনও খুঁজে দেখিনি।"
+  },
+  "ours": {
+    "en": "The lamps are far fewer than there really are, and they are lit all at once from far to near. For the day of the festival in any year, follow your own panjika or the city’s notice.",
+    "bn": "আসলে যত প্রদীপ জ্বলে, ছবিতে তার চেয়ে অনেক কম, আর জ্বলে দূর থেকে কাছে পর পর। কোন বছর উৎসব কবে, তা নিজের পঞ্জিকায় বা শহরের ঘোষণায় দেখে নিন।"
+  },
+  "media": []
+}

@@ -1,0 +1,274 @@
+{
+  "id": "harishchandra",
+  "kind": "event",
+  "at": 550,
+  "from": 531.1,
+  "said": [
+    547.2,
+    552.4
+  ],
+  "name": {
+    "en": "The king who kept his word",
+    "bn": "যে রাজা কথা রেখেছিলেন"
+  },
+  "line": {
+    "en": "Then the gods come down. Flowers fall, and the boy stands up, alive.",
+    "bn": "তখন দেবতারা নেমে এলেন। ফুল ঝরল, আর ছেলেটি উঠে দাঁড়াল, বেঁচে।"
+  },
+  "lines": [
+    {
+      "said": [
+        532.8,
+        537
+      ],
+      "line": {
+        "en": "Treta yuga, long, long ago. This is where the dead are burned, beside the river.",
+        "bn": "ত্রেতা যুগ, বহু বহু কাল আগে। নদীর ধারে এটা শ্মশান, এখানে মৃতদের দাহ করা হয়।"
+      }
+    },
+    {
+      "said": [
+        537.4,
+        542
+      ],
+      "line": {
+        "en": "King Harishchandra gave away his kingdom to keep a promise. Now he is a servant here.",
+        "bn": "কথা রাখতে রাজা হরিশ্চন্দ্র রাজ্য দিয়ে দিয়েছেন। এখন তিনি এই শ্মশানের চাকর।"
+      }
+    },
+    {
+      "said": [
+        542.4,
+        546.8
+      ],
+      "line": {
+        "en": "His queen brings their son, bitten by a snake. At first they do not know each other.",
+        "bn": "ছেলেকে সাপে কেটেছে, কোলে নিয়ে এলেন রানি। প্রথমে কেউ কাউকে চিনতে পারেননি।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "harishchandra",
+      "kind": "shastra",
+      "name": {
+        "en": "Harishchandra",
+        "bn": "হরিশ্চন্দ্র"
+      },
+      "says": {
+        "en": "He would not break his word, whatever it cost him.",
+        "bn": "যত দামই দিতে হোক, কথা তিনি ভাঙেননি।"
+      }
+    },
+    {
+      "id": "queen",
+      "kind": "shastra",
+      "name": {
+        "en": "Shaivya, the queen",
+        "bn": "রানি শৈব্যা"
+      },
+      "says": {
+        "en": "She told him to sell her, so that he could pay what he had promised.",
+        "bn": "কথা রাখার টাকা জোগাতে তিনিই বলেছিলেন তাঁকে বেচে দিতে।"
+      }
+    },
+    {
+      "id": "rohita",
+      "kind": "shastra",
+      "name": {
+        "en": "Rohitasya",
+        "bn": "রোহিতাস্য"
+      },
+      "says": {
+        "en": "Their son. He rises young and well, says the book.",
+        "bn": "তাঁদের ছেলে। বইয়ে আছে, সে উঠল তরুণ আর সুস্থ শরীরে।"
+      }
+    },
+    {
+      "id": "gods",
+      "kind": "shastra",
+      "name": {
+        "en": "Dharma and Indra",
+        "bn": "ধর্ম আর ইন্দ্র"
+      },
+      "says": {
+        "en": "His hard master at the burning ground had been Dharma himself, in disguise.",
+        "bn": "শ্মশানের কড়া মনিবটি আসলে ছিলেন ছদ্মবেশে স্বয়ং ধর্ম।"
+      }
+    },
+    {
+      "id": "fires",
+      "name": {
+        "en": "The fires",
+        "bn": "চিতা"
+      },
+      "says": {
+        "en": "Day and night he had to be here. The fires are our drawing.",
+        "bn": "দিনরাত তাঁকে এখানে থাকতে হত। আগুনগুলো আমাদের আঁকা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "In the Treta yuga there was a king named Harishchandra, known for keeping his word. The sage Vishvamitra asked him for everything he had, and he gave it: his whole kingdom. But one fee was still owed.",
+      "With his wife and small son he walked to Kashi. The city belongs to Shiva, he thought, and to no king. To pay the fee he sold his wife, and the boy went with her. At last he sold himself, to a man who kept the burning ground. That work was held to be the lowest of all.",
+      "One night a woman came with a dead child in her arms. He did not know her, and she did not know him, so changed were they both. When they understood, they wanted to die with their son. Even then he would do nothing without his master’s leave.",
+      "Then the gods came. Indra let nectar and flowers fall from the sky, and the boy rose. Dharma told him: I was your master. And when heaven was offered to him, Harishchandra would not go without the people of his city."
+    ],
+    "bn": [
+      "ত্রেতা যুগে হরিশ্চন্দ্র নামে এক রাজা ছিলেন। সবাই জানত, তিনি কথা রাখেন। ঋষি বিশ্বামিত্র তাঁর সব চাইলেন, আর তিনি দিয়ে দিলেন, গোটা রাজ্যটাই। তবু একটা দক্ষিণা বাকি রইল।",
+      "স্ত্রী আর ছোট ছেলেকে নিয়ে হেঁটে এলেন কাশীতে। ভাবলেন, এ শহর শিবের, কোনও রাজার নয়। দক্ষিণা মেটাতে স্ত্রীকে বেচলেন, ছেলেটিও গেল মায়ের সঙ্গে। শেষে বেচলেন নিজেকে, এক শ্মশানরক্ষকের কাছে। সে কাজকে তখন সবচেয়ে নিচু কাজ ধরা হত।",
+      "এক রাতে মৃত ছেলে কোলে এক মহিলা এলেন। দুজনের চেহারা এতই বদলে গেছে যে কেউ কাউকে চিনলেন না। যখন চিনলেন, তখন ছেলের সঙ্গে নিজেরাও মরতে চাইলেন। তবু মনিবের অনুমতি ছাড়া রাজা কিছু করতে রাজি নন।",
+      "তখন দেবতারা এলেন। ইন্দ্র আকাশ থেকে অমৃত আর ফুল ঝরালেন, ছেলেটি উঠে দাঁড়াল। ধর্ম বললেন, আমিই ছিলাম তোমার মনিব। আর স্বর্গে যাওয়ার ডাক পেয়েও হরিশ্চন্দ্র নিজের প্রজাদের ছাড়া যেতে চাইলেন না।"
+    ]
+  },
+  "withoutHer": "The dead of Kashi are burned on her bank and given to her. His burning ground is shown there to this day. The chapter itself does not name her.",
+  "place": {
+    "world": "earth",
+    "lat": 25.31,
+    "lon": 83.01
+  },
+  "time": {
+    "stretch": "before-kali"
+  },
+  "people": [
+    "harishchandra",
+    "shaivya",
+    "rohitasya",
+    "vishvamitra",
+    "dharma",
+    "indra"
+  ],
+  "claims": [
+    {
+      "kind": "shastra",
+      "verse": "हरिश्चन्द्रेति राजर्षिरासीत् त्रेतायुगे पुरा ।\nधर्मात्मा पृथिवीपालः प्रोल्लसत्कीर्तिरुत्तमः ॥ १ ॥",
+      "says": {
+        "en": "In the Treta age there once was a royal sage named Harishchandra, a keeper of dharma, whose fame shone.",
+        "bn": "ত্রেতা যুগে হরিশ্চন্দ্র নামে এক রাজর্ষি ছিলেন, ধর্মাত্মা, উজ্জ্বল তাঁর কীর্তি।"
+      },
+      "source": {
+        "id": "markandeya-1851",
+        "ref": {
+          "en": "Markandeya Purana 7.1, numbered as in K. M. Banerjea’s edition, Calcutta 1851",
+          "bn": "মার্কণ্ডেয় পুরাণ ৭.১, কে. এম. ব্যানার্জির সংস্করণের (কলকাতা ১৮৫১) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/dli.bengal.10689.6716/page/n86"
+      }
+    },
+    {
+      "kind": "shastra",
+      "verse": "स गत्वा वसुधापालो दिव्यां वाराणसीं पुरीम् ।\nनैषा मनुष्यभोग्येति शूलपाणेः परिग्रहः ॥ ४ ॥",
+      "says": {
+        "en": "The king went to the heavenly city of Varanasi. It is not for men to own, he thought: it is held by him who bears the trident.",
+        "bn": "রাজা গেলেন দিব্য পুরী বারাণসীতে। ভাবলেন, এ মানুষের ভোগের নয়, এ শূলপাণির।"
+      },
+      "source": {
+        "id": "markandeya-1851",
+        "ref": {
+          "en": "Markandeya Purana 8.4, in the same edition",
+          "bn": "মার্কণ্ডেয় পুরাণ ৮.৪, একই সংস্করণ"
+        },
+        "url": "https://archive.org/details/dli.bengal.10689.6716/page/n101"
+      }
+    },
+    {
+      "kind": "shastra",
+      "says": {
+        "en": "The queen herself says: give me away for money, and pay the fee.",
+        "bn": "রানি নিজেই বলেন: টাকার বদলে আমাকে দিয়ে দাও, দক্ষিণা মেটাও।"
+      },
+      "source": {
+        "id": "markandeya-1904",
+        "ref": {
+          "en": "Markandeya Purana 8.24, numbered as in F. E. Pargiter’s translation, Calcutta 1904",
+          "bn": "মার্কণ্ডেয় পুরাণ ৮.২৪, এফ. ই. পার্জিটারের অনুবাদের (কলকাতা ১৯০৪) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.188841/page/n79"
+      }
+    },
+    {
+      "kind": "shastra",
+      "says": {
+        "en": "He serves the keeper of the burning ground in the south of the city, day and night, and gathers the clothes of the dead.",
+        "bn": "শহরের দক্ষিণে শ্মশানরক্ষকের কাজ করেন তিনি, দিনরাত, আর মৃতদের কাপড় কুড়োন।"
+      },
+      "source": {
+        "id": "markandeya-1904",
+        "ref": {
+          "en": "Markandeya Purana 8.103 to 8.114, numbered as in F. E. Pargiter’s translation, Calcutta 1904",
+          "bn": "মার্কণ্ডেয় পুরাণ ৮.১০৩ থেকে ৮.১১৪, এফ. ই. পার্জিটারের অনুবাদের (কলকাতা ১৯০৪) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.188841/page/n85"
+      }
+    },
+    {
+      "kind": "shastra",
+      "says": {
+        "en": "The queen comes with their son, whom a snake has bitten. Neither knows the other.",
+        "bn": "সাপে কাটা ছেলেকে নিয়ে রানি আসেন। কেউ কাউকে চেনেন না।"
+      },
+      "source": {
+        "id": "markandeya-1904",
+        "ref": {
+          "en": "Markandeya Purana 8.171 to 8.183, in the same translation",
+          "bn": "মার্কণ্ডেয় পুরাণ ৮.১৭১ থেকে ৮.১৮৩, একই অনুবাদ"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.188841/page/n90"
+      }
+    },
+    {
+      "kind": "shastra",
+      "says": {
+        "en": "Indra pours down nectar and flowers, the son stands up, and Dharma says that he himself had been the keeper of the ground.",
+        "bn": "ইন্দ্র অমৃত আর ফুল ঝরান, ছেলে উঠে দাঁড়ায়, আর ধর্ম বলেন, শ্মশানরক্ষক সেজেছিলেন তিনিই।"
+      },
+      "source": {
+        "id": "markandeya-1904",
+        "ref": {
+          "en": "Markandeya Purana 8.237 to 8.247, in the same translation",
+          "bn": "মার্কণ্ডেয় পুরাণ ৮.২৩৭ থেকে ৮.২৪৭, একই অনুবাদ"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.188841/page/n95"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "One of the two burning ghats of Varanasi is called after him, and he is said to have worked there.",
+        "bn": "বারাণসীর দুটো শ্মশানঘাটের একটার নাম তাঁর নামে। বলা হয়, তিনি সেখানেই কাজ করতেন।"
+      },
+      "source": {
+        "id": "incredible-harishchandra",
+        "ref": {
+          "en": "Ministry of Tourism, Government of India, Incredible India, “Harish Chandra Ghat”",
+          "bn": "পর্যটন মন্ত্রক, ভারত সরকার, ইনক্রেডিবল ইন্ডিয়া, “Harish Chandra Ghat”"
+        },
+        "url": "https://prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/varanasi/harish-chandra-ghat.html"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Where the burning ground of the story lay. The book says only: in the south of the city. That it was by the river, and at the ghat of his name, is tradition. Other books tell his life in other ways.",
+    "bn": "গল্পের শ্মশানটা ঠিক কোথায় ছিল। বইয়ে আছে শুধু, শহরের দক্ষিণে। নদীর ধারে, তাঁর নামের ঘাটটাতেই, এ কথা লোকপরম্পরা। অন্য বইয়ে তাঁর জীবন অন্যভাবেও বলা আছে।"
+  },
+  "ours": {
+    "en": "How they look, the cloth over the boy, and that Dharma and Indra come with one more of the gods: the book speaks of many. The river behind them is ours too, for the chapter does not name her.",
+    "bn": "সবার চেহারা, ছেলেটির গায়ের কাপড়, আর ধর্ম ও ইন্দ্রের সঙ্গে আর একজন মাত্র দেবতা: বইয়ে আছে অনেকের কথা। পিছনের নদীটাও আমাদের আঁকা, কারণ অধ্যায়টায় তাঁর নাম নেই।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Treta yuga",
+      "bn": "ত্রেতা যুগ"
+    },
+    "when": {
+      "en": "King Harishchandra",
+      "bn": "রাজা হরিশ্চন্দ্র"
+    },
+    "go": {
+      "en": "To the Treta yuga, to a king who would not break his word.",
+      "bn": "চলুন ত্রেতা যুগে, এমন এক রাজার কাছে যিনি কথা ভাঙেননি।"
+    }
+  }
+}

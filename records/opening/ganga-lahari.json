@@ -1,0 +1,213 @@
+{
+  "id": "ganga-lahari",
+  "kind": "event",
+  "at": 589,
+  "from": 577.1,
+  "said": [
+    587.8,
+    592.4
+  ],
+  "name": {
+    "en": "The poet for whom she climbed",
+    "bn": "যে কবির জন্য তিনি উঠে এলেন"
+  },
+  "line": {
+    "en": "He sings to Ganga as a child to its mother. With each verse she climbs one step.",
+    "bn": "মায়ের কাছে শিশু যেমন, তেমনি তিনি গঙ্গাকে গান শোনান। প্রতি শ্লোকে জল ওঠে এক ধাপ।"
+  },
+  "lines": [
+    {
+      "said": [
+        578.8,
+        583
+      ],
+      "line": {
+        "en": "Kali yuga, about 350 years ago. High on the steps sit the poet Jagannatha and Lavangi.",
+        "bn": "কলি যুগ, প্রায় ৩৫০ বছর আগে। ঘাটের উঁচু ধাপে বসে কবি জগন্নাথ আর লবঙ্গী।"
+      }
+    },
+    {
+      "said": [
+        583.4,
+        587.4
+      ],
+      "line": {
+        "en": "She is Muslim, he is a Brahman. For their marriage he has been cast out.",
+        "bn": "লবঙ্গী মুসলমান, জগন্নাথ ব্রাহ্মণ। বিয়ে করেছেন বলে তাঁকে সমাজের বাইরে করা হয়েছে।"
+      }
+    },
+    {
+      "said": [
+        592.8,
+        597
+      ],
+      "line": {
+        "en": "So people tell it: with the last verse she came to them, and took them both.",
+        "bn": "লোকে এমনই বলে: শেষ শ্লোকে তিনি কাছে এলেন, আর দুজনকেই কোলে নিলেন।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "poet",
+      "kind": "history",
+      "name": {
+        "en": "Jagannatha",
+        "bn": "জগন্নাথ"
+      },
+      "says": {
+        "en": "A poet of Shah Jahan’s court. They called him Panditaraja, king of scholars.",
+        "bn": "শাহজাহানের সভার কবি। লোকে বলত পণ্ডিতরাজ।"
+      }
+    },
+    {
+      "id": "lavangi",
+      "kind": "tradition",
+      "name": {
+        "en": "Lavangi",
+        "bn": "লবঙ্গী"
+      },
+      "says": {
+        "en": "The tale gives her this name. No document that we read speaks of her.",
+        "bn": "গল্পে তাঁর এই নাম। আমাদের পড়া কোনও দলিলে তাঁর কথা নেই।"
+      }
+    },
+    {
+      "id": "water",
+      "kind": "tradition",
+      "name": {
+        "en": "She climbs",
+        "bn": "জল উঠছে"
+      },
+      "says": {
+        "en": "There were 52 steps, people say, and 52 verses. We drew fewer steps.",
+        "bn": "লোকে বলে, সিঁড়ি ছিল ৫২টা, শ্লোকও ৫২টা। আমরা কম ধাপ এঁকেছি।"
+      }
+    },
+    {
+      "id": "ganga",
+      "name": {
+        "en": "Ganga",
+        "bn": "গঙ্গা"
+      },
+      "says": {
+        "en": "In the tale it is the water that comes. That she stands up in it is our drawing.",
+        "bn": "গল্পে আসে শুধু জল। জলের মধ্যে তাঁর উঠে দাঁড়ানোটা আমাদের আঁকা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Jagannatha was among the great Sanskrit poets of his time, and lived at the court of the emperor Shah Jahan. He wrote the Ganga Lahari, the Waves of Ganga, and it is still printed and read today.",
+      "People tell that he loved a Muslim woman, Lavangi, and married her, and that the pandits of Kashi cast him out. The two sat down above the river, and he sang his verses to her. With each verse the water rose one step. At the last she reached them, and took them both. Those who had driven him away stood there and were ashamed.",
+      "That is how the story goes. Others write that he grew old at Mathura and died there in 1674. The poem is real, and what it asks for is this: I have come to you as a child to its mother. Do what is right."
+    ],
+    "bn": [
+      "জগন্নাথ ছিলেন তাঁর কালের বড় সংস্কৃত কবিদের একজন, থাকতেন সম্রাট শাহজাহানের সভায়। গঙ্গাকে নিয়ে লিখেছিলেন গঙ্গালহরী। আজও তা ছাপা হয়, পড়া হয়।",
+      "লোকে বলে, তিনি ভালোবেসে বিয়ে করেছিলেন লবঙ্গী নামে এক মুসলমান মেয়েকে, আর কাশীর পণ্ডিতেরা তাঁকে সমাজের বাইরে করে দেন। দুজনে গিয়ে বসলেন নদীর উপরের ধাপে। তিনি গঙ্গাকে শ্লোক শোনাতে লাগলেন। প্রতি শ্লোকে জল উঠল এক ধাপ। শেষ শ্লোকে জল এসে ছুঁল তাঁদের, আর দুজনকেই কোলে নিল। যারা তাড়িয়ে দিয়েছিল, তারা দাঁড়িয়ে লজ্জা পেল।",
+      "এটা গল্প। অন্যেরা লিখেছেন, তিনি বুড়ো বয়সে মথুরায় থাকতেন, সেখানেই মারা যান ১৬৭৪ সালে। কবিতাটা কিন্তু সত্যি আছে। তাতে তিনি চান শুধু এইটুকু: মায়ের কাছে শিশুর মতো এসেছি তোমার কাছে। যা উচিত, তাই করো।"
+    ]
+  },
+  "withoutHer": "The poem is spoken to her, and in the tale it is she who answers.",
+  "place": {
+    "world": "earth",
+    "lat": 25.31,
+    "lon": 83.01
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1660",
+    "sure": "about"
+  },
+  "people": [
+    "jagannatha",
+    "lavangi",
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "Driven out for marrying a Muslim woman, Lavangi, he sat on a ghat of 52 steps. With each verse the water climbed one, and it took them both. The editor calls it a legend.",
+        "bn": "মুসলমান মেয়ে লবঙ্গীকে বিয়ে করায় তাঁকে তাড়ানো হয়। ৫২ ধাপের এক ঘাটে তিনি বসেন। প্রতি শ্লোকে জল এক ধাপ ওঠে, শেষে দুজনকেই নেয়। সম্পাদক নিজেই একে কিংবদন্তি বলেছেন।"
+      },
+      "source": {
+        "id": "ganga-lahari-1956",
+        "ref": {
+          "en": "Ganga Lahari, edited in Marathi by L. G. Vinze, Bombay 1956, pages 3 and 4",
+          "bn": "গঙ্গালহরী, সম্পাদনা এল. জি. ভিঞ্জে (মারাঠি), মুম্বই ১৯৫৬, পৃষ্ঠা ৩ ও ৪"
+        },
+        "url": "https://archive.org/details/GangalahariOfJagannathWithMarathiTranslationsByVamanPanditAndLGVinze/page/n3"
+      }
+    },
+    {
+      "kind": "history",
+      "verse": "अनाथः स्नेहार्द्रां विगलितगतिः पुण्यगतिदां\nपतन् विश्वोद्धर्त्रीं गदविगलितः सिद्धभिषजम् ।\nसुधासिन्धुं तृष्णाकुलितहृदयो मातरमयं\nशिशुः संप्राप्तस्त्वामहमिह विदध्याः समुचितम् ॥ २४ ॥",
+      "says": {
+        "en": "The poem itself: without anyone, I come to you who are full of love. Sick, to the healer. Thirsty, to the sea of nectar. I am a child that has come to its mother: do what is right.",
+        "bn": "কবিতাতেই আছে: আমি অনাথ, এসেছি স্নেহময়ীর কাছে। রোগী এসেছি বৈদ্যের কাছে। তৃষ্ণার্ত এসেছি অমৃতের সাগরে। আমি শিশু, মায়ের কাছে এসেছি, যা উচিত তাই করো।"
+      },
+      "source": {
+        "id": "ganga-lahari-1956",
+        "ref": {
+          "en": "Jagannatha, Ganga Lahari, verse 24, numbered as in the same edition, page 24",
+          "bn": "জগন্নাথ, গঙ্গালহরী, শ্লোক ২৪, একই সংস্করণের ক্রম অনুযায়ী, পৃষ্ঠা ২৪"
+        },
+        "url": "https://archive.org/details/GangalahariOfJagannathWithMarathiTranslationsByVamanPanditAndLGVinze/page/n42"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "He studied at Banares, was received at the court of Shah Jahan, and had prince Dara as his patron.",
+        "bn": "তিনি বেনারসে পড়েছেন, শাহজাহানের সভায় আদর পেয়েছেন, আর যুবরাজ দারা ছিলেন তাঁর পৃষ্ঠপোষক।"
+      },
+      "source": {
+        "id": "krishnamachariar-1937",
+        "ref": {
+          "en": "M. Krishnamachariar, History of Classical Sanskrit Literature, 1937, page 353",
+          "bn": "এম. কৃষ্ণমাচারিয়ার, History of Classical Sanskrit Literature, ১৯৩৭, পৃষ্ঠা ৩৫৩"
+        },
+        "url": "https://archive.org/details/HistoryOfClassicalSanskritLiterature-MKrishnamachariar/page/n502"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "He spent the rest of his life at Mathura and died there in 1674. A note adds another telling: after Dara was killed in 1659 he went to Benares, praised Ganga in song, and he and Lavangi gave up their lives in her.",
+        "bn": "বাকি জীবন কাটান মথুরায়, মারা যান ১৬৭৪ সালে। টীকায় আছে আরেক কথা: ১৬৫৯ সালে দারা খুন হওয়ার পর তিনি বেনারসে যান, গঙ্গার স্তব গান, আর লবঙ্গীর সঙ্গে তাঁর জলে প্রাণ দেন।"
+      },
+      "source": {
+        "id": "krishnamachariar-1937",
+        "ref": {
+          "en": "M. Krishnamachariar, History of Classical Sanskrit Literature, 1937, page 354",
+          "bn": "এম. কৃষ্ণমাচারিয়ার, History of Classical Sanskrit Literature, ১৯৩৭, পৃষ্ঠা ৩৫৪"
+        },
+        "url": "https://archive.org/details/HistoryOfClassicalSanskritLiterature-MKrishnamachariar/page/n503"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Whether Lavangi lived, and how he died. The books do not agree on that, nor on the ghat. We tell it as a story of her mercy. Nobody should go into the river to die.",
+    "bn": "লবঙ্গী সত্যিই ছিলেন কি না, আর জগন্নাথ কীভাবে মারা যান। এ নিয়ে বইয়ে বইয়ে মিল নেই, কোন ঘাট তা নিয়েও না। আমরা একে বলি তাঁর করুণার গল্প হিসেবে। মরবে বলে কেউ যেন নদীতে না নামে।"
+  },
+  "ours": {
+    "en": "The gate, the houses, the Moon, their faces, and Ganga standing in her water behind them.",
+    "bn": "তোরণ, বাড়িঘর, চাঁদ, দুজনের চেহারা, আর তাঁদের পিছনে জলের মধ্যে গঙ্গার দাঁড়ানো, সব আমাদের আঁকা।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "about 350 years ago",
+      "bn": "প্রায় ৩৫০ বছর আগে"
+    },
+    "go": {
+      "en": "To Kali yuga, about 350 years ago, to a poet whom nobody wanted.",
+      "bn": "চলুন কলি যুগে, প্রায় ৩৫০ বছর আগে, এক কবির কাছে যাঁকে কেউ চায়নি।"
+    }
+  }
+}

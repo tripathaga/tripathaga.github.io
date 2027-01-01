@@ -1,0 +1,209 @@
+{
+  "id": "kashi",
+  "kind": "place",
+  "at": 519,
+  "from": 507.2,
+  "said": [
+    513.6,
+    518.8
+  ],
+  "name": {
+    "en": "Kashi",
+    "bn": "কাশী"
+  },
+  "line": {
+    "en": "Here she turns round and flows north, back towards the mountains.",
+    "bn": "এখানে এসে তিনি ঘুরে যান। বয়ে চলেন উত্তরে, আবার পাহাড়ের দিকে।"
+  },
+  "lines": [
+    {
+      "said": [
+        508.8,
+        513.2
+      ],
+      "line": {
+        "en": "Morning again, today. This is Kashi, also called Varanasi or Banaras.",
+        "bn": "আবার সকাল, আজকের দিন। এ হল কাশী, আরেক নাম বারাণসী বা বেনারস।"
+      }
+    },
+    {
+      "said": [
+        519.2,
+        523.6
+      ],
+      "line": {
+        "en": "All along her left bank, steps go down to her. They are called ghats.",
+        "bn": "তাঁর বাঁ পাড় জুড়ে ধাপে ধাপে সিঁড়ি নেমেছে জলে। একে বলে ঘাট।"
+      }
+    },
+    {
+      "said": [
+        524.2,
+        528.6
+      ],
+      "line": {
+        "en": "Shiva’s city stood here first, says an old book. Then Bhagiratha led her to it.",
+        "bn": "পুরনো পুঁথি বলে, আগে থেকেই এখানে শিবের পুরী। পরে ভগীরথ তাঁকে নিয়ে এলেন।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "ghats",
+      "kind": "history",
+      "name": {
+        "en": "The ghats",
+        "bn": "ঘাট"
+      },
+      "says": {
+        "en": "Houses, temples and palaces on a high bank, for about six kilometres.",
+        "bn": "উঁচু পাড়ে বাড়ি, মন্দির আর প্রাসাদ, প্রায় ছয় কিলোমিটার জুড়ে।"
+      }
+    },
+    {
+      "id": "bathers",
+      "name": {
+        "en": "At the water",
+        "bn": "জলের ধারে"
+      },
+      "says": {
+        "en": "They have come down to bathe while the Sun rises across the river. We drew them.",
+        "bn": "ওপারে সূর্য উঠছে, এঁরা নেমে এসেছেন স্নান করতে। ছবিটা আমাদের আঁকা।"
+      }
+    },
+    {
+      "id": "parasol",
+      "name": {
+        "en": "A palm-leaf parasol",
+        "bn": "তালপাতার ছাতা"
+      },
+      "says": {
+        "en": "Under these the priests of the ghats sit. This is our drawing.",
+        "bn": "এর তলায় বসেন ঘাটের পুরোহিতেরা। এটা আমাদের আঁকা।"
+      }
+    },
+    {
+      "id": "boats",
+      "name": {
+        "en": "Boats",
+        "bn": "নৌকো"
+      },
+      "says": {
+        "en": "From the water the curve shows all the ghats at once. We drew the boats.",
+        "bn": "জল থেকে তাকালে এই বাঁকে সব ঘাট একসঙ্গে দেখা যায়। নৌকোগুলো আমাদের আঁকা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "For most of her way across the plain she flows to the east. At Kashi she bends and goes north. People hold this dear: here she looks back to where she came from.",
+      "The left bank is a high ridge of hard ground, so the city could stand close to the water. The right bank is low sand, and almost nobody has built there. That is why the whole city faces the rising Sun.",
+      "The Kashi Khanda, an old book about this city, says that Shiva’s garden of joy was here before her. Vishnu had his pool in it. Then Bhagiratha came, and led Ganga to that very place. Holy as it was, it became holier still."
+    ],
+    "bn": [
+      "সমতলের বেশির ভাগ পথ তিনি বয়ে চলেন পুবে। কাশীতে এসে বাঁক নিয়ে যান উত্তরে। মানুষের কাছে এ বড় আদরের কথা: এখানে তিনি ফিরে তাকান যেখান থেকে এসেছেন সেদিকে।",
+      "বাঁ পাড়টা শক্ত মাটির উঁচু ঢিবি, তাই শহর দাঁড়াতে পেরেছে একেবারে জলের ধারে। ডান পাড় নিচু বালির চর, সেখানে প্রায় কেউ ঘর বাঁধেনি। তাই গোটা শহরটা তাকিয়ে আছে উঠতি সূর্যের দিকে।",
+      "এই শহর নিয়ে লেখা পুরনো পুঁথি কাশীখণ্ড বলে, তাঁর আসার আগে থেকেই এখানে ছিল শিবের আনন্দকানন। তার মধ্যে ছিল বিষ্ণুর পুষ্করিণী। তারপর ভগীরথ গঙ্গাকে নিয়ে এলেন ঠিক সেইখানে। পবিত্র জায়গা আরও পবিত্র হল।"
+    ]
+  },
+  "withoutHer": "The steps, and the city’s whole face, are turned to her.",
+  "place": {
+    "world": "earth",
+    "lat": 25.31,
+    "lon": 83.01
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "ganga",
+    "shiva",
+    "bhagiratha"
+  ],
+  "claims": [
+    {
+      "kind": "shastra",
+      "says": {
+        "en": "Bhagiratha brought her who goes by three paths, and led her to where Manikarnika is: to Shiva’s garden of joy, where Vishnu’s pool already was.",
+        "bn": "যিনি তিন পথে চলেন, ভগীরথ তাঁকে নিয়ে এলেন সেইখানে যেখানে মণিকর্ণিকা: শিবের আনন্দকাননে, যেখানে আগে থেকেই ছিল বিষ্ণুর পুষ্করিণী।"
+      },
+      "source": {
+        "id": "kashi-khanda-tripathi",
+        "ref": {
+          "en": "Skanda Purana, Kashi Khanda 30.1 to 30.5, read in the Hindi translation of Narayanpati Tripathi and numbered as there",
+          "bn": "স্কন্দপুরাণ, কাশীখণ্ড ৩০.১ থেকে ৩০.৫, নারায়ণপতি ত্রিপাঠীর হিন্দি অনুবাদে পড়া, ক্রম সেই বই অনুযায়ী"
+        },
+        "url": "https://archive.org/details/rfLV_kashi-khanda-trans.-by-tripathi-narayan-pati-sharma-shri-venkateshvar-press-bombay/page/n322"
+      }
+    },
+    {
+      "kind": "shastra",
+      "says": {
+        "en": "Since Ganga came to Manikarnika, the place is hard to reach even for the gods. There she is called the one who flows north.",
+        "bn": "গঙ্গা মণিকর্ণিকায় আসার পর থেকে এ জায়গা দেবতাদেরও দুর্লভ। সেখানে তাঁকে বলা হয়েছে উত্তরবাহিনী।"
+      },
+      "source": {
+        "id": "kashi-khanda-tripathi",
+        "ref": {
+          "en": "Skanda Purana, Kashi Khanda 30.9 to 30.16, read in the same translation",
+          "bn": "স্কন্দপুরাণ, কাশীখণ্ড ৩০.৯ থেকে ৩০.১৬, একই অনুবাদে পড়া"
+        },
+        "url": "https://archive.org/details/rfLV_kashi-khanda-trans.-by-tripathi-narayan-pati-sharma-shri-venkateshvar-press-bombay/page/n323"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The river turns to the north here. On the left bank stand houses, palaces and temples on a high ridge, and across from them lies a wide stretch of sand.",
+        "bn": "নদী এখানে উত্তরে ঘোরে। বাঁ পাড়ে উঁচু ঢিবির উপর বাড়ি, প্রাসাদ আর মন্দির, আর ওপারে চওড়া বালির চর।"
+      },
+      "source": {
+        "id": "benares-1909",
+        "ref": {
+          "en": "Benares: a Gazetteer, 1909, page 5",
+          "bn": "বেনারস গেজেটিয়ার, ১৯০৯, পৃষ্ঠা ৫"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.47993/page/n15"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "Because of the curve the eye takes in all the ghats at once. The best view is at dawn.",
+        "bn": "বাঁক থাকায় এক নজরে সব ঘাট দেখা যায়। সবচেয়ে সুন্দর দেখায় ভোরে।"
+      },
+      "source": {
+        "id": "benares-1909",
+        "ref": {
+          "en": "Benares: a Gazetteer, 1909, page 238",
+          "bn": "বেনারস গেজেটিয়ার, ১৯০৯, পৃষ্ঠা ২৩৮"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.47993/page/n252"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The ghats stretch for about six kilometres. The district’s page counts 88 of them.",
+        "bn": "ঘাটের সারি প্রায় ছয় কিলোমিটার লম্বা। জেলার পাতায় ঘাটের সংখ্যা ৮৮।"
+      },
+      "source": {
+        "id": "varanasi-places",
+        "ref": {
+          "en": "District Varanasi, Government of Uttar Pradesh, “Tourist Places”",
+          "bn": "বারাণসী জেলা, উত্তরপ্রদেশ সরকার, “Tourist Places”"
+        },
+        "url": "https://varanasi.nic.in/tourist-places/"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How old the city is. And how many ghats there are: the district counts 88, and the state radio 84. We have not yet told who built them, nor of the temples that were broken here and built again.",
+    "bn": "শহরটা ঠিক কত পুরনো। আর ঘাট কটা, তাও: জেলার হিসেবে ৮৮, আকাশবাণীর খবরে ৮৪। ঘাটগুলো কারা গড়েছিলেন, আর এখানে যে সব মন্দির ভাঙা হয়েছে ও আবার গড়া হয়েছে, সে কথা এখনও বলা হয়নি।"
+  },
+  "ours": {
+    "en": "The palaces, temples and houses are drawn after the kind that stand there, not one by one from life. So are the people, the boats and the birds.",
+    "bn": "প্রাসাদ, মন্দির আর বাড়ি আঁকা হয়েছে ওখানকার ধাঁচে, হুবহু একটা একটা করে নয়। মানুষ, নৌকো আর পাখিও আমাদের আঁকা।"
+  },
+  "media": []
+}
