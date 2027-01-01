@@ -185,7 +185,7 @@ test.describe('once', () => {
 
   test('silent until the bell is tapped, and the same bell silences it', async ({ page }) => {
     const asked: string[] = [];
-    page.on('request', (r) => asked.push(r.url()));
+    page.on('request', (r) => { if (['media', 'fetch', 'xhr'].includes(r.resourceType()) || /\.(mp3|ogg|m4a|wav|opus|webm)/.test(r.url())) asked.push(r.url()); });
     await page.addInitScript(() => {
       const made: AudioContext[] = [];
       Object.assign(window, { made });
@@ -195,13 +195,12 @@ test.describe('once', () => {
     await film(page, '/#she-follows');
     const bell = page.locator('#bell');
     expect(await states()).toEqual([]);
-    const before = asked.length;
     await bell.click();
     await expect(bell).toHaveAttribute('aria-pressed', 'true');
     await expect.poll(states).toEqual(['running']);
     await page.waitForTimeout(1500);
     // Every sound is made on the phone.
-    expect(asked.slice(before)).toEqual([]);
+    expect(asked).toEqual([]);
     await bell.click();
     await expect.poll(states).toEqual(['suspended']);
   });
