@@ -1,17 +1,20 @@
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
+import { LENGTH } from '../src/film/shots.ts';
 import { faults, skyOfDay } from '../src/records/check.ts';
-import type { Medium, TheRecord } from '../src/records/types.ts';
+import type { Medium, SceneRecord, TheRecord } from '../src/records/types.ts';
 
 const json = (file: string): unknown => JSON.parse(readFileSync(file, 'utf8'));
 const media = json('records/media.json') as Record<string, Medium>;
-const records = readdirSync('records').filter((f) => f !== 'media.json').map((f) => ({ f, r: json(`records/${f}`) as TheRecord }));
+const records = readdirSync('records').filter((f) => f.endsWith('.json') && f !== 'media.json').map((f) => ({ f, r: json(`records/${f}`) as TheRecord }));
+
+const scenes = readdirSync('records/opening').map((f) => ({ f, r: json(`records/opening/${f}`) as SceneRecord })).sort((a, b) => a.r.at - b.r.at);
 
 /** Rows of docs/SOURCES.md like: | `bhagavata-1940` | ... | Verified ... | */
 const verified = new Set([...readFileSync('docs/SOURCES.md', 'utf8').matchAll(/^\| `([a-z0-9-]+)` \|.*\| \**Verified\b.*\|$/gm)].map((m) => m[1]!));
 
 describe('records', () => {
-  it.each(records)('$f is whole, in both languages, with Verified sources', ({ f, r }) => {
+  it.each([...records, ...scenes])('$f is whole, in both languages, with Verified sources', ({ f, r }) => {
     expect(faults(r, verified, media)).toEqual([]);
     expect(f).toBe(`${r.id}.json`);
   });
@@ -20,6 +23,16 @@ describe('records', () => {
     const kms = records.map(({ r }) => r.km).sort((a, b) => a - b);
     expect(new Set(kms).size).toBe(kms.length);
     for (const km of [kms[0], kms.at(-1)]) expect(records.find(({ r }) => r.km === km)!.r.kind).toBe('place');
+  });
+
+  it('the moments of the film follow one another', () => {
+    expect(scenes[0]!.r).toMatchObject({ at: 0, from: 0 });
+    scenes.forEach(({ r }, i) => {
+      const next = scenes[i + 1]?.r.from ?? LENGTH;
+      expect(r.at).toBeGreaterThanOrEqual(r.from);
+      expect(r.at).toBeLessThan(next);
+      if (r.said) { expect(r.said[0]).toBeGreaterThanOrEqual(r.from); expect(r.said[1]).toBeGreaterThan(r.said[0] + 3); expect(r.said[1]).toBeLessThanOrEqual(next); }
+    });
   });
 
   it('place km agree with the river file', () => {
@@ -36,7 +49,7 @@ describe('records', () => {
     }
   });
 
-  it('no em dash in what the visitor reads', () => { for (const { r } of records) expect(JSON.stringify(r)).not.toContain('—'); });
+  it('no em dash in what the visitor reads', () => { for (const { r } of [...records, ...scenes]) expect(JSON.stringify(r)).not.toContain('—'); });
 });
 
 describe('the record check', () => {

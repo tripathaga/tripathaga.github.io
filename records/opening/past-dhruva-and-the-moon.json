@@ -1,0 +1,81 @@
+{
+  "id": "past-dhruva-and-the-moon",
+  "kind": "event",
+  "at": 18.5,
+  "from": 13.6,
+  "name": {
+    "en": "Past Dhruva and the Moon",
+    "bn": "ধ্রুব আর চাঁদ পেরিয়ে"
+  },
+  "line": {
+    "en": "She falls through heaven.",
+    "bn": "স্বর্গের ভিতর দিয়ে গঙ্গা নামছেন।"
+  },
+  "story": {
+    "en": [
+      "First she comes to Dhruva, who stands still at the top of the sky. He takes her on his head, every day, with tears in his eyes.",
+      "Then the seven rishis, the seven stars you see, carry her in their matted hair. They hold that there is nothing greater to be won by penance than this.",
+      "From there she comes down the road where the gods’ chariots crowd in their thousands, floods the Moon, and falls on the city of Brahma."
+    ],
+    "bn": [
+      "প্রথমে তিনি আসেন ধ্রুবর কাছে, আকাশের মাথায় যিনি স্থির। ধ্রুব রোজ তাঁকে মাথায় নেন, চোখে জল নিয়ে।",
+      "তারপর সপ্তর্ষি, ওই যে সাতটি তারা, তাঁরা জটায় গঙ্গাকে বয়ে নিয়ে যান। তাঁরা মনে করেন, তপস্যা করে এর চেয়ে বড় কিছু পাওয়ার নেই।",
+      "সেখান থেকে দেবতাদের হাজার হাজার রথের ভিড়ের পথ দিয়ে নেমে, চাঁদকে ভাসিয়ে, তিনি গিয়ে পড়েন ব্রহ্মার পুরীতে।"
+    ]
+  },
+  "withoutHer": "It is her own way through the sky.",
+  "place": {
+    "world": "above"
+  },
+  "time": {
+    "stretch": "before-kali",
+    "after": "vamanas-toe"
+  },
+  "people": [
+    "ganga",
+    "dhruva",
+    "saptarshi"
+  ],
+  "claims": [
+    {
+      "kind": "shastra",
+      "says": {
+        "en": "Dhruva still bears her water on his head with the deepest devotion. After him the seven rishis, who know her power, carry her in their matted hair.",
+        "bn": "ধ্রুব আজও গভীর ভক্তিতে সেই জল মাথায় ধারণ করেন। তাঁর পরে সপ্তর্ষি, যাঁরা গঙ্গার মহিমা জানেন, জটায় তাঁকে বহন করেন।"
+      },
+      "source": {
+        "id": "bhagavata-1950",
+        "ref": {
+          "en": "Bhagavatam 5.17.2 and 5.17.3, numbered as in the Nirnaya Sagar Press edition, Bombay 1950",
+          "bn": "ভাগবত ৫.১৭.২ ও ৫.১৭.৩, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৯৫০) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/sidc-shrimad-bhagavata-mahapurana-shridhari-tika-shridh/page/n548"
+      }
+    },
+    {
+      "kind": "shastra",
+      "verse": "ततोऽनेकसहस्रकोटिविमानानीकसंकुलदेवयानेनावतरन्तीन्दुमण्डलमावार्य ब्रह्मसदने निपतति ॥ ४ ॥",
+      "says": {
+        "en": "Then she comes down by the way of the gods, crowded with thousands of crores of their chariots, floods the circle of the Moon, and falls on Brahma’s seat.",
+        "bn": "তারপর হাজার হাজার কোটি বিমানের ভিড়ে ভরা দেবতাদের পথ দিয়ে তিনি নামেন, চন্দ্রমণ্ডল ভাসিয়ে দেন, আর পড়েন ব্রহ্মার ধামে।"
+      },
+      "source": {
+        "id": "bhagavata-1950",
+        "ref": {
+          "en": "Bhagavatam 5.17.4, numbered as in the Nirnaya Sagar Press edition, Bombay 1950",
+          "bn": "ভাগবত ৫.১৭.৪, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৯৫০) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/sidc-shrimad-bhagavata-mahapurana-shridhari-tika-shridh/page/n549"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "The Bhagavatam goes on to say that from there she parts into four streams. The film leaves out Brahma’s city and the four streams.",
+    "bn": "ভাগবতে আছে, সেখান থেকে তিনি চার ধারায় ভাগ হন। ব্রহ্মার পুরী আর চার ধারা এই ছবিতে নেই।"
+  },
+  "ours": {
+    "en": "The seven stars have the shape they have in our sky, and point to Dhruva as they do there. How near the Moon comes, and the order you meet them in, are ours.",
+    "bn": "সাতটি তারা আকাশে যেমন, তেমনই সাজানো, আর সত্যিকারের মতোই ধ্রুবর দিকে দেখিয়ে দেয়। চাঁদ কতটা কাছে আসে আর কাকে কখন দেখবেন, সেটা আমাদের সাজানো।"
+  },
+  "media": []
+}

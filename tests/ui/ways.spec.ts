@@ -2,7 +2,7 @@ import { expect, test } from '@playwright/test';
 import { begin, place } from './open.ts';
 
 test('the Bengali page has no English left in it', async ({ page }) => {
-  await begin(page, '/bn/#at=209.4');
+  await begin(page, '/bn/river/#at=209.4');
   await page.locator('#here-name').click();
   await expect(page.locator('#card h2')).toHaveText('দেবপ্রয়াগ');
   const latin = () => page.evaluate(() => {
@@ -54,7 +54,7 @@ test('silent until tapped, and one button silences it', async ({ page }) => {
 
 test('without WebGL the list is the site', async ({ page }) => {
   await page.addInitScript(() => { HTMLCanvasElement.prototype.getContext = () => null; });
-  await page.goto('/');
+  await page.goto('/river/');
   await expect(page.locator('#menu .list button')).toHaveCount(5);
   await page.locator('#menu .list button').nth(1).click();
   await expect(page.locator('#card')).toContainText('Bhagiratha led the way');
@@ -62,14 +62,14 @@ test('without WebGL the list is the site', async ({ page }) => {
 
 test('when the land does not come, there is still something to read, and a way to try again', async ({ page }) => {
   await page.route('**/heights.bin', (r) => r.abort());
-  await page.goto('/');
+  await page.goto('/river/');
   await expect(page.getByRole('button', { name: 'Try again' })).toBeVisible();
   await expect(page.locator('#menu .list button')).toHaveCount(5);
 });
 
 test('with reduced motion she does not carry the visitor', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
-  await begin(page, '/#at=20');
+  await begin(page, '/river/#at=20');
   await page.mouse.move(150, 300);
   await page.mouse.down();
   for (let i = 1; i <= 8; i++) await page.mouse.move(150, 300 + 40 * i);
@@ -97,7 +97,7 @@ test('at rest it stops drawing after a while', async ({ page }) => {
 });
 
 test('the hidden page tells how smooth it is', async ({ page }) => {
-  await begin(page, '/#smooth');
+  await begin(page, '/river/#smooth');
   await page.locator('#view').focus();
   await page.keyboard.down('ArrowDown');
   await expect(page.locator('#smooth')).toContainText('%', { timeout: 60_000 });

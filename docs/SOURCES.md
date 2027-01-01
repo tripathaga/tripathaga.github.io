@@ -1,6 +1,6 @@
 # Sources
 
-Last updated 2026-12-29. **Only what stands under [On the site](#on-the-site) is cleared.** The rest is the state of the planning stage.
+Last updated 2027-01-01. **Only what stands under [On the site](#on-the-site) is cleared.** The rest is the state of the planning stage.
 
 | Status | Meaning |
 |---|---|
@@ -13,11 +13,13 @@ Before a record is published, each claim in it must be Verified. For Sanskrit th
 
 ## On the site
 
-A test reads this table. A record, picture or sound may use only an id that is marked Verified here. All were read on 2026-12-29.
+A test reads this table. A record, picture or sound may use only an id that is marked Verified here. All were read on 2026-12-29, except where another day is given.
 
 | Id | What it is, and what was read | Terms | Status |
 |---|---|---|---|
 | `bhagavata-1940` | Shrimad Bhagavata with Shridhara's commentary, Nirnaya Sagar Press, Bombay 1940, [Internet Archive](https://archive.org/details/shrimad-bhagavata-maha-purana-bhavartha-dipika-by-shridhar-swami-by-vyasa-edited). Page images n863 (9.9.1 to 9.9.11) and n548 (5.17.3 to 5.17.11) | The verses are old. Our own words for the meaning | Verified on the page image |
+| `bhagavata-1950` | Shrimad Bhagavata with Shridhara's commentary, edited by Narayan Ram Acharya, Nirnaya Sagar Press, Bombay 1950, [Internet Archive](https://archive.org/details/sidc-shrimad-bhagavata-mahapurana-shridhari-tika-shridh). Read on 2027-01-01: page images n548 (5.17.1 and 5.17.2, and the start of 5.17.3), n549 (5.17.3 to 5.17.8), n821 (8.20.34, the third step) and n822 (8.21.4). The year is from the item's own data | The verses are old, the scan is marked CC0. Our own words for the meaning | Verified on the page image |
+| `ramayana-1888` | Valmiki Ramayana with the Tilaka commentary, edited by Kashinath Pandurang Parab, Nirnaya Sagar Press, Bombay 1888, volume 1, [Internet Archive](https://archive.org/details/tbad-ramayana-purva-khanda-part-1-tilaka-rama-valmiki-k). Read on 2027-01-01: page images n123 (Bala Kanda 42.5 to 42.16), n124 (42.24 to 43.11), n125 (43.13 to 43.31) and n126 (43.32 to 44.6, where Brahma speaks to Bhagiratha) | Published in 1888, long out of copyright. Our own words for the meaning | Verified on the page image |
 | `hodgson-1822` | J. A. Hodgson, survey of the heads of the Ganges and Jumna, Asiatic Researches XIV, Calcutta 1822, [pages 117 and 118](https://archive.org/details/asiaticresearche141822cal/page/n124). The year 1817 is from the scanned text of the same article | Author and book long out of copyright | Verified on the page image |
 | `garhwal-1910` | British Garhwal: a Gazetteer, 1910, pages 147, 214, 215 and 216, [Internet Archive](https://archive.org/details/in.ernet.dli.2015.48008/page/n224) | Published 1910 by the government. Two short phrases quoted | Verified on the page image |
 | `cautley-1860` | P. T. Cautley, Report on the Ganges Canal Works, volume I, London 1860, [page 124](https://archive.org/details/india.history.resource.41564/page/n143) | Author died in 1871 | Verified on the page image |
@@ -37,7 +39,7 @@ Looked for and not found: a promise of a gap for her, in the scanned text of all
 
 | Claim | Source | Status |
 |---|---|---|
-| Tripathaga is her name, because she purifies (or fills) three paths | Bala Kanda 44.6: *gaṃgā tripathagā nāma divyā bhāgīrathī iti ca / trīn patho bhāvayanti iti tasmat tripathagā smṛtā* ([e-text](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga44/balaroman44.htm)) | Read online |
+| Tripathaga is her name, because she purifies (or fills) three paths | Bala Kanda 44.6: *gaṃgā tripathagā nāma divyā bhāgīrathī iti ca / trīn patho bhāvayanti iti tasmat tripathagā smṛtā* ([e-text](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga44/balaroman44.htm)) | Verified on the page image, `ramayana-1888` |
 | Sita calls her Tripathaga while crossing | Ayodhya Kanda 52.86 ([e-text](https://sanskritdocuments.org/sites/valmikiramayan/ayodhya/sarga52/ayodhyaroman52.htm)) | Read online |
 
 The verse says "three paths". Which three is told by the story around it: heaven, earth and the netherworld. The verb *bhāvayantī* is translated in more than one way, so the card must not lean on "purifies" alone.

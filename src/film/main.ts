@@ -1,0 +1,213 @@
+import { scenes } from 'virtual:opening';
+import type { Scene } from '../records/types.ts';
+import { say, t } from '../text/t.ts';
+import { make, draw } from '../ui/make.ts';
+import { Smooth } from '../ui/smooth.ts';
+import { ease } from './brush.ts';
+import { Hands } from './hands.ts';
+import { Painter } from './painter.ts';
+import { close, isReading, read, whenClosed } from './read.ts';
+import { Reel } from './reel.ts';
+import { LENGTH, NEEDS, shoot } from './shots.ts';
+import { Sound } from './sound.ts';
+import { openWhole, RIVER, wholeWay } from './whole.ts';
+
+const find = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+const canvas = find<HTMLCanvasElement>('view');
+const { body } = document;
+const calm = matchMedia('(prefers-reduced-motion: reduce)');
+const sceneAt = (s: number): Scene => scenes.findLast((x) => s >= x.from) ?? scenes[0]!;
+
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
+find<HTMLAnchorElement>('onward').href = RIVER;
+
+/** Without the film the list of her moments is the whole site. */
+function withoutFilm(): void {
+  body.classList.add('no-film');
+  body.classList.remove('title');
+  wholeWay({ pick: (s) => void read(s.id) }, [make('p', {}, t('This browser cannot draw the film. Here is everything there is to read.'))]);
+  find<HTMLDialogElement>('menu').show();
+}
+
+function film(first: Painter): void {
+  let painter = first;
+  const shared = scenes.find((x) => `#${x.id}` === location.hash);
+  const reel = new Reel(shared?.at ?? 0, LENGTH, calm.matches);
+  const smooth = location.hash === '#smooth' ? new Smooth() : null;
+  const sound = new Sound(find<HTMLButtonElement>('bell'), find('bell-word'));
+  const points = [...scenes.map((x) => x.at), LENGTH];
+  const hands = new Hands(canvas, reel, {
+    wake: () => { wake(); },
+    stir: () => { stir(); },
+    tap: () => {
+      if (isReading()) { close(); return; }
+      if (!hands.moved) reel.carry();
+      stir();
+    },
+    read: () => { void read(sceneAt(reel.s).id); reel.rest(); },
+    step: (way) => {
+      const next = way > 0 ? points.find((x) => x > reel.s + 0.5) : points.findLast((x) => x < reel.s - 0.5);
+      if (next !== undefined) go(next);
+    },
+  });
+
+  // The few quiet things that a touch brings. They go by themselves while the film moves, and stay while it rests.
+  let quiet = 0;
+  function stir(): void {
+    body.classList.add('awake');
+    clearTimeout(quiet);
+    quiet = window.setTimeout(() => { if (reel.moving && !isReading()) body.classList.remove('awake'); else if (!reel.still) stir(); }, 3000);
+  }
+
+  // Sharpness and richness: if the phone cannot keep up, draw a little less rather than less smoothly.
+  let [wide, high, most, ratio, rich, slow] = [1, 1, 1, 0, 1, 0];
+  // What comes later is painted while the visitor looks at the first light, one piece at a time.
+  let preparing = 0;
+  const prepare = () => {
+    clearTimeout(preparing);
+    preparing = window.setTimeout(() => { if (asked === -1 || painter.ready(NEEDS)) prepare(); else body.dataset['ready'] = ''; }, 24);
+  };
+  const size = () => { painter.resize(wide * ratio, high * ratio, high * most); };
+  const resize = () => {
+    [wide, high] = [canvas.clientWidth, canvas.clientHeight];
+    if (!wide || !high) return;
+    most = Math.min(2, devicePixelRatio || 1);
+    ratio = Math.min(ratio || most, most);
+    size();
+    prepare();
+    wake();
+  };
+  const measure = (ms: number) => {
+    slow = Math.min(40, Math.max(0, slow + (ms > 34 ? 1 : -0.5)));
+    if (slow < 20) return;
+    slow = 0;
+    if (rich > 0.5) { rich -= 0.25; return; }
+    if (ratio <= 0.8) return;
+    ratio = Math.max(0.75, ratio * 0.85);
+    size();
+  };
+
+  let [asked, last, touched, clock, dirty, movedBefore] = [0, 0, performance.now(), 0, true, false];
+  function wake(): void {
+    touched = performance.now();
+    dirty = true;
+    if (!asked && !document.hidden) { last = 0; asked = requestAnimationFrame(frame); }
+  }
+
+  function frame(now: number): void {
+    asked = 0;
+    if (document.hidden) return;
+    const moving = reel.moving || hands.key !== 0;
+    // At rest only water, stars and dust move, and half as many pictures do for it. After a while they rest too.
+    if (!moving && !dirty && last && now - last < 31) { asked = requestAnimationFrame(frame); return; }
+    const ms = last ? now - last : 16, seconds = Math.min(0.1, ms / 1000);
+    hands.frame = ms;
+    if (moving && movedBefore && last) { measure(ms); smooth?.add(ms, now, { triangles: painter.triangles, ratio }); }
+    movedBefore = moving;
+    last = now;
+    dirty = false;
+    if (!calm.matches) clock += seconds;
+    if (hands.key) reel.push(hands.key * 4.5 * seconds);
+    if (reel.tick(seconds) || hands.key) touched = now;
+    shoot(painter, { s: reel.s, time: clock, spin: reel.spin, rich });
+    sound.at(reel.s, reel.speed);
+    tell();
+    if (reel.moving || now - touched < (calm.matches ? 300 : 45_000)) asked = requestAnimationFrame(frame);
+  }
+
+  // The words over the picture, and the place on her line.
+  const [title, said, told, hint, here, end] = ['title', 'said', 'told', 'hint', 'here', 'end'].map((id) => find(id)) as [HTMLElement, HTMLElement, HTMLElement, HTMLElement, HTMLElement, HTMLElement];
+  const light = draw('g', { class: 'me' }, draw('circle', { r: 13, class: 'halo' }), draw('circle', { r: 5 }));
+  const wave = (n: number, h: number) => `M10 0 ${Array.from({ length: n }, (_, i) => `Q${i % 2 ? 15 : 5} ${(h * (i + 0.5)) / n} 10 ${(h * (i + 1)) / n}`).join(' ')}`;
+  find('whole').append(draw('svg', { viewBox: '0 0 20 400', 'aria-hidden': 'true' }, draw('path', { d: wave(7, 400), class: 'bed' }), draw('path', { d: wave(7, 400) }), light));
+  let now: Scene | null = null;
+  const start = reel.s;
+  function tell(): void {
+    const { s } = reel;
+    const name = 1 - ease(1.2, 3.4, s);
+    title.style.opacity = String(name);
+    title.hidden = name === 0;
+    body.classList.toggle('title', s < 1.5);
+    const line = scenes.find((x) => x.said && s > x.said[0] && s < x.said[1]);
+    said.hidden = !line;
+    if (line) {
+      const [a, b] = line.said!;
+      said.textContent = say(line.line);
+      said.style.opacity = String(ease(a, a + 0.9, s) * (1 - ease(b - 0.9, b, s)));
+    }
+    light.setAttribute('transform', `translate(10 ${((s / LENGTH) * 400).toFixed(1)})`);
+    const scene = sceneAt(s);
+    if (scene !== now) {
+      here.textContent = say(scene.name);
+      // A screen reader hears where she has come, but not the first time: the title says it.
+      if (now) told.textContent = `${say(scene.name)}. ${say(scene.line)}`;
+      now = scene;
+    }
+    if (Math.abs(s - start) > 0.3 || reel.held) hint.hidden = true;
+    const over = s > LENGTH - 0.1;
+    if (over === end.hidden) { end.hidden = !over; body.classList.toggle('ended', over); stir(); }
+  }
+
+  /** Goes to another moment at once, through a short dark. */
+  let going = 0;
+  function go(s: number): void {
+    close();
+    reel.rest();
+    clearTimeout(going);
+    canvas.classList.add('gone');
+    going = window.setTimeout(() => {
+      reel.jump(s);
+      reel.spin = 0;
+      canvas.classList.remove('gone');
+      stir();
+      wake();
+    }, 300);
+  }
+
+  wholeWay({
+    pick: (x) => { go(x.at); canvas.focus(); },
+    share: () => {
+      history.replaceState(null, '', `#${sceneAt(reel.s).id}`);
+      return location.href;
+    },
+  });
+  here.addEventListener('click', () => { reel.rest(); void read(sceneAt(reel.s).id); });
+  find('again').addEventListener('click', () => { go(0); canvas.focus(); });
+  // Her line: a tap opens the whole way, a finger along it moves the film.
+  const whole = find('whole');
+  let along = false;
+  whole.addEventListener('pointerdown', () => { along = false; reel.rest(); stir(); });
+  whole.addEventListener('pointermove', (e) => {
+    if (!e.buttons) return;
+    const box = whole.getBoundingClientRect(), s = ((e.clientY - box.top - 16) / (box.height - 32)) * LENGTH;
+    if (!along && Math.abs(s - reel.s) < 2.5) return;
+    if (!along) whole.setPointerCapture(e.pointerId);
+    along = true;
+    reel.jump(s);
+    stir();
+    wake();
+  });
+  whole.addEventListener('click', () => { if (!along) openWhole(sceneAt(reel.s).id); along = false; });
+  body.addEventListener('focusin', () => { stir(); });
+  whenClosed(() => { stir(); wake(); });
+
+  calm.addEventListener('change', () => { reel.still = calm.matches; reel.rest(); wake(); });
+  document.addEventListener('visibilitychange', () => { reel.rest(); sound.hide(document.hidden); wake(); });
+  window.addEventListener('hashchange', () => { const x = scenes.find((y) => `#${y.id}` === location.hash); if (x) go(x.at); });
+  canvas.addEventListener('webglcontextlost', (e) => { e.preventDefault(); cancelAnimationFrame(asked); asked = -1; });
+  canvas.addEventListener('webglcontextrestored', () => { painter = new Painter(canvas); asked = 0; size(); prepare(); wake(); });
+  new ResizeObserver(resize).observe(canvas);
+  resize();
+  for (const id of ['bell', 'here', 'whole']) find(id).hidden = false;
+  if (start > 0) stir();
+
+  setTimeout(() => { if (reel.s === start) { hint.hidden = false; wake(); } }, 1800);
+}
+
+// An address shared from the measured river, before it moved to a page of its own.
+if (/^#at=[\d.]+$/.test(location.hash)) location.replace(RIVER + location.hash);
+else {
+  let painter: Painter | null = null;
+  try { painter = new Painter(canvas); } catch (e) { console.warn(e); }
+  if (painter) film(painter); else withoutFilm();
+}

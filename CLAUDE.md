@@ -2,7 +2,7 @@
 
 Read this first, then `docs/PLAN.md` for status and open questions, and `docs/SOURCES.md` before touching any fact, number, picture or sound.
 
-**Status: M1 (Gomukh to Haridwar) is published and waits for the owner's verdict (2026-12-29).** Later milestones each wait for their own go.
+**Status: the opening of the film (F1, the home page) is published and waits for the owner's verdict (2027-01-01).** M1, the real land from Gomukh to Haridwar, is at `/river/`. Later milestones each wait for their own go.
 
 ## What it is
 
@@ -10,7 +10,7 @@ A free public website: a journey down Ganga through the places and times of Bhar
 
 It tells **her life, and our life around her** (owner, 2026-12-29): what happened to her, and what people have lived, believed, built, sung and suffered along her as she flows. No single person or event is its centre.
 
-It is a journey, not a map with cards. One finger moves the visitor down the river, and she carries them. It is the sister of [Khagola](https://github.com/khagola-sky/khagola-sky.github.io), the owner's sky site: same care, its own look. Khagola may be read and copied from. Never change it from this project.
+It is **a film that the visitor's finger moves** (owner, 2026-12-29: "a whole ass movie", "the user to be the one playing the movie"). The stories are seen, not read. See "The film" in `docs/PLAN.md`. It is a journey, not a map with cards. One finger moves the visitor down the river, and she carries them. It is the sister of [Khagola](https://github.com/khagola-sky/khagola-sky.github.io), the owner's sky site: same care, its own look. Khagola may be read and copied from. Never change it from this project.
 
 ## How to work
 
@@ -84,9 +84,10 @@ No panel opens by itself. Closing returns the visitor exactly where they were: s
 - TypeScript, Vite and WebGL 1 through our own small painter (`src/land/painter.ts`), because Khagola's `gl.ts` has no depth. A static site on GitHub Pages. No backend, no accounts.
 - `npm run check` (types, lint, unit tests and records), `npm run test:ui` (builds, then browser tests of the built site). The workflow runs both and publishes `dist/`.
 - `scripts/land.py` makes the land and river files. How the journey is shown along the way (hour, distance, turn) is in `src/journey/way.ts`.
+- The film: `src/film/`. `shots.ts` is the whole film as a function of the second it is at, `plates.ts` paints the drawings on the phone, `painter.ts` and `shaders.ts` show them, `reel.ts` and `hands.ts` move it. Its moments are records in `records/opening/`. No cuts, no picture files, at most one line of words at a time.
 - Screenshots: a card that is wholly opaque over the river made Chromium's software drawing lose the picture. Keep it slightly clear.
 - Records are data files checked against one schema by a test.
-- Every text the visitor sees goes through one translation function and has its Bengali, written as people in West Bengal speak, not word for word. A test fails without it. English at `/`, Bengali at `/bn/`.
+- Every text the visitor sees goes through one translation function and has its Bengali, written as people in West Bengal speak, not word for word. A test fails without it. English at `/`, Bengali at `/bn/`. The real land is at `/river/` and `/bn/river/`.
 
 ## Privacy (hard requirements)
 

@@ -1,0 +1,85 @@
+{
+  "id": "out-through-gomukh",
+  "kind": "place",
+  "at": 51.8,
+  "from": 46.5,
+  "said": [
+    49.8,
+    53.6
+  ],
+  "name": {
+    "en": "Gomukh",
+    "bn": "গোমুখ"
+  },
+  "line": {
+    "en": "She is in the world.",
+    "bn": "গঙ্গা এলেন পৃথিবীতে।"
+  },
+  "story": {
+    "en": [
+      "Shiva was pleased with Bhagiratha a second time, and let her go.",
+      "Here she comes out from under the ice, at a place called the cow’s mouth. In 1817 a Brahmin of Gangotri stood before it with the surveyor Hodgson, looked at the icicles over the arch, and said that they must be Mahadeva’s hair.",
+      "That is why his hair turns to ice in front of you."
+    ],
+    "bn": [
+      "ভগীরথের উপর শিব আবার খুশি হলেন, আর গঙ্গাকে ছেড়ে দিলেন।",
+      "এখানে বরফের তলা থেকে তিনি বেরিয়ে আসেন, জায়গাটার নাম গোমুখ। ১৮১৭ সালে জরিপকার হজসনের সঙ্গে এখানে দাঁড়িয়ে ছিলেন গঙ্গোত্রীর এক ব্রাহ্মণ। খিলানের উপরের বরফের ঝুরি দেখে তিনি বলেছিলেন, এ নিশ্চয়ই মহাদেবের জটা।",
+      "তাই আপনার চোখের সামনে জটা বরফ হয়ে যায়।"
+    ]
+  },
+  "withoutHer": "It is where she comes into the light.",
+  "place": {
+    "world": "earth",
+    "lat": 30.9257,
+    "lon": 79.0818
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "ganga",
+    "shiva",
+    "bhagiratha"
+  ],
+  "claims": [
+    {
+      "kind": "shastra",
+      "says": {
+        "en": "Bhagiratha did penance again. Hara was very pleased with it, and let Ganga go towards the lake Bindu. As she was let go, seven streams arose.",
+        "bn": "ভগীরথ আবার তপস্যা করলেন। তাতে হর খুব খুশি হয়ে গঙ্গাকে বিন্দু সরোবরের দিকে ছেড়ে দিলেন। ছাড়া পেতেই সাতটি ধারা হল।"
+      },
+      "source": {
+        "id": "ramayana-1888",
+        "ref": {
+          "en": "Valmiki Ramayana, Bala Kanda 43.10 and 43.11, numbered as in the Nirnaya Sagar Press edition, Bombay 1888",
+          "bn": "বাল্মীকি রামায়ণ, বালকাণ্ড ৪৩.১০ ও ৪৩.১১, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৮৮৮) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/tbad-ramayana-purva-khanda-part-1-tilaka-rama-valmiki-k/page/n124"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "The icicles over the arch must be Mahadeva’s hair. So said a Brahmin of Gangotri on 31 May 1817. We know his words only from Hodgson, who did not write down his name.",
+        "bn": "খিলানের উপরের বরফের ঝুরিগুলো মহাদেবের জটা। ১৮১৭ সালের ৩১ মে এ কথা বলেছিলেন গঙ্গোত্রীর এক ব্রাহ্মণ। তাঁর কথা আমরা জানি শুধু হজসনের লেখা থেকে। হজসন তাঁর নাম লিখে যাননি।"
+      },
+      "source": {
+        "id": "hodgson-1822",
+        "ref": {
+          "en": "J. A. Hodgson, survey of the Ganges and Jumna, Asiatic Researches XIV, Calcutta 1822, page 118",
+          "bn": "জে. এ. হজসন, গঙ্গা ও যমুনার জরিপ, এশিয়াটিক রিসার্চেস, ১৪শ খণ্ড, কলকাতা ১৮২২, পৃষ্ঠা ১১৮"
+        },
+        "url": "https://archive.org/details/asiaticresearche141822cal/page/n125"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "The Ramayana says the lake Bindu, not Gomukh. That the two are one place, these verses do not say.",
+    "bn": "রামায়ণে আছে বিন্দু সরোবর, গোমুখ নয়। দুটো একই জায়গা কি না, এই শ্লোকগুলোয় তা নেই।"
+  },
+  "ours": {
+    "en": "Passing from his hair into the ice is our picture, after the Brahmin’s words. The cave and the peaks outside are drawn, not measured.",
+    "bn": "জটা থেকে বরফে এসে পড়াটা আমাদের আঁকা, ওই ব্রাহ্মণের কথা ধরে। গুহা আর বাইরের চূড়াগুলো আঁকা ছবি, মাপ নিয়ে করা নয়।"
+  },
+  "media": []
+}

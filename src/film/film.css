@@ -1,0 +1,148 @@
+@import '../fonts.css';
+
+:root {
+  --black: #1c1a24; --conch: #f8f0de; --paper: #f6eedd; --alta: #8f2019; --river: #14576b; --dark: #05070d; --gold: #ffe2a0;
+  --top: max(12px, env(safe-area-inset-top)); --bottom: max(18px, env(safe-area-inset-bottom));
+  --left: max(14px, env(safe-area-inset-left)); --right: max(4px, env(safe-area-inset-right));
+  color-scheme: dark;
+}
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { background: var(--dark); -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; color: var(--conch); font: 400 17px/1.5 Anek, system-ui, sans-serif; overflow: hidden; overscroll-behavior: none; }
+main { position: fixed; inset: 0; background: radial-gradient(60% 40% at 38% 34%, #0d1c2c, transparent), var(--dark); }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.unseen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+h2, #title, #said, #here, #end p, #hint, .moments { font-family: Tiro, Georgia, serif; }
+
+#view { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; user-select: none; -webkit-user-select: none; transition: opacity .28s; cursor: grab; }
+#view:active { cursor: grabbing; }
+#view.gone { opacity: 0; }
+#view:focus-visible { outline: none; box-shadow: inset 0 0 0 3px var(--gold); }
+
+/* Words over the picture: one line at a time. */
+#title, #said, #hint { position: absolute; left: 20px; right: 20px; margin: 0; text-align: center; pointer-events: none; }
+#title { top: 62%; }
+#title p { margin: 0; }
+#title .mark { font: 400 clamp(46px, 14vw, 84px)/1.35 Wordmark, serif; }
+#title .line { font-family: Wordmark, Tiro, serif; font-size: 20px; }
+#said { bottom: calc(var(--bottom) + 72px); text-wrap: balance; font-size: 25px; line-height: 1.25; text-shadow: 0 1px 3px rgb(0 0 0 / .8), 0 0 18px rgb(0 0 0 / .8); }
+#hint { bottom: calc(var(--bottom) + 54px); font-size: 17px; display: grid; justify-items: center; gap: 2px; animation: come 1.2s; }
+body:not(.title) #hint { top: 12%; bottom: auto; text-shadow: 0 1px 10px #000; }
+#hint svg { width: 20px; animation: down 2.4s infinite ease-in-out; }
+@keyframes come { from { opacity: 0; } }
+@keyframes down { from { transform: translateY(-9px); opacity: 0; } 40% { opacity: 1; } to { transform: translateY(10px); opacity: 0; } }
+
+/* The quiet things: only while touched, at the title and at the end. */
+.quiet { position: absolute; opacity: 0; pointer-events: none; transition: opacity .6s; text-shadow: 0 1px 10px #000, 0 0 2px rgb(0 0 0 / .7); }
+.awake .quiet, .title .quiet, .ended .quiet { opacity: 1; pointer-events: auto; transition-duration: .2s; }
+.title #here { opacity: 0; pointer-events: none; }
+#language { top: var(--top); right: calc(var(--right) + 4px); min-width: 48px; min-height: 48px; padding: 0 8px; display: grid; place-items: center; color: inherit; text-decoration: none; }
+#bell { left: var(--left); bottom: var(--bottom); min-width: 48px; min-height: 48px; display: flex; align-items: center; gap: 8px; font-size: 15px; }
+#bell svg { width: 26px; flex: none; filter: drop-shadow(0 0 4px rgb(0 0 0 / .8)); }
+#bell[aria-pressed='true'] .off { display: none; }
+#bell-word { display: none; }
+.title #bell-word { display: inline; opacity: .85; }
+#here { left: 76px; right: 76px; bottom: var(--bottom); min-height: 48px; font-size: 21px; line-height: 1.2; text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 1px; text-underline-offset: 6px; }
+#whole { right: var(--right); top: 21%; bottom: 25%; width: 48px; touch-action: none; }
+#whole svg { position: absolute; right: 12px; top: 16px; height: calc(100% - 32px); overflow: visible; }
+#whole .bed { stroke: rgb(26 16 36 / .5); stroke-width: 6; }
+#whole .me { fill: #fff8e6; stroke: none; }
+#whole .halo { fill: rgb(255 226 160 / .32); }
+
+#end { position: absolute; left: 24px; right: 60px; top: 17%; display: grid; justify-items: center; gap: 12px; text-align: center; animation: come 1.4s; pointer-events: none; }
+#end > * { pointer-events: auto; }
+#end p { margin: 0 0 4px; font-size: 27px; text-shadow: 0 1px 14px rgb(20 16 40 / .9); }
+#end a, .do { min-height: 48px; padding: 11px 22px; border-radius: 26px; background: var(--river); color: #fff; text-decoration: none; line-height: 1.35; max-width: 20em; }
+#end button { min-height: 48px; padding: 0 20px; border-radius: 24px; background: rgb(12 16 36 / .55); }
+
+/* The second depth: a slip of paper. */
+#paper { position: absolute; z-index: 2; overflow-y: auto; overscroll-behavior: contain; }
+#paper h2 { font-size: 28px; font-weight: 400; line-height: 1.2; margin: 0 0 8px; }
+#paper h2:focus { outline: none; }
+#paper p { margin: 0 0 11px; }
+#paper.slip { left: 0; right: 0; bottom: 0; max-height: 72%; /* Not wholly opaque: one drawing engine lost the picture behind a sheet that was. */ background: rgb(246 238 221 / .985); color: var(--black); border-radius: 26px 26px 0 0; padding: 22px calc(24px + env(safe-area-inset-right)) var(--bottom) calc(24px + env(safe-area-inset-left)); animation: unroll .32s; }
+@keyframes unroll { from { transform: translateY(50%); opacity: 0; } }
+#paper.slip .ways { position: sticky; bottom: calc(-1 * var(--bottom)); background: linear-gradient(rgb(246 238 221 / 0), var(--paper) 14px); padding: 14px 24px var(--bottom); margin: 0 -24px !important; }
+.ways { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin: 0 !important; }
+.back { min-height: 48px; padding: 0 12px; }
+.kinds { display: flex; flex-wrap: wrap; gap: 2px 16px; margin: 0 0 8px; padding: 0; list-style: none; font-size: 15px; }
+.kind { display: inline-flex; align-items: center; gap: 7px; color: var(--alta); font-size: 15px; }
+.kind svg { width: 22px; height: 22px; flex: none; }
+
+/* The third: the verse, in her own dark. */
+#paper.verse { inset: 0; background: rgb(6 10 20 / .93); padding: calc(var(--top) + 30px) calc(26px + env(safe-area-inset-right)) calc(var(--bottom) + 10px) calc(26px + env(safe-area-inset-left)); animation: come .5s; }
+#paper.verse > div { max-width: 620px; min-height: 100%; margin: 0 auto; display: flex; flex-direction: column; }
+#paper.verse section { margin: 10px 0 20px; }
+#paper.verse .kind { color: var(--gold); }
+.sanskrit { font: 400 clamp(17px, 4.9vw, 25px)/1.75 Verse, Tiro, serif; color: var(--gold); white-space: pre-line; overflow-wrap: anywhere; margin: 8px 0 10px !important; }
+#paper.verse section p { font-size: 18px; }
+#paper.verse section .from, #paper.verse h3 + p { font-size: 16px; color: #d9cfbb; }
+#paper a { color: inherit; text-underline-offset: 3px; display: inline-block; padding: 4px 0; }
+#paper h3 { font: 600 16px/1.4 Anek, system-ui, sans-serif; margin: 8px 0 2px; }
+#paper.verse .ways { margin-top: auto !important; padding-top: 14px; justify-content: center; }
+#paper.verse .back { border: 1px solid var(--conch); border-radius: 24px; padding: 0 26px; }
+.reading .quiet, .reading #said, .reading #hint, .reading #end, .reading #title { visibility: hidden; }
+
+/* Her line, and below it what a visitor should know. */
+#menu { margin: 0; width: 100%; max-width: none; height: 100%; max-height: none; border: 0; padding: var(--top) calc(20px + env(safe-area-inset-right)) calc(28px + var(--bottom)) calc(20px + env(safe-area-inset-left)); background: linear-gradient(#070b18, #0f2436 55%, #1a0f16); color: var(--conch); overflow-y: auto; }
+#menu > div { max-width: 620px; margin: 0 auto; }
+#menu .head { display: flex; justify-content: space-between; align-items: center; min-height: 48px; }
+#menu h2 { font-size: 26px; font-weight: 400; margin: 0; }
+#menu h3 { font-size: 18px; font-weight: 600; margin: 28px 0 4px; }
+#menu p { margin: 0 0 10px; }
+#menu a { color: var(--gold); text-underline-offset: 3px; }
+#menu .kind { color: var(--gold); }
+.round { width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; margin-right: -10px; }
+.round svg { width: 24px; }
+.line { position: relative; margin: 4px 0 20px; }
+.line > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.line .wash { stroke: rgb(159 216 224 / .16); stroke-width: 16; }
+.line .gold { stroke: rgb(244 210 122 / .3); stroke-width: 6; }
+.line .water { stroke: #fff8e6; stroke-width: 2; }
+.moments { list-style: none; margin: 0; padding: 0; position: relative; font-size: 20px; line-height: 1.2; }
+.moments li { height: 76px; display: flex; align-items: center; position: relative; }
+.moments li::before { content: ''; position: absolute; left: var(--x); top: 50%; width: 10px; height: 10px; margin: -5px; border-radius: 50%; background: #0a0f1a; border: 1.6px solid #fff8e6; }
+.moments li.me::before { width: 14px; height: 14px; margin: -7px; background: #fff; box-shadow: 0 0 0 10px rgb(255 226 160 / .3); }
+.moments button, .moments a { min-height: 48px; width: calc(100% - var(--x) - 20px); display: flex; align-items: center; text-align: left; }
+.moments .left button, .moments .left a { width: calc(var(--x) - 20px); justify-content: flex-end; text-align: right; }
+.moments .right { justify-content: flex-end; }
+.me button { color: var(--gold); }
+
+#smooth { position: absolute; top: 74px; left: 12px; background: rgb(18 38 46 / .88); padding: 8px 12px; font-size: 14px; white-space: pre-line; pointer-events: none; z-index: 3; border-radius: 6px; margin: 0; }
+.plain-note { position: fixed; inset: auto 12px 12px; background: var(--paper); color: var(--black); padding: 12px; z-index: 9; }
+
+/* Without WebGL the list of her moments is the site. */
+.no-film { overflow: auto; }
+.no-film main { inset: 0 0 auto; }
+.no-film #view, .no-film #title, .no-film #bell, .no-film #here, .no-film #whole, .no-film #hint { display: none; }
+.no-film #language { opacity: 1; pointer-events: auto; z-index: 1; }
+.no-film #menu { position: static; display: block; height: auto; }
+.no-film #paper { position: fixed; z-index: 6; }
+
+@media (min-width: 700px) {
+  #paper.slip { left: auto; right: 0; top: 0; bottom: 0; width: min(430px, 50vw); max-height: none; border-radius: 26px 0 0 26px; animation-name: unroll-side; }
+}
+@keyframes unroll-side { from { transform: translateX(40%); opacity: 0; } }
+@media (max-height: 480px) {
+  #title { top: 46%; }
+  #title .mark { font-size: 46px; }
+  #hint { bottom: 6px; }
+  #hint svg { height: 30px; }
+  #said { bottom: calc(var(--bottom) + 46px); font-size: 22px; }
+  #whole { top: 62px; bottom: 30px; }
+  #end { top: 8%; gap: 7px; }
+  #end a { max-width: none; }
+}
+@media (min-width: 1000px) and (min-height: 600px) {
+  body { font-size: 18px; }
+  #said { font-size: 32px; bottom: calc(var(--bottom) + 84px); }
+  #title .line { font-size: 24px; }
+  #here { font-size: 24px; }
+  #whole { right: 20px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+}

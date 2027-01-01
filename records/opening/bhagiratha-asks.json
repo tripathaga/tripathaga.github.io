@@ -1,0 +1,102 @@
+{
+  "id": "bhagiratha-asks",
+  "kind": "event",
+  "at": 30,
+  "from": 23.8,
+  "said": [
+    27.6,
+    33.4
+  ],
+  "name": {
+    "en": "Bhagiratha asks",
+    "bn": "ভগীরথের ডাক"
+  },
+  "line": {
+    "en": "He asked for her.",
+    "bn": "তিনি গঙ্গাকে চেয়েছিলেন।"
+  },
+  "story": {
+    "en": [
+      "The sons of King Sagara had been burnt to ash, and only her water could set them free. Bhagiratha, born long after them, left his kingdom to his ministers and went to Gokarna to ask for her.",
+      "He stood with his arms raised and fires around him, and ate once a month. After a very long time Brahma came and said yes.",
+      "But he warned him: the earth will not be able to bear her fall. Only Shiva can hold her. So Bhagiratha stood for one more year, on the tip of a toe, until Shiva said that he would take her on his head."
+    ],
+    "bn": [
+      "সগর রাজার ছেলেরা পুড়ে ছাই হয়ে গিয়েছিলেন। গঙ্গার জল ছাড়া তাঁদের মুক্তি ছিল না। তাঁদের অনেক পরের বংশধর ভগীরথ মন্ত্রীদের হাতে রাজ্য দিয়ে গঙ্গাকে চাইতে গেলেন গোকর্ণে।",
+      "দুই হাত উপরে তুলে, চারপাশে আগুন জ্বেলে তিনি দাঁড়িয়ে রইলেন, খেতেন মাসে একবার। বহু কাল পরে ব্রহ্মা এসে বললেন, তাই হবে।",
+      "তবে সাবধানও করে দিলেন: গঙ্গার নেমে আসা পৃথিবী সইতে পারবে না। তাঁকে ধরতে পারেন একমাত্র শিব। ভগীরথ তখন পায়ের আঙুলের ডগায় দাঁড়িয়ে রইলেন আরও এক বছর। শেষে শিব বললেন, গঙ্গাকে তিনি মাথায় নেবেন।"
+    ]
+  },
+  "withoutHer": "He asks for nothing but her.",
+  "place": {
+    "world": "unknown"
+  },
+  "time": {
+    "stretch": "before-kali",
+    "after": "past-dhruva-and-the-moon"
+  },
+  "people": [
+    "bhagiratha",
+    "brahma",
+    "shiva",
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "shastra",
+      "verse": "मन्त्रिष्वाधाय तद्राज्यं गङ्गावतरणे रतः ।\nतपो दीर्घं समातिष्ठद्गोकर्णे रघुनन्दन ॥ १२ ॥\nऊर्ध्वबाहुः पञ्चतपा मासाहारोऽजितेन्द्रियः ।",
+      "says": {
+        "en": "He gave the kingdom into the care of his ministers and, set on bringing Ganga down, did long penance at Gokarna: arms raised, among five fires, eating once a month.",
+        "bn": "রাজ্য মন্ত্রীদের হাতে দিয়ে, গঙ্গাকে নামিয়ে আনার জন্য তিনি গোকর্ণে দীর্ঘ তপস্যা করলেন: হাত উপরে তোলা, পাঁচ আগুনের মাঝখানে, মাসে একবার আহার।"
+      },
+      "source": {
+        "id": "ramayana-1888",
+        "ref": {
+          "en": "Valmiki Ramayana, Bala Kanda 42.12 and 42.13, numbered as in the Nirnaya Sagar Press edition, Bombay 1888",
+          "bn": "বাল্মীকি রামায়ণ, বালকাণ্ড ৪২.১২ ও ৪২.১৩, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৮৮৮) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/tbad-ramayana-purva-khanda-part-1-tilaka-rama-valmiki-k/page/n123"
+      }
+    },
+    {
+      "kind": "shastra",
+      "verse": "गङ्गायाः पतनं राजन्पृथिवी न सहिष्यते ।\nतां वै धारयितुं राजन्नान्यं पश्यामि शूलिनः ॥ २४ ॥",
+      "says": {
+        "en": "Brahma says: the earth will not bear the fall of Ganga, king, and I see none who can hold her but the bearer of the trident.",
+        "bn": "ব্রহ্মা বললেন: রাজা, গঙ্গার পতন পৃথিবী সইতে পারবে না। ত্রিশূলধারী ছাড়া তাঁকে ধারণ করার মতো আর কাউকে আমি দেখি না।"
+      },
+      "source": {
+        "id": "ramayana-1888",
+        "ref": {
+          "en": "Valmiki Ramayana, Bala Kanda 42.24, numbered as in the Nirnaya Sagar Press edition, Bombay 1888",
+          "bn": "বাল্মীকি রামায়ণ, বালকাণ্ড ৪২.২৪, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৮৮৮) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/tbad-ramayana-purva-khanda-part-1-tilaka-rama-valmiki-k/page/n124"
+      }
+    },
+    {
+      "kind": "shastra",
+      "says": {
+        "en": "For a year he stands on the tip of his great toe. Shiva is pleased and says: I will bear the daughter of the mountain king on my head.",
+        "bn": "এক বছর তিনি পায়ের বুড়ো আঙুলের ডগায় দাঁড়িয়ে থাকেন। শিব খুশি হয়ে বলেন: পর্বতরাজের মেয়েকে আমি মাথায় ধারণ করব।"
+      },
+      "source": {
+        "id": "ramayana-1888",
+        "ref": {
+          "en": "Valmiki Ramayana, Bala Kanda 43.1 to 43.3, numbered as in the Nirnaya Sagar Press edition, Bombay 1888",
+          "bn": "বাল্মীকি রামায়ণ, বালকাণ্ড ৪৩.১ থেকে ৪৩.৩, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৮৮৮) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/tbad-ramayana-purva-khanda-part-1-tilaka-rama-valmiki-k/page/n124"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "The printed text names Gokarna but does not say where it was. More than one place has that name today.",
+    "bn": "বইয়ে গোকর্ণ নামটা আছে, কিন্তু সেটা কোথায় ছিল বলা নেই। আজ একাধিক জায়গার নাম গোকর্ণ।"
+  },
+  "ours": {
+    "en": "The dry river bed, the evening light and his small figure alone in it. The raised arms are the text’s. We show one moment for what took thousands of years.",
+    "bn": "শুকনো নদীখাত, সন্ধ্যার আলো আর তার মধ্যে একা ছোট্ট মানুষটি আমাদের আঁকা। হাত তুলে থাকার কথাটা বইয়ের। যা হতে হাজার হাজার বছর লেগেছিল, আমরা তার একটি মুহূর্ত দেখিয়েছি।"
+  },
+  "media": []
+}

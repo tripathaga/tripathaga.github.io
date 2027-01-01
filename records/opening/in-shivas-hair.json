@@ -1,0 +1,66 @@
+{
+  "id": "in-shivas-hair",
+  "kind": "event",
+  "at": 40.5,
+  "from": 34.8,
+  "name": {
+    "en": "In Shiva’s hair",
+    "bn": "শিবের জটায়"
+  },
+  "line": {
+    "en": "She could not find the way out.",
+    "bn": "গঙ্গা বেরোনোর পথ পেলেন না।"
+  },
+  "story": {
+    "en": [
+      "She came down on him with all her force. I will sweep Shiva along, she thought, down to the world below.",
+      "He saw her pride, and was angry, and hid her. She fell on his head, into hair as vast as the Himalaya, and tried every way to reach the earth, and found no end to it. She wandered there for years upon years.",
+      "Bhagiratha could not see her any more. So he began his penance again."
+    ],
+    "bn": [
+      "গঙ্গা নামলেন সমস্ত শক্তি নিয়ে। ভাবলেন, শিবকে সুদ্ধু ভাসিয়ে নিয়ে যাব পাতালে।",
+      "গঙ্গার অহংকার বুঝে শিব রেগে গেলেন, ঠিক করলেন তাঁকে লুকিয়ে ফেলবেন। গঙ্গা পড়লেন তাঁর মাথায়, হিমালয়ের মতো বিশাল সেই জটার মধ্যে। মাটিতে নামার কত চেষ্টা করলেন, জটার শেষ আর পেলেন না। বছরের পর বছর সেখানেই ঘুরতে লাগলেন।",
+      "ভগীরথ তাঁকে আর দেখতে পেলেন না। তাই আবার তপস্যায় বসলেন।"
+    ]
+  },
+  "withoutHer": "It is she who is lost in it.",
+  "place": {
+    "world": "unknown"
+  },
+  "time": {
+    "stretch": "before-kali",
+    "after": "bhagiratha-asks"
+  },
+  "people": [
+    "ganga",
+    "shiva",
+    "bhagiratha"
+  ],
+  "claims": [
+    {
+      "kind": "shastra",
+      "verse": "… सा तस्मिन्पतिता पुण्या पुण्ये रुद्रस्य मूर्धनि ॥ ७ ॥\nहिमवत्प्रतिमे राम जटामण्डलगह्वरे ।\nसा कथंचिन्महीं गन्तुं नाशक्नोद्यत्नमास्थिता ॥ ८ ॥\nनैव सा निर्गमं लेभे जटामण्डलमन्ततः ।\nतत्रैवाबभ्रमद्देवी संवत्सरगणान्बहून् ॥ ९ ॥",
+      "says": {
+        "en": "She thought she would carry Shankara down to Patala on her stream. He knew her pride and meant to make her vanish. She fell on the holy head of Rudra, in the cave of his coiled hair, which was like Himavat. However she tried, she could not reach the earth. She found no way out anywhere in the coils, and there the goddess wandered for a great many years.",
+        "bn": "তিনি ভাবলেন, স্রোতে শঙ্করকে নিয়ে পাতালে ঢুকবেন। হর তাঁর অহংকার বুঝে তাঁকে লুকিয়ে ফেলতে চাইলেন। গঙ্গা পড়লেন রুদ্রের পবিত্র মাথায়, হিমালয়ের মতো সেই জটার গুহায়। অনেক চেষ্টা করেও মাটিতে পৌঁছতে পারলেন না। জটার কোনও দিক দিয়েই বেরোনোর পথ পেলেন না, বহু বছর দেবী সেখানেই ঘুরে বেড়ালেন।"
+      },
+      "source": {
+        "id": "ramayana-1888",
+        "ref": {
+          "en": "Valmiki Ramayana, Bala Kanda 43.5 to 43.9, numbered as in the Nirnaya Sagar Press edition, Bombay 1888",
+          "bn": "বাল্মীকি রামায়ণ, বালকাণ্ড ৪৩.৫ থেকে ৪৩.৯, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৮৮৮) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/tbad-ramayana-purva-khanda-part-1-tilaka-rama-valmiki-k/page/n124"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How many years, the text does not count. The Bhagavatam tells only that Shiva held her, and does not speak of his hair there.",
+    "bn": "কত বছর, বইয়ে তার হিসেব নেই। ভাগবতে আছে শুধু এটুকু যে শিব তাঁকে ধারণ করেছিলেন, সেখানে জটার কথা নেই।"
+  },
+  "ours": {
+    "en": "The dark coils around you, the thread of light that shows where she is, and the young Moon he wears, which these verses do not mention. We do not show his face.",
+    "bn": "আপনার চারপাশের অন্ধকার জটা, গঙ্গা কোথায় তা দেখানোর আলোর সুতো, আর শিবের মাথার বাঁকা চাঁদ, এই শ্লোকগুলোয় যার কথা নেই, সব আমাদের আঁকা। তাঁর মুখ আমরা দেখাইনি।"
+  },
+  "media": []
+}

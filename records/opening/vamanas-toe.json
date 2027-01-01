@@ -1,0 +1,81 @@
+{
+  "id": "vamanas-toe",
+  "kind": "event",
+  "at": 9.5,
+  "from": 4.6,
+  "name": {
+    "en": "Vamana’s toe",
+    "bn": "বামনের পায়ের আঙুল"
+  },
+  "line": {
+    "en": "Where she comes into the worlds.",
+    "bn": "এখান দিয়েই গঙ্গা জগতে এলেন।"
+  },
+  "story": {
+    "en": [
+      "Vishnu came to King Bali as Vamana, a small Brahmin, and then he grew until his steps covered the worlds.",
+      "As he strode, the nail of his left great toe broke the shell of the universe at the very top. The water that lies outside came in through the crack and washed his foot. That water is Ganga.",
+      "She was a thousand yugas on the way before she came to the top of heaven."
+    ],
+    "bn": [
+      "বিষ্ণু এসেছিলেন বলি রাজার কাছে, ছোটখাটো এক ব্রাহ্মণ সেজে। তিনিই বামন। তারপর তিনি এত বড় হলেন যে তাঁর পা ফেলায় সব লোক ঢেকে গেল।",
+      "পা বাড়াতেই তাঁর বাঁ পায়ের বুড়ো আঙুলের নখে ব্রহ্মাণ্ডের একেবারে উপরের খোলাটা ফেটে গেল। বাইরের জল সেই ফাটল দিয়ে ভিতরে এসে তাঁর পা ধুইয়ে দিল। সেই জলই গঙ্গা।",
+      "স্বর্গের মাথায় নামতেই তাঁর হাজার যুগ লেগেছিল।"
+    ]
+  },
+  "withoutHer": "It is how she came in.",
+  "place": {
+    "world": "above"
+  },
+  "time": {
+    "stretch": "before-kali"
+  },
+  "people": [
+    "ganga",
+    "vamana",
+    "bali"
+  ],
+  "claims": [
+    {
+      "kind": "shastra",
+      "verse": "तत्र भगवतः साक्षाद्यज्ञलिङ्गस्य विष्णोर्विक्रमतो वामपादाङ्गुष्ठनखनिर्भिन्नोर्ध्वाण्डकटाहविवरेणान्तःप्रविष्टा या बाह्यजलधारा … साक्षाद्भगवत्पदीत्यनुपलक्षितवचोभिधीयमानातिमहता कालेन युगसहस्रोपलक्षणेन दिवो मूर्धन्यवततार यत्तद्विष्णुपदमाहुः ॥ १ ॥",
+      "says": {
+        "en": "The nail of his left great toe pierced the upper shell as he strode, and the stream of outer water came in. Washing his lotus foot it took on its red. Its touch clears the world of its stain and it stays clean. It was called Bhagavatpadi, and after a thousand yugas it came down on the head of heaven, which is called the place of Vishnu’s foot.",
+        "bn": "পা ফেলার সময় তাঁর বাঁ পায়ের বুড়ো আঙুলের নখে উপরের খোলা ভেদ হল, আর বাইরের জলের ধারা ভিতরে এল। তাঁর পদ্মের মতো পা ধুয়ে সে জল লালচে হল। তার ছোঁয়ায় জগতের পাপ ধুয়ে যায়, অথচ সে নিজে মলিন হয় না। তখন তার নাম ছিল ভগবৎপদী। হাজার যুগ পরে সে নামল স্বর্গের মাথায়, যাকে বলে বিষ্ণুপদ।"
+      },
+      "source": {
+        "id": "bhagavata-1950",
+        "ref": {
+          "en": "Bhagavatam 5.17.1, numbered as in the Nirnaya Sagar Press edition, Bombay 1950",
+          "bn": "ভাগবত ৫.১৭.১, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৯৫০) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/sidc-shrimad-bhagavata-mahapurana-shridhari-tika-shridh/page/n548"
+      }
+    },
+    {
+      "kind": "shastra",
+      "verse": "धातुः कमण्डलुजलं तदुरुक्रमस्य पादावनेजनपवित्रतया नरेन्द्र ।\nस्वर्धुन्यभून्नभसि सा पतती निमार्ष्टि लोकत्रयं भगवतो विशदेव कीर्तिः ॥ ४ ॥",
+      "says": {
+        "en": "The same book also tells it another way. Here Brahma washes the raised foot with the water of his pot, and that water becomes the river of heaven. Falling through the sky, it makes the three worlds clean.",
+        "bn": "একই ভাগবতে কথাটা অন্যভাবেও আছে। সেখানে ব্রহ্মা নিজের কমণ্ডলুর জলে সেই তোলা পা ধুইয়ে দেন, আর সেই জলই হয় স্বর্গের নদী। আকাশ দিয়ে পড়তে পড়তে সে তিন লোক পবিত্র করে।"
+      },
+      "source": {
+        "id": "bhagavata-1950",
+        "ref": {
+          "en": "Bhagavatam 8.21.4, numbered as in the Nirnaya Sagar Press edition, Bombay 1950",
+          "bn": "ভাগবত ৮.২১.৪, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৯৫০) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/sidc-shrimad-bhagavata-mahapurana-shridhari-tika-shridh/page/n822"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "The two accounts stand in one book, and it does not say how they fit together. We show the first and tell you of the second.",
+    "bn": "একই বইয়ে দুটো কথাই আছে। দুটো কীভাবে মেলে, বইয়ে বলা নেই। আমরা প্রথমটা দেখিয়েছি, দ্বিতীয়টা জানিয়ে রাখলাম।"
+  },
+  "ours": {
+    "en": "The look of the foot, its blue, the anklet, and the shell like the inside of an egg are our picture.",
+    "bn": "পায়ের চেহারা, নীল রং, নূপুর, আর ডিমের ভিতরের মতো খোলাটা আমাদের আঁকা।"
+  },
+  "media": []
+}

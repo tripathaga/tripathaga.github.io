@@ -1,7 +1,7 @@
 import { expect, test } from '@playwright/test';
 import { begin } from './open.ts';
 
-for (const address of ['/', '/bn/']) test(`asks nothing, stores nothing and speaks only to this site: ${address}`, async ({ page, context }) => {
+for (const address of ['/river/', '/bn/river/']) test(`asks nothing, stores nothing and speaks only to this site: ${address}`, async ({ page, context }) => {
   const elsewhere: string[] = [];
   const refused: string[] = [];
   page.on('request', (r) => { if (new URL(r.url()).origin !== 'http://localhost:4173') elsewhere.push(r.url()); });

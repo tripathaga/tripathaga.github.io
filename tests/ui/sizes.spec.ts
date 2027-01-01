@@ -2,7 +2,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { gzipSync } from 'node:zlib';
 import { expect, test } from '@playwright/test';
-import { begin } from './open.ts';
+import { begin, film } from './open.ts';
 
 /** What travels to the phone: GitHub Pages compresses text, and leaves fonts, pictures and the land file as they are. */
 const travels = (path: string): number => {
@@ -11,15 +11,15 @@ const travels = (path: string): number => {
 };
 const KB = 1000;
 
-for (const address of ['/', '/bn/']) test(`stays within its sizes: ${address}`, async ({ page }) => {
+for (const address of ['/', '/bn/', '/river/', '/bn/river/']) test(`stays within its sizes: ${address}`, async ({ page }) => {
   const asked = new Set<string>();
   page.on('request', (r) => asked.add(new URL(r.url()).pathname));
-  await begin(page, address);
+  await (address.includes('river') ? begin : film)(page, address);
   await page.waitForTimeout(1500);
   const all = [...asked].map((p) => (p.endsWith('/') ? `${p}index.html` : p));
   const sum = (list: string[]) => list.reduce((a, p) => a + travels(p), 0);
   // The first screen stands in the page: it needs only the page, its style and the letters of its few words.
-  const letters = address === '/' ? /wordmark-deva|tiro-devanagari-sanskrit-latin/ : /wordmark-beng/;
+  const letters = !address.includes('bn') ? /wordmark-deva|tiro-devanagari-sanskrit-latin/ : /wordmark-beng/;
   const first = sum(all.filter((p) => /\.(html|css)$/.test(p) || letters.test(p)));
   const code = sum(all.filter((p) => p.endsWith('.js')));
   console.log(address, { first, code, all: sum(all) });

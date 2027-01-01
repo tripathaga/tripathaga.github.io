@@ -1,0 +1,242 @@
+import { expect, test, type Page } from '@playwright/test';
+import { film, second } from './open.ts';
+
+/** Pulls with one finger, down by `much` of the screen. */
+async function pull(page: Page, much: number, from = much > 0 ? 0.25 : 0.75): Promise<void> {
+  const { width, height } = page.viewportSize()!;
+  await page.mouse.move(width / 3, height * from);
+  await page.mouse.down();
+  for (let i = 1; i <= 6; i++) await page.mouse.move(width / 3, height * (from + (much * i) / 6));
+  await page.mouse.up();
+}
+const reading = (page: Page) => page.locator('#paper');
+
+test('a pull, and she carries the visitor on; a touch stops her; a pull back goes back', async ({ page }) => {
+  await film(page);
+  await expect(page.locator('#title')).toContainText('She who goes by three paths.');
+  await pull(page, 0.4);
+  await page.waitForTimeout(400);
+  const pulled = await second(page);
+  expect(pulled).toBeGreaterThan(1.5);
+  await expect.poll(() => second(page), { timeout: 30_000 }).toBeGreaterThan(pulled + 2);
+  await expect(page.locator('#title')).toBeHidden();
+  await page.mouse.click(60, 200);
+  await page.waitForTimeout(400);
+  const stopped = await second(page);
+  await page.waitForTimeout(1000);
+  expect(await second(page)).toBe(stopped);
+  // The quiet things are there now.
+  await expect(page.locator('#here')).toHaveCSS('opacity', '1');
+  await pull(page, -0.3);
+  await expect.poll(() => second(page), { timeout: 15_000 }).toBeLessThan(stopped - 1);
+  // A touch sets a resting film going again. Drawn in software the page may still be gliding when it comes: then it only stops, so touch again.
+  await expect(async () => {
+    await page.mouse.click(60, 200);
+    const from = await second(page);
+    await page.waitForTimeout(1500);
+    expect(await second(page)).toBeGreaterThan(from);
+  }).toPass({ timeout: 30_000 });
+});
+
+test('three depths, and "Back to her" returns to the same moment', async ({ page }) => {
+  await film(page, '/#bhagiratha-asks');
+  await expect(page.locator('#said')).toHaveText('He asked for her.');
+  const before = await second(page);
+  await page.locator('#here').click();
+  await expect(reading(page)).toContainText('Gokarna');
+  await expect(reading(page)).not.toContainText('42.12');
+  await reading(page).getByRole('button', { name: 'Read the verse' }).click();
+  await expect(reading(page)).toContainText('Bala Kanda 42.12');
+  await expect(reading(page)).toContainText('What is ours');
+  await expect(reading(page).locator('.sanskrit').first()).toContainText('ऊर्ध्वबाहुः');
+  await reading(page).getByRole('button', { name: 'Back to her' }).click();
+  await expect(reading(page)).toBeHidden();
+  expect(await second(page)).toBe(before);
+  await expect(page.locator('#here')).toBeFocused();
+});
+
+test('everything works by keyboard', async ({ page }) => {
+  await film(page);
+  await page.locator('#view').focus();
+  await page.keyboard.down('ArrowDown');
+  await expect.poll(() => second(page), { timeout: 30_000 }).toBeGreaterThan(2);
+  await page.keyboard.up('ArrowDown');
+  await page.keyboard.press('ArrowRight');
+  await expect.poll(() => second(page)).toBe(9.5);
+  await page.keyboard.press('Enter');
+  await expect(reading(page)).toContainText('Vamana');
+  await page.keyboard.press('Escape');
+  await expect(reading(page)).toBeHidden();
+  await expect(page.locator('#view')).toBeFocused();
+  await page.locator('#whole').focus();
+  await page.keyboard.press('Enter');
+  await expect(page.locator('#menu .moments li')).toHaveCount(8);
+  await page.getByRole('button', { name: 'Gomukh' }).click();
+  await expect.poll(() => second(page)).toBeCloseTo(51.8, 0);
+});
+
+for (const address of ['/', '/bn/']) test(`fits the screen, with room for a thumb: ${address}`, async ({ page }) => {
+  await film(page, `${address}#she-follows`);
+  const small = (within: string) => page.evaluate((where) => [...document.querySelectorAll<HTMLElement>(`${where} button, ${where} a[id], ${where} .moments a`)].filter((e) => e.checkVisibility()).map((e) => [e.id || e.textContent, e.getBoundingClientRect()] as const).filter(([, r]) => r.width < 44 || r.height < 44).map(([id, r]) => `${id} ${r.width}x${r.height}`), within);
+  const wide = () => page.evaluate(() => document.documentElement.scrollWidth <= innerWidth && [...document.querySelectorAll('#paper, #menu')].every((e) => e.scrollWidth <= e.clientWidth));
+  await page.locator('#view').focus();
+  await page.keyboard.press('ArrowRight');
+  await expect(page.locator('#end')).toBeVisible();
+  await expect(page.locator('#onward')).toHaveAttribute('href', `${address}river/`);
+  expect(await small('main')).toEqual([]);
+  await page.locator('#again').click();
+  await expect.poll(() => second(page)).toBe(0);
+  await page.keyboard.press('ArrowRight');
+  await expect.poll(() => second(page)).toBe(9.5);
+  await page.locator('#here').click();
+  expect(await small('#paper')).toEqual([]);
+  expect(await wide()).toBe(true);
+  // The longest words of all.
+  await page.locator('#paper .do').click();
+  expect(await wide()).toBe(true);
+  await page.keyboard.press('Escape');
+  await page.locator('#whole').click();
+  expect(await small('#menu')).toEqual([]);
+  expect(await wide()).toBe(true);
+});
+
+/** What belongs to the film whatever the screen: once, on the phone. */
+test.describe('once', () => {
+  test.skip(({ viewport }) => viewport!.width !== 360);
+
+  for (const address of ['/', '/bn/']) test(`asks nothing, stores nothing and speaks only to this site: ${address}`, async ({ page, context }) => {
+    const elsewhere: string[] = [], refused: string[] = [];
+    page.on('request', (r) => { if (new URL(r.url()).origin !== 'http://localhost:4173') elsewhere.push(r.url()); });
+    page.on('console', (m) => { if (/Content Security Policy|Refused/.test(m.text())) refused.push(m.text()); });
+    page.on('pageerror', (e) => refused.push(e.message));
+    await page.addInitScript(() => {
+      const asked: string[] = [];
+      Object.assign(window, { asked });
+      const watch = (on: object, name: string) => { Object.defineProperty(on, name, { value: () => { asked.push(name); return Promise.reject(new Error('no')); } }); };
+      watch(Geolocation.prototype, 'getCurrentPosition');
+      watch(Geolocation.prototype, 'watchPosition');
+      if (navigator.mediaDevices) watch(MediaDevices.prototype, 'getUserMedia');
+      watch(Permissions.prototype, 'query');
+      watch(Navigator.prototype, 'sendBeacon');
+      const listen = window.addEventListener.bind(window);
+      window.addEventListener = ((type: string, ...rest: [EventListener]) => { if (/device(motion|orientation)/.test(type)) asked.push(type); listen(type, ...rest); }) as typeof window.addEventListener;
+    });
+    await film(page, address);
+    const csp = await page.locator('meta[http-equiv="Content-Security-Policy"]').getAttribute('content');
+    expect(csp).toContain("default-src 'none'");
+    expect(csp).not.toMatch(/unsafe|data:|https?:|\*/);
+    expect(await page.locator('script:not([src]), style, [style*="url"]').count()).toBe(0);
+    await page.locator('#bell').click();
+    await page.locator('#whole').click();
+    await page.locator('#menu .moments button').nth(5).click();
+    await expect.poll(() => second(page)).toBeGreaterThan(50);
+    await page.locator('#here').click();
+    await page.locator('#paper .do').click();
+    for (const link of await page.locator('#paper a, #menu a[target]').all()) {
+      await expect(link).toHaveAttribute('rel', 'noopener noreferrer');
+      await expect(link).toHaveAttribute('href', /^https:\/\//);
+    }
+    await page.keyboard.press('Escape');
+    expect(elsewhere).toEqual([]);
+    expect(refused).toEqual([]);
+    expect(await page.evaluate(() => (window as unknown as { asked: string[] }).asked)).toEqual([]);
+    expect(await context.cookies()).toEqual([]);
+    expect(await page.evaluate(async () => [localStorage.length, sessionStorage.length, (await indexedDB.databases()).length, (await caches.keys()).length, (await navigator.serviceWorker.getRegistrations()).length])).toEqual([0, 0, 0, 0, 0]);
+    // The moment is in the address only after the visitor sends it to someone.
+    expect(new URL(page.url()).hash).toBe('');
+    await page.evaluate(() => { Object.defineProperty(Navigator.prototype, 'share', { value: () => Promise.resolve() }); });
+    await page.locator('#whole').click();
+    await page.locator('#menu .do').click();
+    expect(new URL(page.url()).hash).toBe('#out-through-gomukh');
+  });
+
+  test('silent until the bell is tapped, and the same bell silences it', async ({ page }) => {
+    const asked: string[] = [];
+    page.on('request', (r) => asked.push(r.url()));
+    await page.addInitScript(() => {
+      const made: AudioContext[] = [];
+      Object.assign(window, { made });
+      window.AudioContext = class extends AudioContext { constructor() { super(); made.push(this); } };
+    });
+    const states = () => page.evaluate(() => (window as unknown as { made: AudioContext[] }).made.map((c) => c.state));
+    await film(page, '/#she-follows');
+    const bell = page.locator('#bell');
+    expect(await states()).toEqual([]);
+    expect(asked.filter((u) => u.endsWith('.mp3'))).toEqual([]);
+    await bell.click();
+    await expect(bell).toHaveAttribute('aria-pressed', 'true');
+    await expect.poll(states).toEqual(['running']);
+    await expect.poll(() => asked.some((u) => u.endsWith('.mp3'))).toBe(true);
+    await bell.click();
+    await expect.poll(states).toEqual(['suspended']);
+  });
+
+  test('without WebGL the list of her moments is the site', async ({ page }) => {
+    await page.addInitScript(() => {
+      const get = HTMLCanvasElement.prototype.getContext;
+      HTMLCanvasElement.prototype.getContext = function (this: HTMLCanvasElement, kind: string) { return kind === '2d' ? get.call(this, kind) : null; } as typeof get;
+    });
+    await page.goto('/');
+    await expect(page.locator('#menu .moments li')).toHaveCount(8);
+    await page.locator('#menu .moments button').nth(4).click();
+    await expect(reading(page)).toContainText('as vast as the Himalaya');
+  });
+
+  test('with reduced motion a pull goes to the next moment, and nothing moves by itself', async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await page.addInitScript(() => {
+      const draw = WebGLRenderingContext.prototype.drawArrays;
+      Object.assign(window, { drawn: 0 });
+      WebGLRenderingContext.prototype.drawArrays = function (...a) { (window as unknown as { drawn: number }).drawn++; draw.apply(this, a); };
+    });
+    await film(page);
+    await pull(page, 0.3);
+    await expect.poll(() => second(page)).toBe(9.5);
+    await pull(page, 0.3);
+    await expect.poll(() => second(page)).toBe(18.5);
+    await pull(page, -0.3);
+    await expect.poll(() => second(page)).toBe(9.5);
+    await page.waitForTimeout(1500);
+    const drawn = () => page.evaluate(() => (window as unknown as { drawn: number }).drawn);
+    const now = await drawn();
+    await page.waitForTimeout(1000);
+    expect(await drawn()).toBe(now);
+  });
+
+  test('the film comes back after the phone has taken its drawing away', async ({ page }) => {
+    await film(page, '/#in-shivas-hair');
+    await page.evaluate(async () => {
+      const lose = document.querySelector<HTMLCanvasElement>('#view')!.getContext('webgl')!.getExtension('WEBGL_lose_context')!;
+      lose.loseContext();
+      await new Promise((r) => setTimeout(r, 200));
+      lose.restoreContext();
+    });
+    await page.waitForTimeout(500);
+    await page.mouse.click(60, 200);
+    await expect.poll(() => second(page), { timeout: 30_000 }).toBeGreaterThan(41);
+  });
+
+  test('the Bengali film has no English left in it', async ({ page }) => {
+    await film(page, '/bn/#vamanas-toe');
+    const latin = () => page.evaluate(() => {
+      const found: string[] = [];
+      const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+      while (walk.nextNode()) {
+        const text = walk.currentNode.textContent ?? '';
+        if (/[A-Za-z]{2}/.test(text) && !walk.currentNode.parentElement?.closest('script, noscript, [lang="en"]')) found.push(text.trim());
+      }
+      return found.filter((s) => !/aporee/.test(s));
+    });
+    await page.locator('#here').click();
+    await expect(page.locator('#paper h2')).toHaveText('বামনের পায়ের আঙুল');
+    expect(await latin()).toEqual([]);
+    await page.locator('#paper .do').click();
+    expect(await latin()).toEqual([]);
+  });
+
+  test('an old address of a place on the river still opens there', async ({ page }) => {
+    await page.goto('/#at=209.4');
+    await expect(page).toHaveURL(/\/river\/#at=209\.4$/);
+    await expect(page.locator('#here-title')).toHaveText('Devprayag', { timeout: 60_000 });
+  });
+});

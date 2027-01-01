@@ -6,3 +6,9 @@ declare module 'virtual:records' {
   export const open: Readonly<Record<string, () => Promise<{ default: TheRecord }>>>;
   export const media: Readonly<Record<string, Medium>>;
 }
+declare module 'virtual:opening' {
+  import type { Medium, Scene, SceneRecord } from './records/types.ts';
+  export const scenes: Scene[];
+  export const open: Readonly<Record<string, () => Promise<{ default: SceneRecord }>>>;
+  export const media: Readonly<Record<string, Medium>>;
+}

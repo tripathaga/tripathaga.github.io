@@ -1,18 +1,66 @@
 # Plan
 
-Last updated 2026-12-29. **Status: accepted by the owner on 2026-12-29, with the recommended defaults. M1 is built and published. It waits for the owner's verdict on their phone.**
+Last updated 2027-01-01. **Status: on 2026-12-29 the owner chose a film that the visitor moves, and on 2027-01-01 asked for it to be built and put live at once. Its opening, F1, is published and waits for their verdict on their phone.** Where [The film](#the-film) and an older part of this page differ, the film holds.
 
 | Milestone | What you can open on your phone | Status |
 |---|---|---|
 | M0. Plan and sources | These documents | Done |
-| M1. Gomukh to Haridwar | One finger down the real river: 3 places, one drawn scene, one sound, one photo | Published 2026-12-29. **Waits for your verdict** ([record](#m1-record)) |
+| F1. The film: the opening | From the first thread of light and Vamana's toe to Bhagiratha's chariot, one shot, moved by your finger. It is the home page | Published 2027-01-01. **Waits for your verdict** ([record](#f1-record)) |
+| M1. Gomukh to Haridwar | One finger down the real river: 3 places, one drawn scene, one sound, one photo | Published 2026-12-29, now at `/river/` ([record](#m1-record)). Verdict: the feeling of riding is right, but stories must be seen, not read |
+| F2 and on. The rest of the film | The next stretch of the river, with its times. To be chosen with you | Not started |
 | M2. The whole journey | From Vamana's toe to Gangasagar and below | Not started |
 | M3. The time slider | Three stretches of time, the changing land, Kali's sky | Not started |
 | M4. The scriptures along her | Ramayana, Mahabharata, Bhagavatam, the Puranas' tirthas, and the saints | Not started |
 | M5. Bengal to today | Saints, towns, traders, workers and the river now. It opens on Rashmoni's chains, one scene of many | Not started |
 | M6. Coming events | Her festivals and the sky over each place | Not started |
 
-Work stops after each. The next starts on your OK.
+Work stops after each. The next starts on your OK. M2 to M6 are the older cut of the same work. What they hold still counts, but it will come as parts of the film.
+
+## The film
+
+What the owner asked for on 2026-12-29, in their words: "a whole ass movie", with "the user to be the one playing the movie, but the movie should be there", "very, very artistic", "not overwhelming". The mockups were approved that day ("I love it bro").
+
+- **She is one unbroken line of light.** The camera never cuts. What one scene is made of becomes the next: the crack in the shell pours the fall, the fall comes down on one man, the dark closes as hair, the hair straightens into ice, the ice opens on the valley.
+- **The hand:** pull down and she comes along. Let go and she carries you, one second of film each second. Touch and she stops, touch again and she goes on. Pull up and it goes back. Somebody who pulls once and then only watches still gets the whole film.
+- **In his hair a pull turns you round and hardly brings you on,** because there she is lost.
+- **Almost no words.** At most one line at a time, and most moments have none. A touch brings four quiet things for three seconds: her line (the whole way), the bell (sound), the name of the moment, the other language.
+- **Reading** stays in three depths: the picture, a slip of paper, the verse in the dark. "Back to her" returns to the same moment.
+- **The texts' world has no painted border here.** The whole film is drawn, and the measured land has a page of its own. Going from one to the other is a link that says so.
+- **The times of a place** (small moons at the top in the mockups) come with the first place that has more than one time. The opening has none.
+
+| Moment | Seconds | Line on the picture | Source |
+|---|---|---|---|
+| The first light, the name | 0 | She who goes by three paths | Bala Kanda 44.6 |
+| Vamana's toe | 5 to 14 | | Bhagavatam 5.17.1, and 8.21.4 beside it |
+| Past Dhruva and the Moon | 14 to 24 | | Bhagavatam 5.17.2 to 5.17.4 |
+| Bhagiratha asks | 24 to 35 | He asked for her. | Bala Kanda 42.12 to 43.3 |
+| In Shiva's hair | 35 to 46 | | Bala Kanda 43.5 to 43.9 |
+| Gomukh | 46 to 56 | She is in the world. | Bala Kanda 43.10, and the Brahmin of Gangotri in Hodgson |
+| She follows Bhagiratha | 56 to 72 | He went ahead, and she followed. | Bala Kanda 43.14 to 43.27 |
+
+**How it is made.** There are no picture files. The phone paints every drawing itself from our code (`src/film/plates.ts`), and then only moves them. The film is a function of one number, the second it is at, so a finger can move it either way. The moments are records in `records/opening/`, in the same format as all others, with seconds of film where the river has kilometres.
+
+### F1 record
+
+**Verified, and how**
+
+- Every verse shown, on page images of two old printed editions (see [SOURCES.md](SOURCES.md#on-the-site)). That her water becomes the river of heaven in another way in 8.21.4 is shown beside 5.17.1.
+- Pull, let go, stop, go back, keyboard, reduced motion, a phone without WebGL, the drawing surface lost and given back: by browser tests at 360x800, 800x360 and 1440x900.
+- No request to another site, nothing stored, no permission asked, silence until the bell is tapped: by tests on the built site, in both languages.
+- Sizes, compressed: film page first screen 37 KB, code 37 KB at most, everything 146 KB in English and 248 KB in Bengali. The river page 404 KB and 506 KB, as before.
+- All drawings are painted 2.6 seconds after opening on a processor slowed four times.
+- The sound never comes near distortion and follows the scenes: measured in an offline recording of all 72 seconds.
+- Looked at on screenshots at all three sizes.
+
+**Not verified**
+
+- **How smooth it is on the Galaxy F16.** The test machine has no graphics chip. `/#smooth` shows it on the phone. If the phone cannot keep up, the film first draws fewer hairs and then less sharply, by itself.
+- **How it sounds.** Nobody has heard it. The voices are made from noise and low notes by our code. The river in the valley is the recording from M1.
+- The Bengali has been read by no one but its writer.
+- iPhones and Safari.
+- Our reading of the Sanskrit has not been checked by a scholar.
+
+**Different from the mockups:** you see Bhagiratha from behind, because you ride on the wave that follows him. The old journey over the real land is reached at the end of the film and from her line.
 
 ## What it tells
 

@@ -6,8 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="referrer" content="no-referrer" />
     <meta name="color-scheme" content="dark" />
-    <meta name="theme-color" content="#12262e" />
-    <meta name="description" content="A journey down Ganga, from the ice at Gomukh to the plain at Haridwar, over the real land, with what is told of her and where it is told." />
+    <meta name="theme-color" content="#05070d" />
+    <meta name="description" content="How Ganga came down: a drawn film that your finger moves, from Vamana’s toe through Shiva’s hair to Gomukh and Bhagiratha’s chariot. Every moment says where it is told." />
     <title>Tripathaga</title>
     <link rel="canonical" href="https://tripathaga.github.io/" />
     <meta property="og:type" content="website" />
@@ -18,47 +18,35 @@
     <link rel="alternate" hreflang="en" href="https://tripathaga.github.io/" />
     <link rel="alternate" hreflang="bn" href="https://tripathaga.github.io/bn/" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="/src/style.css" />
-    <script type="module" src="/src/main.ts"></script>
+    <link rel="stylesheet" href="/src/film/film.css" />
+    <script type="module" src="/src/film/main.ts"></script>
   </head>
-  <body class="opening">
+  <body class="title awake">
     <main>
       <h1 class="unseen">Tripathaga: a journey down Ganga</h1>
-      <canvas id="view" tabindex="0" role="application" aria-label="The river. Press the down arrow to go down the river, the up arrow to go back, left and right to look around, plus and minus to come closer, and Enter to read about the place you are at."></canvas>
-      <div id="scene" aria-hidden="true" hidden></div>
-      <div id="border" aria-hidden="true"></div>
+      <canvas id="view" tabindex="0" role="application" aria-label="The film of how she came down. Hold the down arrow to go on and the up arrow to go back. Left and right go to the moment before and the next. Space stops and starts her. Enter reads about the moment you are at."></canvas>
 
-      <header>
-        <p id="world" role="status"><span id="world-name">The land as measured</span></p>
-        <a id="language" href="/bn/" lang="bn" hreflang="bn">বাংলা</a>
-        <button id="menu-button" class="round" type="button" aria-haspopup="dialog" aria-label="All places, and about this site"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg></button>
-      </header>
+      <div id="title">
+        <p class="mark" lang="sa" aria-hidden="true">त्रिपथगा</p>
+        <p class="line">She who goes by three paths.</p>
+      </div>
+      <p id="said" aria-hidden="true"></p>
+      <p id="told" class="unseen" role="status"></p>
+      <p id="hint" hidden><svg viewBox="0 0 24 48" aria-hidden="true"><path d="M12 4v36M5 32l7 9 7-9" /></svg><span>Pull down, then let go</span></p>
 
-      <section id="here" aria-live="polite" hidden>
-        <button id="here-name" type="button" aria-haspopup="dialog"><span id="here-title"></span></button>
-        <p id="here-line"></p>
-        <p id="here-more" aria-hidden="true">Tap the name to read more</p>
-      </section>
+      <div id="end" hidden>
+        <p>She flows on.</p>
+        <a id="onward" href="/river/">Go with her over the real land, from Gomukh to Haridwar</a>
+        <button id="again" type="button">Again, from the first light</button>
+      </div>
 
-      <p id="next" aria-hidden="true" hidden></p>
+      <a id="language" class="quiet" href="/bn/" lang="bn" hreflang="bn">বাংলা</a>
+      <button id="bell" class="quiet" type="button" aria-pressed="false" aria-label="Sound" hidden><svg viewBox="0 0 26 28" aria-hidden="true"><path d="M13 3v3M6 20c1.600-2 2-4.300 2-7.500C8 8.500 10 6 13 6s5 2.500 5 6.500c0 3.200.4 5.500 2 7.500ZM11 23.500c.6 1 3.400 1 4 0" /><path class="off" d="M4 4l18 20" /></svg><span id="bell-word">Sound is off</span></button>
+      <button id="here" class="quiet" type="button" aria-haspopup="dialog" hidden></button>
+      <button id="whole" class="quiet" type="button" aria-haspopup="dialog" aria-label="The whole way, and about this site"></button>
 
-      <p id="hint" hidden><svg viewBox="0 0 24 48" aria-hidden="true"><path d="M12 4v36M5 32l7 9 7-9" /></svg><span>Move down the river</span></p>
-
-      <div id="way" role="slider" tabindex="0" aria-orientation="vertical" aria-label="The whole river so far, from Gomukh to Haridwar" hidden></div>
-
-      <button id="sound" type="button" aria-pressed="false" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v2M6 17c1.600-1.800 1.800-3.600 1.800-6a4.200 4.200 0 0 1 8.400 0c0 2.400.2 4.200 1.800 6zM10 19.500a2 2 0 0 0 4 0" /><path class="off" d="M4 4l16 16" /></svg><span id="sound-word">Sound is off</span></button>
-      <p id="credit" hidden><button id="credit-button" type="button">Land: Copernicus. River: © OpenStreetMap</button></p>
-
-      <article id="card" role="dialog" aria-labelledby="card-title" hidden></article>
+      <article id="paper" role="dialog" aria-labelledby="paper-title" hidden></article>
     </main>
-
-    <div id="opening">
-      <p class="mark" lang="sa" aria-hidden="true">त्रिपथगा</p>
-      <p class="name">Tripathaga</p>
-      <p class="line">She who goes by three paths.</p>
-      <p id="loading" role="status">The land is on its way.</p>
-    </div>
-
     <dialog id="menu" aria-labelledby="menu-title"></dialog>
     <noscript><p class="plain-note">This journey needs JavaScript to run. Nothing is sent or stored.</p></noscript>
   </body>

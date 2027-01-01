@@ -1,0 +1,88 @@
+{
+  "id": "she-follows",
+  "kind": "event",
+  "at": 62,
+  "from": 55.6,
+  "said": [
+    59.5,
+    66.5
+  ],
+  "name": {
+    "en": "She follows Bhagiratha",
+    "bn": "ভগীরথের পিছনে গঙ্গা"
+  },
+  "line": {
+    "en": "He went ahead, and she followed.",
+    "bn": "তিনি আগে আগে চললেন, গঙ্গা চললেন পিছনে।"
+  },
+  "story": {
+    "en": [
+      "Bhagiratha got into his chariot and drove ahead. She came behind him, wherever he went, loud and full of fish and turtles.",
+      "Gods and rishis came to look at this wonder. Those who live on the earth touched the water that had fallen from Shiva, and knew that it was pure.",
+      "You are riding on her first wave."
+    ],
+    "bn": [
+      "ভগীরথ রথে উঠে আগে আগে চললেন। যেদিকে তিনি যান, গঙ্গা চলেন পিছনে, প্রবল শব্দে, মাছ আর কচ্ছপে ভরা।",
+      "এই আশ্চর্য দেখতে এলেন দেবতারা, ঋষিরা। পৃথিবীর মানুষ ছুঁয়ে দেখলেন শিবের মাথা থেকে পড়া সেই জল, জানলেন তা পবিত্র।",
+      "আপনি এখন গঙ্গার প্রথম ঢেউয়ের উপর।"
+    ]
+  },
+  "withoutHer": "It is the story of her coming.",
+  "place": {
+    "world": "earth",
+    "along": [
+      "gomukh",
+      "sea"
+    ]
+  },
+  "time": {
+    "stretch": "before-kali",
+    "after": "in-shivas-hair"
+  },
+  "people": [
+    "bhagiratha",
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "shastra",
+      "verse": "सप्तमी चान्वगात्तासां भगीरथरथं तदा ।\nभगीरथोऽपि राजर्षिर्दिव्यं स्यन्दनमास्थितः ॥ १४ ॥\nप्रायादग्रे महातेजा गङ्गा तं चाप्यनुव्रजत् ।\nगगनाच्छंकरशिरस्ततो धरणिमागता ॥ १५ ॥",
+      "says": {
+        "en": "The seventh stream followed Bhagiratha’s chariot. The royal sage, full of splendour, mounted his heavenly chariot and went ahead, and Ganga went after him. From the sky to Shankara’s head, and from there to the earth she had come.",
+        "bn": "সপ্তম ধারাটি চলল ভগীরথের রথের পিছনে। তেজস্বী সেই রাজর্ষি দিব্য রথে চড়ে আগে আগে গেলেন, গঙ্গা গেলেন তাঁর পিছনে। আকাশ থেকে শঙ্করের মাথায়, সেখান থেকে মাটিতে এলেন তিনি।"
+      },
+      "source": {
+        "id": "ramayana-1888",
+        "ref": {
+          "en": "Valmiki Ramayana, Bala Kanda 43.14 and 43.15, numbered as in the Nirnaya Sagar Press edition, Bombay 1888",
+          "bn": "বাল্মীকি রামায়ণ, বালকাণ্ড ৪৩.১৪ ও ৪৩.১৫, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৮৮৮) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/tbad-ramayana-purva-khanda-part-1-tilaka-rama-valmiki-k/page/n125"
+      }
+    },
+    {
+      "kind": "shastra",
+      "says": {
+        "en": "The water came on with a great noise, with fish and turtles. Gods, rishis and gandharvas came to see her descent. Rishis and those who live on the earth touched the water that had fallen from Bhava, and held it pure.",
+        "bn": "প্রবল শব্দে জল এগোল, সঙ্গে মাছ আর কচ্ছপ। দেবতা, ঋষি, গন্ধর্বেরা এলেন গঙ্গার নেমে আসা দেখতে। ঋষিরা আর পৃথিবীর বাসিন্দারা শিবের গা থেকে পড়া জল পবিত্র জেনে স্পর্শ করলেন।"
+      },
+      "source": {
+        "id": "ramayana-1888",
+        "ref": {
+          "en": "Valmiki Ramayana, Bala Kanda 43.16 to 43.20, 43.26 and 43.27, numbered as in the Nirnaya Sagar Press edition, Bombay 1888",
+          "bn": "বাল্মীকি রামায়ণ, বালকাণ্ড ৪৩.১৬ থেকে ৪৩.২০, ৪৩.২৬ ও ৪৩.২৭, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৮৮৮) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/tbad-ramayana-purva-khanda-part-1-tilaka-rama-valmiki-k/page/n125"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "By which valleys they went, the verses do not say.",
+    "bn": "কোন কোন উপত্যকা দিয়ে তাঁরা গিয়েছিলেন, শ্লোকে নেই।"
+  },
+  "ours": {
+    "en": "This valley, the shape of the chariot, its two horses, the clothes of the people on the banks and the dust are our picture.",
+    "bn": "এই উপত্যকা, রথের গড়ন, দুটি ঘোড়া, পাড়ের মানুষদের পোশাক আর ধুলো, সবই আমাদের আঁকা।"
+  },
+  "media": []
+}

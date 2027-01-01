@@ -2,7 +2,7 @@ import { expect, test } from '@playwright/test';
 import { begin, place } from './open.ts';
 
 test('one finger down the screen goes down the river, and she carries on', async ({ page }) => {
-  await begin(page, '/#at=60');
+  await begin(page, '/river/#at=60');
   const { width, height } = page.viewportSize()!;
   const from = await place(page);
   // Drawn in software, the page can be so slow that the finger seems to rest before it is lifted. Then push again.
@@ -26,7 +26,7 @@ test('one finger down the screen goes down the river, and she carries on', async
 });
 
 test('three depths, and closing returns to the same place', async ({ page }) => {
-  await begin(page, '/#at=38');
+  await begin(page, '/river/#at=38');
   await expect(page.locator('#card')).toBeHidden();
   await expect(page.locator('#here-line')).toHaveText('He went ahead, and she followed.');
   const before = await place(page);
@@ -48,7 +48,7 @@ test('three depths, and closing returns to the same place', async ({ page }) => 
 });
 
 test('the texts’ world has its border and its word, the measured land has none', async ({ page }) => {
-  await begin(page, '/#at=38');
+  await begin(page, '/river/#at=38');
   await expect(page.locator('#world')).toHaveText('From the texts');
   await expect(page.locator('#border')).toHaveCSS('opacity', '1');
   await expect(page.locator('#scene svg')).toBeVisible();
@@ -61,7 +61,7 @@ test('the texts’ world has its border and its word, the measured land has none
 });
 
 test('everything works by keyboard', async ({ page }) => {
-  await begin(page, '/#at=60');
+  await begin(page, '/river/#at=60');
   await page.locator('#view').focus();
   await page.keyboard.down('ArrowDown');
   await expect.poll(() => place(page), { timeout: 30_000 }).toBeGreaterThan(61);
@@ -77,7 +77,7 @@ test('everything works by keyboard', async ({ page }) => {
   await expect(page.locator('#view')).toBeFocused();
 });
 
-for (const address of ['/', '/bn/']) test(`fits the screen, with room for a thumb: ${address}`, async ({ page }) => {
+for (const address of ['/river/', '/bn/river/']) test(`fits the screen, with room for a thumb: ${address}`, async ({ page }) => {
   await begin(page, `${address}#at=38`);
   const small = async (within: string) => page.evaluate((where) => [...document.querySelectorAll<HTMLElement>(`${where} button, ${where} a#language, ${where} #way`)].filter((e) => e.checkVisibility({ visibilityProperty: true })).map((e) => [e.id || e.textContent, e.getBoundingClientRect()] as const).filter(([id, r]) => id !== 'credit-button' && (r.width < 44 || r.height < 44)).map(([id, r]) => `${id} ${r.width}x${r.height}`), within);
   const wide = () => page.evaluate(() => document.documentElement.scrollWidth <= innerWidth && [...document.querySelectorAll('#card, #menu')].every((e) => e.scrollWidth <= e.clientWidth));

@@ -1,4 +1,4 @@
-import type { Both, Kind, Medium, TheRecord, Time } from './types.ts';
+import type { Both, Kind, Medium, SceneRecord, TheRecord, Time } from './types.ts';
 
 const KINDS: readonly Kind[] = ['shastra', 'tradition', 'history', 'computed'];
 const BENGALI = /[ঀ-৿]/;
@@ -10,14 +10,15 @@ export const skyOfDay = (r: Pick<TheRecord, 'time' | 'claims'>): boolean =>
 /** Everything wrong with a record, in words. `verified` are the ids that docs/SOURCES.md marks as Verified. */
 export function faults(value: unknown, verified: ReadonlySet<string>, media: Readonly<Record<string, Medium>>): string[] {
   const found: string[] = [];
-  const r = value as Partial<TheRecord>;
+  const r = value as Partial<TheRecord & SceneRecord>;
   const both = (b: Both | undefined, what: string) => {
     if (!b?.en?.trim()) found.push(`${what}: no English`);
     if (!b?.bn?.trim() || !BENGALI.test(b.bn)) found.push(`${what}: no Bengali`);
   };
   if (!/^[a-z0-9-]+$/.test(r.id ?? '')) found.push('id: missing or not plain');
   if (r.kind !== 'place' && r.kind !== 'event') found.push('kind: must be place or event');
-  if (typeof r.km !== 'number' || r.km < 0) found.push('km: missing');
+  const where = [r.km, r.at].filter((x) => x !== undefined);
+  if (where.length !== 1 || !(where[0]! >= 0)) found.push('km or at: one of them, and only one, says where the visitor meets it');
   both(r.name, 'name');
   both(r.line, 'line');
   both(r.unknown, 'unknown');

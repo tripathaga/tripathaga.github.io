@@ -16,17 +16,30 @@ export type Time =
 
 export type Place = { world: 'earth'; lat: number; lon: number } | { world: 'earth'; along: [string, string] } | { world: 'above' | 'below' } | { world: 'unknown' };
 
-export interface Card {
+interface Named {
   id: string;
   kind: 'place' | 'event';
-  /** Where on the way the visitor meets it, in km from Gomukh. */
-  km: number;
   name: Both;
   line: Both;
+}
+/** A record on the measured river. */
+export interface Card extends Named {
+  /** Where on the way the visitor meets it, in km from Gomukh. */
+  km: number;
   scene?: { drawing: string; from: number; to: number };
 }
 
-export interface TheRecord extends Card {
+/** A record in the film. */
+export interface Scene extends Named {
+  /** When it is best seen, in seconds of the film. */
+  at: number;
+  /** When it begins. It lasts until the next one begins. */
+  from: number;
+  /** From when to when its line is written over the picture. Most need none. */
+  said?: [number, number];
+}
+
+interface Told {
   story: { en: string[]; bn: string[] };
   withoutHer: string;
   place: Place;
@@ -49,3 +62,6 @@ export interface Medium {
   credit: Both;
   url: string;
 }
+
+export type TheRecord = Card & Told;
+export type SceneRecord = Scene & Told;

@@ -1,0 +1,63 @@
+{
+  "id": "tripathaga",
+  "kind": "event",
+  "at": 0,
+  "from": 0,
+  "name": {
+    "en": "Tripathaga",
+    "bn": "ত্রিপথগা"
+  },
+  "line": {
+    "en": "She who goes by three paths.",
+    "bn": "তিন পথে যিনি বয়ে চলেন।"
+  },
+  "story": {
+    "en": [
+      "It is one of Ganga’s own names. She flows above, on earth and below, and so she is called the one who goes by three paths.",
+      "In the Ramayana it is Brahma who says it, to Bhagiratha, when she has come all the way down and touched the ashes of his forefathers."
+    ],
+    "bn": [
+      "গঙ্গারই একটা নাম। উপরে, পৃথিবীতে আর নিচে, তিন জায়গাতেই তিনি বয়ে চলেন, তাই তিনি ত্রিপথগা।",
+      "রামায়ণে কথাটা ভগীরথকে বলেন ব্রহ্মা। গঙ্গা তখন সব পথ পেরিয়ে নেমে এসে ভগীরথের পূর্বপুরুষদের ছাই ছুঁয়েছেন।"
+    ]
+  },
+  "withoutHer": "It is her name.",
+  "place": {
+    "world": "above"
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "ganga",
+    "brahma",
+    "bhagiratha"
+  ],
+  "claims": [
+    {
+      "kind": "shastra",
+      "verse": "गङ्गा त्रिपथगा नाम दिव्या भागीरथीति च ।\nत्रीन्पथो भावयन्तीति तस्मात्त्रिपथगा स्मृता ॥ ६ ॥",
+      "says": {
+        "en": "Ganga is called Tripathaga, the heavenly one, and Bhagirathi. Because she gives her blessing to three paths, she is remembered as Tripathaga. The word we put as blessing is also read as making holy, and as filling.",
+        "bn": "গঙ্গার নাম ত্রিপথগা, তিনি দিব্যা, আবার ভাগীরথীও। তিনটি পথকে ধন্য করেন বলে তাঁকে ত্রিপথগা নামে মনে রাখা হয়। যে শব্দটাকে আমরা ধন্য করা বলেছি, কেউ কেউ তার মানে করেন পবিত্র করা বা ভরিয়ে তোলা।"
+      },
+      "source": {
+        "id": "ramayana-1888",
+        "ref": {
+          "en": "Valmiki Ramayana, Bala Kanda 44.6, numbered as in the Nirnaya Sagar Press edition, Bombay 1888",
+          "bn": "বাল্মীকি রামায়ণ, বালকাণ্ড ৪৪.৬, নির্ণয়সাগর প্রেস সংস্করণের (বোম্বাই ১৮৮৮) ক্রম অনুযায়ী"
+        },
+        "url": "https://archive.org/details/tbad-ramayana-purva-khanda-part-1-tilaka-rama-valmiki-k/page/n126"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "The film shows the first path and the beginning of the second. The third, below the earth, is not built yet.",
+    "bn": "এই ছবিতে আছে প্রথম পথ আর দ্বিতীয় পথের শুরুটা। মাটির নিচের তৃতীয় পথ এখনও তৈরি হয়নি।"
+  },
+  "ours": {
+    "en": "The dark, and the one thread of light that stands for her.",
+    "bn": "এই অন্ধকার, আর যে একটি আলোর সুতো হয়ে গঙ্গা এখানে আছেন।"
+  },
+  "media": []
+}
