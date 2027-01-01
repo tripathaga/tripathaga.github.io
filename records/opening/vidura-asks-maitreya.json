@@ -26,8 +26,8 @@
         162
       ],
       "line": {
-        "en": "Long ago at Haridwar, Vidura of the Kurus asks a sage:",
-        "bn": "বহু কাল আগে হরিদ্বারে কুরুবংশের বিদুর এক ঋষিকে জিজ্ঞেস করলেন:"
+        "en": "Long ago at Haridwar, a man named Vidura asks a sage:",
+        "bn": "বহু কাল আগে হরিদ্বারে বিদুর নামে একজন এক ঋষিকে জিজ্ঞেস করলেন:"
       }
     }
   ],
@@ -40,8 +40,8 @@
         "bn": "বিদুর"
       },
       "says": {
-        "en": "He came up to the sage, and asked.",
-        "bn": "ঋষির কাছে এসে প্রশ্ন করলেন।"
+        "en": "A man of the royal family of the Kurus. He came up to the sage, and asked.",
+        "bn": "কুরু রাজবংশের মানুষ। ঋষির কাছে এসে প্রশ্ন করলেন।"
       }
     },
     {
@@ -52,8 +52,8 @@
         "bn": "মৈত্রেয়"
       },
       "says": {
-        "en": "He was sitting at Ganga’s gate. His understanding had no bottom.",
-        "bn": "বসে ছিলেন গঙ্গার দ্বারে। তাঁর জ্ঞানের তল নেই।"
+        "en": "A sage. He was sitting at Ganga’s gate. His understanding had no bottom.",
+        "bn": "এক ঋষি। বসে ছিলেন গঙ্গার দ্বারে। তাঁর জ্ঞানের তল নেই।"
       }
     },
     {
@@ -70,12 +70,12 @@
   ],
   "story": {
     "en": [
-      "At the gate of Ganga sat the sage Maitreya. Vidura, one of the Kurus, came up to him.",
+      "At the gate of Ganga sat the sage Maitreya. Vidura, of the royal family of the Kurus, came up to him. An old book tells of it, the Bhagavatam.",
       "His first question was this: everybody works to be happy, and the work brings neither happiness nor an end to pain. What should we do?",
       "It is still a good question to ask beside a river."
     ],
     "bn": [
-      "গঙ্গার দ্বারে বসে ছিলেন ঋষি মৈত্রেয়। কুরুবংশের বিদুর তাঁর কাছে এলেন।",
+      "গঙ্গার দ্বারে বসে ছিলেন ঋষি মৈত্রেয়। কুরু রাজবংশের বিদুর তাঁর কাছে এলেন। এ কথা আছে ভাগবতে।",
       "তাঁর প্রথম প্রশ্ন: সবাই সুখের জন্য খাটে, কিন্তু তাতে না মেলে সুখ, না কাটে দুঃখ। তাহলে কী করা উচিত?",
       "নদীর ধারে বসে আজও এই প্রশ্নটা করা যায়।"
     ]

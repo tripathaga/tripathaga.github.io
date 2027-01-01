@@ -57,7 +57,7 @@
         "bn": "দেবপ্রয়াগ"
       },
       "says": {
-        "en": "The temple of Raghunath. In 1803 an earthquake broke it, and it was repaired.",
+        "en": "The temple of Raghunath, a name of Rama. In 1803 an earthquake broke it, and it was repaired.",
         "bn": "রঘুনাথের মন্দির। ১৮০৩ সালের ভূমিকম্পে ভেঙেছিল, পরে সারানো হয়।"
       }
     },
@@ -77,13 +77,13 @@
   "story": {
     "en": [
       "Two rivers meet below the town. The Bhagirathi is the one that has carried you from Gomukh. The other is the Alakananda, which comes down from the side of Badrinath. From here they go on under one name: Ganga.",
-      "Pilgrims bathe at the very point, in two basins cut into the rock, one in each river. Above them stands the great temple of Raghunath.",
-      "In 1803 an earthquake broke the temple and much of the town. Daulat Rao Sindhia paid for the repair."
+      "Pilgrims bathe at the very point, in two basins cut into the rock, one in each river. Above them stands the great temple of Raghunath. That is a name of Rama.",
+      "In 1803 an earthquake broke the temple and much of the town. Daulat Rao Sindhia, a Maratha ruler, paid for the repair."
     ],
     "bn": [
       "শহরের নিচে দুটি নদী এসে মিলেছে। গোমুখ থেকে যে আপনাকে নিয়ে এল, সে ভাগীরথী। অন্যটি অলকানন্দা, আসে বদ্রীনাথের দিক থেকে। এখান থেকে দুজনের একটাই নাম: গঙ্গা।",
-      "ঠিক সঙ্গমের মুখে পাথর কেটে দুটি কুণ্ড, এক এক নদীতে একটি। যাত্রীরা সেখানে স্নান করেন। উপরে রঘুনাথের বড় মন্দির।",
-      "১৮০৩ সালের ভূমিকম্পে মন্দির আর শহরের অনেকটা ভেঙে যায়। সারানোর খরচ দিয়েছিলেন দৌলত রাও সিন্ধিয়া।"
+      "ঠিক সঙ্গমের মুখে পাথর কেটে দুটি কুণ্ড, এক এক নদীতে একটি। যাত্রীরা সেখানে স্নান করেন। উপরে রঘুনাথের, মানে রামচন্দ্রের, বড় মন্দির।",
+      "১৮০৩ সালের ভূমিকম্পে মন্দির আর শহরের অনেকটা ভেঙে যায়। সারানোর খরচ দিয়েছিলেন মারাঠা রাজা দৌলত রাও সিন্ধিয়া।"
     ]
   },
   "withoutHer": "It is where she takes her name.",

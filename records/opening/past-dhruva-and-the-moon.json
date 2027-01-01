@@ -32,8 +32,8 @@
         "bn": "ধ্রুব"
       },
       "says": {
-        "en": "He takes her on his head, with the deepest devotion.",
-        "bn": "গভীর ভক্তিতে তিনি গঙ্গাকে মাথায় নেন।"
+        "en": "The star that stays still. He takes her on his head, with the deepest devotion.",
+        "bn": "যে তারা নড়ে না। গভীর ভক্তিতে তিনি গঙ্গাকে মাথায় নেন।"
       }
     },
     {
@@ -44,8 +44,8 @@
         "bn": "সপ্তর্ষি"
       },
       "says": {
-        "en": "They carry her in their matted hair.",
-        "bn": "তাঁরা জটায় গঙ্গাকে বয়ে নিয়ে যান।"
+        "en": "Seven sages, seven stars. They carry her in their matted hair.",
+        "bn": "সাত ঋষি, সাতটি তারা। জটায় গঙ্গাকে বয়ে নিয়ে যান।"
       }
     },
     {
@@ -75,14 +75,14 @@
   ],
   "story": {
     "en": [
-      "First she comes to Dhruva, who stands still at the top of the sky. He takes her on his head, every day, with tears in his eyes.",
-      "Then the seven rishis, the seven stars you see, carry her in their matted hair. They hold that there is nothing greater to be won by penance than this.",
-      "From there she comes down the road where the gods’ chariots crowd in their thousands, floods the Moon, and falls on the city of Brahma."
+      "First she comes to Dhruva, the pole star, who stands still at the top of the sky. He takes her on his head, every day, with tears in his eyes.",
+      "Then the seven rishis, seven great sages who are also the seven stars you see, carry her in their matted hair. They hold that there is nothing greater to be won by all their years of hard prayer than this.",
+      "From there she comes down the road where the gods’ chariots crowd in their thousands, floods the Moon, and falls on the city of Brahma, the creator."
     ],
     "bn": [
-      "প্রথমে তিনি আসেন ধ্রুবর কাছে, আকাশের মাথায় যিনি স্থির। ধ্রুব রোজ তাঁকে মাথায় নেন, চোখে জল নিয়ে।",
+      "প্রথমে তিনি আসেন ধ্রুবর কাছে। তিনি ধ্রুবতারা, আকাশের মাথায় স্থির। ধ্রুব রোজ তাঁকে মাথায় নেন, চোখে জল নিয়ে।",
       "তারপর সপ্তর্ষি, ওই যে সাতটি তারা, তাঁরা জটায় গঙ্গাকে বয়ে নিয়ে যান। তাঁরা মনে করেন, তপস্যা করে এর চেয়ে বড় কিছু পাওয়ার নেই।",
-      "সেখান থেকে দেবতাদের হাজার হাজার রথের ভিড়ের পথ দিয়ে নেমে, চাঁদকে ভাসিয়ে, তিনি গিয়ে পড়েন ব্রহ্মার পুরীতে।"
+      "সেখান থেকে দেবতাদের হাজার হাজার রথের ভিড়ের পথ দিয়ে নেমে, চাঁদকে ভাসিয়ে, তিনি গিয়ে পড়েন সৃষ্টিকর্তা ব্রহ্মার পুরীতে।"
     ]
   },
   "withoutHer": "It is her own way through the sky.",
