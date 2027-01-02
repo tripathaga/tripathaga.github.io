@@ -26,8 +26,8 @@ export interface Pose {
 export interface Look {
   skin?: string; hair?: string; cloth?: string; hem?: string; /** What lies over the shoulder or covers the upper body. */ over?: string;
   dress?: 'dhoti' | 'sari' | 'robe'; /** The upper body: bare with a band of cloth, or covered. */ top?: 'bare' | 'band' | 'covered';
-  style?: 'short' | 'long' | 'loose' | 'bun' | 'knot' | 'veil' | 'shaven' | 'turban' | 'crown' | 'tuft' | 'locks';
-  beard?: 'short' | 'long'; grey?: boolean; gold?: boolean; child?: boolean; /** Broader or thinner than most. */ girth?: number; mark?: string; /** A demon's horns, and the club in his near hand. */ horns?: boolean; club?: boolean;
+  style?: 'short' | 'long' | 'loose' | 'bun' | 'knot' | 'veil' | 'shaven' | 'turban' | 'crown' | 'tuft' | 'locks' | 'curls';
+  beard?: 'short' | 'long'; grey?: boolean; gold?: boolean; child?: boolean; /** Broader or thinner than most. */ girth?: number; mark?: string; /** A demon's horns, and the club in his near hand. */ horns?: boolean; club?: boolean; /** The outer cloth of a monk, from one shoulder down over the body. */ drape?: boolean;
 }
 export interface Lit { x: number; y: number; colour: string; much?: number }
 /** What a pose comes to: every joint in its place, and where that is in the picture. */
@@ -235,16 +235,23 @@ export function actor(p: Painter, at: At, look: Look, pose: Pose, lit: Lit, o: {
   // The band over the shoulder, or the folds of what covers the breast.
   if (look.top === 'band') { const a = go(j.chest, w.lean + w.curl, 13); s.limb([[a[0] + 3, a[1] - 1], [j.chest[0] + 6, j.chest[1] + 3], [j.waist[0] - 9, j.waist[1] + 8]], [4, 4.6, 4], over, { rim: 0.8, steps: 5 }); }
   if (covered) { const a = go(j.chest, w.lean + w.curl, 12); for (const i of [0, 1, 2]) s.line([[a[0] + 5 - i * 3, a[1] + i], [j.chest[0] + 11 - i * 7, j.chest[1] + 8], [j.waist[0] - 2 - i * 5, j.waist[1] + 6]], i ? 1.2 : 2.6, i ? dark(over, 0.45) : hem, i ? 0.55 : 0.9); }
+  if (look.drape) {
+    const a = go(j.chest, w.lean + w.curl, 15), low = Math.min(-5, j.hip[1] + 64), sway = Math.sin(time * 1.1) * 1.2, front: Q[] = [[a[0] + 8, a[1]], [j.chest[0] + 15, j.chest[1] + 6], [j.waist[0] + 18, j.waist[1] + 4], [j.hip[0] + 20, Math.min(low - 2, j.hip[1] + 24)], [j.hip[0] + 21 + sway, low]], back: Q[] = [[a[0] - 1, a[1] - 3], [j.chest[0] - 13, j.chest[1] + 10], [j.waist[0] - 18, j.waist[1] + 6], [j.hip[0] - 21, Math.min(low - 2, j.hip[1] + 24)], [j.hip[0] - 23 + sway, low + 4]];
+    s.loft(front, back, over); s.line([back[0]!, [j.chest[0] - 4, j.chest[1] + 2], back[1]!], 2.2, hem, 0.9); s.line([front[4]!, back[4]!], 2, hem, 0.8, 2);
+    for (let i = 0; i < 4; i++) { const u = 0.16 + i * 0.22; s.line([[a[0] + 5 - i * 1.6, a[1] + 3], [mix(front[2]![0], back[2]![0], u * 0.7), j.waist[1] + 6], [mix(front[4]![0], back[4]![0], u) , low - 2]], 1.3, dark(over, 0.45), 0.55); }
+  }
   if (look.gold) for (const r of [0, 1]) { const a = go(j.chest, w.lean + w.curl, 13 - r * 3); s.line([[a[0] - 5, a[1] - 1], [a[0] + 5 + r * 3, a[1] + 5 + r * 6], [a[0] + 9 + r, a[1] - 1 + r * 3]], 1.8, GOLD, 0.95); }
   // The head.
   const veil = look.style === 'veil', cap = look.style !== 'shaven' && look.style !== 'crown' && look.style !== 'turban';
   if (look.style === 'bun') { const q = head(-33, 6); s.limb([[q[0] - 1, q[1] - 3], [q[0], q[1] + 3]], [6.5, 6], hair, { steps: 3, rim: 0.6 }); }
   if (look.style === 'knot' || look.style === 'locks') { const a = head(-10, -56), b = head(-15, child ? -68 : -80); s.limb([a, b], [6, 5], hair, { steps: 4, rim: 0.7 }); s.line([head(-22, -61), head(4, -63)], 2, pale(hair, 0.4), 0.6, 2); }
+  const curls = look.style === 'curls'; if (curls) { const a = head(-9, -56), b = head(-11, -69); s.limb([a, b], [11, 7], hair, { steps: 3, rim: 0.7 }); }
   if (look.style === 'tuft') { const a = head(-29, -30); s.limb([a, head(-42, -16), head(-44, 4)], [3, 3, 1.4], hair, { steps: 4, rim: 0.5 }); }
   const shorn = (q: readonly Q[]): Q[] => q.map(([x, y]) => [x, look.style === 'shaven' && y < -16 ? -16 + (y + 16) * 0.74 : y]);
   s.loft(heads(shorn(child ? SMALL : FACE)), heads(shorn(SKULL)), skin);
-  if (cap) s.loft(heads([[2, -62], [14, -56], [20, -46], [20, -39], [10, -36], [0, -28], [-6, -16], [-9, -2], [-12, 8], [-18, 20], [-20, 30]]), heads([[2, -62], [-12, -62], [-24, -55], [-31, -44], [-34, -32], [-35, -20], [-34, -8], [-33, 4], [-31, 14], [-28, 24], [-24, 32]]), hair, { rim: 0.8 });
-  if (cap && !veil) for (let i = 0; i < 4; i++) s.line(heads([[10 - i * 5, -56 + i * 2], [-10 - i * 4, -44 + i * 5], [-20 - i * 2, -16 + i * 8]]), 0.9, pale(hair, 0.5), 0.3);
+  if (curls) { s.loft(heads([[2, -62], [13, -55], [18, -47], [16, -40], [2, -34], [-6, -20], [-10, -8], [-16, 2], [-24, 8]]), heads([[2, -62], [-12, -62], [-24, -55], [-31, -44], [-34, -32], [-35, -20], [-34, -10], [-33, 0], [-28, 9]]), hair, { rim: 0.7 }); for (let i = 0; i < 9; i++) s.line(heads([[8 - (i % 3) * 13, -52 + Math.floor(i / 3) * 12 + (i % 3) * 3], [4 - (i % 3) * 13, -50 + Math.floor(i / 3) * 12 + (i % 3) * 3]]), 1.8, pale(hair, 0.5), 0.4, 2); }
+  if (cap && !curls) s.loft(heads([[2, -62], [14, -56], [20, -46], [20, -39], [10, -36], [0, -28], [-6, -16], [-9, -2], [-12, 8], [-18, 20], [-20, 30]]), heads([[2, -62], [-12, -62], [-24, -55], [-31, -44], [-34, -32], [-35, -20], [-34, -8], [-33, 4], [-31, 14], [-28, 24], [-24, 32]]), hair, { rim: 0.8 });
+  if (cap && !veil && !curls) for (let i = 0; i < 4; i++) s.line(heads([[10 - i * 5, -56 + i * 2], [-10 - i * 4, -44 + i * 5], [-20 - i * 2, -16 + i * 8]]), 0.9, pale(hair, 0.5), 0.3);
   // The ear, the closed eye, the brow, the mouth.
   const ink = blend(pale(skin, 0.75), s.glow, 0.3), pain = w.brow;
   s.line(heads([[-9, -14], [-4, -18], [-1, -11], [-5, -2]]), 1.1, ink, 0.5); s.line(heads([[9, -14], [14, -10.4], [21, -12.4]]), 1.5, ink, 0.95); s.line(heads([[6, -22 + 5 * Math.max(0, -pain) - 4 * Math.max(0, pain)], [14, -27 - 3 * Math.max(0, pain)], [21, -25 - 7 * Math.max(0, -pain)]]), 1.3, ink, 0.8); s.line(heads([[19, 10.6 + 2 * Math.max(0, -pain)], [25, 10.4]]), 1.2, ink, 0.7, 2);
