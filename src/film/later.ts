@@ -10,11 +10,14 @@ import { PEOPLE, PEOPLE_EVEN, PEOPLE_LARGER } from './plates13.ts';
 import { PARTING, PARTING_EVEN, PARTING_LARGER } from './plates8.ts';
 
 /**
- * The film from Prayag on: a file of its own, which comes once the beginning stands painted.
+ * The film from King Shantanu on: a file of its own, which comes once the beginning stands painted.
  * So the first picture does not wait for what is seen ten minutes later, however long the film grows.
  */
 export { words } from 'virtual:later';
 export { cast } from './cast.ts';
+export { shantanu } from './shantanu.ts';
+export { hastina } from './hastina.ts';
+export { crossed, ferry, nowadays, prays } from './sita.ts';
 export { flight, meeting, walk } from './prayag.ts';
 export { bathe, gives, tents } from './sand.ts';
 export { kashi, tonight } from './kashi.ts';

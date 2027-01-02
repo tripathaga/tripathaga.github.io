@@ -8,9 +8,6 @@ import { altar, drinks, hold, inside, lifted, outside } from './jahnu.ts';
 import { ride } from './ride.ts';
 import { ghat } from './ghat.ts';
 import { plain, risen } from './plain.ts';
-import { shantanu } from './shantanu.ts';
-import { hastina } from './hastina.ts';
-import { crossed, ferry, nowadays, prays } from './sita.ts';
 import { days } from './days.ts';
 import { HARIDWAR, RUNS } from './times.ts';
 import { things, touchable, type Moving } from './things.ts';
@@ -85,8 +82,8 @@ function picture(p: Painter, m: Moving): [number, number] {
 
 type Later = typeof import('./later.ts');
 let later: Later | null = null;
-/** Until the later stretches have come, the film goes only this far: just before today's Shringverpur melts into Prayag. */
-export const EDGE = 387.9;
+/** Until the later stretches have come, the film goes only this far: just before King Shantanu stands at the river. */
+export const EDGE = 238.5;
 export async function fetchLater(learn?: (words: Later['words']) => void): Promise<void> { const first = !later; later = await import('./later.ts'); add(later); if (first) learn?.(later.words); }
 const then = (name: Exclude<keyof Later, 'plates' | 'even' | 'larger' | 'words' | 'cast'>) => (p: Painter, m: Moving): void => { later?.[name](p, m); };
 
@@ -95,8 +92,8 @@ interface Shot { to: number; over?: number; draw: (p: Painter, m: Moving) => voi
 const WAY: readonly Shot[] = [
   { to: 93.3, over: 0, draw: drinks }, { to: 101.9, over: 1.1, draw: inside }, { to: 108.6, over: 1.2, draw: outside },
   { to: 129.7, over: 1.1, draw: (p, m) => { ride(p, m); if (m.s > 128.3) hold(p, m); } }, { to: 144.9, over: 0, draw: lifted }, { to: HARIDWAR.from, over: 0, draw: ride },
-  { to: 209.8, over: 0, draw: leaves }, { to: 238.6, draw: plain }, { to: 302, over: 0, draw: shantanu }, { to: 343.5, draw: hastina, via: [plain, 222, [60, 420], [300, 440]] },
-  { to: 356.6, draw: ferry, how: [195, 520, 195, 330] }, { to: 367.4, draw: prays, how: [195, 690, 195, 540] }, { to: 378.2, draw: crossed }, { to: 389.4, draw: nowadays, how: 'along' },
+  { to: 209.8, over: 0, draw: leaves }, { to: 238.6, draw: plain }, { to: 302, over: 0, draw: then('shantanu') }, { to: 343.5, draw: then('hastina'), via: [plain, 222, [60, 420], [300, 440]] },
+  { to: 356.6, draw: then('ferry'), how: [195, 520, 195, 330] }, { to: 367.4, draw: then('prays'), how: [195, 690, 195, 540] }, { to: 378.2, draw: then('crossed') }, { to: 389.4, draw: then('nowadays'), how: 'along' },
   { to: 408.9, draw: then('meeting'), how: 'pass' }, { to: 428, draw: then('walk'), how: 'up' }, { to: 447.9, draw: then('flight'), how: 'down' }, { to: 469.1, draw: then('gives'), how: 'sun' },
   { to: 487, draw: then('tents'), how: [110, 248, 195, 300] }, { to: 507.2, draw: then('bathe'), how: 'along' },
   { to: 531.1, draw: then('kashi'), how: [96, 390, 195, 430] }, { to: 546.8, draw: then('gift'), how: [195, 420, 130, 330] }, { to: 559.2, draw: then('exile'), how: 'pass' }, { to: 573.6, draw: then('parting'), how: [122, 425, 210, 580] },

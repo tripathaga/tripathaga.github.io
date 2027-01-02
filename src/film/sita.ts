@@ -1,10 +1,12 @@
 import { mix } from './numbers.ts';
 import { ease, hash } from './brush.ts';
-import { around, blend, rgb, type Rgb } from './gl.ts';
+import { blend, rgb, type Rgb } from './gl.ts';
 import { path, type Painter } from './painter.ts';
 import { FOLK } from './plates2.ts';
-import { bird, face } from './jahnu.ts';
+import { bird } from './jahnu.ts';
 import { pool } from './ghat.ts';
+import { actor, play, PRAY, STAND, thing, type Look, type Pose } from './act.ts';
+import { edge as fore } from './fore.ts';
 import { touchable, type Moving } from './things.ts';
 
 /** The crossing at Shringaverapura: the boat, and what Sita asks in the middle of the river. `s` is the second of the whole film. */
@@ -44,22 +46,27 @@ export function ferry(p: Painter, m: Moving): void {
     for (let i = 0; i < 7; i++) p.plate('folk', { x: edge - 44 - i * 34, y: 772 + (i % 3) * 14, sx: 1, sy: 1 }, { part: [[1, 4, 7, 2, 5, 0, 7][i]!, FOLK], size: i === 1 ? 132 : 112 });
     touchable('guha', edge - 80, 720, 50);
   }
+  fore(p, 'reeds', { side: 1, size: 1, time, aside: -look * 110, colour: '#1c2c24' });
 }
 
+const SITA: Look = { dress: 'sari', cloth: '#7c2034', hem: '#f8c878', over: '#8c2c40', style: 'veil', gold: true, skin: '#3c1c18' }, RAMA: Look = { dress: 'dhoti', cloth: '#a8742c', hem: '#ffe0a0', top: 'bare', style: 'knot', skin: '#1c2c4c' };
 /** Near to her: folded hands, and the light of the water on her face. */
 export function prays(p: Painter, m: Moving): void {
-  const { s, time, look, answer } = m, k = mix(1.02, 1.16, ease(357, 367, s));
+  const { s, time, look, answer } = m, k = mix(2.8, 3.5, ease(357, 365, s)), bob = Math.sin(time * 1.1) * 5, x = 150 - look * 28, y = 300 + 170 * k + bob;
   p.sky(NEAR, [0.25, 0.45, 0.62]);
-  p.glow(195 - look * 12, 250, 380, '#ffe6b0', 0.85);
+  p.glow(255 - look * 12, 250, 380, '#ffe6b0', 0.85); p.lit = { x: 300, y: 250, colour: '#ffe0a0', much: 1 };
   p.plate('forest', { x: -look * 18 - (s - 357) * 5, y: 60, sx: 1, sy: 1 }, { fog: [rgb('#f6d8a4'), 0.62] });
   pool(p, m, 0, 1, 610);
-  const shut = ease(360, 361, s) * (1 - ease(365, 366, s));
-  face(p, 'sita', around(195, 300, k, -look * 28, 24 + Math.sin(time * 1.1) * 4), time, { open: mix(0.95, 0.06, shut) + answer('sita') * 0.5 });
-  // The river plays on her.
-  for (let i = 0; i < 16; i++) { const a = time * (0.7 + hash(i, 21) * 0.6) + i * 2; p.glow(195 - look * 28 + Math.sin(a) * 90 + (hash(i, 22) - 0.5) * 60, 420 + hash(i, 23) * 260 + Math.cos(a * 0.8) * 20, 34, '#fff2c4', 0.13 + 0.1 * Math.sin(a * 2), 0.28, undefined, 0); }
-  p.plate('palms', { x: 195 * 0.24 - look * 40, y: 860 * 0.24 + mix(230, 10, ease(358, 360.4, s)) + Math.sin(time * 1.1 + 0.6) * 5, sx: 0.76, sy: 0.76 });
+  // Rama stands behind her and looks at the water. She looks out, her hands come up and lie together, her head goes down.
+  actor(p, { x: x - 168, y: y + 30, sx: k * 1.02, sy: k * 1.02 }, RAMA, { near: [22, -104], far: [10, -92], head: 0.06 }, p.lit, { time, fog: [rgb('#e8c090'), 0.34] });
+  p.glow(x + 60, 330, 240, '#fff0c8', 0.2 + 0.4 * answer('sita'), 1, undefined, 0);
+  const LOOKS: Pose = { ...STAND, near: [18, -100], far: [22, -98], head: -0.08 }, RISES: Pose = { near: [34, -116], far: [32, -118], head: -0.02, open: 0.7 }, FOLDS: Pose = { ...PRAY, near: [28, -138], far: [30, -138], head: 0.04, curl: 0.04 }, BOWS: Pose = { ...PRAY, near: [28, -142], far: [30, -142], head: 0.46, curl: 0.2, lean: 0.04 };
+  actor(p, { x, y, sx: k, sy: k }, SITA, play([[356.4, LOOKS], [358.4, LOOKS], [359.6, RISES], [360.6, FOLDS], [361.6, FOLDS], [363, BOWS], [367.6, BOWS]], s), p.lit, { time });
+  // The side of the boat, and the river's light on her.
+  thing(p, { x: 195, y: 760 + bob * 0.6, sx: 1, sy: 1 }, p.lit, (d) => { const w = p.wide + 60; d.loft([[-w, -6], [0, 6], [w, -14]], [[-w, 200], [0, 200], [w, 200]], [0.24, 0.1, 0.07]); d.line([[-w, -8], [0, 4], [w, -16]], 7, [0.8, 0.52, 0.26], 0.9); }); for (let i = -3; i <= 3; i++) p.oval(195 + i * 110 - look * 30, 792 + bob * 0.6, 12, 10, rgb('#d8a860'), 0.8);
+  for (let i = 0; i < 16; i++) { const a = time * (0.7 + hash(i, 21) * 0.6) + i * 2; p.glow(x + 30 + Math.sin(a) * 90 + (hash(i, 22) - 0.5) * 60, 420 + hash(i, 23) * 260 + Math.cos(a * 0.8) * 20, 34, '#fff2c4', 0.1 + 0.08 * Math.sin(a * 2), 0.28, undefined, 0); }
   for (let i = 0; i < 22; i++) { const v = (hash(i, 24) + time * 0.1) % 1; p.glow(195 + (hash(i, 25) - 0.5) * p.wide * 2 + Math.sin(time * 0.8 + i) * 18, 860 - v * 860, 3 + hash(i, 26) * 4, '#fff4cf', Math.sin(v * 3.14) * 0.8); }
-  touchable('sita', 195 - look * 28, 300, 90);
+  touchable('sita', x + 20, 320, 90);
 }
 
 /** Her three ways at once: above, on the earth, and below. */
@@ -89,7 +96,7 @@ export function crossed(p: Painter, { s, time, look, answer }: Moving): void {
 const TODAY = ['#6fa4c8', '#a9cbd8', '#e4e4cc', '#f6e6bc', '#f6e6bc'].map(rgb);
 export function nowadays(p: Painter, m: Moving): void {
   const { s, time, look, answer } = m, w = p.wide + 30, g = -look * 34, near = ease(379, 388, s), c = (x: string, a = 1) => [...rgb(x), a];
-  p.near(195, 600, 1 + 0.12 * near, near);
+  p.near(195, 600, 1 + 0.12 * near, near); p.lit = { x: 96, y: 300, colour: '#fff0c8', much: 0.9 };
   p.sky(TODAY, [0.24, 0.44, 0.58]);
   p.glow(96 - look * 10, 300, 300, '#fff4d0', 0.5); p.glow(96 - look * 10, 300, 34, '#fffbe8', 1);
   for (let i = 0; i < 7; i++) bird(p, 195 - w + ((i * 61 + time * 9) % (2 * w)), 210 + Math.sin(i * 2.1) * 34, 7, time * 5 + i, '#56646a', 0.8);
@@ -113,5 +120,5 @@ export function nowadays(p: Painter, m: Moving): void {
   p.glow(bx, by + 8, 150, '#ffffff', 0.25, 0.25, undefined, 0);
   p.plate('boat', { x: bx, y: by, sx: 1.15, sy: 1.15 }); p.plate('boat', { x: bx, y: by + 10, sx: 1.15, sy: -0.5 }, { alpha: 0.2 });
   for (let i = 0; i < 6; i++) { const v = (i / 6 + time * 0.18) % 1; p.line([[bx - 70 - v * 120, by + 8 + v * 16], [bx - 44 - v * 90, by + 7 + v * 14]], 1.8, '#ffffff', 0.5 * (1 - v)); }
-  touchable('boat', bx, by - 20, 56);
+  touchable('boat', bx, by - 20, 56); fore(p, 'grass', { side: 1, size: 1.1, time, aside: -look * 110, colour: '#24301c' });
 }

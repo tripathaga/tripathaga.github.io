@@ -8,7 +8,7 @@ const parts = (all: { f: string; r: { id: string } }[]) => `export const open = 
 export { default as media } from '/records/media.json';`;
 
 /** From here on the film comes as a file of its own (`EDGE` in src/film/shots.ts), and its further words with it. */
-const LATER = 388;
+const LATER = 239;
 /** The records, in the order of the film. A page starts with their names and lines; the rest comes when opened. */
 function records(): Plugin {
   return {

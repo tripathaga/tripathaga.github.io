@@ -6,12 +6,16 @@ import { TREES } from './plates2.ts';
 import { bird } from './jahnu.ts';
 import { DUSK, river, spot, wrap, type Eye } from './plain.ts';
 import { ages, approach, LATE } from './hastina.ts';
+import { actor, inPicture, KNEEL, play, STAND, towards, walks, type Look, type Pose } from './act.ts';
+import { edge, frame } from './fore.ts';
 import { touchable, type Moving } from './things.ts';
+import { shadow } from './troupe.ts';
 
 /** The king and the river. `s` is the second of the whole film. */
 const sky = (...c: string[]) => c.map(rgb);
 const MOONLIT = sky('#070c26', '#121f48', '#29396a', '#55608c', '#55608c'), GREY = sky('#3f5878', '#8a98a8', '#d8c8b4', '#f2dcb4', '#f2dcb4');
 const HER = 264, WATER = 662, HANDS = WATER - 203 * 0.92;
+const KING: Look = { dress: 'dhoti', cloth: '#5c1c34', hem: '#f0c068', over: '#7c2840', style: 'crown', beard: 'short', gold: true, skin: '#2c1620' }, BOY: Look = { dress: 'dhoti', cloth: '#a8782c', hem: '#ffe0a0', top: 'bare', style: 'knot', gold: true, child: true, skin: '#34201a' };
 /** Seven times she goes to the water, and each time takes so long. */
 const FIRST = 254, EACH = 2.1;
 const place = (i: number): [number, number] => [195 + (i - 3) * 47, 196 - Math.cos((i - 3) * 0.42) * 62];
@@ -20,9 +24,8 @@ export function shantanu(p: Painter, m: Moving): void {
   const { s, time, look, answer } = m;
   const night = ease(240, 245.5, s) * (1 - ease(280, 284.5, s)), later = ease(280, 284.5, s), late = ease(296, 300, s), gone = 49.5 + (s - 239) * 0.25 + time * 0.1;
   const eye: Eye = { x: 195 - look * 50, pitch: 0 }, round = Math.min(7, Math.max(0, (s - FIRST) / EACH));
-  // The eye comes slowly nearer to the two, and goes back when he is left alone.
-  const close = (0.5 * ease(250, 268, s) + 0.5 * ease(269, 272.5, s)) * (1 - ease(277, 283, s));
-  p.near(195 + Math.sin((s - 250) * 0.3) * 16, 404, 1 + 0.21 * close, close);
+  // The eye comes nearer to the two, to his hand, to the boy, and goes back when he is left alone.
+  p.near(...frame(s, [[239, 195, 422, 1], [248, 205, 440, 1.04], [253.4, 190, 470, 1.24], [256.4, 128, 540, 1.9], [260, 150, 520, 1.7], [264.5, 190, 430, 1.06], [268, 110, 540, 1.9], [270.8, 190, 500, 1.3], [274, 200, 530, 1.7], [277.4, 205, 500, 1.4], [281.6, 195, 440, 1.02], [285, 195, 470, 1.1], [287.4, 290, 575, 1.9], [289.6, 240, 560, 1.5], [291.2, 170, 550, 1.4], [293, 205, 510, 1.1], [294.8, 150, 560, 1.46], [297, 140, 580, 1.6], [299.4, 195, 422, 1]]));
   const tone = (a: Rgb, b: Rgb, c: Rgb) => blend(blend(a, b, ease(240, 245.5, s)), c, later);
   p.sky(DUSK.map((c, i) => blend(tone(c, MOONLIT[i]!, GREY[i]!), LATE[i]!, late)), [0.24, 0.44, 0.58]);
   // The sun has gone down in the middle of the river, and there the Moon comes up.
@@ -32,6 +35,7 @@ export function shantanu(p: Painter, m: Moving): void {
     for (let i = 0; i < 60; i++) p.glow(195 + (hash(i, 11) - 0.5) * p.wide * 2.1 - look * 10, hash(i, 12) ** 1.3 * 430, 1.4 + hash(i, 13) * 1.8, '#e6ecff', night * (0.3 + 0.5 * Math.sin(time * (1 + hash(i, 14)) + i) ** 2));
     p.glow(eye.x + 69, moon, 240, '#cfdcff', 0.5 * night); phase(p, eye.x + 69, moon, 30, round % 1, night);
   }
+  p.lit = night > 0.5 ? { x: 250, y: 380, colour: '#cfe4ff', much: 1 } : s < 250 ? { x: 195, y: 540, colour: '#ffb070', much: 1 } : { x: 260, y: 360, colour: '#ffe8c0', much: 0.9 };
   const dry = ease(284.5, 288.4, s) * (1 - ease(292, 295, s));
   const haze = blend(tone(rgb('#a85e5c'), rgb('#3c4870'), rgb('#cfc4b0')), rgb('#f2dcaa'), late);
   const land: [Rgb, Rgb, Rgb] = [haze, tone(rgb('#5a4650'), rgb('#26345a'), rgb('#93986c')), tone(rgb('#33283c'), rgb('#101a38'), rgb('#5f6c40'))];
@@ -48,12 +52,19 @@ export function shantanu(p: Painter, m: Moving): void {
 
   // He speaks only the eighth time.
   const speaks = Math.max(ease(271, 271.8, s) * (1 - ease(281.6, 282.6, s)), answer('king') * 0.9 * (s < 254 ? 0 : 1));
-  const kx = 76 + g.x * 1.1 + round * 2.4 + 26 * ease(271, 272, s) * (1 - ease(283, 285, s)) + slide, him: At = { x: kx, y: 676, sx: 0.96, sy: 0.96 * (1 + Math.sin(time * 1.3) * 0.005) }, dusk: readonly [Rgb, number] = [rgb('#1a2450'), 0.2 * night];
-  p.glow(kx, 590, 150, night > 0.5 ? '#8fb0ff' : '#ffe0b0', 0.16);
-  p.plate('king', him, { alpha: 1 - speaks, fog: dusk }); p.plate('kingSpeaks', him, { alpha: speaks, fog: dusk });
+  const wades = ease(271, 273.6, s) * (1 - ease(283, 284.8, s)), kx = 78 + g.x * 1.1 + 74 * wades + slide, ky = 680 + 4 * wades, kk = 1.1, reachable = s >= FIRST && s < 269;
+  // Each time his hand starts, and each time he draws it back. In the end he no longer looks. The eighth time he goes into the water to her.
+  const REACH: Pose = { near: [70, -140], far: [20, -104], lean: 0.14, head: -0.06, open: 1, brow: -1 }, BACK: Pose = { near: [20, -138], far: [22, -110], lean: -0.03, head: 0.3, curl: 0.12, open: 0.2, brow: -1 }, TURNS: Pose = { near: [26, -176], far: [20, -108], lean: -0.08, head: 0.5, curl: 0.2, open: 0.5, brow: -1 }, HANGS: Pose = { near: [12, -84], far: [16, -86], head: 0.5, curl: 0.24, brow: -1 }, ASKS: Pose = { near: [56, -132], far: [20, -104], head: -0.1, open: 0.9 }, CRIES: Pose = { near: [74, -162], far: [66, -142], lean: 0.24, head: -0.12, open: 1, brow: -1 }, LEFT: Pose = { near: [60, -128], far: [14, -92], lean: 0.08, head: -0.06, open: 0.7, brow: -1 };
+  const i7 = Math.floor((s - FIRST) / EACH), u7 = (s - FIRST) / EACH - i7, more = [1, 0.9, 0.7, 0.55, 0.35, 0.2, 0][Math.min(6, Math.max(0, i7))]!, rests = towards(STAND, HANGS, Math.min(1, Math.max(0, i7) / 5)), after = i7 === 3 || i7 === 6 ? TURNS : BACK;
+  const pose: Pose = reachable ? (u7 < 0.52 ? towards(rests, towards(rests, REACH, more), ease(0.18, 0.44, u7)) : u7 < 0.74 ? towards(towards(rests, REACH, more), after, ease(0.52, 0.68, u7)) : towards(after, towards(STAND, HANGS, Math.min(1, (i7 + 1) / 5)), ease(0.74, 1, u7)))
+    : s < FIRST ? play([[239, STAND], [244.6, STAND], [246, { near: [30, -176], far: [14, -96], head: -0.2, open: 1 }], [248, { near: [18, -134], far: [14, -96], head: -0.1 }], [249.4, ASKS], [252.4, ASKS], [253.4, { near: [18, -134], far: [16, -98], head: 0.2 }], [254, STAND]], s)
+    : s < 273.6 && s > 271 ? walks(kx, 0.8, towards(HANGS, CRIES, ease(270.4, 271.4, s))) : s < 284.8 ? play([[269, HANGS], [270.2, { ...HANGS, head: 0.1 }], [271, { ...CRIES, lean: 0.1 }], [273.6, CRIES], [275, CRIES], [276.6, LEFT], [281.6, LEFT], [283, HANGS], [284.8, HANGS]], s)
+    : play([[285, { ...STAND, head: 0.16 }], [286, { near: [30, -178], far: [14, -94], head: -0.08, open: 1 }], [290.4, { near: [30, -178], far: [14, -94], head: -0.08, open: 1 }], [291.6, { near: [58, -140], far: [18, -100], head: -0.1, open: 1 }], [293.6, { near: [20, -136], far: [24, -130], head: -0.06, brow: 1 }], [294.6, { ...KNEEL, near: [58, -122], far: [52, -112], head: -0.1, open: 1 }], [295.8, { ...KNEEL, near: [58, -122], far: [52, -112], head: -0.1, open: 1 }], [296.5, { ...KNEEL, near: [54, -98], far: [48, -86], lean: 0.16, curl: 0.16, head: 0.4, open: 0.7 }]], s);
+  const him: At = { x: kx, y: ky + 62 * wades, sx: kk, sy: kk }; if (stay > 0.02) { p.glow(kx, 590, 150, night > 0.5 ? '#8fb0ff' : '#ffe0b0', 0.1 + 0.3 * answer('king')); if (wades > 0.02) p.over(ky + 6); else shadow(p, him, p.lit); actor(p, him, KING, pose, p.lit, { time, fog: [rgb('#1a2450'), 0.12 * night] }); p.clip(); if (wades > 0.02) for (let k = 0; k < 3; k++) { const w = (time * 0.24 + k / 3) % 1; p.glow(kx, ky + 8, 50 + w * 150, '#dff2ff', 0.34 * (1 - w) * wades, 0.13, undefined, 0); } }
   if (stay > 0.5) touchable('king', kx, 590, 62);
   if (speaks > 0 && s > 270.5 && s < 276) for (let k = 0; k < 3; k++) { const w = ((s - 271) / 2.4 - k * 0.22); if (w > 0 && w < 1) p.ring(kx + 60, 520, 20 + w * 420, 7, '#ffe0a0', (1 - w) * 0.5); }
 
+  edge(p, 'reeds', { side: 1, size: 1, time, aside: -look * 110 + 260 * (ease(283, 285, s) + ease(253, 256, s) * (1 - ease(262, 265, s))), colour: night > 0.5 ? '#0c1230' : '#2a1c24' }); edge(p, 'grass', { side: -1, size: 1, time, aside: -look * 110 - 260 * (1 - ease(284, 286, s)) - 300 * ease(297, 299, s), colour: '#3a2c20' });
   if (s < 284) { herself(p, m, g, speaks); } else if (s < 301) given(p, m, g, slide);
   ages(p, m);
 }
@@ -153,7 +164,13 @@ function wall(p: Painter, { s, time, answer }: Moving, g: At, dry: number): void
 /** His father sees him, and she brings him by the hand. */
 function given(p: Painter, { s, time }: Moving, g: At, slide: number): void {
   const shown = ease(284.6, 285.4, s) * (1 - ease(290.2, 291, s)), bx = 312 + g.x;
-  if (shown > 0) { p.glow(bx, 570, 110, '#ffe6b0', 0.4 * shown); p.plate('archer', { x: bx - Math.max(0, Math.sin(time * 7)) * 2, y: 660, sx: -0.98, sy: 0.98 }, { alpha: shown }); touchable('son', bx, 585, 54); }
+  if (shown > 0) {
+    // The boy draws, holds, lets go.
+    const shot = ((s * 0.9) % 1 + 1) % 1, draw = ease(0, 0.5, shot) * (1 - ease(0.7, 0.74, shot)), at: At = { x: bx, y: 662, sx: -1.1, sy: 1.1 }; p.glow(bx, 590, 110, '#ffe6b0', 0.3 * shown); shadow(p, at, p.lit, { much: 0.3 * shown });
+    const j = actor(p, at, BOY, { near: [mix(44, 8, draw), -150], far: [66, -152], lean: -0.06 * draw, head: 0, foot: [28, -5], foot2: [-26, -5], open: 0 }, p.lit, { time, alpha: shown }), [hx, hy] = inPicture(at, j.far), [nx, ny] = inPicture(at, j.near), bow = Array.from({ length: 13 }, (_, i) => { const a = (i / 12 - 0.5) * 2; return [hx + (a * a * (16 + 10 * draw) - 3), hy + a * 62 * (1 - 0.08 * draw)] as const; });
+    p.line(bow, 4, '#5c2c1c', shown); p.line([bow[0]!, [nx, ny], bow[12]!], 1.2, '#fff0d0', 0.8 * shown); if (shot < 0.72) p.line([[nx, ny], [hx - 16, hy]], 2, '#4a2a20', shown); else { const u = (shot - 0.72) / 0.28; p.line([[hx - 30 - u * 260, hy - 16 * u], [hx - 70 - u * 260, hy - 18 * u]], 2, '#4a2a20', shown * (1 - u)); }
+    touchable('son', bx, 585, 54);
+  }
   // When he sees his father he is gone. Then she brings him by the hand.
   if (s > 290.2 && s < 292) for (let i = 0; i < 22; i++) { const v = (s - 290.2) / 1.8, a = i * 0.285; p.glow(bx + Math.cos(a) * v * 90, 585 + Math.sin(a) * v * 90, 7 * (1 - v) + 1, '#fff0c0', 1 - v); }
   const up = ease(291.2, 293, s) * (1 - ease(296.4, 298.4, s)), x = 276 + g.x * 0.8;
@@ -163,7 +180,8 @@ function given(p: Painter, { s, time }: Moving, g: At, slide: number): void {
     for (let k = 0; k < 3; k++) { const v = (time * 0.24 + k / 3) % 1; p.glow(x + 20, WATER + 8, 60 + v * 170, '#ffffff', 0.3 * (1 - v) * up, 0.13, undefined, 0); }
     touchable('devi', x + 20, 430, 76);
   }
-  const come = ease(292, 293, s), walk = ease(293.8, 296.6, s), yx = mix(x - 52, 142 + g.x, walk) + slide;
-  if (come > 0) { p.plate('youth', { x: yx, y: 680 - Math.abs(Math.sin(time * 6)) * 4 * (walk > 0 && walk < 1 ? 1 : 0), sx: -1, sy: 1 }, { alpha: come }); touchable('son', yx, 600, 50); }
+  // He holds on to her, looks up at her once more, turns round, and goes to his father, who kneels down for him.
+  const come = ease(292, 293, s), walk = ease(294.6, 296.3, s), yx = mix(x - 58, 168 + g.x, walk) + slide, turned = mix(1, -1, ease(294.1, 294.5, s));
+  if (come > 0) { const at: At = { x: yx, y: 684, sx: 1.1 * (Math.abs(turned) < 0.34 ? 0.34 * (Math.sign(turned) || 1) : turned), sy: 1.1 }, UPTO: Pose = { near: [48, -150], far: [40, -142], head: -0.34, curl: -0.06, open: 0.6 }; shadow(p, at, p.lit, { much: 0.3 * come }); actor(p, at, BOY, walk > 0 && walk < 1 ? walks(-yx, 0.9) : play([[292, UPTO], [293.9, UPTO], [294.3, { ...STAND, head: -0.1 }], [296.3, { near: [48, -122], far: [44, -112], lean: 0.1, open: 0.8 }], [297, { near: [52, -126], far: [48, -116], lean: 0.2, head: 0.2, open: 0.8 }]], s), p.lit, { time, alpha: come }); touchable('son', yx, 600, 50); }
   for (let i = 0; i < 4; i++) bird(p, 120 + Math.cos(time * 0.35 + i * 1.5) * (110 + i * 30), 230 + i * 20 + Math.sin(time * 0.4 + i) * 16, 8 + i, time * 4.4 + i * 2, '#4a5458', ease(284, 286, s) * 0.8);
 }
