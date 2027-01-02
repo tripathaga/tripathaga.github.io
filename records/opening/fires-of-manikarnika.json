@@ -12,8 +12,8 @@
     "bn": "মণিকর্ণিকার আগুন"
   },
   "line": {
-    "en": "Whoever dies in Kashi goes free, says the old book of this city.",
-    "bn": "এই শহরের পুরনো পুঁথি বলে, কাশীতে যে মরে, সে মুক্তি পায়।"
+    "en": "Whoever dies in Kashi goes free, says an old book.",
+    "bn": "পুরনো পুঁথি বলে, কাশীতে যে মরে, সে মুক্তি পায়।"
   },
   "lines": [
     {
@@ -22,8 +22,8 @@
         714.0
       ],
       "line": {
-        "en": "Today, still in Kali yuga. At Manikarnika the dead are burned day and night.",
-        "bn": "আজকের দিন, এখনও কলি যুগ। মণিকর্ণিকা ঘাটে দিনরাত চিতা জ্বলে।"
+        "en": "Today, still Kali yuga. At Manikarnika the fires never stop.",
+        "bn": "আজ, এখনও কলি যুগ। মণিকর্ণিকায় দিনরাত চিতা জ্বলে।"
       }
     },
     {
@@ -32,8 +32,8 @@
         723.4
       ],
       "line": {
-        "en": "The Doms tend the fires. Everyone needs them, yet many still keep away from them.",
-        "bn": "আগুন সামলান ডোমেরা। সবারই তাঁদের লাগে, তবু অনেকে আজও তাঁদের এড়িয়ে চলে।"
+        "en": "The Doms tend the fires. All need them, many still avoid them.",
+        "bn": "আগুন সামলান ডোমেরা। সবার লাগে, তবু অনেকে এড়িয়ে চলে।"
       }
     }
   ],

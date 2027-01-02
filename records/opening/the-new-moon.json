@@ -1,11 +1,11 @@
 {
   "id": "the-new-moon",
   "kind": "event",
-  "at": 1656.6,
-  "from": 1655.4,
+  "at": 1673.6,
+  "from": 1672.4,
   "said": [
-    1656.6,
-    1660.6
+    1673.6,
+    1677.6
   ],
   "name": {
     "en": "The new Moon",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        1661.8,
-        1665.6
+        1678.8,
+        1682.6
       ],
       "line": {
         "en": "In the evening sky stands a thin new Moon.",
@@ -28,12 +28,12 @@
     },
     {
       "said": [
-        1666.8,
-        1671.4
+        1683.8,
+        1688.4
       ],
       "line": {
-        "en": "Now upstream again, to a town of scholars that learned to sing.",
-        "bn": "এ বার একটু উজানে। পণ্ডিতদের এক শহর, যে গান গাইতে শিখেছিল।"
+        "en": "The year turns. At the next autumn a daughter comes home.",
+        "bn": "বছর ঘোরে। পরের শরতে ঘরে আসে এক মেয়ে।"
       }
     }
   ],
@@ -99,12 +99,12 @@
     "en": [
       "What came out of the river goes back into it, as with Durga. The first images of Kali were given to the water in the very night in which they were worshipped, the old story says. Now many wait a few days.",
       "A day or two after the darkest night a thin Moon can be seen again, in the west, just after sunset.",
-      "From here the film goes back upstream to Nabadwip, where the first image of Kali was made, and where Chaitanya was born."
+      "From here the film lets most of a year go by. In the next autumn Kolkata makes the goddess Durga out of her clay."
     ],
     "bn": [
       "নদী থেকে যা এসেছিল, নদীতেই ফেরে। দুর্গার বেলাতেও তা-ই। পুরনো গল্পে আছে, প্রথম দিকের কালী পুজোর রাতেই ভাসানো হত। এখন অনেক প্রতিমা ক’দিন থাকে।",
       "সবচেয়ে অন্ধকার রাতের দু’-এক দিন পরে সূর্য ডুবলেই পশ্চিমে আবার দেখা যায় সরু চাঁদ।",
-      "এখান থেকে ছবি একটু উজানে ফেরে, নবদ্বীপে। প্রথম কালীমূর্তি সেখানেই গড়া, চৈতন্যের জন্মও সেখানে।"
+      "এখান থেকে ছবিতে কেটে যায় প্রায় একটা বছর। পরের শরতে কলকাতা তাঁরই মাটি দিয়ে গড়ে মা দুর্গাকে।"
     ]
   },
   "withoutHer": "The image comes from her clay and goes back into her water.",

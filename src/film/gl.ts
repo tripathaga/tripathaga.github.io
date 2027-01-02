@@ -77,6 +77,7 @@ export class Program {
     else gl.uniform4f(at, v[0]!, v[1]!, v[2]!, v[3]!);
     return this;
   }
+  whole(name: string, v: number): this { this.gl.uniform1i(this.find(name), v); return this; }
   setAll(name: string, v: Float32Array): this { this.gl.uniform3fv(this.find(name), v); return this; }
   place(at: At): this { return this.set('uAt', at.x, at.y, at.sx, at.sy); }
 

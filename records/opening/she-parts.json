@@ -12,8 +12,8 @@
     "bn": "এখানে তিনি দু’ভাগ"
   },
   "line": {
-    "en": "Past the hills of Rajmahal she comes to Bengal. And here she parts in two.",
-    "bn": "রাজমহলের পাহাড় পেরিয়ে তিনি এলেন বাংলায়। আর এখানেই তিনি দু’ভাগ।"
+    "en": "Past the hills of Rajmahal she comes to Bengal, and parts in two.",
+    "bn": "রাজমহলের পাহাড় পেরিয়ে বাংলা। এখানে তিনি দু’ভাগ।"
   },
   "lines": [
     {
@@ -22,8 +22,8 @@
         1042.8
       ],
       "line": {
-        "en": "The wide arm goes east, to Bangladesh: the Padma. The narrow one goes south. Why two?",
-        "bn": "চওড়া ধারাটা গেছে পুবে, বাংলাদেশে: নাম পদ্মা। সরুটা গেছে দক্ষিণে। দুটো কেন?"
+        "en": "The wide arm goes east: the Padma. The narrow one south. Why?",
+        "bn": "চওড়া ধারা যায় পুবে: পদ্মা। সরুটা দক্ষিণে। দুটো কেন?"
       }
     }
   ],

@@ -1,95 +1,95 @@
 {
   "id": "king-and-merchant",
   "kind": "event",
-  "at": 1280,
-  "from": 1233,
+  "at": 1818,
+  "from": 1771,
   "said": [
-    1276.2,
-    1281
+    1814.2,
+    1819
   ],
   "name": {
     "en": "The king and the merchant",
     "bn": "রাজা আর বণিক"
   },
   "line": {
-    "en": "The two go down to a river. Out of the earth of its bank they make her image.",
-    "bn": "দু’জনে গেলেন এক নদীর ধারে। পাড়ের মাটি দিয়ে গড়লেন দেবীর মূর্তি।"
+    "en": "On a river bank the two make her image out of earth.",
+    "bn": "নদীর ধারে দু’জনে মাটি দিয়ে গড়লেন দেবীর মূর্তি।"
   },
   "lines": [
     {
       "said": [
-        1235.8,
-        1240
+        1773.8,
+        1778
       ],
       "line": {
         "en": "King Suratha has lost his kingdom. He goes into the forest, alone.",
-        "bn": "রাজা সুরথ রাজ্য হারিয়েছেন। একা একা চলে এলেন বনে।"
+        "bn": "রাজা সুরথ রাজ্য হারিয়ে একা চলে এলেন বনে।"
       }
     },
     {
       "said": [
-        1241,
-        1246.4
+        1779,
+        1784.4
       ],
       "line": {
-        "en": "There he meets Samadhi, a merchant. His own wife and sons have thrown him out for his money.",
-        "bn": "সেখানে দেখা সমাধির সঙ্গে। তিনি বণিক। টাকার লোভে স্ত্রী-ছেলেরাই তাঁকে তাড়িয়ে দিয়েছে।"
+        "en": "There he meets Samadhi, a merchant, thrown out by his own family.",
+        "bn": "সেখানে দেখা বণিক সমাধির সঙ্গে। ঘরের লোকই তাঁকে তাড়িয়েছে।"
       }
     },
     {
       "said": [
-        1247.6,
-        1253
+        1785.6,
+        1791
       ],
       "line": {
-        "en": "They ask a sage: “Why do we still love those who hurt us?” He tells them of the great Goddess.",
-        "bn": "এক মুনিকে তাঁরা শুধোলেন, “যারা কষ্ট দিল, তাদের জন্যই মন কাঁদে কেন?” মুনি শোনালেন মহাদেবীর কথা।"
+        "en": "“Why do we love those who hurt us?” A sage tells them.",
+        "bn": "“যারা কষ্ট দিল, মন তাদের জন্যই কাঁদে কেন?” এক মুনি শোনালেন:"
       }
     },
     {
       "said": [
-        1254.2,
-        1259.8
+        1792.2,
+        1797.8
       ],
       "line": {
-        "en": "A demon in a buffalo’s shape had beaten the gods. Their anger became one light, and the light a woman.",
-        "bn": "মহিষের রূপ ধরে এক অসুর দেবতাদের হারিয়ে দিয়েছিল। তাঁদের রাগ থেকে বেরোল এক আলো, আলো হয়ে উঠল এক নারী।"
+        "en": "A buffalo demon beat the gods. Their anger became light, and a woman.",
+        "bn": "মহিষাসুর দেবতাদের হারাল। তাঁদের রাগ হল আলো, আলো হল এক নারী।"
       }
     },
     {
       "said": [
-        1261.2,
-        1266
+        1799.2,
+        1804
       ],
       "line": {
-        "en": "Each god gave her a weapon. The Mountain gave her a lion to ride.",
-        "bn": "এক এক দেবতা দিলেন এক একটা অস্ত্র। হিমালয় দিলেন চড়ার জন্য সিংহ।"
+        "en": "Each god gave her a weapon, and the Mountain a lion.",
+        "bn": "দেবতারা দিলেন অস্ত্র। হিমালয় দিলেন সিংহ।"
       }
     },
     {
       "said": [
-        1267,
-        1273.8
+        1805,
+        1811.8
       ],
       "line": {
-        "en": "The demon changed his shape again and again. She set her foot on him and struck him down.",
-        "bn": "অসুর বারবার রূপ বদলাল। শেষে পায়ের নীচে চেপে দেবী তাকে বধ করলেন।"
+        "en": "He changed his shape again and again. She struck him down.",
+        "bn": "অসুর বারবার রূপ বদলাল। দেবী তাকে বধ করলেন।"
       }
     },
     {
       "said": [
-        1282,
-        1287
+        1820,
+        1825
       ],
       "line": {
-        "en": "For three years they pray there, with flowers, incense and fire.",
-        "bn": "তিন বছর ধরে সেখানেই চলল পুজো, ফুল, ধূপ আর আগুন দিয়ে।"
+        "en": "For three years they pray there, with flowers and fire.",
+        "bn": "তিন বছর চলল পুজো, ফুল, ধূপ আর আগুন দিয়ে।"
       }
     },
     {
       "said": [
-        1288,
-        1292
+        1826,
+        1830
       ],
       "line": {
         "en": "She comes. The king asks for his kingdom back.",
@@ -98,8 +98,8 @@
     },
     {
       "said": [
-        1292.8,
-        1296.4
+        1830.8,
+        1834.4
       ],
       "line": {
         "en": "The merchant asks only to be free of “I” and “mine”.",

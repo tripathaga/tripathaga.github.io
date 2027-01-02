@@ -1,39 +1,39 @@
 {
   "id": "he-leaves-at-night",
   "kind": "event",
-  "at": 1830.4,
-  "from": 1823,
+  "at": 1309.4,
+  "from": 1302,
   "said": [
-    1830.4,
-    1834.8
+    1309.4,
+    1313.8
   ],
   "name": {
     "en": "He leaves at night",
     "bn": "রাতের অন্ধকারে"
   },
   "line": {
-    "en": "His mother sits at the door. He takes her hand: “I can never repay you.”",
-    "bn": "দোরগোড়ায় বসে আছেন মা। হাত ধরে বলেন, “তোমার ঋণ কোনও দিন শোধ হবে না।”"
+    "en": "He takes his mother’s hand: “I can never repay you.”",
+    "bn": "মায়ের হাত ধরে বলেন, “তোমার ঋণ শোধ হবে না।”"
   },
   "lines": [
     {
       "said": [
-        1825.6,
-        1829.4
+        1304.6,
+        1308.4
       ],
       "line": {
-        "en": "Nimai is twenty-three. Tonight he leaves home, to live as a monk.",
-        "bn": "নিমাইয়ের বয়স তেইশ। আজ রাতে তিনি ঘর ছাড়বেন, সন্ন্যাসী হবেন।"
+        "en": "Nimai is twenty-three. Tonight he leaves home, to be a monk.",
+        "bn": "নিমাইয়ের বয়স তেইশ। আজ রাতে তিনি সন্ন্যাসী হতে ঘর ছাড়বেন।"
       }
     },
     {
       "said": [
-        1835.6,
-        1840
+        1314.6,
+        1319
       ],
       "line": {
-        "en": "She cannot speak. He touches her feet, and crosses Ganga in the dark.",
-        "bn": "মা কথা বলতে পারেন না। পায়ের ধুলো নিয়ে অন্ধকারে গঙ্গা পার হন নিমাই।"
+        "en": "She cannot speak. He crosses Ganga in the dark.",
+        "bn": "মা কথা বলতে পারেন না। অন্ধকারে গঙ্গা পার হন নিমাই।"
       }
     }
   ],

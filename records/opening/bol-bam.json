@@ -12,8 +12,8 @@
     "bn": "কাঁধে চলেছে গঙ্গাজল"
   },
   "line": {
-    "en": "They walk barefoot, about 105 kilometres, to Shiva’s temple at Deoghar.",
-    "bn": "খালি পায়ে হেঁটে চলেছে ওরা, প্রায় ১০৫ কিলোমিটার, দেওঘরে শিবের মন্দিরে।"
+    "en": "Barefoot they walk 105 kilometres, to Shiva’s temple at Deoghar.",
+    "bn": "খালি পায়ে প্রায় ১০৫ কিলোমিটার, দেওঘরে শিবের মন্দিরে।"
   },
   "lines": [
     {
@@ -22,8 +22,8 @@
         1017.4
       ],
       "line": {
-        "en": "Every year in Shravan, the month of rain, lakhs of people come here and fill their pots.",
-        "bn": "প্রতি বছর শ্রাবণ মাসে লাখ লাখ মানুষ আসে এখানে, ঘটে ভরে নেয় তাঁর জল।"
+        "en": "In Shravan, the month of rain, lakhs of people fill their pots here.",
+        "bn": "শ্রাবণ মাসে লাখ লাখ মানুষ এখানে ঘটে ভরে নেয় তাঁর জল।"
       }
     },
     {
@@ -32,8 +32,8 @@
         1028.4
       ],
       "line": {
-        "en": "Once she fell from the sky onto his head. Now they bring her to him on their shoulders.",
-        "bn": "একদিন আকাশ থেকে তিনি পড়েছিলেন শিবের মাথায়। আজ মানুষ তাঁকে নিয়ে যায় কাঁধে করে।"
+        "en": "Once she fell on his head. Now they bring her on their shoulders.",
+        "bn": "একদিন তিনি পড়েছিলেন শিবের মাথায়। আজ যান মানুষের কাঁধে।"
       }
     }
   ],
@@ -136,8 +136,8 @@
     "bn": "এই যাত্রা কত পুরনো। পথের মাপ দুই সরকারি দফতরে দু’রকম: ১০৫ আর ১০৯ কিলোমিটার।"
   },
   "ours": {
-    "en": "The faces, the clothes and the crowd are drawn. That they bring to Shiva’s head what once fell on it is our way of putting it.",
-    "bn": "মুখ, পোশাক, ভিড়, সবই আমাদের আঁকা। একদিন যা শিবের মাথায় পড়েছিল তা-ই ফিরিয়ে নিয়ে যাওয়া, এ কথাটা আমাদের।"
+    "en": "The faces, the clothes and the crowd are drawn. That they bring to Shiva’s head what once fell on it is our way of putting it. That you lie in one of the pots for a while is our picture too.",
+    "bn": "মুখ, পোশাক, ভিড়, সবই আমাদের আঁকা। একদিন যা শিবের মাথায় পড়েছিল তা-ই ফিরিয়ে নিয়ে যাওয়া, এ কথাটা আমাদের। কিছুক্ষণ আপনিও যে একটা ঘটের ভিতরে, সেটাও আমাদের ছবি।"
   },
   "media": []
 }

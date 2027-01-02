@@ -1,38 +1,38 @@
 {
   "id": "image-on-two-boats",
   "kind": "event",
-  "at": 1309,
-  "from": 1299,
+  "at": 1847,
+  "from": 1837,
   "said": [
-    1307,
-    1312.2
+    1845,
+    1850.2
   ],
   "name": {
     "en": "A stranger looks on",
     "bn": "এক বিদেশির চোখে"
   },
   "line": {
-    "en": "More than 2,000 people from about twenty villages have brought their images to the river.",
-    "bn": "প্রায় কুড়িটা গ্রামের দু’হাজারেরও বেশি মানুষ প্রতিমা নিয়ে এসেছেন নদীতে।"
+    "en": "Over 2,000 people from some twenty villages bring their images.",
+    "bn": "প্রায় কুড়িটা গ্রামের দু’হাজারের বেশি মানুষ এনেছেন প্রতিমা।"
   },
   "lines": [
     {
       "said": [
-        1301.8,
-        1306
+        1839.8,
+        1844
       ],
       "line": {
-        "en": "Bengal in 1803. William Ward, a missionary from England, comes by at five in the afternoon.",
-        "bn": "১৮০৩ সালের বাংলা। বিকেল পাঁচটা। এসে পৌঁছলেন ইংল্যান্ডের মিশনারি উইলিয়াম ওয়ার্ড।"
+        "en": "Bengal, 1803. William Ward comes by, a missionary from England.",
+        "bn": "১৮০৩ সালের বাংলা। এলেন ইংল্যান্ডের মিশনারি উইলিয়াম ওয়ার্ড।"
       }
     },
     {
       "said": [
-        1313,
-        1317.4
+        1851,
+        1855.4
       ],
       "line": {
-        "en": "He thinks it all wrong. But he writes it down: the dancing, the boats, the farewell.",
+        "en": "He thinks it wrong. But he writes it down: dancing, boats, farewell.",
         "bn": "সবটাই তাঁর চোখে ভুল। তবু লিখে রাখেন: নাচ, নৌকো, বিদায়।"
       }
     }

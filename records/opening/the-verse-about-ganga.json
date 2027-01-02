@@ -1,59 +1,59 @@
 {
   "id": "the-verse-about-ganga",
   "kind": "event",
-  "at": 1779,
-  "from": 1768,
+  "at": 1258,
+  "from": 1247,
   "said": [
-    1779,
-    1784.2
+    1258,
+    1263.2
   ],
   "name": {
     "en": "The verse about Ganga",
     "bn": "গঙ্গার শ্লোক"
   },
   "line": {
-    "en": "One says: born of Vishnu’s foot, she shines on Shiva’s head. You have seen both.",
-    "bn": "একটায় আছে: বিষ্ণুর পায়ে তাঁর জন্ম, শিবের মাথায় তাঁর শোভা। আপনি দু’টোই দেখেছেন।"
+    "en": "“Born of Vishnu’s foot, she shines on Shiva’s head.” You saw both.",
+    "bn": "“বিষ্ণুর পায়ে জন্ম, শিবের মাথায় শোভা।” আপনি দু’টোই দেখেছেন।"
   },
   "lines": [
     {
       "said": [
-        1769,
-        1773
+        1248,
+        1252
       ],
       "line": {
-        "en": "A full Moon night on her bank. “Praise Ganga for us,” Nimai asks him.",
-        "bn": "পূর্ণিমার রাত, গঙ্গার পাড়। নিমাই বললেন, “গঙ্গার কথা কিছু বলুন।”"
+        "en": "Full Moon on her bank. “Praise Ganga for us,” Nimai asks.",
+        "bn": "পূর্ণিমা, গঙ্গার পাড়। নিমাই বললেন, “গঙ্গার কথা কিছু বলুন।”"
       }
     },
     {
       "said": [
-        1774,
-        1778
+        1253,
+        1257
       ],
       "line": {
-        "en": "And verses pour out of him, a hundred of them, like thunder.",
-        "bn": "অমনি মেঘের মতো গর্জে একশো শ্লোক বলে গেলেন।"
+        "en": "A hundred verses pour out of him, like thunder.",
+        "bn": "অমনি মেঘের মতো গর্জে একশো শ্লোক।"
       }
     },
     {
       "said": [
-        1785.2,
-        1789.4
+        1264.2,
+        1268.4
       ],
       "line": {
-        "en": "Nimai knows it by heart at once, and shows its faults. The great man falls silent.",
+        "en": "Nimai repeats one by heart, and shows its faults. Silence.",
         "bn": "নিমাই শুনেই মুখস্থ বললেন, দোষও দেখালেন। দিগ্বিজয়ী চুপ।"
       }
     },
     {
       "said": [
-        1790.2,
-        1795.6
+        1269.2,
+        1274.6
       ],
       "line": {
-        "en": "Nimai lets nobody laugh. “You are tired. Rest. We shall talk tomorrow.”",
-        "bn": "নিমাই কাউকে হাসতে দিলেন না। “আপনি ক্লান্ত। আজ বিশ্রাম নিন। কাল কথা হবে।”"
+        "en": "Nimai lets nobody laugh. “You are tired. Tomorrow we talk.”",
+        "bn": "নিমাই কাউকে হাসতে দিলেন না। “আপনি ক্লান্ত। কাল কথা হবে।”"
       }
     }
   ],

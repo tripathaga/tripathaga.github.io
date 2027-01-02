@@ -12,8 +12,8 @@
     "bn": "কাশী"
   },
   "line": {
-    "en": "Here she turns round and flows north, back towards the mountains.",
-    "bn": "এখানে এসে তিনি ঘুরে যান। বয়ে চলেন উত্তরে, আবার পাহাড়ের দিকে।"
+    "en": "Here she turns and flows north, back towards the mountains.",
+    "bn": "এখানে তিনি ঘুরে বইছেন উত্তরে, আবার পাহাড়ের দিকে।"
   },
   "lines": [
     {
@@ -22,8 +22,8 @@
         513.2
       ],
       "line": {
-        "en": "Morning again, today. This is Kashi, also called Varanasi or Banaras.",
-        "bn": "আবার সকাল, আজকের দিন। এ হল কাশী, আরেক নাম বারাণসী বা বেনারস।"
+        "en": "Morning again, today. This is Kashi: Varanasi, Banaras.",
+        "bn": "আবার সকাল, আজকের দিন। এ হল কাশী: বারাণসী, বেনারস।"
       }
     },
     {
@@ -32,8 +32,8 @@
         523.6
       ],
       "line": {
-        "en": "All along her left bank, steps go down to her. They are called ghats.",
-        "bn": "তাঁর বাঁ পাড় জুড়ে ধাপে ধাপে সিঁড়ি নেমেছে জলে। একে বলে ঘাট।"
+        "en": "Steps go down to her all along the bank: the ghats.",
+        "bn": "পাড় জুড়ে ধাপে ধাপে সিঁড়ি নেমেছে জলে: ঘাট।"
       }
     },
     {
@@ -42,8 +42,8 @@
         528.6
       ],
       "line": {
-        "en": "Shiva’s city stood here first, says an old book. Then Bhagiratha led her to it.",
-        "bn": "পুরনো পুঁথি বলে, আগে থেকেই এখানে শিবের পুরী। পরে ভগীরথ তাঁকে নিয়ে এলেন।"
+        "en": "Shiva’s city was here first, they say. Bhagiratha led her to it.",
+        "bn": "বলে, আগে থেকেই এ শিবের পুরী। ভগীরথ গঙ্গাকে আনলেন এখানে।"
       }
     }
   ],

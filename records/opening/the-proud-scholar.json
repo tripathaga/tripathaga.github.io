@@ -1,29 +1,29 @@
 {
   "id": "the-proud-scholar",
   "kind": "event",
-  "at": 1761.2,
-  "from": 1754,
+  "at": 1240.2,
+  "from": 1233,
   "said": [
-    1761.2,
-    1766.4
+    1240.2,
+    1245.4
   ],
   "name": {
     "en": "The man nobody could beat",
     "bn": "দিগ্বিজয়ী"
   },
   "line": {
-    "en": "“I have beaten every town. Argue with me, or put in writing that I have won!”",
-    "bn": "“সব জায়গায় জিতে এসেছি। হয় তর্ক করো, নয় জয়পত্র লিখে দাও!”"
+    "en": "“I have beaten every town. Argue, or write that I won!”",
+    "bn": "“সব জায়গায় জিতেছি। হয় তর্ক করো, নয় জয়পত্র লেখো!”"
   },
   "lines": [
     {
       "said": [
-        1756.6,
-        1760.4
+        1235.6,
+        1239.4
       ],
       "line": {
-        "en": "Nimai is a young teacher now. Into town rides a scholar, with elephants.",
-        "bn": "নিমাই এখন তরুণ পণ্ডিত। হাতি-ঘোড়া নিয়ে শহরে এলেন এক দিগ্বিজয়ী।"
+        "en": "Nimai teaches now. A great scholar rides in, with elephants.",
+        "bn": "নিমাই এখন পণ্ডিত। হাতি নিয়ে এলেন এক দিগ্বিজয়ী।"
       }
     }
   ],

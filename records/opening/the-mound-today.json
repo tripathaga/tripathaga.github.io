@@ -12,8 +12,8 @@
     "bn": "আজকের ঢিবি"
   },
   "line": {
-    "en": "Today, still in Kali yuga, a mound is left of it. She has moved away.",
-    "bn": "আজও কলি যুগ। পড়ে আছে শুধু একটা ঢিবি। গঙ্গা সরে গেছেন।"
+    "en": "Today, still Kali yuga. A mound is left. She has moved away.",
+    "bn": "আজও কলি যুগ। আছে শুধু একটা ঢিবি। গঙ্গা সরে গেছেন।"
   },
   "things": [
     {
@@ -171,8 +171,8 @@
         342.4
       ],
       "line": {
-        "en": "Further down the river we go back once more, to Treta, the second age.",
-        "bn": "নদী ধরে আরও নিচে গিয়ে আমরা আবার পিছনে ফিরব, দ্বিতীয় যুগ ত্রেতায়।"
+        "en": "Downstream we go back once more, to Treta, the second age.",
+        "bn": "আরও ভাটিতে আবার পিছনে ফেরা, দ্বিতীয় যুগ ত্রেতায়।"
       }
     }
   ]

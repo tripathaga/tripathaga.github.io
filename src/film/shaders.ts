@@ -319,3 +319,95 @@ void main() {
   gl_FragColor = vec4(vec3((0.5 + g) * (1.0 - rim)), 1.0);
 }`,
 };
+
+const SCREEN = 'attribute vec2 aAt; varying vec2 vAt; void main() { vAt = aAt; gl_Position = vec4(aAt, 0.0, 1.0); }';
+/** From the whole screen into the units of the drawings, and back into a kept picture. */
+const KEPT = `uniform vec3 uView; varying vec2 vAt;
+vec2 here() { return vec2(195.0 + vAt.x * uView.x, (1.0 - vAt.y) * uView.y); }
+vec2 into(vec2 p) { return vec2(0.5 + (p.x - 195.0) / (2.0 * uView.x), 1.0 - p.y / (2.0 * uView.y)); }`;
+
+/**
+ * The eye lies in her, and the picture stands over her surface: below it she mirrors it, broken by her ripples.
+ * When she rises over the eye, light comes down through her.
+ */
+export const AFLOAT = {
+  inputs: [['aAt', 2]] as const,
+  v: SCREEN,
+  f: `${KEPT}${NOISE}
+uniform sampler2D uPicture; uniform float uRides; uniform vec4 uHer; // how high she stands, time, how much she heaves, how deep the eye is under her
+void main() {
+  vec2 p = here(); float t = uHer.y;
+  // The eye rides on her: it lifts, sinks and leans a little.
+  float lean = sin(t * 0.55) * 0.006 * uRides, lift = sin(t * 0.8) * 4.0 * uRides;
+  vec2 o = (p - vec2(195.0, 422.0)) * (1.0 - 0.015 * uRides);
+  vec2 q = vec2(195.0 + o.x + o.y * lean, 422.0 + o.y - o.x * lean + lift);
+  float line = uHer.x - lift * 1.6 + (p.x - 195.0) * lean * 2.0 + sin(p.x * 0.017 + t * 1.1) * (3.0 + uHer.z * 12.0) + sin(p.x * 0.043 - t * 1.7) * (1.6 + uHer.z * 6.0) + (noise(vec2(p.x * 0.021 + t * 0.35, 2.0)) - 0.5) * (6.0 + uHer.z * 34.0);
+  float d = p.y - line;
+  vec3 c = texture2D(uPicture, into(q)).rgb;
+  if (d > -2.0) {
+    float e = max(d, 0.0), far = log(e + 9.0);
+    // Small ripples far off at the edge, broad ones near the eye.
+    float a = sin(far * 15.0 - t * 2.3 + sin(p.x * 0.012 + t * 0.4) * 2.0 + noise(vec2(p.x * 0.02, far * 3.0 + t * 0.5)) * 3.0), b = sin(far * 31.0 + t * 1.6 + p.x * 0.03);
+    float y = line - 3.0 - e * 1.12 - (a * 1.4 + b * 0.6) * (1.0 + e * 0.05);
+    vec2 r = vec2(q.x + (a * 2.0 + b) * (0.8 + e * 0.045), max(y, 6.0));
+    vec3 seen = texture2D(uPicture, into(r)).rgb;
+    vec3 day = (texture2D(uPicture, into(vec2(60.0, 250.0))).rgb + texture2D(uPicture, into(vec2(195.0, 330.0))).rgb + texture2D(uPicture, into(vec2(330.0, 400.0))).rgb) / 3.0;
+    float light = dot(day, vec3(0.3, 0.6, 0.1)), k = clamp(e / 200.0, 0.0, 1.0);
+    vec3 deep = mix(vec3(0.16, 0.47, 0.53), vec3(0.03, 0.15, 0.21), k) * (0.24 + 0.95 * light);
+    vec3 w = mix(seen * vec3(0.72, 0.9, 0.92), deep, 0.34 + 0.5 * k);
+    float shine = smoothstep(0.82, 1.0, a * 0.72 + b * 0.38) * smoothstep(0.0, 14.0, e) * (1.0 - 0.55 * k);
+    w += (vec3(1.0, 0.95, 0.8) * 0.5 + day * 0.5) * shine * (0.1 + 0.3 * light);
+    // Where she is over the eye: deep, with light that falls in from above.
+    float under = uHer.w;
+    if (under > 0.0) {
+      // Deep in her it is equally light whatever lies above, so that day and night meet there without a jump.
+      light = mix(light, 0.42, smoothstep(0.3, 1.0, under));
+      float slant = p.x + (p.y + 200.0) * 0.28, ray = noise(vec2(slant * 0.017, t * 0.3)) * noise(vec2(slant * 0.045 + 7.0, t * 0.45));
+      vec3 sea = mix(vec3(0.24, 0.6, 0.66), vec3(0.02, 0.12, 0.19), clamp(p.y / 820.0, 0.0, 1.0)) * (0.3 + 0.85 * light);
+      sea += vec3(0.9, 1.0, 0.86) * ray * (1.0 - clamp(p.y / 760.0, 0.0, 1.0)) * (0.16 + 0.75 * light);
+      w = mix(w, sea, under * smoothstep(0.0, 120.0, e));
+    }
+    // Her edge catches the light.
+    w += vec3(1.0, 0.96, 0.84) * (0.2 + 0.5 * light) * exp(-e * 0.42) + vec3(0.6, 0.85, 0.88) * (0.1 + 0.2 * light) * exp(-abs(e - 9.0 - b * 2.0) * 0.5);
+    c = mix(c, w, clamp(d * 0.6 + 1.0, 0.0, 1.0));
+  }
+  gl_FragColor = vec4(c, 1.0);
+}`,
+};
+
+/** Two kept pictures, and how the first becomes the second. 0: it breaks up in her ripples, and they settle as the next. 1: one thing opens, and the next place is in it. 2: the eye goes up, or down. */
+export const BECOMES = {
+  inputs: [['aAt', 2]] as const,
+  v: SCREEN,
+  f: `${KEPT}${NOISE}
+uniform sampler2D uPicture; uniform sampler2D uNext; uniform vec4 uHow; uniform vec4 uFrom; // which way, how far, time, up or down; the thing in the first picture, and in the second
+void main() {
+  vec2 p = here(); float t = uHow.y, time = uHow.z, much = sin(t * 3.14159); vec3 a, b, c;
+  if (uHow.x < 0.5) {
+    float low = clamp(p.y / 844.0, 0.0, 1.0), swing = sin(p.y * 0.085 - time * 2.6 + sin(p.x * 0.013 + time * 0.6) * 1.7), fine = sin(p.y * 0.23 + time * 3.1 + p.x * 0.02);
+    vec2 o = vec2(swing * 15.0 + fine * 5.0, swing * 4.0) * much * (0.35 + 0.9 * low);
+    a = texture2D(uPicture, into(p + o)).rgb; b = texture2D(uNext, into(p - o * 0.8)).rgb;
+    float when = 0.3 * (0.5 + 0.5 * swing) + 0.14 * (0.5 + 0.5 * fine) + 0.16 * noise(p * 0.02) + 0.4 * (1.0 - low);
+    float m = smoothstep(when - 0.06, when + 0.06, t * 1.12 - 0.06);
+    c = mix(a, b, m) + vec3(1.0, 0.95, 0.8) * 0.3 * m * (1.0 - m) * 2.0 + vec3(0.8, 0.95, 0.95) * smoothstep(0.86, 1.0, swing) * much * 0.09;
+  } else if (uHow.x < 1.5) {
+    float go = t * t * (3.0 - 2.0 * t);
+    vec2 o = mix(uFrom.xy, uFrom.zw, go);
+    float r = pow(t, 1.9) * (900.0 + uView.x), turn = atan(p.y - o.y, p.x - o.x), d = distance(p, o);
+    float rim = r * (1.0 + 0.05 * sin(turn * 3.0 + time * 1.4) + 0.03 * sin(turn * 7.0 - time * 2.1)) - 2.0;
+    vec2 away = (p - o) / max(d, 1.0);
+    // At the rim the light bends, as through a drop of her.
+    float bend = exp(-abs(d - rim) / 26.0) * 22.0 * (1.0 - t * 0.6);
+    a = texture2D(uPicture, into(uFrom.xy + (p - o) / (1.0 + 0.55 * go) + away * bend)).rgb;
+    b = texture2D(uNext, into(mix(uFrom.zw + (p - o) * mix(1.9, 1.0, go), p, go * go) - away * bend)).rgb;
+    c = mix(a, b, smoothstep(rim + 1.5, rim - 1.5, d));
+    c += vec3(1.0, 0.9, 0.66) * (exp(-abs(d - rim) / 5.0) * 0.6 + exp(-abs(d - rim) / 34.0) * 0.22) * smoothstep(0.0, 0.08, t) * (1.0 - t);
+  } else {
+    float go = t * t * t * (t * (t * 6.0 - 15.0) + 10.0), up = uHow.w, high = 2.0 * uView.y, seam = up > 0.0 ? go * high * 1.16 - high * 0.08 : high - go * high * 1.16 + high * 0.08;
+    a = texture2D(uPicture, into(p - vec2(0.0, up * go * high * 0.8))).rgb; b = texture2D(uNext, into(p + vec2(0.0, up * (1.0 - go) * high * 0.8))).rgb;
+    float edge = (noise(vec2(p.x * 0.012 + time * 0.1, p.y * 0.02)) - 0.5) * 150.0, m = smoothstep(-95.0, 95.0, (seam - p.y) * up + edge);
+    c = mix(a, b, m) + vec3(1.0, 0.97, 0.9) * 0.55 * m * (1.0 - m);
+  }
+  gl_FragColor = vec4(c, 1.0);
+}`,
+};

@@ -1,65 +1,65 @@
 {
   "id": "the-first-image",
   "kind": "event",
-  "at": 1505.4,
-  "from": 1491,
+  "at": 1504.4,
+  "from": 1490,
   "said": [
-    1505.4,
-    1510.2
+    1504.4,
+    1509.2
   ],
   "name": {
     "en": "The first image",
     "bn": "প্রথম মূর্তি"
   },
   "line": {
-    "en": "At dawn a dark woman is plastering a wall, one foot up, her hair loose.",
-    "bn": "ভোরবেলা। দেওয়ালে গোবর-মাটি লেপছে এক কালো মেয়ে। এক পা তোলা, চুল খোলা।"
+    "en": "At dawn a dark woman plasters a wall, her hair loose.",
+    "bn": "ভোরবেলা। দেওয়াল লেপছে এক কালো মেয়ে। এক পা তোলা, চুল খোলা।"
   },
   "lines": [
     {
       "said": [
-        1493.4,
-        1497.8
+        1492.4,
+        1496.8
       ],
       "line": {
-        "en": "Nabadwip, a town of scholars on Ganga. Krishnananda prays to Kali before a pot of water.",
-        "bn": "গঙ্গার ধারে পণ্ডিতদের শহর নবদ্বীপ। ঘটে জল ভরে কালীর পুজো করেন কৃষ্ণানন্দ।"
+        "en": "Nabadwip again. Krishnananda prays to Kali before a pot of water.",
+        "bn": "আবার নবদ্বীপ। ঘটে জল ভরে কালীর পুজো করেন কৃষ্ণানন্দ।"
       }
     },
     {
       "said": [
-        1498.6,
-        1503.4
+        1497.6,
+        1502.4
       ],
       "line": {
-        "en": "No image shows her face. In a dream she says: “Look at the first woman you see at dawn.”",
-        "bn": "তাঁর মুখ কেউ গড়েনি। স্বপ্নে মা বললেন, “ভোরে প্রথম যে মেয়েকে দেখবি, সে-ই আমার রূপ।”"
+        "en": "No image shows her. A dream: “See the first woman at dawn.”",
+        "bn": "তাঁর মূর্তি নেই। স্বপ্নে মা বলেন, “ভোরে প্রথম যে মেয়েকে দেখবি, সে-ই আমি।”"
       }
     },
     {
       "said": [
-        1511.4,
-        1516
+        1510.4,
+        1515
       ],
       "line": {
-        "en": "She sees the scholar, is ashamed, and bites her tongue. He has seen Kali.",
+        "en": "She sees him, and bites her tongue. He has seen Kali.",
         "bn": "পণ্ডিতকে দেখে লজ্জায় জিভ কাটল সে। কৃষ্ণানন্দ দেখলেন, কালী।"
       }
     },
     {
       "said": [
-        1522.6,
-        1527
+        1521.6,
+        1526
       ],
       "line": {
-        "en": "He shapes her out of the clay of Ganga, and paints her, all in one day.",
-        "bn": "গঙ্গার মাটি দিয়ে দিনে দিনেই মূর্তি গড়লেন, রং করলেন।"
+        "en": "In one day he shapes her out of the clay of Ganga.",
+        "bn": "গঙ্গার মাটি দিয়ে এক দিনেই মূর্তি গড়লেন।"
       }
     },
     {
       "said": [
-        1530,
-        1533.8
+        1529,
+        1532.8
       ],
       "line": {
         "en": "That night he worships her.",
@@ -68,12 +68,12 @@
     },
     {
       "said": [
-        1534.8,
-        1539.2
+        1533.8,
+        1538.2
       ],
       "line": {
-        "en": "And before the night is over he gives her back to the river.",
-        "bn": "আর রাত ফুরোনোর আগেই বিসর্জন, গঙ্গায়।"
+        "en": "Before the night is over he gives her back to the river.",
+        "bn": "রাত ফুরোনোর আগেই বিসর্জন, গঙ্গায়।"
       }
     }
   ],

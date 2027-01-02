@@ -1,11 +1,11 @@
 {
   "id": "next-year",
   "kind": "event",
-  "at": 1397,
-  "from": 1391,
+  "at": 1935,
+  "from": 1929,
   "said": [
-    1396.8,
-    1400.6
+    1934.8,
+    1938.6
   ],
   "name": {
     "en": "Come again next year",
@@ -18,22 +18,22 @@
   "lines": [
     {
       "said": [
-        1391.4,
-        1396
+        1929.4,
+        1934
       ],
       "line": {
-        "en": "Paint and cloth foul her water. So in Kolkata the frames are pulled out again at once.",
-        "bn": "রং আর কাপড়ে জল নোংরা হয়। তাই কলকাতায় সঙ্গে সঙ্গেই কাঠামো তুলে ফেলা হয়।"
+        "en": "Paint fouls her water. So Kolkata pulls the frames out at once.",
+        "bn": "রঙে জল নোংরা হয়। তাই কলকাতায় সঙ্গে সঙ্গেই কাঠামো তুলে ফেলা হয়।"
       }
     },
     {
       "said": [
-        1401.2,
-        1404.6
+        1939.2,
+        1942.6
       ],
       "line": {
-        "en": "The houses grow quiet. But Bengal is not done with its goddesses.",
-        "bn": "বাড়িগুলো চুপচাপ হয়ে যায়। তবে মা আবার আসছেন, অন্য রূপে।"
+        "en": "The houses grow quiet. Here the journey rests for now.",
+        "bn": "বাড়িগুলো চুপচাপ হয়ে যায়। আপাতত যাত্রা এখানেই থামল।"
       }
     }
   ],
@@ -89,12 +89,12 @@
     "en": [
       "In 2025 there were about 3,500 pujas in Kolkata, and most of their images went into the river at 18 ghats. The port took frames, cloth and plastic out again, with a floating crane. In 2026 workers with trolleys did it. What the city can lift, it lifts. The clay stays in her, and some of the colour.",
       "Then everyone embraces and eats sweets, and calls the words that end each Durga Puja: asche bochhor abar hobe, next year it will be again.",
-      "Less than three weeks later another goddess comes, on the darkest night."
+      "The film goes on here, when the next part is ready."
     ],
     "bn": [
       "২০২৫-এ কলকাতায় পুজো হয়েছিল প্রায় সাড়ে তিন হাজার, বেশির ভাগ প্রতিমা ভাসানো হয় ১৮টা ঘাটে। ভাসমান ক্রেন দিয়ে কাঠামো, কাপড়, প্লাস্টিক তুলে নেয় বন্দর। ২০২৬-এ সে কাজ করেছেন ট্রলি নিয়ে মজুরেরা। যতটা তোলা যায় শহর তোলে। মাটি থেকে যায় তাঁরই জলে, খানিকটা রংও।",
       "তারপর কোলাকুলি, মিষ্টিমুখ, আর সেই ডাক, যা দিয়ে প্রতি বছর পুজো শেষ হয়: আসছে বছর আবার হবে।",
-      "তিন সপ্তাহও কাটে না, অমাবস্যার রাতে আসেন আর এক দেবী।"
+      "পরের অংশ তৈরি হলে ছবি এখান থেকেই এগোবে।"
     ]
   },
   "withoutHer": "What people give her, she has to carry.",

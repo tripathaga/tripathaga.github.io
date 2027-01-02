@@ -16,22 +16,23 @@ const PATNA: Place = { from: 766.1, opens: 747.3, closes: 985.8, wipes: [], ages
   { id: 'gotamas-ferry', from: 766.1, to: 827.6, start: 768.8 }, { id: 'the-tree-goes', from: 830.1, to: 898.6, start: 832.8 }, { id: 'opium-boats', from: 901.1, to: 937.6, start: 903.8 }, { id: 'chhath', from: 940.1, to: 985.8, start: 942.8 }] };
 const PARTING: Place = { from: 1043.5, opens: 1031, closes: 1149, wipes: [], ages: [
   { id: 'padma-the-sage', from: 1043.5, to: 1093.5, start: 1046.2 }, { id: 'the-stream-turns', from: 1096, to: 1115.5, start: 1098.7 }, { id: 'farakka', from: 1118, to: 1149, start: 1120.7 }] };
-const PUJA: Place = { from: 1171, opens: 1151.6, closes: 1403.6, wipes: [], ages: [
-  { id: 'two-sisters', from: 1171, to: 1230.5, start: 1173.7 }, { id: 'king-and-merchant', from: 1233, to: 1296.5, start: 1235.7 }, { id: 'image-on-two-boats', from: 1299, to: 1317.5, start: 1301.7 }, { id: 'the-eyes-last', from: 1320, to: 1403.6, start: 1322.7 }] };
-const KALI: Place = { from: 1424, opens: 1406.4, closes: 1671.9, wipes: [], ages: [
-  { id: 'kali-steps-out', from: 1424, to: 1488.5, start: 1426.7 }, { id: 'the-first-image', from: 1491, to: 1539.5, start: 1493.7 }, { id: 'songs-in-the-ledger', from: 1542, to: 1609.5, start: 1544.7 }, { id: 'boro-ma', from: 1612, to: 1672, start: 1614.7 }] };
-const NABADWIP: Place = { from: 1691, opens: 1672.6, closes: 1943, wipes: [], ages: [
-  { id: 'advaita-calls', from: 1691, to: 1751.5, start: 1693.7 }, { id: 'the-proud-scholar', from: 1754, to: 1820.5, start: 1756.7 }, { id: 'he-leaves-at-night', from: 1823, to: 1890.5, start: 1825.7 }, { id: 'a-handful-of-earth', from: 1893, to: 1943, start: 1895.7 }] };
-export const PLACES: readonly Place[] = [HARIDWAR, HASTINAPURA, SHRINGAVERAPURA, PRAYAG, KASHI, PATNA, PARTING, PUJA, KALI, NABADWIP];
+const NABADWIP: Place = { from: 1170, opens: 1151.6, closes: 1402.6, wipes: [], ages: [
+  { id: 'advaita-calls', from: 1170, to: 1230.5, start: 1172.7 }, { id: 'the-proud-scholar', from: 1233, to: 1299.5, start: 1235.7 }, { id: 'he-leaves-at-night', from: 1302, to: 1369.5, start: 1304.7 }, { id: 'two-birthplaces', from: 1372, to: 1402.6, start: 1374.7 }] };
+const KALI: Place = { from: 1423, opens: 1405.4, closes: 1556.4, wipes: [], ages: [
+  { id: 'kali-steps-out', from: 1423, to: 1487.5, start: 1425.7 }, { id: 'the-first-image', from: 1490, to: 1538.5, start: 1492.7 }, { id: 'a-handful-of-earth', from: 1541, to: 1556.4, start: 1543.7 }] };
+const HALISAHAR: Place = { from: 1559, opens: 1556.5, closes: 1688.9, wipes: [], ages: [
+  { id: 'songs-in-the-ledger', from: 1559, to: 1626.5, start: 1561.7 }, { id: 'boro-ma', from: 1629, to: 1688.9, start: 1631.7 }] };
+const PUJA: Place = { from: 1709, opens: 1689.6, closes: 1943, wipes: [], ages: [
+  { id: 'two-sisters', from: 1709, to: 1768.5, start: 1711.7 }, { id: 'king-and-merchant', from: 1771, to: 1834.5, start: 1773.7 }, { id: 'image-on-two-boats', from: 1837, to: 1855.5, start: 1839.7 }, { id: 'the-eyes-last', from: 1858, to: 1943, start: 1860.7 }] };
+export const PLACES: readonly Place[] = [HARIDWAR, HASTINAPURA, SHRINGAVERAPURA, PRAYAG, KASHI, PATNA, PARTING, NABADWIP, KALI, HALISAHAR, PUJA];
 /** Where the film goes to another time by itself, so many days and nights fly by. */
 export const RUNS: readonly { from: number; to: number; back: boolean }[] = [{ from: 153.4, to: 158.6, back: true }, { from: 236, to: 241, back: true }, { from: 340.6, to: 345, back: true }, { from: 375.8, to: 380.4, back: false },
   { from: 406.4, to: 411.4, back: true }, { from: 445.4, to: 450.4, back: false }, { from: 466.6, to: 471.6, back: false },
   { from: 528.6, to: 533.6, back: true }, { from: 603.6, to: 608.6, back: false }, { from: 653.6, to: 658.6, back: false }, { from: 705.6, to: 710.6, back: false },
   { from: 763.6, to: 768.6, back: true }, { from: 827.6, to: 832.6, back: false }, { from: 898.6, to: 903.6, back: false }, { from: 937.6, to: 942.6, back: false },
   { from: 1041, to: 1046, back: true }, { from: 1093.5, to: 1098.5, back: false }, { from: 1115.5, to: 1120.5, back: false },
-  { from: 1168.5, to: 1173.5, back: true }, { from: 1230.5, to: 1235.5, back: true }, { from: 1296.5, to: 1301.5, back: false }, { from: 1317.5, to: 1322.5, back: false },
-  { from: 1421.5, to: 1426.5, back: true }, { from: 1488.5, to: 1493.5, back: false }, { from: 1539.5, to: 1544.5, back: false }, { from: 1609.5, to: 1614.5, back: false },
-  { from: 1688.5, to: 1693.5, back: true }, { from: 1751.5, to: 1756.5, back: false }, { from: 1820.5, to: 1825.5, back: false }, { from: 1890.5, to: 1895.5, back: false }];
+  { from: 1167.5, to: 1172.5, back: true }, { from: 1230.5, to: 1235.5, back: false }, { from: 1299.5, to: 1304.5, back: false }, { from: 1369.5, to: 1374.5, back: false }, { from: 1420.5, to: 1425.5, back: true }, { from: 1487.5, to: 1492.5, back: false }, { from: 1538.5, to: 1543.5, back: false },
+  { from: 1556.5, to: 1561.5, back: true }, { from: 1626.5, to: 1631.5, back: false }, { from: 1706.5, to: 1711.5, back: true }, { from: 1768.5, to: 1773.5, back: true }, { from: 1834.5, to: 1839.5, back: false }, { from: 1855.5, to: 1860.5, back: false }];
 
 /** The place with several times where the film is now. There a time can be chosen. */
 export const placeAt = (s: number): Place | undefined => PLACES.find((x) => s >= x.opens && s <= x.closes);

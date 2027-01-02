@@ -12,8 +12,8 @@
     "bn": "রাজা পাঠালেন মেয়েকে আর একটি গাছ"
   },
   "line": {
-    "en": "She is to take a branch of the tree under which the Buddha awoke.",
-    "bn": "সঙ্গে যাবে সেই গাছের একটা ডাল, যার তলায় বুদ্ধ জ্ঞান পেয়েছিলেন।"
+    "en": "She is to take a branch of the Buddha’s tree.",
+    "bn": "সঙ্গে যাবে বুদ্ধের বোধিবৃক্ষের একটা ডাল।"
   },
   "lines": [
     {
@@ -22,8 +22,8 @@
         837
       ],
       "line": {
-        "en": "Kali yuga, about 2,250 years ago. The village is now a great city with a wall of wood: Pataliputra.",
-        "bn": "কলি যুগ, প্রায় ২,২৫০ বছর আগে। সেই গ্রাম এখন বিরাট শহর, কাঠের প্রাচীরে ঘেরা: পাটলিপুত্র।"
+        "en": "Kali yuga, 2,250 years ago. The village is a great city: Pataliputra.",
+        "bn": "কলি যুগ, প্রায় ২,২৫০ বছর আগে। সেই গ্রাম এখন বিরাট শহর, পাটলিপুত্র।"
       }
     },
     {
@@ -32,8 +32,8 @@
         842.6
       ],
       "line": {
-        "en": "Ashoka is king here. He won a war in Kalinga, and the suffering of it filled him with remorse.",
-        "bn": "এখানে রাজা অশোক। কলিঙ্গ যুদ্ধে তিনি জিতেছিলেন, কিন্তু সেই কষ্ট দেখে মন ভরে গেল অনুতাপে।"
+        "en": "King Ashoka won a war in Kalinga. Its suffering filled him with remorse.",
+        "bn": "রাজা অশোক কলিঙ্গ যুদ্ধে জিতেছেন। সে কষ্ট দেখে মন ভরেছে অনুতাপে।"
       }
     },
     {
@@ -42,8 +42,8 @@
         851.4
       ],
       "line": {
-        "en": "His daughter Sanghamitta has become a nun. Her brother, a monk, calls her to the island of Lanka.",
-        "bn": "তাঁর মেয়ে সংঘমিত্রা এখন ভিক্ষুণী। দাদা ভিক্ষু, তিনি ডাকছেন লঙ্কা দ্বীপে।"
+        "en": "His daughter Sanghamitta is a nun. Her brother calls her to Lanka.",
+        "bn": "মেয়ে সংঘমিত্রা ভিক্ষুণী। দাদা তাঁকে ডাকছেন লঙ্কায়।"
       }
     },
     {
@@ -52,8 +52,8 @@
         856.2
       ],
       "line": {
-        "en": "“When I no longer see you,” says the king, “how shall I bear the grief?”",
-        "bn": "রাজা বললেন, “তোমাকে আর দেখতে না পেলে এ দুঃখ আমি সইব কী করে?”"
+        "en": "“When I see you no more,” he asks, “how shall I bear it?”",
+        "bn": "রাজা বললেন, “তোমাকে না দেখে এ দুঃখ সইব কী করে?”"
       }
     },
     {
@@ -72,8 +72,8 @@
         872.2
       ],
       "line": {
-        "en": "He draws a line on the bough. It parts by itself, and comes down into a golden vase.",
-        "bn": "রাজা ডালে একটা রেখা টানলেন। ডাল নিজেই আলাদা হয়ে নেমে এল সোনার পাত্রে।"
+        "en": "He draws a line on the bough. It parts by itself.",
+        "bn": "রাজা ডালে রেখা টানলেন। ডাল নিজেই আলাদা হয়ে এল।"
       }
     },
     {
@@ -82,8 +82,8 @@
         879.6
       ],
       "line": {
-        "en": "The tree and his daughter go by ship, down Ganga. The king goes to the sea by land.",
-        "bn": "গাছ আর মেয়ে চলল জাহাজে, গঙ্গা বেয়ে। রাজা সমুদ্রে গেলেন স্থলপথে।"
+        "en": "Down Ganga they go by ship, the tree and his daughter.",
+        "bn": "গঙ্গা বেয়ে জাহাজে চলল গাছ আর মেয়ে।"
       }
     },
     {
@@ -92,8 +92,8 @@
         884.6
       ],
       "line": {
-        "en": "Eleven nuns go with her. On the island other women want to become nuns too.",
-        "bn": "সঙ্গে যান এগারো জন ভিক্ষুণী। দ্বীপের মেয়েরাও ভিক্ষুণী হতে চান।"
+        "en": "Eleven nuns go with her. Women on the island are waiting.",
+        "bn": "সঙ্গে এগারো জন ভিক্ষুণী। দ্বীপের মেয়েরা পথ চেয়ে আছেন।"
       }
     },
     {
@@ -102,8 +102,8 @@
         892.4
       ],
       "line": {
-        "en": "At the sea he goes into the water up to his neck, and sets the tree on the ship.",
-        "bn": "সমুদ্রে তিনি নামলেন গলা জলে, গাছটি তুলে দিলেন জাহাজে।"
+        "en": "At the sea, neck-deep in water, he sets the tree on board.",
+        "bn": "সমুদ্রে গলা জলে নেমে রাজা গাছটি তুলে দিলেন জাহাজে।"
       }
     },
     {
@@ -112,8 +112,8 @@
         898.4
       ],
       "line": {
-        "en": "Then he stood with folded hands and wept. In Lanka the city of Anuradhapura grew up around that tree.",
-        "bn": "তারপর হাত জোড় করে দাঁড়িয়ে কাঁদলেন। লঙ্কায় সেই গাছ ঘিরেই গড়ে উঠল অনুরাধাপুর শহর।"
+        "en": "Then he folds his hands and weeps. In Lanka a city grew around it.",
+        "bn": "তারপর হাত জোড় করে কাঁদলেন। লঙ্কায় সে গাছ ঘিরে গড়ে উঠল শহর।"
       }
     }
   ],

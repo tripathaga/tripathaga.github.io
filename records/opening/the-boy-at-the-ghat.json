@@ -1,49 +1,49 @@
 {
   "id": "the-boy-at-the-ghat",
   "kind": "event",
-  "at": 1733,
-  "from": 1732,
+  "at": 1212,
+  "from": 1211,
   "said": [
-    1733,
-    1737
+    1212,
+    1216
   ],
   "name": {
     "en": "The boy at the ghat",
     "bn": "ঘাটের দস্যি ছেলে"
   },
   "line": {
-    "en": "They call him Nimai. At noon no one who bathes at the ghat is safe from him.",
-    "bn": "ডাকনাম নিমাই। দুপুরে ঘাটে তার হাত থেকে কারও রেহাই নেই।"
+    "en": "They call him Nimai. At the ghat nobody is safe from him.",
+    "bn": "ডাকনাম নিমাই। ঘাটে তার হাত থেকে কারও রেহাই নেই।"
   },
   "lines": [
     {
       "said": [
-        1738,
-        1742
+        1217,
+        1221
       ],
       "line": {
-        "en": "He dives and pulls people under by their feet. He runs off with their clothes.",
-        "bn": "ডুব দিয়ে লোকের পা ধরে টানে। কাপড় নিয়ে পালায়।"
+        "en": "He dives, pulls people by their feet, runs off with their clothes.",
+        "bn": "ডুব দিয়ে পা ধরে টানে। কাপড় নিয়ে পালায়।"
       }
     },
     {
       "said": [
-        1743,
-        1747.2
+        1222,
+        1226.2
       ],
       "line": {
-        "en": "He eats the sweets meant for Vishnu. “The one you brought them for has eaten!”",
+        "en": "He eats Vishnu’s sweets. “The one you brought them for has eaten!”",
         "bn": "বিষ্ণুর নৈবেদ্য খেয়ে বলে, “যাঁর জন্য এনেছ, তিনিই তো খেলেন!”"
       }
     },
     {
       "said": [
-        1748,
-        1752.2
+        1227,
+        1231.2
       ],
       "line": {
-        "en": "The girls complain to his mother. She laughs, and hugs them all.",
-        "bn": "মেয়েরা শচীর কাছে নালিশ করে। মা হেসে সবাইকে কোলে টেনে নেন।"
+        "en": "The girls complain to his mother. She laughs, and hugs them.",
+        "bn": "মেয়েরা নালিশ করে মায়ের কাছে। শচী হেসে কোলে টেনে নেন।"
       }
     }
   ],

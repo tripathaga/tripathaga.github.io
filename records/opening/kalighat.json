@@ -1,38 +1,38 @@
 {
   "id": "kalighat",
   "kind": "event",
-  "at": 1634,
-  "from": 1627,
+  "at": 1651,
+  "from": 1644,
   "said": [
-    1634,
-    1637.6
+    1651,
+    1654.6
   ],
   "name": {
     "en": "Kalighat",
     "bn": "কালীঘাট"
   },
   "line": {
-    "en": "Then she found another way. This is what is left of her here.",
-    "bn": "তারপর তিনি অন্য পথ নিলেন। এখানে পড়ে আছে এইটুকু।"
+    "en": "Then she found another way. This is what is left.",
+    "bn": "তারপর তিনি অন্য পথ নিলেন। পড়ে আছে এইটুকু।"
   },
   "lines": [
     {
       "said": [
-        1628.6,
-        1632.8
+        1645.6,
+        1649.8
       ],
       "line": {
-        "en": "Ganga once flowed here, past Kali’s old temple, Kalighat.",
-        "bn": "একদিন গঙ্গা বইতেন এখান দিয়ে, কালীঘাটের মন্দির ছুঁয়ে।"
+        "en": "Kolkata. Ganga once flowed here, past Kali’s old temple, Kalighat.",
+        "bn": "কলকাতা। একদিন গঙ্গা বইতেন এখান দিয়ে, কালীঘাটের মন্দির ছুঁয়ে।"
       }
     },
     {
       "said": [
-        1638.2,
-        1642.2
+        1655.2,
+        1659.2
       ],
       "line": {
-        "en": "A black drain, with pillars of the metro in its bed. Still it is called Adi Ganga, the first.",
+        "en": "A black drain under the metro. Still its name is Adi Ganga.",
         "bn": "কালো নালা, বুকে মেট্রোর থাম। তবু নাম আদিগঙ্গা।"
       }
     }

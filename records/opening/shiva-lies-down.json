@@ -1,39 +1,39 @@
 {
   "id": "shiva-lies-down",
   "kind": "event",
-  "at": 1479,
-  "from": 1473,
+  "at": 1478,
+  "from": 1472,
   "said": [
-    1479,
-    1482.6
+    1478,
+    1481.6
   ],
   "name": {
     "en": "She stops",
     "bn": "থামলেন কালী"
   },
   "line": {
-    "en": "Nobody can stop her. So Shiva, her husband, lies down in her way.",
-    "bn": "থামায় কার সাধ্য! তখন স্বামী শিব শুয়ে পড়লেন তাঁর পথে।"
+    "en": "Nobody can stop her. So her husband Shiva lies down before her.",
+    "bn": "থামায় কার সাধ্য! স্বামী শিব শুয়ে পড়লেন তাঁর পথে।"
   },
   "lines": [
     {
       "said": [
-        1474.2,
-        1478
+        1473.2,
+        1477
       ],
       "line": {
         "en": "She has won. Wild with joy she dances, and the earth shakes.",
-        "bn": "জিতে গেছেন। আনন্দে পাগল হয়ে নাচছেন কালী, পৃথিবী কাঁপছে।"
+        "bn": "জিতে গেছেন। আনন্দে নাচছেন কালী, পৃথিবী কাঁপছে।"
       }
     },
     {
       "said": [
-        1483.6,
-        1488.2
+        1482.6,
+        1487.2
       ],
       "line": {
-        "en": "Her foot is on him. She sees it, puts out her tongue in shame, and stands still.",
-        "bn": "পা পড়ল শিবের বুকে। দেখেই লজ্জায় জিভ কাটলেন। থেমে গেলেন।"
+        "en": "Her foot is on him! Ashamed, she bites her tongue, and stops.",
+        "bn": "পা পড়ল শিবের বুকে। লজ্জায় জিভ কাটলেন। থেমে গেলেন।"
       }
     }
   ],

@@ -1,11 +1,11 @@
 {
   "id": "two-sisters",
   "kind": "event",
-  "at": 1181,
-  "from": 1171,
+  "at": 1719,
+  "from": 1709,
   "said": [
-    1179,
-    1184.2
+    1717,
+    1722.2
   ],
   "name": {
     "en": "Two sisters",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        1173.8,
-        1178.2
+        1711.8,
+        1716.2
       ],
       "line": {
         "en": "The Mountain, Himalaya, and his wife Mena have two daughters.",
@@ -28,18 +28,18 @@
     },
     {
       "said": [
-        1186,
-        1190.8
+        1724,
+        1728.8
       ],
       "line": {
-        "en": "The gods ask for Ganga. For the good of the three worlds her father lets her go.",
-        "bn": "দেবতারা এসে গঙ্গাকে চাইলেন। তিন লোকের ভালর জন্য বাবা তাঁকে দিয়ে দিলেন।"
+        "en": "The gods ask for Ganga. Her father lets her go.",
+        "bn": "দেবতারা গঙ্গাকে চাইলেন। বাবা তাঁকে দিয়ে দিলেন।"
       }
     },
     {
       "said": [
-        1191.8,
-        1196.6
+        1729.8,
+        1734.6
       ],
       "line": {
         "en": "She goes up to heaven, and flows there as a river. Uma stays.",
@@ -48,38 +48,38 @@
     },
     {
       "said": [
-        1198.2,
-        1202.8
+        1736.2,
+        1740.8
       ],
       "line": {
-        "en": "Uma grows up, and marries the god Shiva. He lives far away, on a mountain of snow.",
-        "bn": "উমা বড় হল। বিয়ে হল শিবের সঙ্গে। তাঁর ঘর অনেক দূরে, বরফের পাহাড়ে।"
+        "en": "Uma marries Shiva. He lives far away, on a mountain of snow.",
+        "bn": "উমার বিয়ে হল শিবের সঙ্গে। ঘর অনেক দূরে, বরফের পাহাড়ে।"
       }
     },
     {
       "said": [
-        1203.8,
-        1209
+        1741.8,
+        1747
       ],
       "line": {
-        "en": "Her mother hears that he is as poor as a beggar. She worries.",
-        "bn": "মা শোনেন, জামাই নাকি ভিখিরির মতো গরিব। ভাবনায় তাঁর ঘুম নেই।"
+        "en": "As poor as a beggar, her mother hears. She worries.",
+        "bn": "মা শোনেন, জামাই নাকি ভিখিরির মতো গরিব। ভাবনায় ঘুম নেই।"
       }
     },
     {
       "said": [
-        1211.2,
-        1215.6
+        1749.2,
+        1753.6
       ],
       "line": {
-        "en": "Autumn comes, and the mother says: “Mountain, go and bring my daughter home.”",
+        "en": "Autumn comes. Her mother says: “Mountain, bring my daughter home.”",
         "bn": "শরৎ এলেই মা বলেন, “যাও গিরি, আমার মেয়েকে নিয়ে এসো।”"
       }
     },
     {
       "said": [
-        1216.6,
-        1220.4
+        1754.6,
+        1758.4
       ],
       "line": {
         "en": "And Uma comes, with her children, for three days only.",
@@ -88,18 +88,18 @@
     },
     {
       "said": [
-        1221.2,
-        1225.4
+        1759.2,
+        1763.4
       ],
       "line": {
-        "en": "That visit is Durga Puja: Uma is Durga, and Bengal is her mother’s house.",
-        "bn": "সেই আসাই দুর্গাপুজো। উমাই দুর্গা, আর বাংলা তাঁর বাপের বাড়ি।"
+        "en": "That visit is Durga Puja. Uma is Durga, Bengal her mother’s house.",
+        "bn": "সেই আসাই দুর্গাপুজো। উমাই দুর্গা, বাংলা তাঁর বাপের বাড়ি।"
       }
     },
     {
       "said": [
-        1226.2,
-        1230.4
+        1764.2,
+        1768.4
       ],
       "line": {
         "en": "“This time,” her mother says, “I shall not send her back.”",

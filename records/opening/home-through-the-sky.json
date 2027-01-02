@@ -12,8 +12,8 @@
     "bn": "আকাশপথে ঘরে ফেরা"
   },
   "line": {
-    "en": "“Look, Sita,” says Rama. “There is Ganga, who goes by three paths.”",
-    "bn": "রাম বললেন, দেখো সীতা, ওই যে গঙ্গা, তিন পথে যিনি চলেন।"
+    "en": "“Look, Sita: Ganga, who goes by three paths.”",
+    "bn": "“দেখো সীতা, ওই গঙ্গা, তিন পথে যিনি চলেন।”"
   },
   "lines": [
     {
@@ -22,8 +22,8 @@
         433.6
       ],
       "line": {
-        "en": "Fourteen years later they fly home, in a chariot drawn by swans.",
-        "bn": "চোদ্দো বছর পরে তাঁরা ঘরে ফিরছেন, হাঁসে টানা উড়ন্ত রথে।"
+        "en": "Fourteen years later they fly home. Swans draw the chariot.",
+        "bn": "চোদ্দো বছর পরে ঘরে ফেরা, হাঁসে টানা উড়ন্ত রথে।"
       }
     },
     {
@@ -32,8 +32,8 @@
         445
       ],
       "line": {
-        "en": "In the boat Sita had asked her: bring us home. Now they are nearly there.",
-        "bn": "নৌকোয় সীতা চেয়েছিলেন, আমাদের ঘরে ফিরিয়ো। এবার ঘর আর দূরে নয়।"
+        "en": "Sita had asked her: bring us home. Now they are nearly there.",
+        "bn": "সীতা চেয়েছিলেন, আমাদের ঘরে ফিরিয়ো। এবার ঘর আর দূরে নয়।"
       }
     }
   ],

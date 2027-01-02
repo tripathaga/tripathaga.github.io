@@ -1,28 +1,28 @@
 {
   "id": "boro-ma",
   "kind": "event",
-  "at": 1614.6,
-  "from": 1612,
+  "at": 1631.6,
+  "from": 1629,
   "said": [
-    1614.6,
-    1618.8
+    1631.6,
+    1635.8
   ],
   "name": {
     "en": "Boro Ma",
     "bn": "বড়মা"
   },
   "line": {
-    "en": "Kali Puja today, in Naihati on Ganga. They call her Boro Ma, the big Mother.",
+    "en": "Kali Puja today, at Naihati. They call her Boro Ma, big Mother.",
     "bn": "আজকের কালীপুজো, গঙ্গাপাড়ের নৈহাটি। লোকে ডাকে বড়মা।"
   },
   "lines": [
     {
       "said": [
-        1620,
-        1624.6
+        1637,
+        1641.6
       ],
       "line": {
-        "en": "She is over six metres tall. On wheels she goes to the river.",
+        "en": "Over six metres tall, she rolls to the river on wheels.",
         "bn": "একুশ ফুট উঁচু। চাকায় চড়ে গঙ্গায় যান।"
       }
     }
@@ -70,8 +70,8 @@
         "bn": "ঢাক"
       },
       "says": {
-        "en": "We drew the drummers you met at Durga Puja.",
-        "bn": "দুর্গাপুজোর সেই ঢাকিদেরই এঁকেছি।"
+        "en": "We drew them once for both festivals: you will meet them again at Durga Puja.",
+        "bn": "দুই পুজোর জন্য একই ঢাকি এঁকেছি, দুর্গাপুজোয় আবার দেখবেন।"
       }
     }
   ],

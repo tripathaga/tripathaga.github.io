@@ -1,6 +1,6 @@
 # Plan
 
-Last updated 2027-01-02. **Status: on 2026-12-29 the owner chose a film that the visitor moves, and on 2027-01-01 had its opening, F1, built, put live and approved it: "its good now bro", "this vibe only". The film is now the whole site. F2, from the chariot to Haridwar, was published and approved the same day: "Man I love thissss". F3, down the plain to Sita's crossing, with its corrections and the choice of yugas, was approved the same day: "Yes, this is the way", and with it the go for the rest of the journey, in more than one thread. F4, Prayag, and the new background sound of the whole film were approved the same day. F5, Kashi, was approved the same day: "The Kashi looks good now". F6, Patna, is published the same day, and the owner gave the word to go on with the short stretch after it. F7, that stretch, from Jahnu's rock to where she parts, was approved the same day: "Looks cool bro", with the word to start Bengal in a new thread. F8, Durga Puja, the first stretch of Bengal, was approved the same day: "Yes, looks cool". F9, Kali Puja, made on the owner's word ("Kalipuja bro now"), was approved the same day: "I like it". F10, Chaitanya at Nabadwip, is published on 2027-01-02 and waits for the owner's word. After it, in the order the owner agreed to, comes Dakshineswar with Rani Rashmoni and Ramakrishna, on their word.** Where [The film](#the-film) and an older part of this page differ, the film holds.
+Last updated 2027-01-02. **Status: on 2026-12-29 the owner chose a film that the visitor moves, and on 2027-01-01 had its opening, F1, built, put live and approved it: "its good now bro", "this vibe only". The film is now the whole site. F2, from the chariot to Haridwar, was published and approved the same day: "Man I love thissss". F3, down the plain to Sita's crossing, with its corrections and the choice of yugas, was approved the same day: "Yes, this is the way", and with it the go for the rest of the journey, in more than one thread. F4, Prayag, and the new background sound of the whole film were approved the same day. F5, Kashi, was approved the same day: "The Kashi looks good now". F6, Patna, is published the same day, and the owner gave the word to go on with the short stretch after it. F7, that stretch, from Jahnu's rock to where she parts, was approved the same day: "Looks cool bro", with the word to start Bengal in a new thread. F8, Durga Puja, the first stretch of Bengal, was approved the same day: "Yes, looks cool". F9, Kali Puja, made on the owner's word ("Kalipuja bro now"), was approved the same day: "I like it". F10, Chaitanya at Nabadwip, is published on 2027-01-02. The same day the owner had the whole film up to there corrected before anything new ([what changed](#corrections-up-to-nabadwip)): Bengal in the order of the river, the visitor in her water again, and real changes between scenes instead of fades. That waits for their word. After it, in the order the owner agreed to, comes Dakshineswar with Rani Rashmoni and Ramakrishna, on their word.** Where [The film](#the-film) and an older part of this page differ, the film holds.
 
 | Milestone | What you can open on your phone | Status |
 |---|---|---|
@@ -16,6 +16,7 @@ Last updated 2027-01-02. **Status: on 2026-12-29 the owner chose a film that the
 | F8. The film: Durga Puja | Autumn and the clay, the two sisters Ganga and Uma, King Suratha and the merchant, 1803 as a missionary saw it, and today: the eyes, the nine plants, the nights, and the farewell in the river | Published and **approved 2027-01-01** ([record](#f8-record)) |
 | F9. The film: Kali Puja | The Moon that thins away and the fourteen lamps, how Kali stepped out of Parvati beside Ganga, her first image in Bengal, Ramprasad of Halisahar, and today: Boro Ma of Naihati, Kalighat on Ganga's old bed, the burning ground, and the farewell | Published and **approved 2027-01-01** ([record](#f9-record)) |
 | F10. The film: Chaitanya at Nabadwip | The green Jalangi beside brown Ganga, Advaita who calls from the water, the birth in an eclipse, the boy at the ghat, the proud scholar and his verse on Ganga, Jagai and Madhai, how he leaves, and today: the pond of Halisahar, the two birthplaces, his birthday | Published 2027-01-02, **waiting for the owner's word** ([record](#f10-record)) |
+| C2. Corrections up to Nabadwip | Bengal in river order (Nabadwip, Halisahar, Kolkata), the way from scene to scene leads through her, her surface before you in the later scenes, hands at Advaita's offering and inside a pilgrim's pot, all long lines shortened | Published 2027-01-02, **waiting for the owner's word** ([record](#corrections-up-to-nabadwip)) |
 | F11 and on. The rest of the film | From Nabadwip to the sea, in the same style, one stretch per thread. Bengal gets several ([what the owner wants there](#bengal-in-the-film)) | Go for the whole way given 2027-01-01. Each stretch starts on the owner's word |
 | M2. The whole journey | From Vamana's toe to Gangasagar and below | Not started |
 | M3. The time slider | Three stretches of time, the changing land, Kali's sky | Not started |
@@ -399,6 +400,35 @@ Asked for by the owner on 2027-01-01, for the whole film: softer changes between
 Approved by the owner on 2027-01-01, with F3.
 
 **Not verified:** how the sound feels, because nobody has listened to it yet. How smooth the joins are on the Galaxy F16: for two to five seconds the phone draws two pictures at once. The new Bengali has been read by no one but its writer.
+
+### Corrections up to Nabadwip
+
+Asked for by the owner on 2027-01-02, after a comparison of the first part of the film with the later ones had shown how the visitor had slowly moved out of her and onto the bank. In their words: "I want the story around her, but I should be in the right" (read as: in the ride), "the hands shouldn't be random ... there should be a reason for someone to get some gangajal", "reshuffle the order to proper flow", "correct upto now then progress further", "the trasitions lost their beauty and became fade outs. So make that correct". No computed sky is needed.
+
+**What changed**
+
+- **Bengal now follows the river.** The film is as long as before, 1,943 seconds, with the same 86 moments. The seconds given in the records of F8, F9 and F10 above are those of the day they were made. The order now:
+
+| Seconds | What | Where |
+|---|---|---|
+| 1151 to 1404 | Chaitanya's story, the two birthplaces, his birthday | Nabadwip, Katwa, Shantipur |
+| 1404 to 1541 | The new Moon, Kali, her first image | Nabadwip |
+| 1541 to 1559 | Chaitanya's pond | Halisahar |
+| 1559 to 1689 | Ramprasad, and Kali Puja today | Halisahar, Naihati, Kolkata |
+| 1689 to 1943 | Autumn and Durga Puja | Kolkata |
+
+- **The way from scene to scene leads through her.** She rises over the eye, you are under her with the thread of light, and she falls away from the next scene. Where one thing can become another, a ring opens on it instead. No scene fades into another any more. A tap on another time also goes under her.
+- **You are in her again.** In the scenes on the bank her surface lies before you, mirrors them, and petals drift by.
+- **Hands only with a reason.** They lift you where Advaita offers Ganga water and tulsi, as his record's source says, and at Sultanganj you are inside the pot of a pilgrim who carries her to Deoghar. Nowhere else was a hand added.
+- **Lines** are shortened in both languages, to ten words or a little more, at most fourteen. Nothing new is claimed in them. Where the new order made a line or a story wrong ("whom you have met"), it was rewritten.
+
+- **The last screen** (owner, same day: it is "not the end, it's kind of like the midpoint"). Its words lay over the moons of Durga Puja's times. Now the moons fade out 2.5 seconds before, the picture goes on behind a thin dark, and in the middle stands that Bengal has more to tell and her way to the sea is still being made, with two buttons: again from the first light, or choose a moment. Her line at the right edge is now always there, here and in the whole film. When a stretch is added, read these words again.
+
+**For the next stretch:** Dakshineswar lies above Kolkata, so its place is before Durga Puja, near second 1689, not at the end of the film. Naihati comes before it, while Kalighat and the burning ground, now inside Kali Puja today, lie after it.
+
+**Verified, and how:** types, lint, 108 unit tests and the record check; all 70 browser tests on the built site (what depends on the screen in three sizes, the rest once, on the phone size); the ways between scenes by measuring the picture at every tenth of a second from second 60 to the end, which showed day and night meeting under her with a jump of light at seven joins, now mended and measured again; strips of every join on the phone size, and samples at 800x360 and wider. The time a picture takes, old against new, drawn in software: the same in most scenes, about a third more where her mirror lies before a scene, and about 60% more in the second under her. The last screen was looked at in 360x800, 800x360 and 1440x900, in both languages.
+
+**Not verified:** how smooth the new ways are on the Galaxy F16; the mirror and the ring make the phone keep one or two whole pictures at once. How the deeper water sound under her feels. The shortened Bengali has been read by no one but its writer. About one in seven of the moments measured (every sixth second from Haridwar on) still moves little within a second. Those scenes were not changed for it.
 
 ### The background sound
 

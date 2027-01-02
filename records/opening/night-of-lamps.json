@@ -12,8 +12,8 @@
     "bn": "প্রদীপের রাত"
   },
   "line": {
-    "en": "In 2026 there were about 11 lakh lamps, 1.1 million. The night is called Dev Deepavali.",
-    "bn": "২০২৬ সালে জ্বলেছিল প্রায় ১১ লাখ প্রদীপ। এ রাতের নাম দেব দীপাবলি।"
+    "en": "Dev Deepavali. In 2026 about 11 lakh lamps, 1.1 million.",
+    "bn": "দেব দীপাবলি। ২০২৬ সালে প্রায় ১১ লাখ প্রদীপ।"
   },
   "lines": [
     {
@@ -22,7 +22,7 @@
         729.8
       ],
       "line": {
-        "en": "Once a year, at the full Moon of the month of Kartik, every ghat is lit.",
+        "en": "One night a year, at Kartik’s full Moon, every ghat is lit.",
         "bn": "বছরে এক রাত, কার্তিক পূর্ণিমায়, আলো জ্বলে সব ঘাটে।"
       }
     },
@@ -32,8 +32,8 @@
         739.6
       ],
       "line": {
-        "en": "People set lamps on her water too, and she carries them away.",
-        "bn": "মানুষ প্রদীপ ভাসায় তাঁর জলেও। তিনি সেগুলো বয়ে নিয়ে যান।"
+        "en": "People set lamps on her too, and she carries them away.",
+        "bn": "মানুষ প্রদীপ ভাসায় তাঁর জলেও। তিনি বয়ে নিয়ে যান।"
       }
     },
     {
@@ -42,8 +42,8 @@
         745.0
       ],
       "line": {
-        "en": "Burning ground and festival, one bank, one river. And she goes on, towards the sea.",
-        "bn": "একই পাড়ে শ্মশান আর উৎসব, একই নদী। আর তিনি চলেছেন, সাগরের দিকে।"
+        "en": "Burning ground and festival, one bank. And she goes on.",
+        "bn": "একই পাড়ে শ্মশান আর উৎসব। তিনি বয়ে চলেন।"
       }
     }
   ],

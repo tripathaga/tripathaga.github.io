@@ -1,35 +1,35 @@
 {
   "id": "puja-nights",
   "kind": "event",
-  "at": 1363,
-  "from": 1354,
+  "at": 1901,
+  "from": 1892,
   "said": [
-    1361.2,
-    1366.4
+    1899.2,
+    1904.4
   ],
   "name": {
     "en": "The nights of the puja",
     "bn": "পুজোর রাত"
   },
   "line": {
-    "en": "Lamps, smoke and drums. The rich and the poor stand before her side by side.",
-    "bn": "আলো, ধোঁয়া, ঢাক। বড়লোক-গরিব সবাই পাশাপাশি তাঁর সামনে দাঁড়িয়ে।"
+    "en": "Lamps, smoke and drums. Rich and poor stand side by side.",
+    "bn": "আলো, ধোঁয়া, ঢাক। বড়লোক-গরিব সবাই পাশাপাশি।"
   },
   "lines": [
     {
       "said": [
-        1355.6,
-        1360
+        1893.6,
+        1898
       ],
       "line": {
-        "en": "For three days and nights all Bengal is out in the streets.",
+        "en": "For three days and nights all Bengal is in the streets.",
         "bn": "তিন দিন তিন রাত সারা বাংলা রাস্তায়।"
       }
     },
     {
       "said": [
-        1367.4,
-        1371.4
+        1905.4,
+        1909.4
       ],
       "line": {
         "en": "The daughter is home.",

@@ -1,39 +1,39 @@
 {
   "id": "advaita-calls",
   "kind": "event",
-  "at": 1698.2,
-  "from": 1691,
+  "at": 1177.2,
+  "from": 1170,
   "said": [
-    1698.2,
-    1702.4
+    1177.2,
+    1181.4
   ],
   "name": {
     "en": "Advaita calls",
     "bn": "অদ্বৈতের ডাক"
   },
   "line": {
-    "en": "Day after day he offers Ganga’s water and a sprig of tulsi, the holy herb.",
-    "bn": "দিনের পর দিন তিনি দেন গঙ্গাজল আর তুলসী মঞ্জরী।"
+    "en": "Each day he lifts Ganga’s water, with a sprig of holy tulsi.",
+    "bn": "রোজ আঁজলায় তোলেন গঙ্গাজল, তাতে তুলসী মঞ্জরী।"
   },
   "lines": [
     {
       "said": [
-        1693.6,
-        1697.4
+        1172.6,
+        1176.4
       ],
       "line": {
-        "en": "Before he was born: “People have forgotten God,” grieves a teacher, Advaita.",
-        "bn": "চৈতন্যের জন্মের আগের কথা। “মানুষ ভগবানকে ভুলেছে,” দুঃখ করেন অদ্বৈত আচার্য।"
+        "en": "Before his birth. “People have forgotten God,” grieves the teacher Advaita.",
+        "bn": "চৈতন্যের জন্মের আগে। অদ্বৈত আচার্যের দুঃখ, “মানুষ ভগবানকে ভুলেছে।”"
       }
     },
     {
       "said": [
-        1703.2,
-        1707.8
+        1182.2,
+        1186.8
       ],
       "line": {
-        "en": "And he calls so loudly that they hear it in heaven: “Come down to us!”",
-        "bn": "আর এমন হুঙ্কার দেন যে বৈকুণ্ঠেও পৌঁছয়: “নেমে এসো!”"
+        "en": "He calls so loudly that heaven hears it: “Come down to us!”",
+        "bn": "এমন হুঙ্কার দেন যে বৈকুণ্ঠেও পৌঁছয়: “নেমে এসো!”"
       }
     }
   ],
@@ -139,8 +139,8 @@
     "bn": "কত দিন ডেকেছিলেন, কোন ঘাটে। দু’টি বই-ই ভক্তের লেখা, একটা চৈতন্যের কয়েক দশক পরে, অন্যটা আরও পরে।"
   },
   "ours": {
-    "en": "That he stands in the river while he calls. The books say only that he offered her water.",
-    "bn": "জলে দাঁড়িয়ে ডাকা। বইয়ে শুধু আছে, তিনি গঙ্গাজল দিতেন।"
+    "en": "That he stands in the river while he calls. The books say only that he offered her water. His face above you, and the leaves that fall into his palms, are drawn.",
+    "bn": "জলে দাঁড়িয়ে ডাকা। বইয়ে শুধু আছে, তিনি গঙ্গাজল দিতেন। আপনার উপরে তাঁর মুখ আর আঁজলায় পড়া তুলসীপাতা আমাদের আঁকা।"
   },
   "media": [],
   "age": {

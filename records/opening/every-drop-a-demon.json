@@ -1,48 +1,48 @@
 {
   "id": "every-drop-a-demon",
   "kind": "event",
-  "at": 1450.6,
-  "from": 1443.6,
+  "at": 1449.6,
+  "from": 1442.6,
   "said": [
-    1450.6,
-    1455
+    1449.6,
+    1454
   ],
   "name": {
     "en": "Every drop a demon",
     "bn": "এক ফোঁটায় এক অসুর"
   },
   "line": {
-    "en": "Out of her brow springs Kali, with a sword and a garland of heads.",
+    "en": "Out of her brow springs Kali, sword in hand.",
     "bn": "কপাল ফুঁড়ে বেরিয়ে এলেন কালী। হাতে খাঁড়া, গলায় মুণ্ডমালা।"
   },
   "lines": [
     {
       "said": [
-        1445.2,
-        1449.2
+        1444.2,
+        1448.2
       ],
       "line": {
-        "en": "The demons march on the golden goddess. Her face turns black with anger.",
-        "bn": "অসুরেরা ধেয়ে এল সোনার দেবীর দিকে। রাগে তাঁর মুখ কালো হয়ে গেল।"
+        "en": "Demons march on the golden goddess. Her face turns black with anger.",
+        "bn": "অসুরেরা ধেয়ে এল সোনার দেবীর দিকে। রাগে মুখ কালো হয়ে গেল।"
       }
     },
     {
       "said": [
-        1458.2,
-        1463.2
+        1457.2,
+        1462.2
       ],
       "line": {
-        "en": "Then comes Raktabija. From every drop of his blood another like him stands up.",
-        "bn": "এবার এল রক্তবীজ। তার এক ফোঁটা রক্ত মাটিতে পড়লেই উঠে দাঁড়ায় আর একটা রক্তবীজ।"
+        "en": "Raktabija: from each drop of his blood another like him stands up.",
+        "bn": "এবার রক্তবীজ। এক ফোঁটা রক্ত পড়লেই উঠে দাঁড়ায় আর একটা।"
       }
     },
     {
       "said": [
-        1466.4,
-        1471.6
+        1465.4,
+        1470.6
       ],
       "line": {
-        "en": "Kali opens her mouth and lets no drop touch the ground. So he falls.",
+        "en": "Kali drinks it before a drop can touch the ground. He falls.",
         "bn": "কালী মুখ মেলে দিলেন। এক ফোঁটাও মাটি ছুঁল না। রক্তবীজ মরল।"
       }
     }

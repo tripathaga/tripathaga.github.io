@@ -285,6 +285,8 @@ function film(first: Painter, at: number, complete: boolean): void {
     }
     // They are in view where a place begins and where its time changes. In between they leave the picture alone, until it is touched.
     body.classList.toggle('choose', place !== undefined && (trip !== null || s < place.opens + 9 || place.ages.some((x) => s > x.from - 1 && s < x.from + 6)));
+    // Before the last words come, the moons of this place go away.
+    body.classList.toggle('closing', s > LENGTH - 2.5);
     const over = s > LENGTH - 0.1;
     if (over === end.hidden) { end.hidden = !over; body.classList.toggle('ended', over); stir(); }
   }
@@ -318,6 +320,7 @@ function film(first: Painter, at: number, complete: boolean): void {
   });
   here.addEventListener('click', () => { reel.rest(); void read(sceneAt(reel.s).id); });
   find('again').addEventListener('click', () => { go(0); canvas.focus(); });
+  find('pick').addEventListener('click', () => { openWhole(sceneAt(reel.s).id); });
   // Her line: a tap opens the whole way, a finger along it moves the film.
   const whole = find('whole');
   let along = false;

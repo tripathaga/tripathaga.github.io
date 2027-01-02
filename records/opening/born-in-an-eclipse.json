@@ -1,25 +1,25 @@
 {
   "id": "born-in-an-eclipse",
   "kind": "event",
-  "at": 1710,
-  "from": 1709,
+  "at": 1189,
+  "from": 1188,
   "said": [
-    1715,
-    1719.4
+    1194,
+    1198.4
   ],
   "name": {
     "en": "Born in an eclipse",
     "bn": "গ্রহণের রাতে জন্ম"
   },
   "line": {
-    "en": "At such a time people bathe. The whole town runs to Ganga, calling God’s name.",
-    "bn": "গ্রহণে স্নান করতে হয়। গোটা শহর হরি হরি বলে ছুটল গঙ্গায়।"
+    "en": "People bathe then. The whole town runs to Ganga, calling God’s name.",
+    "bn": "গ্রহণে স্নান। গোটা শহর হরি হরি বলে ছুটল গঙ্গায়।"
   },
   "lines": [
     {
       "said": [
-        1710,
-        1714.2
+        1189,
+        1193.2
       ],
       "line": {
         "en": "Spring, 1486. A shadow eats into the full Moon: an eclipse.",
@@ -28,22 +28,22 @@
     },
     {
       "said": [
-        1720.2,
-        1724.2
+        1199.2,
+        1203.2
       ],
       "line": {
-        "en": "Even those run and call who never said that name in their lives.",
-        "bn": "জন্মে যার মুখে হরিনাম নেই, সেও বলতে বলতে ছুটছে।"
+        "en": "Even those call who never said that name in their lives.",
+        "bn": "জন্মে যার মুখে হরিনাম নেই, সেও আজ ডাকছে।"
       }
     },
     {
       "said": [
-        1725.2,
-        1730.4
+        1204.2,
+        1209.4
       ],
       "line": {
-        "en": "And while everyone calls, a boy is born. Later he will be named Chaitanya.",
-        "bn": "সেই ডাকের মধ্যেই জন্মাল এক ছেলে। পরে তাঁর নাম হবে চৈতন্য।"
+        "en": "And while everyone calls, a boy is born: Chaitanya.",
+        "bn": "সেই ডাকের মধ্যেই জন্মাল এক ছেলে: চৈতন্য।"
       }
     }
   ],

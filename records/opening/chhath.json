@@ -12,8 +12,8 @@
     "bn": "ছট, সূর্যের পুজো"
   },
   "line": {
-    "en": "In the evening they stand in Ganga, and offer fruit and sweet cakes to the setting Sun.",
-    "bn": "সন্ধ্যায় তারা গঙ্গায় দাঁড়িয়ে ফল আর ঠেকুয়া দেয় অস্ত যাওয়া সূর্যকে।"
+    "en": "They stand in Ganga, with fruit and cakes for the setting Sun.",
+    "bn": "গঙ্গায় দাঁড়িয়ে তারা ফল আর ঠেকুয়া দেয় অস্ত যাওয়া সূর্যকে।"
   },
   "lines": [
     {
@@ -22,8 +22,8 @@
         946.8
       ],
       "line": {
-        "en": "Today, in Kali yuga still. It is the third evening of Chhath, the festival of the Sun, at Patna.",
-        "bn": "আজ, এখনও কলি যুগ। পাটনায় ছটের তৃতীয় দিনের সন্ধ্যা। এ সূর্যের উৎসব।"
+        "en": "Today, still Kali yuga. Patna keeps Chhath, the festival of the Sun.",
+        "bn": "আজ, এখনও কলি যুগ। পাটনায় ছট, সূর্যের উৎসব।"
       }
     },
     {
@@ -32,8 +32,8 @@
         957.8
       ],
       "line": {
-        "en": "At night lamps burn under a roof of sugar cane. Those who keep the fast have not eaten.",
-        "bn": "রাতে আখের ছাউনির নিচে জ্বলে প্রদীপ। ব্রত যারা রাখে, তাদের উপোস চলছে।"
+        "en": "Lamps burn under sugar cane. Those who fast have not eaten.",
+        "bn": "আখের ছাউনির নিচে প্রদীপ। ব্রতীদের উপোস চলছে।"
       }
     },
     {
@@ -42,8 +42,8 @@
         963.2
       ],
       "line": {
-        "en": "The Sun has gone, and still they honour him. They are sure that he comes back.",
-        "bn": "সূর্য ডুবে গেছে, তবু তাঁকেই প্রণাম। তারা জানে, তিনি ফিরবেন।"
+        "en": "The Sun has gone. Still they honour him: he will come back.",
+        "bn": "সূর্য ডুবে গেছে, তবু তাঁকেই প্রণাম। তিনি ফিরবেন।"
       }
     },
     {
@@ -52,8 +52,8 @@
         972
       ],
       "line": {
-        "en": "Before daybreak everybody is at the water again, and looks to the east.",
-        "bn": "ভোর হওয়ার আগেই সবাই আবার জলের ধারে, চোখ পুব আকাশে।"
+        "en": "Before daybreak all are in the water again, looking east.",
+        "bn": "ভোরের আগেই সবাই আবার জলে, চোখ পুব আকাশে।"
       }
     },
     {
@@ -62,8 +62,8 @@
         977.4
       ],
       "line": {
-        "en": "There he is. The baskets go up to him, and now the fast may end.",
-        "bn": "ওই তিনি। কুলো উঠল তাঁর দিকে। এবার উপোস ভাঙবে।"
+        "en": "There he is! The baskets go up. Now the fast may end.",
+        "bn": "ওই তিনি! কুলো উঠল। এবার উপোস ভাঙবে।"
       }
     },
     {
@@ -72,8 +72,8 @@
         984.4
       ],
       "line": {
-        "en": "The fast is over, and everybody goes home. She flows on, to the east.",
-        "bn": "ব্রত শেষ, সবাই ফিরছে ঘরে। তিনি বয়ে চলেন, পুব দিকে।"
+        "en": "Everybody goes home. She flows on, to the east.",
+        "bn": "সবাই ফিরছে ঘরে। তিনি বয়ে চলেন পুব দিকে।"
       }
     }
   ],

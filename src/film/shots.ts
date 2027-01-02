@@ -1,7 +1,7 @@
 import { mix } from './numbers.ts';
 import { ease, hash } from './brush.ts';
 import { around, blend, HERE, rgb, within, type At, type Rgb } from './gl.ts';
-import { between, path, type Painter } from './painter.ts';
+import { between, path, type Becomes, type Painter } from './painter.ts';
 import { clouds, fall, fallenAt, FALLS } from './fall.ts';
 import { add, CROWD, LOOK, MAN, TOE, type PlateName } from './plates.ts';
 import { altar, drinks, hold, inside, lifted, outside } from './jahnu.ts';
@@ -59,9 +59,9 @@ export function shoot(p: Painter, m: Moving, trip?: Trip | null): void {
   things.length = 0;
   let [dark, grain] = [0.35, 0.15];
   if (trip) {
-    const k = ease(0.34, 0.66, trip.t);
-    if (k < 1) picture(p, { ...m, s: trip.from });
-    if (k > 0) { if (k < 1) p.keep(); things.length = 0; picture(p, m); if (k < 1) p.lay(1 - k); }
+    // She rises over the eye, and falls again in the other time.
+    const there = trip.t > 0.5;
+    picture(p, there ? m : { ...m, s: trip.from }, there ? 1 - ease(0.54, 0.84, trip.t) : ease(0.16, 0.46, trip.t));
     things.length = 0;
     days(p, m, trip.t, trip.back);
   } else {
@@ -73,12 +73,14 @@ export function shoot(p: Painter, m: Moving, trip?: Trip | null): void {
   p.finish(dark, grain);
 }
 /** The film at one second. Says how dark the edges of the picture are, and how strong its grain. */
-function picture(p: Painter, m: Moving): [number, number] {
+function picture(p: Painter, m: Moving, sunk = 0): [number, number] {
   const film = m.s;
   // The way after the chariot is counted in seconds of the whole film.
   if (film >= 86.4) {
-    const k = WAY.findIndex((x) => film < x.to + x.over), now = WAY[k]!, next = WAY[k + 1];
-    join(p, next && now.over ? ease(now.to - now.over, now.to + now.over, film) : 0, () => { now.draw(p, m); }, () => { next?.draw(p, m); });
+    const k = WAY.findIndex((x) => film < x.to + overs(x)), now = WAY[k]!, next = WAY[k + 1];
+    const over = overs(now), t = next && over ? Math.min(1, Math.max(0, (film - now.to + over) / (2 * over))) : 0, { how } = now;
+    if (!how || sunk > 0) seen(p, m, t < 0.5 ? now : next, Math.max(sunk, how ? 0 : 1 - Math.abs(ease(0, 1, t) * 2 - 1)));
+    else join(t, () => { seen(p, m, now); }, () => { seen(p, m, next); }, () => { p.next(); }, () => { p.becomes(how, t, m.time); });
     return [mix(0.4, 0.3, ease(106, 109, film)) + 0.06 * ease(182, 185, film) * (1 - ease(217, 222, film)) + 0.06 * ease(240, 245, film) * (1 - ease(280, 284, film)), 0.15];
   }
   const falling = film > FALLS.from && film < FALLS.to;
@@ -88,10 +90,8 @@ function picture(p: Painter, m: Moving): [number, number] {
   if (film < 13.4 || (!falling && s < 36.5)) above(p, m);
   clouds(p, film, m.time);
   // Out of the cave, and the valley is there.
-  join(p, ease(54, 56.2, s), () => {
-    if (s > 46) light(p, m);
-    if (s > 33.5) hair(p, m);
-  }, () => { valley(p, m); });
+  const open = ease(54, 56.2, s);
+  join(open, () => { scene(p, () => { if (s > 46) light(p, m); if (s > 33.5) hair(p, m); }); }, () => { scene(p, () => { valley(p, m); }); }, () => { p.keep(); }, () => { p.lay(1 - open); });
   return [0.46 - 0.14 * ease(15, 20, film) + 0.1 * ease(34, 38, s) - 0.1 * ease(50, 56, s), 0.12 + 0.05 * ease(55, 58, s)];
 }
 
@@ -102,31 +102,53 @@ export const EDGE = 387.9;
 export async function fetchLater(learn?: (words: Later['words']) => void): Promise<void> { const first = !later; later = await import('./later.ts'); add(later); if (first) learn?.(later.words); }
 const then = (name: Exclude<keyof Later, 'plates' | 'even' | 'larger' | 'words'>) => (p: Painter, m: Moving): void => { later?.[name](p, m); };
 
-/** What follows what after the chariot. Around `to` one scene melts into the next, from `over` seconds before it to as many after. */
-const WAY: readonly { to: number; over: number; draw: (p: Painter, m: Moving) => void }[] = [
+/** One scene of the way: up to which second it goes, and how it becomes the next, from `over` seconds before that to as many after. Where nothing else is said the way leads through her: she rises over the eye, and when she falls again the next place stands there. At `level` she lies before the scene, and the visitor in her. */
+interface Shot { to: number; over?: number; draw: (p: Painter, m: Moving) => void; how?: Becomes; level?: number }
+const WAY: readonly Shot[] = [
   { to: 93.3, over: 0, draw: drinks }, { to: 101.9, over: 1.1, draw: inside }, { to: 108.6, over: 1.2, draw: outside },
   { to: 129.7, over: 1.1, draw: (p, m) => { ride(p, m); if (m.s > 128.3) hold(p, m); } }, { to: 144.9, over: 0, draw: lifted }, { to: HARIDWAR.from, over: 0, draw: ride },
-  { to: 209.8, over: 0, draw: leaves }, { to: 238.6, over: 1.4, draw: plain }, { to: 302, over: 0, draw: shantanu }, { to: 343.5, over: 1.2, draw: hastina },
-  { to: 356.6, over: 1.1, draw: ferry }, { to: 367.4, over: 1.4, draw: prays }, { to: 378.2, over: 1.5, draw: crossed }, { to: 389.4, over: 1.4, draw: nowadays },
-  { to: 408.9, over: 1.2, draw: then('meeting') }, { to: 428, over: 1.4, draw: then('walk') }, { to: 447.9, over: 1.2, draw: then('flight') }, { to: 469.1, over: 1.2, draw: then('gives') }, { to: 487, over: 1.6, draw: then('tents') }, { to: 507.2, over: 1.6, draw: then('bathe') },
-  { to: 531.1, over: 1.2, draw: then('kashi') }, { to: 546.8, over: 1.3, draw: then('gift') }, { to: 559.2, over: 1.3, draw: then('exile') }, { to: 573.6, over: 1.3, draw: then('parting') }, { to: 606.1, over: 1.2, draw: then('burning') },
-  { to: 622.6, over: 1.3, draw: then('loom') }, { to: 656.1, over: 1.2, draw: then('steps') }, { to: 669, over: 1.3, draw: then('court') }, { to: 681.4, over: 1.3, draw: then('lane') }, { to: 708.1, over: 1.2, draw: then('verses') }, { to: 745.6, over: 1.5, draw: then('tonight') },
-  { to: 766.1, over: 1.2, draw: then('east') }, { to: 782, over: 1.3, draw: then('village') }, { to: 797.5, over: 1.3, draw: then('builders') }, { to: 830.1, over: 1.2, draw: then('crosses') }, { to: 845.5, over: 1.3, draw: then('remorse') }, { to: 861, over: 1.3, draw: then('daughter') },
-  { to: 873, over: 1.3, draw: then('branch') }, { to: 886.6, over: 1.3, draw: then('ship') }, { to: 901.1, over: 1.2, draw: then('parts') }, { to: 920, over: 1.3, draw: then('godown') }, { to: 940.1, over: 1.2, draw: then('fleet') }, { to: 965, over: 1.5, draw: then('evening') }, { to: 985.8, over: 1.4, draw: then('dawn') },
-  { to: 1000, over: 1.3, draw: then('rock') }, { to: 1010, over: 1.3, draw: then('stone') }, { to: 1030, over: 1.3, draw: then('carry') }, { to: 1043.5, over: 1.2, draw: then('fork') }, { to: 1056, over: 1.3, draw: then('led') }, { to: 1068, over: 1.3, draw: then('mistakes') }, { to: 1081, over: 1.3, draw: then('calls') },
-  { to: 1096, over: 1.2, draw: then('turns') }, { to: 1118, over: 1.2, draw: then('bed') }, { to: 1134, over: 1.4, draw: then('gates') }, { to: 1150.6, over: 1.4, draw: then('bengal') },
-  { to: 1171, over: 1.2, draw: then('autumn') }, { to: 1185.4, over: 1.3, draw: then('sisters') }, { to: 1197.2, over: 1.3, draw: then('taken') }, { to: 1210, over: 1.3, draw: then('kailasa') }, { to: 1220, over: 1.3, draw: then('asks') }, { to: 1233, over: 1.2, draw: then('comesHome') },
-  { to: 1253.6, over: 1.3, draw: then('wood') }, { to: 1262, over: 1.2, draw: then('light') }, { to: 1275.2, over: 1.3, draw: then('slays') }, { to: 1299, over: 1.2, draw: then('sandbank') }, { to: 1320, over: 1.2, draw: then('regatta') },
-  { to: 1338.4, over: 1.3, draw: then('maker') }, { to: 1354, over: 1.3, draw: then('nine') }, { to: 1372, over: 1.3, draw: then('nights') }, { to: 1381.2, over: 1.3, draw: then('farewell') }, { to: 1391, over: 1.3, draw: then('into') }, { to: 1405, over: 1.3, draw: then('after') },
-  { to: 1424, over: 1.3, draw: then('wanes') }, { to: 1443.6, over: 1.3, draw: then('bathes') }, { to: 1457, over: 1.3, draw: then('fury') }, { to: 1473, over: 1.3, draw: then('blood') }, { to: 1491, over: 1.3, draw: then('dances') }, { to: 1504, over: 1.3, draw: then('scholar') }, { to: 1521.4, over: 1.3, draw: then('wall') },
-  { to: 1542, over: 1.3, draw: then('shapes') }, { to: 1557, over: 1.3, draw: then('ledger') }, { to: 1573.6, over: 1.3, draw: then('sings') }, { to: 1587.6, over: 1.3, draw: then('fence') }, { to: 1612, over: 1.3, draw: then('enters') }, { to: 1627, over: 1.3, draw: then('tall') }, { to: 1642.6, over: 1.3, draw: then('oldbed') },
-  { to: 1655.4, over: 1.3, draw: then('pyres') }, { to: 1672, over: 1.3, draw: then('given') },
+  { to: 209.8, over: 0, draw: leaves }, { to: 238.6, draw: plain }, { to: 302, over: 0, draw: shantanu }, { to: 343.5, draw: hastina },
+  { to: 356.6, draw: ferry, how: [195, 520, 195, 330] }, { to: 367.4, draw: prays, how: [195, 690, 195, 540] }, { to: 378.2, draw: crossed }, { to: 389.4, draw: nowadays, how: 'ripples' },
+  { to: 408.9, draw: then('meeting') }, { to: 428, draw: then('walk'), how: 'up', level: 668 }, { to: 447.9, draw: then('flight') }, { to: 469.1, draw: then('gives'), level: 668 },
+  { to: 487, draw: then('tents'), how: [110, 248, 195, 300], level: 700 }, { to: 507.2, draw: then('bathe'), how: 'ripples' },
+  { to: 531.1, draw: then('kashi') }, { to: 546.8, draw: then('gift'), how: [195, 420, 130, 330], level: 690 }, { to: 559.2, draw: then('exile'), how: 'ripples', level: 668 }, { to: 573.6, draw: then('parting'), how: [195, 420, 210, 580], level: 668 },
+  { to: 606.1, draw: then('burning') },
+  { to: 622.6, draw: then('loom'), how: [185, 420, 30, 280], level: 690 }, { to: 656.1, draw: then('steps') }, { to: 669, draw: then('court'), how: 'ripples', level: 690 }, { to: 681.4, draw: then('lane'), how: [195, 470, 195, 420], level: 668 },
+  { to: 708.1, draw: then('verses') }, { to: 745.6, draw: then('tonight'), how: [290, 175, 150, 400] },
+  { to: 766.1, draw: then('east') }, { to: 782, draw: then('village'), how: [350, 560, 195, 400], level: 668 }, { to: 797.5, draw: then('builders'), how: 'ripples', level: 668 }, { to: 830.1, draw: then('crosses') },
+  { to: 845.5, draw: then('remorse'), how: [195, 490, 195, 450], level: 668 }, { to: 861, draw: then('daughter'), how: [195, 470, 250, 600], level: 668 },
+  { to: 873, draw: then('branch'), how: [270, 560, 210, 490], level: 700 }, { to: 886.6, draw: then('ship'), how: [210, 490, 195, 430] }, { to: 901.1, draw: then('parts') }, { to: 920, draw: then('godown'), how: [195, 470, 195, 500], level: 690 },
+  { to: 940.1, draw: then('fleet') }, { to: 965, draw: then('evening'), how: [185, 400, 195, 500] }, { to: 985.8, draw: then('dawn'), how: 'ripples' },
+  { to: 1000, draw: then('rock'), how: [215, 540, 200, 540] }, { to: 1010, draw: then('stone') }, { to: 1030, draw: then('carry'), how: 'ripples', level: 700 }, { to: 1043.5, draw: then('fork') },
+  { to: 1056, draw: then('led'), how: 'ripples' }, { to: 1068, draw: then('mistakes'), how: [70, 530, 195, 480] }, { to: 1081, draw: then('calls'), how: 'ripples', level: 735 },
+  { to: 1096, draw: then('turns') }, { to: 1118, draw: then('bed') }, { to: 1134, draw: then('gates'), how: 'ripples' }, { to: 1150.6, draw: then('bengal'), how: [262, 520, 130, 420] },
   // Nabadwip: today, before his birth and as a boy, as a teacher, as a monk, and today again.
-  { to: 1691, over: 1.3, draw: then('waters') }, { to: 1709, over: 1.3, draw: then('shout') }, { to: 1732, over: 1.3, draw: then('eclipse') }, { to: 1754, over: 1.3, draw: then('mischief') },
-  { to: 1768, over: 1.3, draw: then('victory') }, { to: 1797, over: 1.3, draw: then('praise') }, { to: 1811, over: 1.3, draw: then('blow') }, { to: 1823, over: 1.3, draw: then('spade') },
-  { to: 1841, over: 1.3, draw: then('leaves') }, { to: 1859, over: 1.3, draw: then('shaven') }, { to: 1876, over: 1.3, draw: then('yamuna') }, { to: 1893, over: 1.3, draw: then('motherComes') },
-  { to: 1911, over: 1.3, draw: then('pond') }, { to: 1925, over: 1.3, draw: then('banks') }, { to: Infinity, over: 0, draw: then('dol') },
+  { to: 1170, draw: then('waters') }, { to: 1188, draw: then('shout'), how: [195, 230, 150, 230] }, { to: 1211, draw: then('eclipse'), how: [260, 600, 45, 590], level: 668 }, { to: 1233, draw: then('mischief'), level: 668 },
+  { to: 1247, draw: then('victory'), how: [175, 400, 60, 500], level: 668 },
+  { to: 1276, draw: then('praise'), how: [290, 215, 260, 420], level: 668 }, { to: 1290, draw: then('blow'), how: 'ripples', level: 668 }, { to: 1302, draw: then('spade') }, { to: 1320, draw: then('leaves'), how: [150, 560, 80, 540], level: 668 },
+  { to: 1338, draw: then('shaven'), how: [195, 440, 195, 480], level: 668 },
+  { to: 1355, draw: then('yamuna'), how: 'ripples', level: 668 }, { to: 1372, draw: then('motherComes'), level: 690 },
+  { to: 1386, draw: then('banks'), how: [330, 400, 195, 520] }, { to: 1404, draw: then('dol'), how: [277, 229, 133, 229], level: 668 },
+  // The nights without a Moon, still at Nabadwip: how Kali comes, and her first image there.
+  { to: 1423, draw: then('wanes'), level: 668 }, { to: 1442.6, draw: then('bathes'), how: [275, 560, 195, 520] }, { to: 1456, draw: then('fury'), how: 'ripples', level: 668 }, { to: 1472, draw: then('blood'), how: 'down', level: 690 },
+  { to: 1490, draw: then('dances'), level: 815 },
+  { to: 1503, draw: then('scholar'), how: [195, 470, 200, 600], level: 690 }, { to: 1520.4, draw: then('wall'), how: [230, 540, 210, 540], level: 775 }, { to: 1541, draw: then('shapes'), level: 668 },
+  // Down to Halisahar: the pond, Ramprasad, and Kali Puja today as far as Kolkata.
+  { to: 1559, draw: then('pond'), level: 735 },
+  { to: 1574, draw: then('ledger'), how: [130, 565, 165, 460], level: 700 }, { to: 1590.6, draw: then('sings'), how: [260, 460, 280, 480] }, { to: 1604.6, draw: then('fence'), how: [40, 560, 190, 520], level: 700 }, { to: 1629, draw: then('enters') },
+  { to: 1644, draw: then('tall'), how: 'ripples', level: 760 },
+  { to: 1659.6, draw: then('oldbed'), how: [150, 470, 215, 540] }, { to: 1672.4, draw: then('pyres'), how: [90, 560, 215, 540], level: 700 }, { to: 1689, draw: then('given'), how: [152, 172, 130, 160] },
+  // Kolkata, and the next autumn: Durga.
+  { to: 1709, draw: then('autumn') }, { to: 1723.4, draw: then('sisters'), how: [100, 620, 110, 560], level: 720 }, { to: 1735.2, draw: then('taken'), how: 'up' }, { to: 1748, draw: then('kailasa'), how: 'down', level: 710 },
+  { to: 1758, draw: then('asks'), how: 'ripples', level: 745 },
+  { to: 1771, draw: then('comesHome') }, { to: 1791.6, draw: then('wood'), how: [195, 590, 280, 560], level: 668 }, { to: 1800, draw: then('light'), how: [300, 590, 200, 480] }, { to: 1813.2, draw: then('slays'), how: 'down', level: 690 },
+  { to: 1837, draw: then('sandbank'), level: 668 },
+  { to: 1858, draw: then('regatta') }, { to: 1876.4, draw: then('maker'), how: 'ripples', level: 710 }, { to: 1892, draw: then('nine'), how: 'ripples' }, { to: 1910, draw: then('nights'), how: [190, 620, 195, 560], level: 690 },
+  { to: 1919.2, draw: then('farewell'), level: 775 },
+  { to: 1929, draw: then('into'), how: [195, 510, 195, 480] }, { to: Infinity, draw: then('after') },
 ];
+
+const overs = (x: Shot): number => x.over ?? (x.to === Infinity ? 0 : x.how ? 1.3 : 1.7);
 
 /** One scene, with a camera of its own. What is seen from near is also touched there. */
 function scene(p: Painter, draw: () => void): void {
@@ -137,14 +159,38 @@ function scene(p: Painter, draw: () => void): void {
   for (const q of things.slice(from)) { q.x = (q.x - 195) * size + 195 + x; q.y = (q.y - 422) * size + 422 + y; q.r *= size; }
   p.camera = { x: 0, y: 0, size: 1 };
 }
-/** One picture melts into another. Of the two, the one that is seen more can be touched. */
-function join(p: Painter, t: number, a: () => void, b: () => void): void {
-  if (t < 1) scene(p, a);
+/** One scene of the way, seen from her. `sunk`, from 0 to 1: how far she has risen over the eye. */
+function seen(p: Painter, m: Moving, shot: Shot | undefined, sunk = 0): void {
+  if (!shot) return;
+  scene(p, () => { shot.draw(p, m); });
+  if (sunk > 0 || shot.level) p.afloat(mix(shot.level ?? 890, -130, sunk), m.time, 4 * sunk * (1 - sunk), ease(0.3, 0.95, sunk), shot.level ? 1 : ease(0, 0.3, sunk));
+  if (shot.level && sunk < 0.2) drifts(p, m.time, shot.level, 1 - ease(0, 0.2, sunk));
+  if (sunk > 0.5) threads(p, m.time, ease(0.5, 1, sunk));
+}
+/** Petals and leaves that go down with the visitor, near the eye, each with its ring. */
+function drifts(p: Painter, time: number, level: number, much: number): void {
+  const wide = p.wide * 2 + 160, n = Math.round(4 + p.wide / 90);
+  for (let i = 0; i < n; i++) {
+    const far = hash(i, 221) * 0.9 + 0.1, size = 3 + far * 6, x = 115 - p.wide + ((hash(i, 222) * wide + time * (9 + far * 22)) % wide), y = level + 16 + far * (844 - level) * 0.8 + Math.sin(time * 1.2 + i * 2) * (1.5 + far * 3);
+    p.glow(x, y + size * 0.6, size * 3.4, '#0a2a34', 0.34 * much, 0.3, HERE, 0);
+    p.oval(x, y, size, size * (0.34 + 0.12 * Math.sin(time + i)), rgb(['#f0a030', '#e8c050', '#7ca850', '#d86048'][i % 4]!), 0.9 * much);
+    p.line([[x - size, y - size * 0.1], [x + size * 0.6, y - size * 0.26]], 0.9, '#fff0c0', 0.5 * much);
+  }
+}
+/** What carries the visitor there is the thread of light that she was at the beginning. */
+function threads(p: Painter, time: number, much: number): void {
+  const sway = (i: number) => Math.sin(time * 0.9 + i * 1.3) * 46;
+  p.her(path([-80, 980, 150], [110 + sway(0), 700, 110], [250 + sway(1), 470, 74], [170 + sway(2), 250, 50], [215, -60, 30]), { time, alpha: 0.34 * much, curl: 18, width: 0.9 });
+  for (let i = 0; i < 16; i++) { const w = (hash(i, 211) + time * (0.14 + hash(i, 212) * 0.16)) % 1; p.glow(195 + (hash(i, 213) - 0.5) * p.wide * 2 + Math.sin(time * 2 + i) * 9, 880 - w * 900, 3 + hash(i, 214) * 5, '#d8f4f0', 0.6 * much * Math.sin(w * Math.PI)); }
+}
+/** One picture becomes another. Of the two, the one that is seen more can be touched. */
+function join(t: number, a: () => void, b: () => void, keep: () => void, become: () => void): void {
+  if (t < 1) a();
   if (t <= 0) return;
   const before = things.splice(0);
-  if (t < 1) p.keep();
-  scene(p, b);
-  if (t < 1) p.lay(1 - t);
+  if (t < 1) keep();
+  b();
+  if (t < 1) become();
   if (t < 0.5) things.splice(0, things.length, ...before);
 }
 

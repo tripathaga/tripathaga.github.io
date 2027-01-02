@@ -22,8 +22,8 @@
         1050.2
       ],
       "line": {
-        "en": "Long before Rama. King Bhagiratha drives ahead, and Ganga follows wherever he goes.",
-        "bn": "রামের অনেক আগের কথা। আগে আগে রথে রাজা ভগীরথ, তিনি যেদিকে যান, গঙ্গা যান পিছনে।"
+        "en": "Long before Rama. King Bhagiratha drives ahead, and Ganga follows.",
+        "bn": "রামের অনেক আগে। আগে রথে রাজা ভগীরথ, পিছনে গঙ্গা।"
       }
     },
     {
@@ -32,8 +32,8 @@
         1055.4
       ],
       "line": {
-        "en": "His forefathers lie far in the south, burnt to ash. Only her water can set them free.",
-        "bn": "অনেক দক্ষিণে ছাই হয়ে পড়ে আছেন তাঁর পূর্বপুরুষেরা। গঙ্গার জলই পারে তাঁদের মুক্তি দিতে।"
+        "en": "His forefathers are ash, far south. Only her water frees them.",
+        "bn": "দক্ষিণে ছাই হয়ে আছেন তাঁর পূর্বপুরুষেরা। মুক্তি শুধু গঙ্গার জলে।"
       }
     },
     {
@@ -42,8 +42,8 @@
         1062.4
       ],
       "line": {
-        "en": "Here another man crosses the way, a sage, walking to the east. His name is Padma.",
-        "bn": "এমন সময় পথে আর একজন, এক মুনি, চলেছেন পুব দিকে। নাম তাঁর পদ্ম।"
+        "en": "A sage crosses the way, walking east. His name is Padma.",
+        "bn": "পথে আর একজন, এক মুনি, চলেছেন পুবে। নাম পদ্ম।"
       }
     },
     {
@@ -62,7 +62,7 @@
         1079.6
       ],
       "line": {
-        "en": "He joins his hands and calls to her: “My way does not go to the east.”",
+        "en": "He joins his hands and calls: “My way is not to the east.”",
         "bn": "হাত জোড় করে তিনি বললেন, “পুব দিকে তো আমার পথ নয়।”"
       }
     },
@@ -72,8 +72,8 @@
         1087.2
       ],
       "line": {
-        "en": "She hears him and comes back. With him she goes south, and is called Bhagirathi, after him.",
-        "bn": "শুনে তিনি ফিরে এলেন। ভগীরথের সঙ্গে চললেন দক্ষিণে, তাঁর নামেই নাম হল ভাগীরথী।"
+        "en": "She comes back, and goes south with him: Bhagirathi, after his name.",
+        "bn": "তিনি ফিরে এলেন, চললেন দক্ষিণে। ভগীরথের নামে নাম হল ভাগীরথী।"
       }
     },
     {
@@ -82,8 +82,8 @@
         1093.2
       ],
       "line": {
-        "en": "But part of her water has gone with the sage. That is the Padma.",
-        "bn": "কিন্তু তাঁর জলের একটা ধারা মুনির সঙ্গেই চলে গেছে। সেই ধারাই পদ্মা।"
+        "en": "But part of her water went with the sage. That is the Padma.",
+        "bn": "কিন্তু একটা ধারা মুনির সঙ্গেই গেছে। সেই ধারাই পদ্মা।"
       }
     }
   ],

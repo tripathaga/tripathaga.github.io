@@ -3,10 +3,10 @@ import { rgb } from './gl.ts';
 import type { Painter } from './painter.ts';
 import type { Moving } from './things.ts';
 
-/** Time runs: days and nights fly over the picture, and the stars wheel. Backwards they go the other way. `t` goes from 0 to 1. */
+/** Time runs: days and nights fly over the picture, and the stars wheel. Backwards they go the other way. `t` goes from 0 to 1. In the middle, where she is over the eye, they are faint. */
 export function days(p: Painter, { look }: Pick<Moving, 'look'>, t: number, back: boolean): void {
   if (t <= 0 || t >= 1) return;
-  const turn = (back ? 1 - t : t) * 4, night = Math.sin(turn * Math.PI) ** 2, much = ease(0, 0.16, t) * (1 - ease(0.84, 1, t)), w = p.wide, x0 = 195 - look * 20;
+  const turn = (back ? 1 - t : t) * 4, night = Math.sin(turn * Math.PI) ** 2, much = ease(0, 0.16, t) * (1 - ease(0.84, 1, t)) * (1 - 0.72 * ease(0.26, 0.42, t) * (1 - ease(0.58, 0.74, t))), w = p.wide, x0 = 195 - look * 20;
   p.veil(rgb('#0a1233'), (0.3 + 0.42 * night) * much);
   // The stars go round one that stands still.
   const n = Math.round(70 * Math.min(2, w / 195));

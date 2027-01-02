@@ -1,39 +1,39 @@
 {
   "id": "he-takes-her-for-the-yamuna",
   "kind": "event",
-  "at": 1865,
-  "from": 1859,
+  "at": 1344,
+  "from": 1338,
   "said": [
-    1865,
-    1869.2
+    1344,
+    1348.2
   ],
   "name": {
     "en": "Ganga or Yamuna?",
     "bn": "গঙ্গা, না যমুনা?"
   },
   "line": {
-    "en": "“Here it is!” says Nityananda, and brings him to Ganga. Full of joy he bathes.",
-    "bn": "“এই তো যমুনা!” বলে নিত্যানন্দ নিয়ে এলেন গঙ্গায়। আনন্দে তিনি নামলেন জলে।"
+    "en": "“Here it is!” says Nityananda, and brings him to Ganga.",
+    "bn": "“এই তো যমুনা!” বলে নিত্যানন্দ নিয়ে এলেন গঙ্গায়।"
   },
   "lines": [
     {
       "said": [
-        1860,
-        1864.2
+        1339,
+        1343.2
       ],
       "line": {
-        "en": "For three days he runs and eats nothing. He is looking for the Yamuna, Krishna’s river.",
+        "en": "For three days he runs, seeking the Yamuna, Krishna’s river.",
         "bn": "তিন দিন না খেয়ে ছুটছেন। খুঁজছেন যমুনা, কৃষ্ণের নদী।"
       }
     },
     {
       "said": [
-        1870,
-        1874.6
+        1349,
+        1353.6
       ],
       "line": {
-        "en": "Advaita comes by boat. “It is no lie. In her the Yamuna flows too.”",
-        "bn": "নৌকোয় এলেন অদ্বৈত। “মিথ্যে তো নয়। গঙ্গার মধ্যেই যমুনা বইছে।”"
+        "en": "Advaita comes by boat. “It is true. In her the Yamuna flows too.”",
+        "bn": "নৌকোয় এলেন অদ্বৈত। “মিথ্যে তো নয়। গঙ্গাতেই যমুনা বইছে।”"
       }
     }
   ],

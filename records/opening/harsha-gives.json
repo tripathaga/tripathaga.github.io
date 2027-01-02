@@ -12,8 +12,8 @@
     "bn": "যে রাজা সব দিয়ে দিলেন"
   },
   "line": {
-    "en": "At last he gives his crown, and begs an old garment from his sister.",
-    "bn": "শেষে মুকুটটাও দিয়ে, বোনের কাছে একটা পুরনো কাপড় চেয়ে নিলেন।"
+    "en": "At last he gives his crown, and begs his sister for old clothes.",
+    "bn": "শেষে মুকুটটাও দিলেন, বোনের কাছে চাইলেন পুরনো কাপড়।"
   },
   "lines": [
     {
@@ -22,8 +22,8 @@
         453.2
       ],
       "line": {
-        "en": "Kali yuga, about 1,400 years ago. King Harsha calls people to this sand.",
-        "bn": "কলি যুগ, প্রায় ১৪০০ বছর আগে। রাজা হর্ষ এই বালির চরে লোক ডাকলেন।"
+        "en": "Kali yuga, 1,400 years ago. King Harsha calls people to this sand.",
+        "bn": "কলি যুগ, ১৪০০ বছর আগে। রাজা হর্ষ এই চরে লোক ডাকলেন।"
       }
     },
     {
@@ -32,8 +32,8 @@
         457.8
       ],
       "line": {
-        "en": "For 75 days he gives: to monks, to Brahmans, to the poor, to orphans.",
-        "bn": "৭৫ দিন ধরে তিনি দান করেন, ভিক্ষুদের, ব্রাহ্মণদের, গরিবদের, অনাথদের।"
+        "en": "For 75 days he gives: to monks, Brahmans, orphans, the poor.",
+        "bn": "৭৫ দিন ধরে দান করেন ভিক্ষু, ব্রাহ্মণ, গরিব আর অনাথদের।"
       }
     },
     {
@@ -42,8 +42,8 @@
         468.6
       ],
       "line": {
-        "en": "A monk from China was his guest. That is how we know.",
-        "bn": "চিন থেকে আসা এক ভিক্ষু ছিলেন তাঁর অতিথি। তাঁর সূত্রেই আমরা জানি।"
+        "en": "We know it from his guest, a monk from China.",
+        "bn": "এ কথা জানি তাঁর অতিথির মুখে, চিন থেকে আসা এক ভিক্ষু।"
       }
     }
   ],

@@ -1,39 +1,39 @@
 {
   "id": "the-eyes-last",
   "kind": "event",
-  "at": 1335,
-  "from": 1320,
+  "at": 1873,
+  "from": 1858,
   "said": [
-    1333.2,
-    1337.8
+    1871.2,
+    1875.8
   ],
   "name": {
     "en": "The eyes",
     "bn": "চোখ আঁকা"
   },
   "line": {
-    "en": "Then her eyes are painted. With that, people say, she comes alive.",
-    "bn": "তারপর আঁকা হয় চোখ। লোকে বলে, তখনই মূর্তি প্রাণ পায়।"
+    "en": "Last of all, her eyes. Then, people say, she comes alive.",
+    "bn": "সবার শেষে চোখ। লোকে বলে, তখনই মূর্তি প্রাণ পায়।"
   },
   "lines": [
     {
       "said": [
-        1322.8,
-        1327
+        1860.8,
+        1865
       ],
       "line": {
-        "en": "Today. In the lanes of the image makers straw is bound on a frame of bamboo.",
-        "bn": "আজকের দিন। কুমোরপাড়ার গলিতে বাঁশের কাঠামোয় খড় বাঁধা হচ্ছে।"
+        "en": "Today. The image makers bind straw on a frame of bamboo.",
+        "bn": "আজকের দিন। কুমোরপাড়ায় বাঁশের কাঠামোয় খড় বাঁধা হচ্ছে।"
       }
     },
     {
       "said": [
-        1328,
-        1332.2
+        1866,
+        1870.2
       ],
       "line": {
-        "en": "Clay from the river’s bank goes over the straw, and colour over the clay.",
-        "bn": "খড়ের উপর পড়ে নদীর পাড়ের মাটি, মাটির উপর রং।"
+        "en": "Over the straw goes the river’s clay, and over that colour.",
+        "bn": "খড়ের উপর নদীর মাটি, মাটির উপর রং।"
       }
     }
   ],

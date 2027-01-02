@@ -1,11 +1,11 @@
 {
   "id": "kali-steps-out",
   "kind": "event",
-  "at": 1431.6,
-  "from": 1424,
+  "at": 1430.6,
+  "from": 1423,
   "said": [
-    1431.6,
-    1435.4
+    1430.6,
+    1434.4
   ],
   "name": {
     "en": "Kali comes",
@@ -18,18 +18,18 @@
   "lines": [
     {
       "said": [
-        1426.4,
-        1430.8
+        1425.4,
+        1429.8
       ],
       "line": {
-        "en": "Another age. Two demon kings have taken heaven. The gods stand by Ganga and pray.",
-        "bn": "আর এক কাল। দুই অসুর রাজা স্বর্গ কেড়ে নিয়েছে। গঙ্গার ধারে দেবতারা স্তব করছেন।"
+        "en": "Another age. Demons have taken heaven. The gods pray beside Ganga.",
+        "bn": "আর এক কাল। অসুরেরা স্বর্গ কেড়ে নিয়েছে। গঙ্গার ধারে দেবতাদের স্তব।"
       }
     },
     {
       "said": [
-        1436.2,
-        1439.6
+        1435.2,
+        1438.6
       ],
       "line": {
         "en": "Out of her body steps a goddess, all light.",
@@ -38,8 +38,8 @@
     },
     {
       "said": [
-        1440,
-        1443.4
+        1439,
+        1442.4
       ],
       "line": {
         "en": "She herself is left dark. So they call her Kalika.",
@@ -68,8 +68,8 @@
         "bn": "পার্বতী"
       },
       "says": {
-        "en": "Uma, whom you have met: the daughter of the Mountain.",
-        "bn": "সেই উমা, যাঁকে আগে দেখেছেন। পর্বতের মেয়ে।"
+        "en": "Uma, the daughter of the Mountain. Further on you will meet her as a girl, beside her sister Ganga.",
+        "bn": "উমা, পর্বতের মেয়ে। পরে তাঁকে দেখবেন ছোটবেলায়, দিদি গঙ্গার পাশে।"
       }
     },
     {

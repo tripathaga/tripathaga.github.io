@@ -1,49 +1,49 @@
 {
   "id": "his-last-kali-puja",
   "kind": "event",
-  "at": 1594.4,
-  "from": 1587.6,
+  "at": 1611.4,
+  "from": 1604.6,
   "said": [
-    1594.4,
-    1598.4
+    1611.4,
+    1615.4
   ],
   "name": {
     "en": "His last Kali Puja",
     "bn": "শেষ কালীপুজো"
   },
   "line": {
-    "en": "Then he goes with her into Ganga, as every year. And he sings.",
-    "bn": "তারপর মাকে নিয়ে নামলেন গঙ্গায়, ফি বছরের মতো। গান ধরলেন।"
+    "en": "He goes with her into Ganga, as every year. And he sings.",
+    "bn": "মাকে নিয়ে নামলেন গঙ্গায়, ফি বছরের মতো। গান ধরলেন।"
   },
   "lines": [
     {
       "said": [
-        1589.4,
-        1593.6
+        1606.4,
+        1610.6
       ],
       "line": {
-        "en": "He is old. On the night of Kali Puja he looks at her for a long time.",
+        "en": "He is old. On Kali Puja night he looks at her long.",
         "bn": "বয়স হয়েছে। কালীপুজোর রাতে অনেকক্ষণ চেয়ে রইলেন মায়ের দিকে।"
       }
     },
     {
       "said": [
-        1600,
-        1604.4
+        1617,
+        1621.4
       ],
       "line": {
-        "en": "Four songs. “What happens, brother, when we die?” asks one of them.",
+        "en": "Four songs. One asks: “What happens, brother, when we die?”",
         "bn": "চারটে গান। একটায় বলেন, “বল দেখি ভাই, কি হয় ম’লে?”"
       }
     },
     {
       "said": [
-        1605.6,
-        1610.6
+        1622.6,
+        1627.6
       ],
       "line": {
-        "en": "With the last words of the fourth his life ends, they say, and Ganga takes him.",
-        "bn": "লোকে বলে, চতুর্থ গানের শেষ কথাটির সঙ্গেই প্রাণ গেল। গঙ্গা কোলে নিলেন।"
+        "en": "With the fourth song, they say, his life ends. Ganga takes him.",
+        "bn": "লোকে বলে, চতুর্থ গানের সঙ্গেই প্রাণ গেল। গঙ্গা কোলে নিলেন।"
       }
     }
   ],

@@ -7,6 +7,8 @@ import * as S from './shaders.ts';
 type Path = readonly (readonly [number, number, number])[];
 /** How the eye falls: how far, how steeply it looks down, how long the stars are drawn out, and how far it has moved aside. */
 export interface Fall { fallen: number; tilt: number; streak: number; time: number; aside: number }
+/** How one picture becomes the next: her ripples break it up and settle as the other; the eye goes up or down; or a thing at one place opens, and is another thing at another place. */
+export type Becomes = 'ripples' | 'up' | 'down' | readonly [number, number, number, number];
 const LENS = 520;
 const NOFOG: readonly [Rgb, number] = [[0, 0, 0], 0];
 const BLACK: Rgb = [0, 0, 0];
@@ -37,7 +39,7 @@ export class Painter {
   private readonly paper: WebGLTexture;
   private paintedFor = 0;
   private sharpest = 1;
-  private kept: { texture: WebGLTexture; width: number; height: number } | null = null;
+  private readonly kept: ({ texture: WebGLTexture; width: number; height: number } | undefined)[] = [];
   triangles = 0;
   /** The camera: how far the whole drawing is moved, and how much larger it is seen around the middle. Skies stay where they are. */
   camera = { x: 0, y: 0, size: 1 };
@@ -49,7 +51,7 @@ export class Painter {
     const make = (s: { v: string; f: string; inputs: readonly (readonly [string, number])[] }) => new Program(gl, s.v, s.f, s.inputs);
     this.p = {
       flat: make(S.FLAT), sky: make(S.SKY), plate: make(S.PLATE), glow: make(S.GLOW), stroke: make(S.STROKE), rush: make(S.RUSH), her: make(S.HER),
-      hair: make(S.HAIR), coil: make(S.COIL), cave: make(S.CAVE), ice: make(S.ICE), ground: make(S.GROUND), water: make(S.WATER), ripple: make(S.RIPPLE), spray: make(S.SPRAY), paper: make(S.PAPER),
+      hair: make(S.HAIR), coil: make(S.COIL), cave: make(S.CAVE), ice: make(S.ICE), ground: make(S.GROUND), water: make(S.WATER), ripple: make(S.RIPPLE), spray: make(S.SPRAY), paper: make(S.PAPER), afloat: make(S.AFLOAT), becomes: make(S.BECOMES),
     };
     this.m = this.meshes();
     this.paper = texture(gl, grain(), true);
@@ -324,22 +326,38 @@ export class Painter {
     const w = this.wide + 5, c = [...colour, 1];
     this.strip('veil', [195 - w, -900, ...c, 195 + w, -900, ...c, 195 - w, 1900, ...c, 195 + w, 1900, ...c], alpha);
   }
-  /** Keeps the picture as it is now, so that it can be laid over the next one. */
-  keep(): void {
-    const { gl, canvas: { width, height } } = this, same = this.kept?.width === width && this.kept.height === height;
-    const made = same ? this.kept!.texture : gl.createTexture();
+  /** Keeps the picture as it is now, in one of two places, so that it can be drawn again: mirrored in her, or as it becomes another. */
+  keep(place: 0 | 1 = 0): void {
+    const { gl, canvas: { width, height } } = this, old = this.kept[place], same = old?.width === width && old.height === height;
+    const made = same ? old.texture : gl.createTexture();
     gl.bindTexture(gl.TEXTURE_2D, made);
     if (same) { gl.copyTexSubImage2D(gl.TEXTURE_2D, 0, 0, 0, 0, 0, width, height); return; }
-    if (this.kept) gl.deleteTexture(this.kept.texture);
+    if (old) gl.deleteTexture(old.texture);
     gl.copyTexImage2D(gl.TEXTURE_2D, 0, gl.RGB, 0, 0, width, height, 0);
     for (const [what, how] of [[gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR], [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE]] as const) gl.texParameteri(gl.TEXTURE_2D, what, how);
-    this.kept = { texture: made, width, height };
+    this.kept[place] = { texture: made, width, height };
+  }
+  /** The eye lies in her: what has been drawn stands over her surface at `level` and is mirrored in her. `heaves` while she rises or falls, `under` when she is over the eye, `rides`: how much the eye moves with her. */
+  afloat(level: number, time: number, heaves = 0, under = 0, rides = 1): void {
+    this.keep();
+    this.p.afloat.use(this.m.full).set('uView', this.wide, this.high, this.sharp).set('uHer', level, time, heaves, under).set('uRides', rides).draw(this.m.full);
+  }
+  /** What is drawn from here on is another picture, and `becomes` then shows how the one turns into the other. */
+  next(): void { this.keep(1); }
+  becomes(how: Becomes, t: number, time: number): void {
+    const { gl } = this, thing = typeof how === 'object' ? how : [0, 0, 0, 0] as const;
+    this.keep();
+    gl.activeTexture(gl.TEXTURE1);
+    gl.bindTexture(gl.TEXTURE_2D, this.kept[0]!.texture);
+    gl.activeTexture(gl.TEXTURE0);
+    gl.bindTexture(gl.TEXTURE_2D, this.kept[1]!.texture);
+    this.p.becomes.use(this.m.full).whole('uNext', 1).set('uView', this.wide, this.high, this.sharp).set('uHow', typeof how === 'object' ? 1 : how === 'ripples' ? 0 : 2, t, time, how === 'down' ? -1 : 1).set('uFrom', ...thing).draw(this.m.full);
   }
   /** Lays the kept picture over this one, as thickly as asked. */
   lay(alpha: number): void {
     const { gl } = this;
-    if (!this.kept || alpha <= 0.003) return;
-    gl.bindTexture(gl.TEXTURE_2D, this.kept.texture);
+    if (!this.kept[0] || alpha <= 0.003) return;
+    gl.bindTexture(gl.TEXTURE_2D, this.kept[0].texture);
     this.camera = { x: 0, y: 0, size: 1 };
     this.start(this.p.plate, this.m.box, HERE).set('uBox', 195 - this.wide, 0, 2 * this.wide, 2 * this.high).set('uCut', 0, 1, 1, -1)
       .set('uFog', ...BLACK, 0).set('uAlpha', alpha, 1).set('uShow', 0.5, 0.5, 99).draw(this.m.box);

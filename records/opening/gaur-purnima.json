@@ -1,39 +1,39 @@
 {
   "id": "gaur-purnima",
   "kind": "event",
-  "at": 1926,
-  "from": 1925,
+  "at": 1387,
+  "from": 1386,
   "said": [
-    1926,
-    1930.2
+    1387,
+    1391.2
   ],
   "name": {
     "en": "The golden full Moon",
     "bn": "গৌর পূর্ণিমা"
   },
   "line": {
-    "en": "On his birthday the town sings in the streets, and colours fly. It is also Dol, the feast of spring.",
-    "bn": "তাঁর জন্মতিথিতে পথে পথে কীর্তন, বাতাসে আবির। সে দিন দোলও।"
+    "en": "On his birthday the streets sing, and the colours of Dol fly.",
+    "bn": "তাঁর জন্মতিথিতে পথে পথে কীর্তন, বাতাসে দোলের আবির।"
   },
   "lines": [
     {
       "said": [
-        1931,
-        1935.6
+        1392,
+        1396.6
       ],
       "line": {
-        "en": "In 2026 the Moon rose in shadow on this day, as in the night when he was born.",
-        "bn": "২০২৬-এ সে দিন চাঁদ উঠেছিল গ্রহণ নিয়ে, ঠিক তাঁর জন্মের রাতের মতো।"
+        "en": "In 2026 the Moon rose in shadow, as when he was born.",
+        "bn": "২০২৬-এ চাঁদ উঠেছিল গ্রহণ নিয়ে, ঠিক তাঁর জন্মের রাতের মতো।"
       }
     },
     {
       "said": [
-        1936.6,
-        1941.8
+        1397.6,
+        1402.8
       ],
       "line": {
-        "en": "Here the journey rests for now. Bengal has more to tell.",
-        "bn": "আপাতত যাত্রা এখানেই থামল। বাংলার গল্প এখনও বাকি।"
+        "en": "Anyone may join in and sing. That is what he left.",
+        "bn": "যে কেউ এসে গলা মেলাতে পারে। এইটুকুই তিনি রেখে গেছেন।"
       }
     }
   ],
@@ -91,12 +91,12 @@
     "en": [
       "Gaur means the golden one; it is one of his names, for he was fair. His birthday is the full Moon of Phalgun. Nabadwip keeps the feast for about two weeks, and on the great day it goes singing through the streets.",
       "What he left above all is this: people who sing together in the street, and anyone may join.",
-      "The film goes on here, when the next part is ready."
+      "The film stays at Nabadwip a little longer. In autumn, in the nights without a Moon, this town has another story to tell: the first image of Kali."
     ],
     "bn": [
       "গৌর তাঁরই এক নাম, গায়ের রং ছিল সোনার মতো। জন্মতিথি ফাল্গুনী পূর্ণিমা। নবদ্বীপে উৎসব চলে দিন পনেরো। আসল দিনে গোটা শহর নাম গাইতে গাইতে পথে নামে।",
       "সবচেয়ে বড় কথা, রেখে গেছেন এইটুকু: পথে নেমে সবাই মিলে গান, যে কেউ এসে গলা মেলাতে পারে।",
-      "পরের অংশ তৈরি হলে ছবি এখান থেকেই এগোবে।"
+      "ছবি নবদ্বীপে আর একটু থাকে। শরতের শেষে, চাঁদহীন রাতে, এ শহরের আর এক গল্প: প্রথম কালীমূর্তি।"
     ]
   },
   "withoutHer": "It is the feast of a child whose birth was greeted by a town that stood in her.",

@@ -12,8 +12,8 @@
     "bn": "বুদ্ধ গঙ্গা পার হলেন"
   },
   "line": {
-    "en": "An old teacher comes on foot, almost eighty. He is the Buddha, and this is his last journey.",
-    "bn": "হেঁটে আসছেন এক বৃদ্ধ গুরু, বয়স প্রায় আশি। ইনি বুদ্ধ, এই তাঁর শেষ যাত্রা।"
+    "en": "An old teacher comes, almost eighty: the Buddha, on his last journey.",
+    "bn": "আসছেন এক বৃদ্ধ গুরু, বয়স প্রায় আশি। বুদ্ধ, শেষ যাত্রায়।"
   },
   "lines": [
     {
@@ -22,8 +22,8 @@
         772.6
       ],
       "line": {
-        "en": "Kali yuga, about 2,500 years ago. This is Pataligama, a village beside Ganga.",
-        "bn": "কলি যুগ, প্রায় ২,৫০০ বছর আগে। গঙ্গার ধারে একটা গ্রাম, নাম পাটলিগ্রাম।"
+        "en": "Kali yuga, 2,500 years ago. Pataligama, a village beside Ganga.",
+        "bn": "কলি যুগ, প্রায় ২,৫০০ বছর আগে। গঙ্গার ধারে পাটলিগ্রাম।"
       }
     },
     {
@@ -33,7 +33,7 @@
       ],
       "line": {
         "en": "The people give him a house for the night, and light a lamp.",
-        "bn": "গ্রামের লোক রাত কাটাবার ঘর দিল, আলো জ্বেলে দিল।"
+        "bn": "গ্রামের লোক রাতের ঘর দিল, আলো জ্বেলে দিল।"
       }
     },
     {
@@ -42,8 +42,8 @@
         787.6
       ],
       "line": {
-        "en": "The king’s ministers are building a fort here, to keep an enemy out.",
-        "bn": "রাজার মন্ত্রীরা এখানে দুর্গ বানাচ্ছেন, শত্রু ঠেকাতে।"
+        "en": "The king’s ministers build a fort here, against an enemy.",
+        "bn": "রাজার মন্ত্রীরা দুর্গ বানাচ্ছেন, শত্রু ঠেকাতে।"
       }
     },
     {
@@ -52,8 +52,8 @@
         793
       ],
       "line": {
-        "en": "He says: “This will be the first of cities. Three things will threaten it: fire, water, and quarrels.”",
-        "bn": "তিনি বললেন, “এ হবে সব শহরের সেরা। এর বিপদ তিনটে: আগুন, জল, আর নিজেদের ঝগড়া।”"
+        "en": "“The first of cities. Its dangers: fire, water, and quarrels.”",
+        "bn": "“এ হবে সব শহরের সেরা। বিপদ তিনটে: আগুন, জল, আর নিজেদের ঝগড়া।”"
       }
     },
     {
@@ -62,8 +62,8 @@
         803.2
       ],
       "line": {
-        "en": "Then he comes to Ganga. She is full to the brim. People look for boats, or tie rafts.",
-        "bn": "তারপর তিনি এলেন গঙ্গার ধারে। জল কানায় কানায়। কেউ খুঁজছে নৌকো, কেউ বাঁধছে ভেলা।"
+        "en": "He comes to Ganga. She is full. People look for boats, tie rafts.",
+        "bn": "তিনি এলেন গঙ্গায়। জল কানায় কানায়। লোকে নৌকো খোঁজে, ভেলা বাঁধে।"
       }
     },
     {
@@ -72,8 +72,8 @@
         808.6
       ],
       "line": {
-        "en": "As quickly as a strong man stretches out his arm, he was on the other side, and the monks with him.",
-        "bn": "জোয়ান মানুষ যত তাড়াতাড়ি হাত বাড়ায়, তত তাড়াতাড়ি তিনি ওপারে, সঙ্গে ভিক্ষুরাও।"
+        "en": "As quickly as one stretches an arm, he is across, his monks too.",
+        "bn": "হাত বাড়াতে যতক্ষণ, তার মধ্যেই তিনি ওপারে, সঙ্গে ভিক্ষুরাও।"
       }
     },
     {
@@ -82,8 +82,8 @@
         815.4
       ],
       "line": {
-        "en": "From there he sees the people still at work on their rafts, and he says:",
-        "bn": "ওপার থেকে তিনি দেখলেন, লোকে তখনও ভেলা বাঁধছে। বললেন:"
+        "en": "Behind him people are still at work on their rafts. He says:",
+        "bn": "পিছনে লোকে তখনও ভেলা বাঁধছে। তিনি বললেন:"
       }
     },
     {
@@ -92,8 +92,8 @@
         821.8
       ],
       "line": {
-        "en": "“Some build a bridge and cross the sea. People are still tying rafts. The wise are already across.”",
-        "bn": "“কেউ কেউ সেতু গড়ে সাগর পার হয়। লোকে এখনও ভেলা বাঁধছে। জ্ঞানীরা পৌঁছে গেছেন ওপারে।”"
+        "en": "“People are still tying rafts. The wise are already across.”",
+        "bn": "“লোকে এখনও ভেলা বাঁধছে। জ্ঞানীরা পৌঁছে গেছেন ওপারে।”"
       }
     },
     {
@@ -102,8 +102,8 @@
         828
       ],
       "line": {
-        "en": "The sea he means is the sorrow of this life. The place where he crossed was called Gotama’s ferry.",
-        "bn": "সাগর মানে এই জীবনের দুঃখ। যেখানে পার হলেন, লোকে তার নাম দিল গোতম তীর্থ।"
+        "en": "The water he means is sorrow. The place was called Gotama’s ferry.",
+        "bn": "এ জল মানে দুঃখ। জায়গাটার নাম হল গোতম তীর্থ।"
       }
     }
   ],

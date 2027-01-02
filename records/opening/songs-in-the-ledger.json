@@ -1,11 +1,11 @@
 {
   "id": "songs-in-the-ledger",
   "kind": "event",
-  "at": 1549.4,
-  "from": 1542,
+  "at": 1566.4,
+  "from": 1559,
   "said": [
-    1549.4,
-    1553
+    1566.4,
+    1570
   ],
   "name": {
     "en": "Songs in the ledger",
@@ -18,21 +18,21 @@
   "lines": [
     {
       "said": [
-        1544.4,
-        1548.6
+        1561.4,
+        1565.6
       ],
       "line": {
-        "en": "The 1700s. Ramprasad, a young man from Halisahar, keeps accounts for a rich house.",
-        "bn": "আঠারো শতক। হালিশহরের ছেলে রামপ্রসাদ এক ধনীর বাড়িতে হিসেব লেখেন।"
+        "en": "The 1700s. Ramprasad from Halisahar keeps a rich house’s accounts.",
+        "bn": "আঠারো শতক। হালিশহরের রামপ্রসাদ এক ধনীর বাড়িতে হিসেব লেখেন।"
       }
     },
     {
       "said": [
-        1553.4,
-        1556.8
+        1570.4,
+        1573.8
       ],
       "line": {
-        "en": "His master reads, and weeps: “Go home and sing. I shall pay you.”",
+        "en": "His master reads, and weeps: “Go home and sing. I shall pay.”",
         "bn": "পড়ে মনিবের চোখে জল, “বাড়ি যাও, গান লেখো। মাইনে পাবে।”"
       }
     }

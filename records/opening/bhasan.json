@@ -1,11 +1,11 @@
 {
   "id": "bhasan",
   "kind": "event",
-  "at": 1387,
-  "from": 1372,
+  "at": 1925,
+  "from": 1910,
   "said": [
-    1385.2,
-    1389.8
+    1923.2,
+    1927.8
   ],
   "name": {
     "en": "She goes back",
@@ -18,22 +18,22 @@
   "lines": [
     {
       "said": [
-        1373.6,
-        1378.4
+        1911.6,
+        1916.4
       ],
       "line": {
-        "en": "The tenth day. Women wipe her face with a betel leaf and hold sweets to her lips, as for a daughter who must go.",
-        "bn": "দশমী। পানপাতায় মুখ মুছিয়ে, মিষ্টি মুখে দিয়ে বিদায়, যেমন করে মেয়েকে শ্বশুরবাড়ি পাঠায়।"
+        "en": "The tenth day. Women wipe her face and hold sweets to her lips.",
+        "bn": "দশমী। পানপাতায় মুখ মুছিয়ে, মিষ্টি মুখে দিয়ে মেয়েকে বিদায়।"
       }
     },
     {
       "said": [
-        1379.4,
-        1384.2
+        1917.4,
+        1922.2
       ],
       "line": {
-        "en": "They colour one another with red sindur. Then she is carried to the river.",
-        "bn": "একে অন্যকে সিঁদুর মাখায় তারা। তারপর প্রতিমা চলে নদীর দিকে।"
+        "en": "They colour one another with red sindur. Then, to the river.",
+        "bn": "একে অন্যকে সিঁদুর মাখায় তারা। তারপর নদীর দিকে।"
       }
     }
   ],

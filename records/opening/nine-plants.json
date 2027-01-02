@@ -1,28 +1,28 @@
 {
   "id": "nine-plants",
   "kind": "event",
-  "at": 1346,
-  "from": 1338.4,
+  "at": 1884,
+  "from": 1876.4,
   "said": [
-    1345,
-    1350.4
+    1883,
+    1888.4
   ],
   "name": {
     "en": "Nine plants",
     "bn": "নবপত্রিকা"
   },
   "line": {
-    "en": "Nine plants tied in one bundle are bathed in Ganga and dressed in a sari. They too are Durga.",
-    "bn": "একসঙ্গে বাঁধা ন’রকম গাছকে গঙ্গায় স্নান করিয়ে শাড়ি পরানো হয়। এঁরাও দুর্গা।"
+    "en": "Nine plants bathe in Ganga and wear a sari. They too are Durga.",
+    "bn": "ন’রকম গাছ গঙ্গায় স্নান করে শাড়ি পরে। এঁরাও দুর্গা।"
   },
   "lines": [
     {
       "said": [
-        1339.6,
-        1344
+        1877.6,
+        1882
       ],
       "line": {
-        "en": "Early on the seventh day of the Moon drums go down to the river.",
+        "en": "Early on the seventh day drums go down to the river.",
         "bn": "সপ্তমীর ভোর। ঢাক বাজিয়ে সবাই চলেছে নদীতে।"
       }
     }

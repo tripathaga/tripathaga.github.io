@@ -76,13 +76,21 @@ test('everything works by keyboard', async ({ page }) => {
 });
 
 for (const address of ['/', '/bn/']) test(`fits the screen, with room for a thumb: ${address}`, async ({ page }) => {
-  await film(page, `${address}#gaur-purnima`);
+  await film(page, `${address}#next-year`);
   const small = (within: string) => page.evaluate((where) => [...document.querySelectorAll<HTMLElement>(`${where} button, ${where} a[id], ${where} .moments a`)].filter((e) => e.checkVisibility()).map((e) => [e.id || e.textContent, e.getBoundingClientRect()] as const).filter(([, r]) => r.width < 44 || r.height < 44).map(([id, r]) => `${id} ${r.width}x${r.height}`), within);
   const wide = () => page.evaluate(() => document.documentElement.scrollWidth <= innerWidth && [...document.querySelectorAll('#paper, #menu')].every((e) => e.scrollWidth <= e.clientWidth));
   await page.locator('#view').focus();
   await page.keyboard.press('ArrowRight');
   await expect(page.locator('#end')).toBeVisible();
+  // The last words stand in the middle, the moons are gone, and her line is there.
+  await expect(page.locator('#times')).toBeHidden();
+  await expect(page.locator('#whole')).toHaveCSS('opacity', '1');
+  const [w, a, b] = [page.viewportSize()!, await page.locator('#end p').first().boundingBox(), await page.locator('#pick').boundingBox()];
+  expect(Math.abs((a!.y + b!.y + b!.height) / 2 - w.height / 2)).toBeLessThan(w.height * 0.06);
   expect(await small('main')).toEqual([]);
+  await page.locator('#pick').click();
+  await expect(page.locator('#menu')).toBeVisible();
+  await page.keyboard.press('Escape');
   await page.locator('#again').click();
   await expect.poll(() => second(page)).toBe(0);
   await page.keyboard.press('ArrowRight');
@@ -103,7 +111,7 @@ for (const address of ['/', '/bn/']) test(`no words lie over others, at the begi
   await page.emulateMedia({ reducedMotion: 'reduce' });
   /** Pairs of texts that are seen and cover each other. */
   const over = () => page.evaluate(() => {
-    const seen = ['.mark', '.line', '#calm', '#said', '#tip', '#hint', '#answer', '#here', '#bell', '#steps', '#language', '#times', '#end p', '#again'].flatMap((q) => [...document.querySelectorAll<HTMLElement>(q)].filter((e) => {
+    const seen = ['.mark', '.line', '#calm', '#said', '#tip', '#hint', '#answer', '#here', '#bell', '#steps', '#language', '#times', '#end p', '#again', '#pick'].flatMap((q) => [...document.querySelectorAll<HTMLElement>(q)].filter((e) => {
       if (!e.textContent.trim() || !e.checkVisibility({ visibilityProperty: true })) return false;
       for (let x: HTMLElement | null = e; x; x = x.parentElement) if (Number(getComputedStyle(x).opacity) < 0.2) return false;
       return true;
@@ -268,6 +276,8 @@ test.describe('once', () => {
     'where Chaitanya leaves': ['he-leaves-at-night', 'the-barber-weeps', 'he-takes-her-for-the-yamuna', 'his-mother-comes'],
     'at Nabadwip today': ['a-handful-of-earth', 'two-birthplaces', 'gaur-purnima'],
   })) test(`it is a film: the picture moves while she carries, ${part} (${reducedMotion})`, async ({ page }) => {
+    // Each moment may take its time where the film is drawn in software.
+    test.setTimeout(30_000 * moments.length);
     await page.emulateMedia({ reducedMotion });
     for (const moment of moments) {
       await page.goto('about:blank');
@@ -312,6 +322,7 @@ test.describe('once', () => {
     await expect(here).toHaveText('The evening lamps', { timeout: 30_000 });
     await expect(here).toHaveCSS('opacity', '1');
     await expect(page.locator('body')).not.toHaveClass(/awake/);
+    await expect(page.locator('#whole')).toHaveCSS('opacity', '0.8');
     await expect(page.locator('#said')).toHaveText('Every evening they bring her light.', { timeout: 15_000 });
   });
 

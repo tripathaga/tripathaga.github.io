@@ -1,38 +1,38 @@
 {
   "id": "the-barber-weeps",
   "kind": "event",
-  "at": 1842,
-  "from": 1841,
+  "at": 1321,
+  "from": 1320,
   "said": [
-    1842,
-    1846.4
+    1321,
+    1325.4
   ],
   "name": {
     "en": "The barber weeps",
     "bn": "নাপিত কাঁদে"
   },
   "line": {
-    "en": "Upstream, at Katwa, a barber is to cut off his long hair. He can only weep.",
-    "bn": "উজানে কাটোয়া। নাপিত তাঁর চুল কাটবে। কিন্তু সে শুধু কাঁদে।"
+    "en": "At Katwa a barber must cut his hair. He can only weep.",
+    "bn": "কাটোয়া। নাপিতকে চুল কাটতে হবে। সে শুধু কাঁদে।"
   },
   "lines": [
     {
       "said": [
-        1847.2,
-        1851.4
+        1326.2,
+        1330.4
       ],
       "line": {
-        "en": "Not until evening is it done. He bathes in Ganga, and puts on a monk’s cloth.",
-        "bn": "দিন শেষে কাজ সারা হল। গঙ্গায় নেয়ে পরলেন গেরুয়া।"
+        "en": "By evening it is done. He bathes in Ganga, now a monk.",
+        "bn": "দিন শেষে কাজ সারা। গঙ্গায় নেয়ে পরলেন গেরুয়া।"
       }
     },
     {
       "said": [
-        1852.2,
-        1857.4
+        1331.2,
+        1336.4
       ],
       "line": {
-        "en": "His new name is Krishna Chaitanya: he who makes the world wake to Krishna.",
+        "en": "His new name: Krishna Chaitanya, who wakes the world to Krishna.",
         "bn": "নতুন নাম শ্রীকৃষ্ণচৈতন্য। জগৎকে যিনি কৃষ্ণনামে জাগালেন।"
       }
     }

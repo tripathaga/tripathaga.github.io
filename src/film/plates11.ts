@@ -104,4 +104,4 @@ export const NADIA = {
   pupils: { box: () => [0, 0, 768, 256], paint: pupils },
 } as const satisfies Record<string, Plate>;
 export const NADIA_EVEN = { singers: 1, pupils: 1 } as const;
-export const NADIA_LARGER = { boyUp: 2.4, boyOpen: 2.4, teaches: 1.5, gaura: 1.6, gauraOpen: 1.5, gauraPrays: 1.6, monkUp: 1.7, monkPrays: 1.7, monkStaff: 1.5, nitai: 1.4, nitaiAsks: 1.4, advaita: 1.6, advaitaGives: 1.6, victor: 1.4, victorSits: 1.5, shachiGlad: 1.6, shachiLaughs: 1.4, shachiWeeps: 1.7, shachiHolds: 1.6, madhai: 1.5, madhaiPrays: 1.3, jagai: 1.4, barber: 1.6, bharati: 1.3, offerings: 1.6 } as const;
+export const NADIA_LARGER = { boyUp: 2.4, boyOpen: 2.4, teaches: 1.5, gaura: 1.6, gauraOpen: 1.5, gauraPrays: 1.6, monkUp: 1.7, monkPrays: 1.7, monkStaff: 1.5, nitai: 1.4, nitaiAsks: 1.4, advaita: 1.6, advaitaGives: 3.4, victor: 1.4, victorSits: 1.5, shachiGlad: 1.6, shachiLaughs: 1.4, shachiWeeps: 1.7, shachiHolds: 1.6, madhai: 1.5, madhaiPrays: 1.3, jagai: 1.4, barber: 1.6, bharati: 1.3, offerings: 1.6 } as const;

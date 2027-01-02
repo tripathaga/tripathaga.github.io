@@ -1,29 +1,29 @@
 {
   "id": "two-birthplaces",
   "kind": "event",
-  "at": 1912,
-  "from": 1911,
+  "at": 1373,
+  "from": 1372,
   "said": [
-    1912,
-    1916.2
+    1373,
+    1377.2
   ],
   "name": {
     "en": "One child, two banks",
     "bn": "এক ছেলে, দুই পাড়"
   },
   "line": {
-    "en": "Where exactly was he born? Since then Ganga has moved, and the town with her.",
-    "bn": "ঠিক কোথায় জন্মেছিলেন তিনি? তার পর গঙ্গা সরেছেন, শহরও সরেছে।"
+    "en": "Today. Where was he born? Ganga has moved, and the town too.",
+    "bn": "আজকের দিন। কোথায় জন্মেছিলেন তিনি? গঙ্গা সরেছেন, শহরও সরেছে।"
   },
   "lines": [
     {
       "said": [
-        1917,
-        1922.8
+        1378,
+        1383.8
       ],
       "line": {
-        "en": "So two places say: here! Mayapur on the east bank, and Nabadwip on the west.",
-        "bn": "তাই দু’জায়গাই বলে, এখানে! পূব পাড়ে মায়াপুর, পশ্চিমে নবদ্বীপ।"
+        "en": "Two places say: here! Mayapur in the east, Nabadwip in the west.",
+        "bn": "দু’জায়গাই বলে, এখানে! পূব পাড়ে মায়াপুর, পশ্চিমে নবদ্বীপ।"
       }
     }
   ],
@@ -142,5 +142,19 @@
     "en": "The moving river is a drawing of how such a river moves, not a map of its true beds.",
     "bn": "নদী কেমন করে সরে, তার ছবি এঁকেছি। আসল খাতের মানচিত্র নয়।"
   },
-  "media": []
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "today",
+      "bn": "আজ"
+    },
+    "go": {
+      "en": "And back to today. It is still Kali yuga.",
+      "bn": "আবার আজকের দিনে। এখনও কলি যুগ।"
+    }
+  }
 }

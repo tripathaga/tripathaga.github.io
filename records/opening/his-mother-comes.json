@@ -1,11 +1,11 @@
 {
   "id": "his-mother-comes",
   "kind": "event",
-  "at": 1877,
-  "from": 1876,
+  "at": 1356,
+  "from": 1355,
   "said": [
-    1882,
-    1885.8
+    1361,
+    1364.8
   ],
   "name": {
     "en": "His mother comes",
@@ -18,21 +18,21 @@
   "lines": [
     {
       "said": [
-        1877,
-        1881.2
+        1356,
+        1360.2
       ],
       "line": {
-        "en": "To Advaita’s house his mother comes. She sees his shaven head, and weeps.",
+        "en": "His mother comes to Advaita’s house, sees his shaven head, and weeps.",
         "bn": "অদ্বৈতের বাড়িতে এলেন মা। ছেলের মাথায় চুল নেই দেখে কাঁদলেন।"
       }
     },
     {
       "said": [
-        1886.4,
-        1891.2
+        1365.4,
+        1370.2
       ],
       "line": {
-        "en": "“Then Puri, by the sea. And sometimes you will come, to bathe in Ganga.”",
+        "en": "“Then Puri, by the sea. You will come, to bathe in Ganga.”",
         "bn": "“তবে নীলাচলে থাকো। গঙ্গাস্নানে কখনও তো আসবেই।”"
       }
     }

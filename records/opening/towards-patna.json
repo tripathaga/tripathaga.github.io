@@ -12,8 +12,8 @@
     "bn": "পাটনার দিকে"
   },
   "line": {
-    "en": "On from Kashi, to the east. She is wide here, and islands of sand lie in her.",
-    "bn": "কাশী ছাড়িয়ে এবার পুব দিকে। এখানে তিনি চওড়া, বুকে বালির চর।"
+    "en": "East from Kashi. She is wide, and islands of sand lie in her.",
+    "bn": "কাশী ছাড়িয়ে পুব দিকে। তিনি চওড়া, বুকে বালির চর।"
   },
   "lines": [
     {
@@ -22,8 +22,8 @@
         757.8
       ],
       "line": {
-        "en": "In the cold months she is about half a kilometre across. In the floods, several kilometres.",
-        "bn": "শীতে তিনি চওড়া আধ কিলোমিটারের মতো। বন্যায় কয়েক কিলোমিটার।"
+        "en": "In winter half a kilometre across. In the floods, several.",
+        "bn": "শীতে চওড়া আধ কিলোমিটারের মতো। বন্যায় কয়েক কিলোমিটার।"
       }
     },
     {
@@ -32,8 +32,8 @@
         763.2
       ],
       "line": {
-        "en": "On her south bank comes Patna, the capital of Bihar. It began as a small village.",
-        "bn": "দক্ষিণ পাড়ে ওই পাটনা, বিহারের রাজধানী। একদিন এটা ছিল ছোট্ট এক গ্রাম।"
+        "en": "On her south bank comes Patna. It began as a small village.",
+        "bn": "দক্ষিণ পাড়ে ওই পাটনা। একদিন ছিল ছোট্ট এক গ্রাম।"
       }
     }
   ],

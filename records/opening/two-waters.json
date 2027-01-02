@@ -1,11 +1,11 @@
 {
   "id": "two-waters",
   "kind": "event",
-  "at": 1673.4,
-  "from": 1672,
+  "at": 1152.4,
+  "from": 1151,
   "said": [
-    1673.4,
-    1677.6
+    1152.4,
+    1156.6
   ],
   "name": {
     "en": "Where the Jalangi comes in",
@@ -18,22 +18,22 @@
   "lines": [
     {
       "said": [
-        1678.6,
-        1682.8
+        1157.6,
+        1161.8
       ],
       "line": {
-        "en": "Five hundred years ago this was a town of teachers and their pupils.",
+        "en": "Five hundred years ago it was a town of teachers and pupils.",
         "bn": "পাঁচশো বছর আগে এ ছিল পণ্ডিত আর পড়ুয়াদের শহর।"
       }
     },
     {
       "said": [
-        1683.8,
-        1688.4
+        1162.8,
+        1167.4
       ],
       "line": {
-        "en": "Here Chaitanya was born. Those who love him say: Krishna himself, come again.",
-        "bn": "এখানেই চৈতন্যের জন্ম। ভক্তেরা বলেন, স্বয়ং কৃষ্ণই আবার এসেছিলেন।"
+        "en": "Here Chaitanya was born. Krishna himself, say those who love him.",
+        "bn": "এখানেই চৈতন্যের জন্ম। ভক্তেরা বলেন, তিনি স্বয়ং কৃষ্ণ।"
       }
     }
   ],

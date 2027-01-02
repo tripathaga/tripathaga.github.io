@@ -46,9 +46,10 @@ describe('the film', () => {
     expect([515, 560, 625, 690, 715, 740].map(timeAt)).toEqual([3, 0, 1, 2, 3, 3]);
     expect([750, 790, 870, 920, 960, 985].map(timeAt)).toEqual([3, 0, 1, 2, 3, 3]);
     expect([1035, 1060, 1105, 1125, 1149].map(timeAt)).toEqual([2, 0, 1, 2, 2]);
-    expect([1155, 1180, 1250, 1310, 1330, 1400].map(timeAt)).toEqual([3, 0, 1, 2, 3, 3]);
-    expect([1410, 1450, 1510, 1590, 1620, 1670].map(timeAt)).toEqual([3, 0, 1, 2, 3, 3]);
-    expect([1680, 1700, 1780, 1850, 1900, 1940].map(timeAt)).toEqual([3, 0, 1, 2, 3, 3]);
+    expect([1155, 1180, 1250, 1310, 1380, 1400].map(timeAt)).toEqual([3, 0, 1, 2, 3, 3]);
+    expect([1410, 1450, 1510, 1550].map(timeAt)).toEqual([2, 0, 1, 2]);
+    expect([1557, 1600, 1640, 1680].map(timeAt)).toEqual([1, 0, 1, 1]);
+    expect([1695, 1720, 1790, 1845, 1870, 1940].map(timeAt)).toEqual([3, 0, 1, 2, 3, 3]);
     expect(timeAt(100)).toBe(-1); expect(timeAt(215)).toBe(-1);
     for (const place of PLACES) place.ages.forEach((x, i) => {
       expect(timeAt(x.start)).toBe(i); expect(x.start).toBeLessThan(x.to);

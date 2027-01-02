@@ -1,29 +1,29 @@
 {
   "id": "madhais-ghat",
   "kind": "event",
-  "at": 1812,
-  "from": 1811,
+  "at": 1291,
+  "from": 1290,
   "said": [
-    1816.8,
-    1821
+    1295.8,
+    1300
   ],
   "name": {
     "en": "Madhai’s ghat",
     "bn": "মাধাইয়ের ঘাট"
   },
   "line": {
-    "en": "So the robber takes up a spade. “Madhai’s Ghat”, the whole town calls it.",
+    "en": "So the robber digs. “Madhai’s Ghat”, the whole town calls it.",
     "bn": "ডাকাত হাতে নিল কোদাল। লোকে নাম দিল “মাধাইয়ের ঘাট”।"
   },
   "lines": [
     {
       "said": [
-        1812,
-        1816.2
+        1291,
+        1295.2
       ],
       "line": {
-        "en": "“How can I make it good?” asks Madhai. “Make a ghat, so that people can bathe.”",
-        "bn": "“পাপ যাবে কীসে?” মাধাইয়ের প্রশ্ন। “ঘাট বাঁধো, লোকে নাইবে।”"
+        "en": "“How can I make it good?” “Build a ghat, where people bathe.”",
+        "bn": "“পাপ যাবে কীসে?” “ঘাট বাঁধো, লোকে নাইবে।”"
       }
     }
   ],

@@ -1,29 +1,29 @@
 {
   "id": "kali-of-the-burning-ground",
   "kind": "event",
-  "at": 1649.2,
-  "from": 1642.6,
+  "at": 1666.2,
+  "from": 1659.6,
   "said": [
-    1649.2,
-    1654.2
+    1666.2,
+    1671.2
   ],
   "name": {
     "en": "Where the dead are burned",
     "bn": "শ্মশানের কালী"
   },
   "line": {
-    "en": "In the same yard they worship Kali. Here she has two arms, and her tongue is not seen.",
+    "en": "Here too they worship Kali, with two arms, no tongue seen.",
     "bn": "সেখানেই কালীপুজো। এ কালীর দুই হাত, জিভ দেখা যায় না।"
   },
   "lines": [
     {
       "said": [
-        1644,
-        1648.2
+        1661,
+        1665.2
       ],
       "line": {
-        "en": "A little further down the same old bed, the city burns its dead. Tonight too.",
-        "bn": "সেই পুরনো খাতের ধারেই একটু দূরে শহরের শ্মশান। আজ রাতেও চিতা জ্বলছে।"
+        "en": "By that old bed the city burns its dead. Tonight too.",
+        "bn": "সেই পুরনো খাতের ধারে শহরের শ্মশান। আজ রাতেও চিতা জ্বলছে।"
       }
     }
   ],

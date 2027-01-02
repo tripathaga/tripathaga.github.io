@@ -12,8 +12,8 @@
     "bn": "ফরাক্কা ব্যারেজ"
   },
   "line": {
-    "en": "Today, in Kali yuga still. Since 1975 a barrage at Farakka sends part of her water south again.",
-    "bn": "আজ, এখনও কলি যুগ। ১৯৭৫ থেকে ফরাক্কার ব্যারেজ তাঁর কিছু জল আবার পাঠায় দক্ষিণে।"
+    "en": "Today. Since 1975 a barrage at Farakka sends some water south again.",
+    "bn": "আজ। ১৯৭৫ থেকে ফরাক্কার ব্যারেজ কিছু জল আবার পাঠায় দক্ষিণে।"
   },
   "lines": [
     {
@@ -22,8 +22,8 @@
         1132.2
       ],
       "line": {
-        "en": "Two countries need this water. The treaty by which they shared it ran out in December 2026.",
-        "bn": "এ জল দুই দেশেরই চাই। ভাগাভাগির যে চুক্তি ছিল, তা ফুরিয়েছে ২০২৬-এর ডিসেম্বরে।"
+        "en": "Two countries need it. Their treaty ran out in December 2026.",
+        "bn": "এ জল দুই দেশেরই চাই। চুক্তি ফুরিয়েছে ২০২৬-এর ডিসেম্বরে।"
       }
     }
   ],

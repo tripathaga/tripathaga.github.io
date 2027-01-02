@@ -12,8 +12,8 @@
     "bn": "বাংলায়"
   },
   "line": {
-    "en": "We go south with her, on the old bed. Here too people call her Ganga.",
-    "bn": "তাঁর সঙ্গে আমরা চলি দক্ষিণে, পুরনো খাত ধরে। এখানেও লোকে তাঁকে গঙ্গাই বলে।"
+    "en": "South with her, on the old bed. Here too she is called Ganga.",
+    "bn": "তাঁর সঙ্গে দক্ষিণে, পুরনো খাত ধরে। এখানেও তিনি গঙ্গাই।"
   },
   "lines": [
     {
@@ -22,8 +22,8 @@
         1147.8
       ],
       "line": {
-        "en": "It is the end of the rains. All Bengal is waiting for someone.",
-        "bn": "বর্ষা ফুরিয়েছে। সারা বাংলা কারও পথ চেয়ে আছে।"
+        "en": "This is Bengal. First comes a town that learned to sing.",
+        "bn": "এই বাংলা। প্রথমেই এক শহর, যে গান গাইতে শিখেছিল।"
       }
     }
   ],
@@ -65,11 +65,11 @@
   "story": {
     "en": [
       "On this smaller river lie the places that Bengal calls its own: Nabadwip, Katwa, Tribeni, Kalighat, and at the end Ganga Sagar. Krittibas names many of them, one after the other, as Bhagiratha’s chariot passes.",
-      "The film goes on here to autumn, when Bengal waits for the goddess Durga."
+      "The film follows her from here as she flows: Nabadwip first, then Halisahar, then Kolkata."
     ],
     "bn": [
       "এই ছোট নদীটার ধারেই বাংলার আপন সব জায়গা: নবদ্বীপ, কাটোয়া, ত্রিবেণী, কালীঘাট, শেষে গঙ্গাসাগর। ভগীরথের রথ যেতে যেতে কৃত্তিবাস একে একে অনেকগুলোর নাম করেছেন।",
-      "এখান থেকে যাত্রা চলে শরতে, বাংলা যখন মা দুর্গার পথ চেয়ে থাকে।"
+      "এখান থেকে ছবি চলে তাঁরই স্রোতে: আগে নবদ্বীপ, তারপর হালিশহর, তারপর কলকাতা।"
     ]
   },
   "withoutHer": "The villages, the boats and the holy towns of this land stand along her old bed.",

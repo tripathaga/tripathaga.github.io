@@ -12,8 +12,8 @@
     "bn": "আফিমের নৌকো"
   },
   "line": {
-    "en": "Ganga has to carry it. The boats go down to Calcutta, and from there it goes over the sea.",
-    "bn": "সে বোঝা বইতে হয় গঙ্গাকে। নৌকো যায় কলকাতায়, সেখান থেকে সাগরপারে।"
+    "en": "Ganga has to carry it, down to Calcutta and over the sea.",
+    "bn": "সে বোঝা বইতে হয় গঙ্গাকে, কলকাতা হয়ে সাগরপারে।"
   },
   "lines": [
     {
@@ -22,8 +22,8 @@
         907.8
       ],
       "line": {
-        "en": "Kali yuga, about 180 years ago. This store at Patna belongs to the East India Company, from Britain.",
-        "bn": "কলি যুগ, প্রায় ১৮০ বছর আগে। পাটনার এই গুদাম ইস্ট ইন্ডিয়া কোম্পানির, ব্রিটেনের কোম্পানি।"
+        "en": "Kali yuga, 180 years ago. Patna, a store of Britain’s East India Company.",
+        "bn": "কলি যুগ, প্রায় ১৮০ বছর আগে। পাটনা, ব্রিটেনের ইস্ট ইন্ডিয়া কোম্পানির গুদাম।"
       }
     },
     {
@@ -32,8 +32,8 @@
         913
       ],
       "line": {
-        "en": "Every shelf is full of opium, a drug from poppies. Small boys creep along the racks all day.",
-        "bn": "তাকে তাকে আফিম, পোস্ত থেকে তৈরি নেশার জিনিস। ছোট ছোট ছেলে সারাদিন তাক বেয়ে বেড়ায়।"
+        "en": "Every shelf is full of opium. Small boys creep along the racks.",
+        "bn": "তাকে তাকে আফিম, নেশার জিনিস। ছোট ছেলেরা তাক বেয়ে বেড়ায়।"
       }
     },
     {
@@ -42,8 +42,8 @@
         918.8
       ],
       "line": {
-        "en": "China has forbidden it, for it ruins people. Yet 13,53,000 balls went there in one season.",
-        "bn": "চিনে এটা নিষিদ্ধ, এতে মানুষ শেষ হয়ে যায়। তবু এক মরসুমে সেখানে গেছে ১৩,৫৩,০০০ গোলা।"
+        "en": "China has forbidden it. Yet 13,53,000 balls went there in one season.",
+        "bn": "চিনে নিষিদ্ধ। তবু এক মরসুমে সেখানে গেছে ১৩,৫৩,০০০ গোলা।"
       }
     },
     {
@@ -52,8 +52,8 @@
         932
       ],
       "line": {
-        "en": "A drum beats in front: everybody else, out of the way! The government’s boats come first.",
-        "bn": "সামনে ঢোল বাজে: সরে যাও সবাই! আগে যাবে সরকারের নৌকো।"
+        "en": "A drum beats: out of the way! The government’s boats come first.",
+        "bn": "ঢোল বাজে: সরে যাও! আগে যাবে সরকারের নৌকো।"
       }
     },
     {
@@ -62,8 +62,8 @@
         938.2
       ],
       "line": {
-        "en": "When China would not have it, Britain went to war with China, twice.",
-        "bn": "চিন যখন নিতে চাইল না, ব্রিটেন চিনের সঙ্গে যুদ্ধ করল, দু’বার।"
+        "en": "China would not have it. Twice Britain went to war over it.",
+        "bn": "চিন নেবে না। তাই নিয়ে ব্রিটেন যুদ্ধ করল, দু’বার।"
       }
     }
   ],

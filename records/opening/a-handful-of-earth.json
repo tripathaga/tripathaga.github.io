@@ -1,39 +1,39 @@
 {
   "id": "a-handful-of-earth",
   "kind": "event",
-  "at": 1900.4,
-  "from": 1893,
+  "at": 1548.4,
+  "from": 1541,
   "said": [
-    1900.4,
-    1904.8
+    1548.4,
+    1552.8
   ],
   "name": {
     "en": "A handful of earth",
     "bn": "এক মুঠো মাটি"
   },
   "line": {
-    "en": "His teacher was born here. He wept, and tied some of its earth into his cloth.",
-    "bn": "এখানে তাঁর গুরুর জন্ম। কেঁদে এখানকার মাটি বেঁধে নিলেন কাপড়ে।"
+    "en": "Chaitanya’s teacher was born here. Weeping, he took some earth along.",
+    "bn": "চৈতন্যের গুরুর জন্ম এখানে। কেঁদে এখানকার মাটি বেঁধে নিলেন কাপড়ে।"
   },
   "lines": [
     {
       "said": [
-        1895.6,
-        1899.6
+        1543.6,
+        1547.6
       ],
       "line": {
-        "en": "Halisahar today, close to Ganga. This pond began with a handful of earth.",
-        "bn": "আজকের হালিশহর, গঙ্গার কাছেই। এই পুকুরের শুরু এক মুঠো মাটি থেকে।"
+        "en": "Downstream to Halisahar, today. This pond began with a handful of earth.",
+        "bn": "ভাটিতে আজকের হালিশহর। এই পুকুরের শুরু এক মুঠো মাটি থেকে।"
       }
     },
     {
       "said": [
-        1905.6,
-        1909.8
+        1553.6,
+        1557.8
       ],
       "line": {
-        "en": "All who came after him took a little too. So, they say, the pond was made.",
-        "bn": "পরে যে-ই আসে, একটু করে মাটি নেয়। এমনি করেই নাকি পুকুরটা হল।"
+        "en": "Everyone after him took a little. So, they say, came the pond.",
+        "bn": "পরে সবাই একটু করে মাটি নিল। এমনি করেই নাকি এই পুকুর।"
       }
     }
   ],
@@ -78,11 +78,11 @@
   "story": {
     "en": [
       "Ishvara Puri, the holy man who gave Chaitanya his mantra, came from Kumarhatta, which is Halisahar today. When Chaitanya came to the place he wept. He dug up some earth himself and tied it into his cloth, as others keep gold.",
-      "You have been here before: Ramprasad sang to Kali at the same Halisahar, two hundred years after him."
+      "More than two hundred years after him, Ramprasad sang to Kali at the same Halisahar. His story comes next."
     ],
     "bn": [
       "ঈশ্বর পুরী চৈতন্যকে দীক্ষা দিয়েছিলেন। তাঁর জন্ম কুমারহট্টে, আজ যার নাম হালিশহর। সেখানে এসে চৈতন্য কাঁদলেন। নিজের হাতে মাটি তুলে বাঁধলেন বহির্বাসে, লোকে যেমন সোনা রাখে।",
-      "এখানে আপনি আগেও এসেছেন। দু’শো বছরেরও পরে এই হালিশহরেই রামপ্রসাদ কালীর গান গেয়েছেন।"
+      "তাঁর দু’শো বছরেরও পরে এই হালিশহরেই কালীর গান গেয়েছেন রামপ্রসাদ। এর পরেই তাঁর গল্প।"
     ]
   },
   "withoutHer": "Halisahar is a town on her bank. Who came to it came to bathe in her, and took home a little of what she had laid down.",

@@ -12,8 +12,8 @@
     "bn": "যে রাজা কথা রেখেছিলেন"
   },
   "line": {
-    "en": "Then the gods come down. Flowers fall, and the boy stands up, alive.",
-    "bn": "তখন দেবতারা নেমে এলেন। ফুল ঝরল, আর ছেলেটি উঠে দাঁড়াল, বেঁচে।"
+    "en": "The gods come down. Flowers fall, and the boy stands up, alive.",
+    "bn": "দেবতারা নেমে এলেন। ফুল ঝরল, ছেলেটি উঠে দাঁড়াল, বেঁচে।"
   },
   "lines": [
     {
@@ -22,8 +22,8 @@
         537.6
       ],
       "line": {
-        "en": "Treta yuga, long, long ago. King Harishchandra always keeps his word.",
-        "bn": "ত্রেতা যুগ, বহু বহু কাল আগে। রাজা হরিশ্চন্দ্র যা কথা দেন, তা রাখেন।"
+        "en": "Treta yuga, long ago. King Harishchandra always keeps his word.",
+        "bn": "ত্রেতা যুগ, বহু কাল আগে। রাজা হরিশ্চন্দ্র কথা দিলে রাখেন।"
       }
     },
     {
@@ -32,8 +32,8 @@
         542.4
       ],
       "line": {
-        "en": "A sage asks him for all he has. “So be it,” says the king, and gives his whole kingdom.",
-        "bn": "এক ঋষি তাঁর সব কিছু চাইলেন। রাজা বললেন, “তাই হোক”, আর গোটা রাজ্যটাই দিয়ে দিলেন।"
+        "en": "A sage asks for all he has. He gives his whole kingdom.",
+        "bn": "এক ঋষি তাঁর সব কিছু চাইলেন। রাজা গোটা রাজ্যটাই দিলেন।"
       }
     },
     {
@@ -42,8 +42,8 @@
         546.8
       ],
       "line": {
-        "en": "But one fee is still owed. He asks for one month to find it.",
-        "bn": "তবু একটা দক্ষিণা বাকি রইল। তার জন্য তিনি এক মাস সময় চাইলেন।"
+        "en": "One fee is still owed. He asks for one month.",
+        "bn": "একটা দক্ষিণা তবু বাকি। তিনি এক মাস সময় চাইলেন।"
       }
     },
     {
@@ -52,8 +52,8 @@
         552.6
       ],
       "line": {
-        "en": "He leaves on foot, with Queen Shaivya and their small son. His people cry out after him.",
-        "bn": "রানি শৈব্যা আর ছোট ছেলেকে নিয়ে হেঁটে চললেন রাজা। প্রজারা কেঁদে পিছু ডাকল।"
+        "en": "He leaves on foot with Queen Shaivya and their small son.",
+        "bn": "রানি শৈব্যা আর ছোট ছেলেকে নিয়ে রাজা হেঁটে চললেন।"
       }
     },
     {
@@ -62,8 +62,8 @@
         557.8
       ],
       "line": {
-        "en": "They come to Kashi, Shiva’s city. The month is over, and he has nothing.",
-        "bn": "তাঁরা এলেন শিবের শহর কাশীতে। মাস ফুরিয়েছে, হাতে কিছুই নেই।"
+        "en": "They come to Kashi. The month is over, and he has nothing.",
+        "bn": "এলেন কাশীতে। মাস ফুরোল, হাতে কিছুই নেই।"
       }
     },
     {
@@ -72,8 +72,8 @@
         564.2
       ],
       "line": {
-        "en": "“Give me away for money,” says the queen, “and keep your word.”",
-        "bn": "রানি বললেন, “টাকার বদলে আমাকে দিয়ে দাও, কিন্তু কথা রাখো।”"
+        "en": "“Sell me,” says the queen, “and keep your word.”",
+        "bn": "রানি বললেন, “আমাকে বেচে দাও, কিন্তু কথা রাখো।”"
       }
     },
     {
@@ -82,8 +82,8 @@
         568.8
       ],
       "line": {
-        "en": "An old man buys her as a servant. The boy will not let go of his mother.",
-        "bn": "এক বুড়ো তাঁকে দাসী করে কিনে নিল। ছেলে কিছুতেই মাকে ছাড়ল না।"
+        "en": "An old man buys her. The boy will not let go of her.",
+        "bn": "এক বুড়ো তাঁকে কিনে নিল। ছেলে কিছুতেই মাকে ছাড়ল না।"
       }
     },
     {
@@ -92,8 +92,8 @@
         573.4
       ],
       "line": {
-        "en": "It is still not enough. So last of all he sells himself.",
-        "bn": "তাতেও কুলোল না। শেষে রাজা নিজেকেই বেচে দিলেন।"
+        "en": "It is still not enough. So he sells himself.",
+        "bn": "তাতেও কুলোল না। রাজা নিজেকেই বেচে দিলেন।"
       }
     },
     {
@@ -102,8 +102,8 @@
         579
       ],
       "line": {
-        "en": "Now he is a servant where the dead are burned, beside the river, day and night.",
-        "bn": "এখন তিনি নদীর ধারে শ্মশানের চাকর। দিনরাত সেখানেই কাজ।"
+        "en": "Now he serves where the dead are burned, beside the river.",
+        "bn": "এখন তিনি নদীর ধারে শ্মশানের চাকর।"
       }
     },
     {
@@ -112,7 +112,7 @@
         584.2
       ],
       "line": {
-        "en": "One night a woman comes. A snake has bitten her son, and he is dead.",
+        "en": "One night a woman comes. A snake has killed her son.",
         "bn": "এক রাতে এক মহিলা এলেন। ছেলেকে সাপে কেটেছে, সে আর নেই।"
       }
     },
@@ -122,8 +122,8 @@
         588.8
       ],
       "line": {
-        "en": "So changed are they both that they meet as strangers. Then she knows his voice.",
-        "bn": "দুজনেই এত বদলে গেছেন যে কেউ কাউকে চিনলেন না। তারপর গলা শুনে রানি চিনলেন।"
+        "en": "They meet as strangers. Then she knows his voice.",
+        "bn": "কেউ কাউকে চিনলেন না। তারপর গলা শুনে রানি চিনলেন।"
       }
     },
     {
@@ -132,8 +132,8 @@
         593.4
       ],
       "line": {
-        "en": "The king weeps for his boy. Then he joins his hands and thinks of God.",
-        "bn": "ছেলের জন্য রাজা কাঁদলেন। তারপর হাত জোড় করে ভগবানকে ভাবলেন।"
+        "en": "He weeps for his boy. Then he joins his hands and prays.",
+        "bn": "ছেলের জন্য রাজা কাঁদলেন। তারপর হাত জোড় করে ভগবানকে ডাকলেন।"
       }
     },
     {
@@ -142,8 +142,8 @@
         603.6
       ],
       "line": {
-        "en": "His master was Dharma himself, god of what is right. “Your truth pleases me,” he says.",
-        "bn": "মনিবটি ছিলেন স্বয়ং ধর্ম, ন্যায়ের দেবতা। বললেন, “তোমার সত্যে আমি খুশি।”"
+        "en": "His master was Dharma himself. “Your truth pleases me,” he says.",
+        "bn": "মনিবটি ছিলেন স্বয়ং ধর্ম। বললেন, “তোমার সত্যে আমি খুশি।”"
       }
     }
   ],

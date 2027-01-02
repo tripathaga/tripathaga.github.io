@@ -1,39 +1,39 @@
 {
   "id": "kash-and-clay",
   "kind": "place",
-  "at": 1160,
-  "from": 1151,
+  "at": 1698,
+  "from": 1689,
   "said": [
-    1158,
-    1162.8
+    1696,
+    1700.8
   ],
   "name": {
     "en": "Autumn",
     "bn": "শরৎ"
   },
   "line": {
-    "en": "Men cut soft clay from the bank. Boats have carried it to the image makers for generations.",
-    "bn": "পাড় থেকে নরম মাটি কাটা হয়। কত পুরুষ ধরে নৌকোয় সেই মাটি গেছে প্রতিমা গড়ার পাড়ায়।"
+    "en": "Men cut soft clay from her bank, for the image makers.",
+    "bn": "পাড় থেকে নরম মাটি কাটা হয়, প্রতিমা গড়ার জন্য।"
   },
   "lines": [
     {
       "said": [
-        1152.6,
-        1157
+        1690.6,
+        1695
       ],
       "line": {
-        "en": "Autumn. White kash grass opens along her banks, and the rain is over.",
+        "en": "Autumn. The rain is over, and white kash opens on her banks.",
         "bn": "শরৎকাল। বৃষ্টি শেষ, তাঁর পাড়ে পাড়ে কাশফুল ফুটেছে।"
       }
     },
     {
       "said": [
-        1163.8,
-        1168.4
+        1701.8,
+        1706.4
       ],
       "line": {
-        "en": "Out of it they will make the goddess Durga. For Bengal she is a daughter, coming home.",
-        "bn": "এই মাটিতেই গড়া হবে মা দুর্গা। বাংলার কাছে তিনি ঘরের মেয়ে, বাপের বাড়ি আসছেন।"
+        "en": "It becomes Durga. For Bengal she is a daughter, coming home.",
+        "bn": "এই মাটিতেই মা দুর্গা। বাংলার কাছে তিনি ঘরের মেয়ে।"
       }
     }
   ],

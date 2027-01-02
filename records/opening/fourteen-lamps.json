@@ -1,39 +1,39 @@
 {
   "id": "fourteen-lamps",
   "kind": "event",
-  "at": 1413,
-  "from": 1405,
+  "at": 1412,
+  "from": 1404,
   "said": [
-    1413,
-    1417.6
+    1412,
+    1416.6
   ],
   "name": {
     "en": "Fourteen lamps",
     "bn": "চোদ্দ প্রদীপ"
   },
   "line": {
-    "en": "On the night before the darkest one, each house lights fourteen lamps.",
-    "bn": "সবচেয়ে অন্ধকার রাতের আগের সন্ধেয় ঘরে ঘরে জ্বলে চোদ্দ প্রদীপ।"
+    "en": "Autumn. Before the darkest night each house lights fourteen lamps.",
+    "bn": "কার্তিক মাস। ঘোর অমাবস্যার আগের সন্ধেয় ঘরে ঘরে চোদ্দ প্রদীপ।"
   },
   "lines": [
     {
       "said": [
-        1406.2,
-        1410.8
+        1405.2,
+        1409.8
       ],
       "line": {
-        "en": "The Moon grows full, and then thinner every night, until there is none.",
-        "bn": "চাঁদ পূর্ণ হয়, তারপর রোজ একটু করে ক্ষয়ে যায়। শেষে আর থাকে না।"
+        "en": "Every night the Moon grows thinner, until there is none.",
+        "bn": "চাঁদ রোজ একটু করে ক্ষয়ে যায়। শেষে আর থাকে না।"
       }
     },
     {
       "said": [
-        1418.4,
-        1422.8
+        1417.4,
+        1421.8
       ],
       "line": {
-        "en": "They are for those of the family who lived before, fourteen generations of them.",
-        "bn": "যাঁরা আগে ছিলেন, বাড়ির সেই চোদ্দ পুরুষের জন্য।"
+        "en": "They are for the family’s dead, fourteen generations of them.",
+        "bn": "বাড়ির যাঁরা আগে ছিলেন, সেই চোদ্দ পুরুষের জন্য।"
       }
     }
   ],
@@ -89,8 +89,8 @@
   "withoutHer": "The festival that begins with these lamps ends in her water.",
   "place": {
     "world": "earth",
-    "lat": 22.95,
-    "lon": 88.41
+    "lat": 23.4,
+    "lon": 88.37
   },
   "time": {
     "stretch": "always"
@@ -150,8 +150,8 @@
     "bn": "চোদ্দ প্রদীপের রীতি কত পুরনো।"
   },
   "ours": {
-    "en": "The picture lets nearly three weeks pass in a few seconds, and leaves out the nights in which the Moon still grows. The lamps really stand all over the house; we put them on the bank, so that they can be seen.",
-    "bn": "ছবিতে প্রায় তিন সপ্তাহ কেটে যায় কয়েক সেকেন্ডে, চাঁদ বাড়ার রাতগুলো বাদ। প্রদীপ আসলে দেওয়া হয় সারা বাড়িতে, দেখানোর জন্য আমরা পাড়ে সাজিয়েছি।"
+    "en": "The picture goes from the full Moon of spring straight to the nights before Kali Puja, in autumn, and lets the Moon wane in a few seconds. Lamps are lit for the ancestors all over Bengal; we show them on the bank at Nabadwip. They really stand all over the house; we put them on the bank, so that they can be seen.",
+    "bn": "ছবিতে বসন্তের পূর্ণিমা থেকে সোজা শরতের শেষে, কালীপুজোর আগের রাতগুলোয়। চাঁদ ক্ষয়ে যায় কয়েক সেকেন্ডে। চোদ্দ প্রদীপ জ্বলে সারা বাংলায়, আমরা দেখিয়েছি নবদ্বীপের পাড়ে। আসলে দেওয়া হয় সারা বাড়িতে, দেখানোর জন্য পাড়ে সাজিয়েছি।"
   },
   "media": []
 }

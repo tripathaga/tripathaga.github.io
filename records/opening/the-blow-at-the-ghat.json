@@ -1,35 +1,35 @@
 {
   "id": "the-blow-at-the-ghat",
   "kind": "event",
-  "at": 1803,
-  "from": 1797,
+  "at": 1282,
+  "from": 1276,
   "said": [
-    1803,
-    1806.8
+    1282,
+    1285.8
   ],
   "name": {
     "en": "Jagai and Madhai",
     "bn": "জগাই মাধাই"
   },
   "line": {
-    "en": "One of them hits Nimai’s friend Nityananda over the head with a pot. Blood runs down.",
+    "en": "One strikes Nimai’s friend Nityananda with a pot. Blood runs down.",
     "bn": "একজন নিত্যানন্দের মাথায় মারল কলসির কানা। রক্ত ঝরে।"
   },
   "lines": [
     {
       "said": [
-        1798,
-        1802.2
+        1277,
+        1281.2
       ],
       "line": {
-        "en": "Nimai sings of God now, and many sing with him. But two drunken brothers rule the ghat by night.",
-        "bn": "নিমাই এখন হরিনাম গান, সঙ্গে আরও অনেকে। কিন্তু রাতে ঘাট দুই মাতালের দখলে।"
+        "en": "Nimai sings of God now. Two drunken brothers rule the ghat by night.",
+        "bn": "নিমাই এখন হরিনাম গান। রাতে ঘাট দুই মাতাল ভাইয়ের দখলে।"
       }
     },
     {
       "said": [
-        1807.4,
-        1810.6
+        1286.4,
+        1289.6
       ],
       "line": {
         "en": "And Nityananda begs: “Spare them both.” They are forgiven.",

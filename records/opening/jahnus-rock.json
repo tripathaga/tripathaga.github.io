@@ -12,8 +12,8 @@
     "bn": "জহ্নুর পাথর"
   },
   "line": {
-    "en": "Further down, at Sultanganj, a rock stands in the middle of her, with a temple on top.",
-    "bn": "আরও ভাটিতে সুলতানগঞ্জ। তাঁর জলের মাঝখানে একটা পাহাড়, মাথায় মন্দির।"
+    "en": "At Sultanganj a rock stands in her, with a temple on top.",
+    "bn": "সুলতানগঞ্জ। জলের মাঝে একটা পাহাড়, মাথায় মন্দির।"
   },
   "lines": [
     {
@@ -22,8 +22,8 @@
         998.6
       ],
       "line": {
-        "en": "Do you remember Jahnu, the sage who drank her up? People say that this is where he lived.",
-        "bn": "জহ্নু মুনিকে মনে আছে, যিনি গঙ্গাকে পান করে ফেলেছিলেন? লোকে বলে, তিনি থাকতেন এখানেই।"
+        "en": "Jahnu, who drank her up, lived here, people say.",
+        "bn": "গঙ্গাকে পান করেছিলেন যে জহ্নু মুনি, তিনি নাকি থাকতেন এখানেই।"
       }
     },
     {
@@ -32,8 +32,8 @@
         1007.8
       ],
       "line": {
-        "en": "Long ago somebody cut her figure into the rock. She washed the stone loose, and now she leans.",
-        "bn": "বহুকাল আগে কেউ পাথর কেটে গড়েছিল তাঁর মূর্তি। তাঁরই জলে পাথর সরেছে, মূর্তি এখন হেলে আছে।"
+        "en": "Long ago somebody carved her here. Her own water tilted the stone.",
+        "bn": "বহুকাল আগে কেউ গড়েছিল তাঁর মূর্তি। তাঁরই জলে পাথর হেলে গেছে।"
       }
     }
   ],

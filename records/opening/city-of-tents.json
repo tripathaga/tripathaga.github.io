@@ -12,8 +12,8 @@
     "bn": "তাঁবুর শহর"
   },
   "line": {
-    "en": "Every winter, in the month of Magha, people come to live here and bathe each day.",
-    "bn": "প্রতি শীতে মাঘ মাসে মানুষ এখানে এসে থাকে, রোজ স্নান করে।"
+    "en": "Every winter people live here for a month, and bathe each day.",
+    "bn": "প্রতি শীতে মাঘ মাস জুড়ে মানুষ এখানে থাকে, রোজ স্নান করে।"
   },
   "lines": [
     {
@@ -22,8 +22,8 @@
         474.8
       ],
       "line": {
-        "en": "Today, still in Kali yuga. On the sand by the rivers stands a city of tents.",
-        "bn": "আজকের দিন, এখনও কলি যুগ। নদীর চরে দাঁড়িয়ে তাঁবুর শহর।"
+        "en": "Today, still Kali yuga. On the sand stands a city of tents.",
+        "bn": "আজ, এখনও কলি যুগ। নদীর চরে তাঁবুর শহর।"
       }
     },
     {
@@ -32,8 +32,8 @@
         485.6
       ],
       "line": {
-        "en": "Every twelfth year it is the Kumbh, and many times more people come.",
-        "bn": "বারো বছর অন্তর হয় কুম্ভ। তখন আসে বহু গুণ বেশি মানুষ।"
+        "en": "Every twelfth year it is the Kumbh, and many times more come.",
+        "bn": "বারো বছর অন্তর কুম্ভ। তখন আসে বহু গুণ বেশি মানুষ।"
       }
     }
   ],

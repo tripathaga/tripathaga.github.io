@@ -85,6 +85,14 @@ export function carry(p: Painter, m: Moving): void {
     row.put(x, z, 70, (q) => { const k = q.size; p.glow(q.x, q.y, 60 * k, '#2c2024', 0.34 * soft(z, 11.6, 0.95), 0.18, undefined, 0); p.plate('bearers', { x: q.x + Math.sin(time * 1.65 + i * 0.95) * 3 * k, y: q.y - hop * k, sx: i % 3 ? 1 : -1, sy: 1 }, { part: [i % 4, BEARERS], size: 262 * k, fog: fog(z), alpha: soft(z, 11.6, 0.95) }); if (z < 3.4 && z > 1.1) { touchable('bearers', q.x, q.y - 130 * k, 50 * k); if (i % 4 === 1) touchable('yoke', q.x - 50 * k, q.y - 170 * k, 26 * k); } });
   }
   row.draw(); rain(p, time, 0.55 * (1 - clear)); for (let i = 0; i < 30; i++) { const u = (hash(i, 15) + time * 0.06) % 1; p.glow(195 + (hash(i, 16) - 0.5) * p.wide * 2, 640 - u * 330, 2.6, '#ffe2a0', clear * 0.7 * Math.sin(u * 3.14)); }
+  // One of them dips a pot, and the visitor is in it: the world is a round mouth, and she rocks from shoulder to shoulder. Then she is let go again.
+  const pot = ease(1012.6, 1014.4, s) * (1 - ease(1018.4, 1020.4, s)); if (pot <= 0) return;
+  p.camera = { x: 0, y: 0, size: 1 };
+  const step = time * 3.3, x = 195 + Math.sin(step * 0.5) * 16 * pot, y = 372 + Math.abs(Math.sin(step * 0.5)) * 9 * pot, size = mix(7, 1.2, pot);
+  p.cave(x, y, size, 0, rgb('#2a1208'), 1); p.glow(x, y, 300, '#c87838', 0.34 * pot, 1, undefined, 0);
+  const rim = (r: number) => Array.from({ length: 49 }, (_, i) => { const a = (i / 48) * 6.2832, d = 130 * size * r * (1 + 0.05 * Math.sin(a * 2 + 1)); return [x + Math.cos(a) * d, y + Math.sin(a) * d] as const; });
+  p.line(rim(1.03), 13, '#c98a44'); p.line(rim(1.0), 3, '#ffe2a4'); p.line(rim(1.085), 4, '#6c3c1c'); for (const [r, c] of [[1.24, 0.3], [1.5, 0.2], [1.85, 0.12]] as const) p.line(rim(r), 2.4, '#d89a58', c);
+  for (let i = 0; i < 3; i++) p.glow(x + (i - 1) * 110, y + 330 + Math.sin(time * 1.4 + i) * 8, 190, '#7cc4c8', 0.24 * pot, 0.22, undefined, 0);
 }
 
 /** She comes from behind the eye and parts in two: to the left, the east, and to the right, the south. Everything is given for each distance. */

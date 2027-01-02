@@ -41,7 +41,7 @@ body:not(.title) #hint { top: 12%; bottom: auto; text-shadow: 0 1px 10px #000; }
 #answer strong { font: 400 22px/1.25 Tiro, Georgia, serif; color: var(--gold); }
 #answer > span { line-height: 1.35; }
 #answer .kind { color: var(--conch); opacity: .85; font-size: 14px; }
-#answer:not([hidden]) ~ #said, .ended #answer { visibility: hidden; }
+#answer:not([hidden]) ~ #said, .ended #answer, .ended #said, .ended #tip, .ended #here { visibility: hidden; }
 /* The times of a place: a small moon for each. */
 #times { position: absolute; top: calc(var(--top) + 40px); left: 50%; transform: translateX(-50%); display: grid; justify-items: center; animation: come 1.2s; }
 #times div { display: flex; }
@@ -57,13 +57,14 @@ body:not(.title) #hint { top: 12%; bottom: auto; text-shadow: 0 1px 10px #000; }
 @media (max-width: 480px) { #times { width: 100%; padding: 0 5px; } #times div { max-width: 100%; } #times button { flex: 0 1 auto; min-width: 72px; padding: 6px 2px 2px; align-content: start; } #times small { white-space: normal; text-wrap: balance; } }
 #times { transition: opacity .5s; }
 body:not(.choose):not(.awake) #times, .called #times { opacity: 0; pointer-events: none; }
+body.closing #times { opacity: 0; visibility: hidden; pointer-events: none; transition: opacity 1.4s, visibility 0s 1.4s; }
 body:has(#times:not([hidden])) #tip, body:not(.title):has(#times:not([hidden])) #hint { top: calc(var(--top) + 138px); }
 #steps { top: var(--top); left: var(--left); min-height: 48px; padding: 0 8px; font-size: 15px; text-decoration: underline; text-underline-offset: 4px; }
 #hint svg { width: 20px; animation: down 2.4s infinite ease-in-out; }
 @keyframes come { from { opacity: 0; } }
 @keyframes down { from { transform: translateY(-9px); opacity: 0; } 40% { opacity: 1; } to { transform: translateY(10px); opacity: 0; } }
 
-/* The quiet things: only while touched, at the title and at the end. */
+/* The quiet things: only while touched, at the title and at the end. Her line alone is always there. */
 .quiet { position: absolute; opacity: 0; pointer-events: none; transition: opacity .6s; text-shadow: 0 1px 10px #000, 0 0 2px rgb(0 0 0 / .7); }
 .awake .quiet, .title .quiet, .ended .quiet, .named #here { opacity: 1; pointer-events: auto; transition-duration: .2s; }
 .title #here, .called #here { opacity: 0; pointer-events: none; }
@@ -75,16 +76,22 @@ body:has(#times:not([hidden])) #tip, body:not(.title):has(#times:not([hidden])) 
 .title #bell-word { display: inline; opacity: .85; }
 #here { left: 76px; right: 76px; bottom: var(--bottom); min-height: 48px; font-size: 21px; line-height: 1.2; text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 1px; text-underline-offset: 6px; }
 #whole { right: var(--right); top: 21%; bottom: 25%; width: 48px; touch-action: none; }
+/* Her line is always there. */
+#whole.quiet { opacity: .8; pointer-events: auto; }
+.awake #whole, .title #whole, .ended #whole { opacity: 1; }
 #whole svg { position: absolute; right: 12px; top: 16px; height: calc(100% - 32px); overflow: visible; }
 #whole .bed { stroke: rgb(26 16 36 / .5); stroke-width: 6; }
 #whole .me { fill: #fff8e6; stroke: none; }
 #whole .halo { fill: rgb(255 226 160 / .32); }
 
-#end { position: absolute; left: 24px; right: 60px; top: 17%; display: grid; justify-items: center; gap: 12px; text-align: center; animation: come 1.4s; pointer-events: none; }
-#end > * { pointer-events: auto; }
-#end p { margin: 0 0 4px; font-size: 27px; text-shadow: 0 1px 14px rgb(20 16 40 / .9); }
+/* The film so far is told: the picture goes on behind a thin dark, and the words stand in the middle. A pull still goes back. */
+#end { position: absolute; inset: 0; padding: calc(var(--top) + 52px) 60px calc(var(--bottom) + 52px); display: grid; justify-items: center; align-content: center; gap: 12px; text-align: center; background: rgb(6 10 20 / .58); animation: come 1.8s; pointer-events: none; }
+#end button { pointer-events: auto; }
+#end p { margin: 0; font-size: 29px; line-height: 1.25; text-wrap: balance; text-shadow: 0 1px 14px rgb(20 16 40 / .9); }
+#end .more { max-width: 22em; margin-bottom: 14px; font: 400 17px/1.45 Anek, system-ui, sans-serif; }
 .do { min-height: 48px; padding: 11px 22px; border-radius: 26px; background: var(--river); color: #fff; text-decoration: none; line-height: 1.35; max-width: 20em; }
-#end button { min-height: 48px; padding: 0 20px; border-radius: 24px; background: rgb(12 16 36 / .55); }
+#end button { min-height: 48px; min-width: 250px; padding: 0 20px; border-radius: 24px; background: rgb(12 16 36 / .6); box-shadow: 0 0 0 1px rgb(255 226 160 / .45); }
+#end #again { background: var(--river); }
 
 /* The second depth: a slip of paper. */
 #paper { position: absolute; z-index: 2; overflow-y: auto; overscroll-behavior: contain; }
@@ -165,7 +172,9 @@ body:has(#times:not([hidden])) #tip, body:not(.title):has(#times:not([hidden])) 
   #hint svg { height: 30px; }
   #said { bottom: calc(var(--bottom) + 46px); font-size: 22px; }
   #whole { top: 62px; bottom: 30px; }
-  #end { top: calc(var(--top) + 68px); gap: 7px; }
+  #end { padding-block: 8px; gap: 7px; grid-template-columns: auto auto; justify-content: center; column-gap: 14px; }
+  #end p { grid-column: 1 / -1; font-size: 25px; }
+  #end .more { max-width: none; }
 }
 @media (min-width: 1000px) and (min-height: 600px) {
   body { font-size: 18px; }

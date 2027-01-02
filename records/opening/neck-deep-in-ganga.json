@@ -1,25 +1,25 @@
 {
   "id": "neck-deep-in-ganga",
   "kind": "event",
-  "at": 1558.6,
-  "from": 1557,
+  "at": 1575.6,
+  "from": 1574,
   "said": [
-    1558.6,
-    1562.8
+    1575.6,
+    1579.8
   ],
   "name": {
     "en": "Neck-deep in Ganga",
     "bn": "গলা-জলে গান"
   },
   "line": {
-    "en": "Every day he stands in Ganga up to his neck, and sings to Kali.",
-    "bn": "রোজ গঙ্গায় গলা-জলে দাঁড়িয়ে মাকে গান শোনান রামপ্রসাদ।"
+    "en": "Every day he stands in Ganga to his neck, singing to Kali.",
+    "bn": "রোজ গঙ্গায় গলা-জলে দাঁড়িয়ে মাকে গান শোনান।"
   },
   "lines": [
     {
       "said": [
-        1564,
-        1567.6
+        1581,
+        1584.6
       ],
       "line": {
         "en": "Boats stop on the river to listen.",
@@ -28,32 +28,32 @@
     },
     {
       "said": [
-        1568.6,
-        1572.6
+        1585.6,
+        1589.6
       ],
       "line": {
-        "en": "They say even the prince of Bengal, Siraj, had his boat halted.",
+        "en": "Even Siraj, Bengal’s prince, had his boat halted, they say.",
         "bn": "শোনা যায়, নবাব সিরাজও বজরা থামিয়েছিলেন।"
       }
     },
     {
       "said": [
-        1575.2,
-        1579.4
+        1592.2,
+        1596.4
       ],
       "line": {
-        "en": "At home he mends his fence. His little daughter passes him the cord.",
-        "bn": "বাড়িতে বেড়া বাঁধছেন। ওপার থেকে দড়ি এগিয়ে দিচ্ছে ছোট মেয়ে।"
+        "en": "He mends his fence. His little daughter passes him the cord.",
+        "bn": "বেড়া বাঁধছেন। ওপার থেকে দড়ি এগিয়ে দিচ্ছে ছোট মেয়ে।"
       }
     },
     {
       "said": [
-        1582.8,
-        1587.2
+        1599.8,
+        1604.2
       ],
       "line": {
-        "en": "Then his daughter comes: “Father, who helped you? I was not here.”",
-        "bn": "একটু পরে মেয়ে এসে বলে, “বাবা, কে বেঁধে দিল? আমি তো ছিলাম না!”"
+        "en": "Then his daughter comes: “Who helped you? I was not here.”",
+        "bn": "একটু পরে মেয়ে এসে বলে, “কে বেঁধে দিল? আমি তো ছিলাম না!”"
       }
     }
   ],
