@@ -341,7 +341,7 @@ Bengal's third stretch: Chaitanya at Nabadwip. It is 271 seconds long; the film 
 
 - The two old lives of Chaitanya (Vrindavan Das and Krishnadas Kaviraj) and the gazetteer of 1910: on page images. The web pages: through a tool that summarises, as `docs/SOURCES.md` says for each.
 - That the pictures move, that no words lie over others in both languages and three sizes, and that everything can be reached by keyboard: by browser tests.
-- That no scene stands still like a slide: a browser test found six that moved too little, and they now glide, come closer and have light passing over them. At every second measured from 1,692 to 1,894, more than a tenth of the picture changes within a second.
+- That no scene stands still like a slide: a browser test found several that moved too little, and they now glide, come closer and have light passing over them. At every second measured from 1,692 to 1,894, more than a tenth of the picture changes within a second.
 - That nothing pops in: by measuring the picture in small steps from second 1,671 to 1,943, and by frames at 390x844, 360x800, 800x360, 1100x405 and 1440x900.
 - Loudness, by recording seconds 1,668 to 1,943 without a loudspeaker: the highest peak is 0.45 of 1.
 - Drawing calls: 55 to 421 in one picture on a phone at fifteen chosen seconds.
