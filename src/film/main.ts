@@ -15,7 +15,7 @@ import { LENGTH } from './length.ts';
 import { EDGE, fetchLater, shoot } from './shots.ts';
 import { near } from './needs.ts';
 import { Sound } from './sound.ts';
-import { learn, spoken } from './spoken.ts';
+import { hear, spoken } from './spoken.ts';
 import { backAt, type Place, placeAt, PLACES, timeAt } from './times.ts';
 import { things } from './things.ts';
 import { Touch } from './touch.ts';
@@ -139,8 +139,11 @@ function film(first: Painter, at: number, complete: boolean): void {
     if (trip) l.push(...near(trip.from, 2, 4));
     return l;
   };
+  /** The words that come over the pictures near here, and near the times that can be chosen. */
+  const hearNear = () => { for (const s of [reel.s, wanted || reel.s, ...(placeAt(reel.s)?.ages ?? []).map((x) => x.start)]) hear(s, hearNear); };
   const prepare = () => {
     clearTimeout(preparing);
+    hearNear();
     preparing = window.setTimeout(() => {
       if (asked === -1 || painter.ready(around(24, 46))) { prepare(); return; }
       painter.letGo(around(50, 90));
@@ -151,7 +154,7 @@ function film(first: Painter, at: number, complete: boolean): void {
   };
   /** The rest of the way comes when the beginning is painted. Whoever is already waiting for it goes on. */
   async function more(): Promise<void> {
-    try { await fetchLater(learn); } catch { preparing = window.setTimeout(() => void more(), 4000); return; }
+    try { await fetchLater(); } catch { preparing = window.setTimeout(() => void more(), 4000); return; }
     if (all) return;
     const waiting = reel.s >= EDGE;
     [all, reel.length] = [true, LENGTH];
@@ -387,5 +390,5 @@ else if (asked <= EDGE) film(painter, asked, false);
 else {
   // Whoever is sent straight to a later place waits for it at the first light.
   const first = painter;
-  fetchLater(learn).then(() => { film(first, asked, true); }, () => { film(first, asked, false); });
+  fetchLater().then(() => { film(first, asked, true); }, () => { film(first, asked, false); });
 }

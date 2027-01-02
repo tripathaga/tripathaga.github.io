@@ -9,7 +9,7 @@ import { wrap } from './plain.ts';
 import { clouds, road, starry } from './patna.ts';
 import { colours, horizon, level, Row, seen, soft, waves, type View } from './prayag.ts';
 import { KNEEL, play, thing, walks, type Pose } from './act.ts';
-import { role } from './cast.ts';
+import { role, stage } from './cast.ts';
 import { frame } from './fore.ts';
 import { touchable, type Moving } from './things.ts';
 
@@ -180,11 +180,16 @@ function sage(p: Painter, x: number, y: number, k: number, way: number, fog: Fog
 export function mistakes(p: Painter, m: Moving): void {
   const { s, time, look, answer } = m, go = ease(1056, 1071, s), v: View = { x: 195 - look * 60, level: 410, high: 320, aside: mix(40, -170, ease(1058, 1069, s)) + Math.sin(s * 0.4) * 16 }, haze = dry(p, m, v, 0, 130), row = new Row(p, v);
   const sx = mix(60, -560, go), sz = mix(1.75, 2.75, go), kz = mix(3, 9.5, ease(1053, 1066, s)), turn = (z: number) => sx * Math.min(1.3, Math.max(0, (z - 0.5) / (sz - 0.5))) ** 1.7, front = sz - mix(0.72, 0.36, go);
-  // He goes his own way, with his flower; behind his feet she turns; and the king, small, drives on alone.
-  p.near(...frame(s, [[1055, 195, 422, 1], [1058, 180, 480, 1.6], [1061, 160, 560, 1.4], [1064, 130, 540, 1.7], [1068, 195, 430, 1]])); p.lit = { x: v.x + 130, y: v.level - 40, colour: '#ffd890', much: 1 };
+  // Her king drives on, to the right. The sage comes across from there and passes close before her: she no longer sees the king, and when the way is free again she looks after the wrong man. Behind his feet she turns; and the king, small, drives on alone.
+  p.near(...frame(s, [[1055, 195, 422, 1], [1057, 215, 470, 1.36], [1060, 190, 500, 1.5], [1062.4, 190, 520, 1.3], [1064.6, 130, 540, 1.5], [1068, 195, 430, 1]])); p.lit = { x: v.x + 130, y: v.level - 40, colour: '#ffd890', much: 1 };
   comes(p, v, time, front, (z) => turn(z) - 200 - 30 * z, (z) => turn(z) + 200 + 30 * z); grove(p, row, v, 3.1, time, haze, 800);
+  // She stands in her own water and holds out her hand to the king, then to the one who goes before her eyes, and goes after him.
+  const shows = ease(1055.4, 1057, s) * (1 - ease(1066.4, 1068, s)), gz = front - 0.1, gx = turn(gz) * 0.9 + 20, SEES: Pose = { near: [50, -142], far: [18, -108], head: -0.04, lean: 0.04, open: 0.9, brow: 0.8 }, LOST: Pose = { near: [26, -128], far: [20, -108], head: 0.1, open: 0.9, brow: -1 }, AFTER: Pose = { near: [62, -140], far: [34, -120], lean: 0.16, head: -0.06, open: 1, brow: 0.8 };
+  // The tracks of his wheels lead away from her, to him.
+  for (const side of [-1, 1]) p.line(Array.from({ length: 14 }, (_, i) => { const u = i / 13, z = mix(front + 0.12, kz, u), q = seen(v, mix(gx + 90, 330, Math.min(1, u * 1.3)) + side * 60, z); return [q.x, q.y] as const; }), 2.6, '#6c3c30', 0.5);
+  stage(p, v, row, answer)('gangaSmiles', gx, gz, { k: 1.5, wet: 0.72, alpha: shows, bare: true, id: 'ganga', face: mix(1, -1, ease(1060.6, 1061.4, s)), light: { ...p.lit, colour: '#d8ffff' }, pose: play([[1057.4, SEES], [1058.8, SEES], [1059.6, LOST], [1061, LOST], [1062, AFTER]], s) });
   row.put(330, kz, 120, (q) => { const k = 1.9 * q.size; drives(p, q.x, q.y, k, time, [haze, Math.min(0.75, kz / 12)]); if (s < 1064) touchable('chariot', q.x, q.y - 80 * k, 60 * k + 10); });
-  row.put(sx, sz, 120, (q) => { const k = 1.95 * q.size, step = Math.abs(Math.sin(time * 2.6)) * 5, glad = answer('sage'); p.glow(q.x, q.y - 120 * k, 170 * k, '#fff0cc', 0.26 + glad * 0.5, 1, undefined, 0); p.glow(q.x, q.y + 2, 70 * k, '#4a2420', 0.4, 0.2, undefined, 0); void step; sage(p, q.x, q.y, k * 0.92, s * 42, [haze, 0.05]); touchable('sage', q.x, q.y - 130 * k, 60 * k); });
+  const cx = s < 1061 ? mix(620, sx, ease(1055.6, 1061, s)) : sx; row.put(cx, sz, 120, (q) => { const k = 1.95 * q.size, step = Math.abs(Math.sin(time * 2.6)) * 5, glad = answer('sage'); p.glow(q.x, q.y - 120 * k, 170 * k, '#fff0cc', 0.26 + glad * 0.5, 1, undefined, 0); p.glow(q.x, q.y + 2, 70 * k, '#4a2420', 0.4, 0.2, undefined, 0); void step; sage(p, q.x, q.y, k * 0.92, s * 42, [haze, 0.05]); touchable('sage', q.x, q.y - 130 * k, 60 * k); });
   row.draw(); for (let i = 0; i < 7; i++) bird(p, v.x + Math.cos(time * 0.24 + i) * (80 + i * 14), 190 + Math.sin(time * 0.4 + i * 2) * 40, 7, time * 5 + i, '#6a3a44', 0.8);
 }
 

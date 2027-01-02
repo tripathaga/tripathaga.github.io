@@ -119,6 +119,28 @@
         "en": "Ganga goes there too. It is not far now.",
         "bn": "গঙ্গাও যাচ্ছে সেখানেই। আর বেশি দূর নয়।"
       }
+    },
+    {
+      "id": "waits",
+      "name": {
+        "en": "Those who wait",
+        "bn": "যারা অপেক্ষায়"
+      },
+      "says": {
+        "en": "We drew them, so that somebody asks how deep it is.",
+        "bn": "এদের আমরা এঁকেছি, কত গভীর সে কথা কেউ তো জিজ্ঞেস করবে।"
+      }
+    },
+    {
+      "id": "line",
+      "name": {
+        "en": "The measuring line",
+        "bn": "মাপার দড়ি"
+      },
+      "says": {
+        "en": "We drew it. In the story the doll just goes to measure.",
+        "bn": "দড়িটা আমাদের আঁকা। গল্পে পুতুল শুধু মাপতে যায়।"
+      }
     }
   ],
   "story": {
@@ -183,8 +205,8 @@
     "bn": "স্টিমারটা কেমন ছিল, আর গল্পটা সেদিনও বলেছিলেন কি না।"
   },
   "ours": {
-    "en": "The steamer and the doll are drawn by us. On the day itself he sat in the cabin, not on the open deck. How everybody here stands, moves and looks is ours too.",
-    "bn": "স্টিমার আর পুতুল আমাদের আঁকা। সেদিন তিনি বসেছিলেন কেবিনে, খোলা ডেকে নয়। কে কীভাবে দাঁড়ান, নড়েন, তাকান, তা-ও আমাদের।"
+    "en": "The steamer and the doll are drawn by us. On the day itself he sat in the cabin, not on the open deck. How everybody here stands, moves and looks is ours too. So are the knotted line, the doll on his hand, and the two dolls who wait on the shore.",
+    "bn": "স্টিমার আর পুতুল আমাদের আঁকা। সেদিন তিনি বসেছিলেন কেবিনে, খোলা ডেকে নয়। কে কীভাবে দাঁড়ান, নড়েন, তাকান, তা-ও আমাদের। গিঁট দেওয়া দড়ি, তাঁর হাতের পুতুল, আর তীরে অপেক্ষায় থাকা দুটো পুতুলও আমাদের।"
   },
   "media": []
 }

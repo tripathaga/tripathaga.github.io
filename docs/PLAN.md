@@ -450,6 +450,20 @@ Weakest in this test: the quarrel of the three goddesses, where one sees that th
 
 **What got heavier:** the whole download is 586 KB of the 600 KB allowed on the Bengali side. The next stretch needs more room, or cards that load by part.
 
+### C4 record
+
+On the owner's word of 2027-01-02, two things that the critique pass had left open.
+
+**Words that load in parts.** The further lines over the pictures, and what can be touched, came all at once and in both languages. Now they come in parts of twelve moments, only in the visitor's own language, when the film is within about two and a half minutes of them (`hear` in `src/film/spoken.ts`). What fails is asked for again. The cards themselves were already fetched one by one, on a tap. Everything before any tap, on the Bengali side: 586 KB before, 533 KB after, of the 600 allowed.
+
+**Three scenes that could not be read without words.**
+
+- The quarrel: Sarasvati holds a garland out to Vishnu. He turns his back on her to the smile of Ganga, and her flowers fall. So one sees why she is angry.
+- The salt doll: it carries a knotted line to measure with. It melts, the line drifts empty, and two dolls wait on the shore for an answer. Ramakrishna holds the doll on his hand before the story opens.
+- The sage Padma: Ganga stands in her own water and reaches for the king. The sage walks across before her eyes, and she goes after him, while the wheel tracks lead the other way.
+
+What we added is on the cards, under what is ours.
+
 ### F11 record
 
 Bengal's fourth stretch: Dakshineswar. It is 304 seconds long and stands before Durga Puja, in the order of the river; the film is now 2,247 seconds, a little over 37 minutes, with 99 moments. It starts today, goes back to three old times, and comes back to today. Times there: Rani Rashmoni (77 seconds), Ramakrishna (92 seconds), Sarada Devi and what came after him (90 seconds), and today. The scenes were chosen by us.

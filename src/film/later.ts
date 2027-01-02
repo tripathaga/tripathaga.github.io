@@ -13,7 +13,6 @@ import { PARTING, PARTING_EVEN, PARTING_LARGER } from './plates8.ts';
  * The film from King Shantanu on: a file of its own, which comes once the beginning stands painted.
  * So the first picture does not wait for what is seen ten minutes later, however long the film grows.
  */
-export { words } from 'virtual:later';
 export { cast } from './cast.ts';
 export { shantanu } from './shantanu.ts';
 export { hastina } from './hastina.ts';

@@ -84,8 +84,8 @@ type Later = typeof import('./later.ts');
 let later: Later | null = null;
 /** Until the later stretches have come, the film goes only this far: just before King Shantanu stands at the river. */
 export const EDGE = 238.5;
-export async function fetchLater(learn?: (words: Later['words']) => void): Promise<void> { const first = !later; later = await import('./later.ts'); add(later); if (first) learn?.(later.words); }
-const then = (name: Exclude<keyof Later, 'plates' | 'even' | 'larger' | 'words' | 'cast'>) => (p: Painter, m: Moving): void => { later?.[name](p, m); };
+export async function fetchLater(): Promise<void> { later = await import('./later.ts'); add(later); }
+const then = (name: Exclude<keyof Later, 'plates' | 'even' | 'larger' | 'cast'>) => (p: Painter, m: Moving): void => { later?.[name](p, m); };
 
 /** One scene of the way: up to which second it goes, and how it becomes the next, from `over` seconds before that to as many after. Where nothing else is said the way leads through her: she rises over the eye, and when she falls again the next place stands there. That is only for where her water is the story. `via` is how one story ends and the next begins: the first draws back to a spot on the bank, the visitor is on her again and goes on, and the next opens from another spot. It names the picture of her, its second, and the two spots. */
 interface Shot { to: number; over?: number; draw: (p: Painter, m: Moving) => void; how?: Becomes; via?: readonly [(p: Painter, m: Moving) => void, number, readonly [number, number], readonly [number, number]] }
