@@ -408,6 +408,46 @@ A critic looked at the whole film on the owner's word (2027-01-02), and the owne
 - A link to the site shows a picture and a description that is no longer out of date.
 - The film remembers, on the device alone, where the visitor stopped, and offers it at the title.
 
+**Step 2, figures that can bend.** People are now built from limbs (`src/film/act.ts`) and can bow, kneel, carry, fall and turn. They took the place of the older drawings that could only lean (`who()` and `sits()`): the work order asked not to build a second tool beside those, so they were replaced and not doubled. Harishchandra's story was made again from beginning to end as the bar for the others.
+
+**Step 3, memory.** Only the drawings near the visitor's place are painted, and the others are let go (`src/film/needs.ts`). 158 drawings that nobody is shown any more were deleted. All drawings together took 408 MB in our measurement before; afterwards it was at most 74 MB at a time, measured before the last stories were made again.
+
+**Steps 4 and 5, Bengal, Haridwar to Patna, the Padma.** Every old story was framed and acted anew: wide, close, and from an unusual side, with something near and dark at the lower edge. The clay Shiva under Kali is shaded the way the painters of Kalighat did it (see `docs/SOURCES.md`); the Mountain, the lion and the buffalo were drawn again. Kali's own form stayed. What people do in the pictures beyond their source is written on each card under what is ours, in both languages.
+
+**Step 6, the whole film once more.** It was watched in frames five seconds apart, and mended where it fell short: dark cracks in the falling city of Hastinapura, near trees and a pillar that were too thin to be read, Sarada Devi cut off by the edge, a ring that closed round Kali, and silences that no longer lay on their gestures.
+
+The share of the lower third with something in it, by our own measure, before this pass and after: opening 20% and 20%, from there to Bengal 8% and 11%, Bengal 4% and 13%. Pictures whose lower third is nearly empty: 67 of 214 before, 15 after.
+
+**With the words hidden.** We looked at each old story in frames without its lines and asked who suffers, who gives and who leaves. This is our own judgement, made by those who drew it, and no stranger has been asked.
+
+| Story | What can be seen without words |
+|---|---|
+| Shantanu | He reaches after her, turns away in grief, kneels in her water; the son is given back and holds him |
+| Harsha | He gives away everything to the crown, and stands in an old cloth from his sister |
+| Harishchandra | Crown laid down, family torn apart, the staff that falls, the father over the child |
+| Kabir | Laughed at, lies on the dark steps, is stepped on, lifted and held |
+| The poet of Ganga Lahari | Doors shut before the two, they sit alone, the water climbs to them |
+| The Buddha, Ashoka | One crosses and leaves; the other covers his eyes before the dead, and lets his daughter and the tree go |
+| Padma the sage | The river follows the wrong man; Bhagiratha looks round, runs, kneels and calls |
+| The village | A roof is taken down and carried off while the bank falls |
+| Chaitanya | The blow and the forgiving, the mother he leaves, the barber who weeps, the last meeting |
+| Kali, Ramprasad | The dance that stops with her tongue out; the song in the water, and the end in it |
+| Behula | She stays with the dead on the raft, begs on her knees, dances, and brings them home |
+| Rashmoni, Ramakrishna, Sarada | The chain, the dream, the refusal; the back that takes another's blow; the lamp on the steps |
+| Mena and Uma, Suratha | The girls leave home; two ruined men hold each other and are answered |
+
+Weakest in this test: the quarrel of the three goddesses, where one sees that they quarrel but not why; Keshab's steamer and the salt doll, which live from what is said; and the wrong man, since the sage looks like no villain.
+
+**Left as it was, on purpose:** the opening (but for her theme), every line, source, time and way between scenes, the boats with opium, the city of tents, the night of lamps, the fires of Manikarnika, the sea of light.
+
+**Not done:** the seconds inside the scenes still count from the beginning of the film, not from their own moment. Changing some thousands of numbers would bring the visitor nothing and could break much. Scroll paintings and temple terracottas of Bengal were not studied.
+
+**Verified, and how:** types, lint, 156 unit and record tests, and the browser tests of the built site on three screen sizes (91 passed, among them that the picture moves at every moment, that no words lie over others, and that only near drawings are kept). Jumps between pictures were searched for in steps of a tenth of a second from second 150 to the end; one was found, land that appeared at once under the three falling goddesses, and mended. Drawing calls: mostly under 400 in a picture on a phone, at most 856 in the sampled seconds, where the city of tents opens into the bath.
+
+**Not verified:** how smooth it is on the Galaxy F16; how the recordings and the new music sound, since nobody has listened to them; the new Bengali on the cards, read by no one but its writer; the test with the words hidden, by a real stranger.
+
+**What got heavier:** the whole download is 586 KB of the 600 KB allowed on the Bengali side. The next stretch needs more room, or cards that load by part.
+
 ### F11 record
 
 Bengal's fourth stretch: Dakshineswar. It is 304 seconds long and stands before Durga Puja, in the order of the river; the film is now 2,247 seconds, a little over 37 minutes, with 99 moments. It starts today, goes back to three old times, and comes back to today. Times there: Rani Rashmoni (77 seconds), Ramakrishna (92 seconds), Sarada Devi and what came after him (90 seconds), and today. The scenes were chosen by us.

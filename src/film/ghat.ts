@@ -6,6 +6,8 @@ import { ARCHES, FLAGS, FOLK, STEPS, TREE_X } from './plates2.ts';
 import { bird, crossing } from './jahnu.ts';
 import { flag } from './ride.ts';
 import { HARIDWAR, type Place } from './times.ts';
+import { actor, KNEEL, play, PRAY, SIT, walks, type Look, type Pose } from './act.ts';
+import { edge, frame } from './fore.ts';
 import { things, touchable, type Moving } from './things.ts';
 
 /** Haridwar. One place, and four times of it. `s` is the second of the whole film. */
@@ -37,7 +39,11 @@ export function ghat(p: Painter, m: Moving): void { turning(p, m, HARIDWAR, (whi
 function show(p: Painter, m: Moving, which: number): void {
   p.sky(SKIES[which]!, [0.17, 0.34, 0.5]);
   const g: At = { x: -m.look * 28, y: Math.sin(m.time * 0.9) * 1.6, sx: 1, sy: 1 };
-  if (which === 0) { water(p, 0); morning(p, m, g, 1, rgb('#f6dcae')); } else if (which === 1) noon(p, m, g); else if (which === 2) evening(p, m, g); else all(p, m, g);
+  if (which === 0) {
+    // The tree by the water; the two under it; his face while he asks.
+    if (m.s > 157 && m.s < 170.4) p.near(...frame(m.s, [[157, 195, 422, 1], [160.6, 165, 505, 1.5], [163.4, 190, 505, 2], [166.6, 188, 505, 1.9], [169.8, 195, 422, 1]]));
+    water(p, 0); morning(p, m, g, 1, rgb('#f6dcae')); if (m.s > 156) edge(p, 'reeds', { side: -1, size: 0.9, time: m.time, aside: -m.look * 110 - 260 * (1 - ease(157, 159, m.s)) - 260 * ease(168.4, 170, m.s), colour: '#3a3420', lit: { x: 260, y: 300, colour: '#ffe8b0' } });
+  } else if (which === 1) noon(p, m, g); else if (which === 2) evening(p, m, g); else all(p, m, g);
   ripples(p, m, which);
 }
 
@@ -69,6 +75,19 @@ const below = (p: Painter, x: number, y: number, size: number, colour: string, a
   for (let k = 0; k < 4; k++) p.glow(x + Math.sin(time * 2.2 + k * 1.7 + x) * (2 + k * 2), y + k * size * 0.9, size * (1 - k * 0.12), colour, alpha * (1 - k * 0.22), 0.36, undefined, 0);
 };
 
+const VIDURA: Look = { dress: 'dhoti', cloth: '#a89878', hem: '#e0cca0', over: '#8c7c5c', top: 'band', style: 'long', beard: 'short', grey: true, hair: '#b8b0ac', skin: '#4a2a1a' }, MAITREYA: Look = { dress: 'dhoti', cloth: '#b85c20', hem: '#f0b868', over: '#c87830', top: 'band', style: 'knot', beard: 'long', grey: true, hair: '#d8d0c8', skin: '#5a3420' }, MORNING = { x: 300, y: 340, colour: '#ffe8b0', much: 1 };
+interface Seen { alpha: number; fog: Fog }
+/** The sage under his tree listens, and then lifts one hand. */
+function sits(p: Painter, at: At, time: number, s: number, teach: number, on: Seen): void {
+  const HEARS: Pose = { ...SIT, near: [34, -28], far: [24, -40], head: 0.2 }, TELLS: Pose = { ...SIT, near: [48, -84 - 6 * teach], far: [24, -40], head: 0.04, open: 0.7 };
+  actor(p, { ...at, sx: -at.sx }, MAITREYA, play([[161, { ...HEARS, head: 0.06 }], [163, HEARS], [167.4, HEARS], [168.6, TELLS]], s), MORNING, { time, alpha: on.alpha, fog: on.fog });
+}
+/** Vidura has lost everybody he could not stop. He comes along the bank, goes down on his knees, and asks. */
+function asks(p: Painter, at: At, way: number, time: number, s: number, more: number, on: Seen): void {
+  const TIRED: Pose = { near: [26, -110], far: [18, -94], head: 0.3, curl: 0.2, lean: 0.06 }, GREETS: Pose = { ...KNEEL, near: [28, -96], far: [30, -96], head: 0.44, curl: 0.3, lean: 0.14, open: 0.1 }, ASKS: Pose = { ...KNEEL, near: [56, -104 - 6 * more], far: [24, -66], lean: 0.1, head: -0.1, open: 1, brow: -1 };
+  actor(p, at, VIDURA, s < 160.3 ? walks(way / 0.8, 0.7, TIRED) : play([[160.3, TIRED], [160.9, PRAY], [161.8, GREETS], [162.8, GREETS], [164, ASKS], [168, ASKS], [169, { ...KNEEL, near: [24, -66], head: 0.06 }]], s), MORNING, { time, alpha: on.alpha, fog: on.fog });
+}
+
 /** Vidura asks Maitreya. The same drawing stands small on the horizon while the river still brings the visitor here. */
 export function morning(p: Painter, { s, time, look, answer }: Moving, g: At, alpha: number, haze: Rgb): void {
   const here = Math.min(1, g.sx), much: Fog = [haze, 0.6 * (1 - here)], on = { alpha, fog: much }, full = here > 0.96;
@@ -87,10 +106,10 @@ export function morning(p: Painter, { s, time, look, answer }: Moving, g: At, al
   const shy = answer('deer');
   for (let i = 0; i < 3; i++) { const x = 40 + i * 42 + Math.sin(time * 0.16 + i * 2) * 14 - shy * (40 + i * 20), hop = shy * Math.abs(Math.sin(time * 9 + i)) * 16; p.plate('deer', at(x, 492 + i * 13 - hop, 0.62 + i * 0.1, (i === 1 ? -1 : 1) * (0.62 + i * 0.1)), on); }
   if (full) touchable('deer', g.x + 76, 480, 46);
-  const come = ease(157, 161.5, s), vx = mix(70, 152, come);
-  p.plate('maitreya', at(232, 566, 0.98 * (1 + 0.006 * Math.sin(time * 1.4))), on);
-  p.plate('vidura', at(vx, 578 - Math.abs(Math.sin(time * 5)) * 3 * (come < 1 && come > 0 ? 1 : 0) + ask * 5, 1.16 * (1 - ask * 0.05), 1.16), on);
-  p.glow(g.x + 232 * g.sx, g.y + 480 * g.sy, (90 + 70 * teach) * g.sx, '#fff0b4', (0.34 + 0.4 * teach) * alpha);
+  const vx = mix(-30, 140, Math.min(1, Math.max(0, (s - 153) / 7.4)));
+  sits(p, at(238, 566, 0.8), time, s, teach, on);
+  asks(p, at(vx, 574, 0.8), vx, time, s, ask, on);
+  p.glow(g.x + 232 * g.sx, g.y + 480 * g.sy, (90 + 70 * teach) * g.sx, '#fff0b4', (0.16 + 0.4 * teach) * alpha);
   // Leaves come down.
   for (let i = 0; i < 9 + teach * 14; i++) { const v = (hash(i, 31) + time * (0.06 + hash(i, 32) * 0.05)) % 1; p.glow(g.x + (TREE_X - 150 + hash(i, 33) * 300 + Math.sin(time + i * 2) * 20) * g.sx, g.y + (330 + v * 240) * g.sy, 3.6 * g.sx, i % 2 ? '#d9c95a' : '#8fae4e', Math.sin(v * 3.14) * 0.9 * alpha); }
   if (full) { touchable('vidura', g.x + vx, 515, 44); touchable('maitreya', g.x + 236, 515, 52); for (let i = 0; i < 3; i++) bird(p, 90 + Math.cos(time * 0.35 + i * 1.4) * (80 + i * 30) - look * 20, 200 + i * 20 + Math.sin(time * 0.4 + i) * 16, 8 + i, time * 4.4 + i * 2, '#5a5a4a'); }
@@ -210,8 +229,7 @@ function all(p: Painter, m: Moving, g: At): void {
   for (const q of now) if (q.i === 0 || q.i === 5) p.glow(g.x + q.x + (q.flip ? -1 : 1) * 9, g.y + STEPS.top + (q.row + 0.55) * STEPS.each - 54 - q.row * 5, 8, '#cfeaff', 0.8);
   // Vidura still asks, and Maitreya still answers.
   p.glow(g.x + 310, 520, 84, '#ffe2a0', 0.5 * on);
-  p.plate('maitreya', within(g, { x: 312, y: 590, sx: 0.86, sy: 0.86 }), { fog: [rgb('#e0a860'), 0.12] });
-  p.plate('vidura', within(g, { x: 262, y: 594, sx: 0.96, sy: 0.96 }), { fog: [rgb('#e0a860'), 0.12] });
+  sits(p, within(g, { x: 326, y: 590, sx: 0.7, sy: 0.7 }), time, 200, 0, { alpha: 1, fog: [rgb('#e0a860'), 0.12] }); asks(p, within(g, { x: 248, y: 594, sx: 0.7, sy: 0.7 }), 0, time, 165, 0, { alpha: 1, fog: [rgb('#e0a860'), 0.12] });
   water(p, 3);
   const at = row(p.wide, 112).map((x) => x - 92).filter((x) => x < FREE - 40 || x > 380);
   for (const x of at) below(p, g.x + x + 12, 622, 36, '#ff9a48', 0.5, time);

@@ -22,7 +22,7 @@ export const around = (px: number, py: number, scale: number, dx = 0, dy = 0): A
 export const within = (outer: At, inner: At): At => ({ x: outer.x + inner.x * outer.sx, y: outer.y + inner.y * outer.sy, sx: inner.sx * outer.sx, sy: inner.sy * outer.sy });
 
 export interface Mesh { buffer: WebGLBuffer; count: number; strip: boolean }
-export interface Picture { texture: WebGLTexture; x: number; y: number; w: number; h: number }
+export interface Picture { texture: WebGLTexture; x: number; y: number; w: number; h: number; /** How many bytes it takes. */ room: number }
 
 const HEAD = `precision highp float;
 uniform vec4 uAt; uniform vec3 uView; // half the width, half the height, pixels for each unit

@@ -1,4 +1,5 @@
 import { clamp, mix } from './numbers.ts';
+import type { Acted } from './cast.ts';
 import { MORE, MORE_EVEN, MORE_LARGER, MORE_SCENERY } from './plates2.ts';
 import { LATER, LATER_EVEN, LATER_LARGER, LATER_SCENERY } from './plates3.ts';
 import type * as Later from './later.ts';
@@ -131,21 +132,6 @@ function moon(b: Brush): void {
     g.beginPath(); g.arc(Math.cos(a) * r, Math.sin(a) * r, 1.5 + hash(i, 3) * 8, 2.4, 5.4); g.stroke();
   }
   g.restore();
-}
-
-function seven(b: Brush): void {
-  const { g } = b, s = SEVEN;
-  g.strokeStyle = '#bcd2f4'; g.globalAlpha = 0.45; g.lineWidth = 0.9;
-  g.beginPath();
-  for (const [k, i] of [0, 1, 2, 3, 0].entries()) if (k) g.lineTo(...(s[i] as [number, number])); else g.moveTo(...(s[i] as [number, number]));
-  g.moveTo(...(s[3] as [number, number]));
-  for (const i of [4, 5, 6]) g.lineTo(...(s[i] as [number, number]));
-  g.stroke();
-  g.setLineDash([1.5, 6]);
-  g.beginPath(); g.moveTo(...(s[0] as [number, number])); g.lineTo(226, 46); g.stroke();
-  g.setLineDash([]);
-  for (const [x, y] of s) for (let k = 0; k < 2; k++) { g.globalAlpha = 0.28 / (k + 1); g.beginPath(); g.arc(x, y, 12 + k * 6, 0, 7); g.stroke(); }
-  for (const a of [0, Math.PI / 2]) { g.globalAlpha = 1; b.line([[226 - Math.cos(a) * 26, 46 - Math.sin(a) * 26], [226 + Math.cos(a) * 26, 46 + Math.sin(a) * 26]], '#fff4d6', 0.9, 0.8); }
 }
 
 /** A dry land, and a river bed with no river. */
@@ -319,7 +305,6 @@ const FIRST = {
   shell: { box: () => [-425, 380, 1240, 580], paint: shell },
   crack: { box: () => [-60, 380, 420, 190], paint: crack },
   moon: { box: () => [-140, -140, 280, 280], paint: moon },
-  seven: { box: () => [60, 10, 300, 380], paint: seven },
   land: { box: (w) => [195 - w * 1.05, 330, w * 2.1, 590], paint: land },
   outside: { box: (w) => [195 - w * 1.1, 200, w * 2.2, 460], paint: outside },
   far: { box: (w) => [195 - w * 1.1, 150, w * 2.2, 420], paint: far },
@@ -335,7 +320,7 @@ const FIRST = {
   ...LATER,
 } as const satisfies Record<string, Plate>;
 type Later = typeof Later;
-export type PlateName = keyof typeof FIRST | keyof Later['plates'];
+export type PlateName = keyof typeof FIRST | keyof Later['plates'] | Acted;
 /** Those of the later stretches are added when their file has come. */
 export const PLATES: Partial<Record<PlateName, Plate>> = { ...FIRST };
 export function add(later: Later): void { Object.assign(PLATES, later.plates); Object.assign(EVEN, later.even); Object.assign(LARGER, later.larger); }

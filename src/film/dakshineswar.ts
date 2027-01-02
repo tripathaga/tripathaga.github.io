@@ -11,6 +11,7 @@ import { colours, horizon, level, Row, waves, type View } from './prayag.ts';
 import { fade, foot } from './puja-then.ts';
 import { flame } from './kali-then.ts';
 import { groves } from './nadia-then.ts';
+import { edge } from './fore.ts';
 import { touchable, type Moving } from './things.ts';
 
 /** Dakshineswar as it is seen from the river, in the morning and on the first evening of the year, and the way over to Belur. `s` is the second of the whole film. */
@@ -43,11 +44,11 @@ const ferry = (p: Painter, row: Row, x: number, z: number, k0: number, time: num
 
 /** This morning. She carries the visitor along the temple’s bank, until its steps lie right ahead. */
 export function arrives(p: Painter, m: Moving): void {
-  const { s, time, answer } = m, near = ease(2041, 2058, s), f = front(p, m, { sky: DAWN, haze: rgb('#f8ead0'), night: 0, aside: mix(-900, 24, ease(2037, 2055, s)) + Math.sin(s * 0.4) * 16, cam: [195, mix(470, 480, near), mix(1.02, 1.24, near)] }), { v, row } = f, rise = ease(2041, 2052, s);
+  const { s, time, answer } = m, near = ease(2041, 2058, s), f = front(p, m, { sky: DAWN, haze: rgb('#f8ead0'), night: 0, aside: mix(-900, 24, ease(2037, 2055, s)) + Math.sin(s * 0.4) * 16, cam: [195, mix(470, 450, near), mix(1.02, 1.44, near)] }), { v, row } = f, rise = ease(2041, 2052, s);
   p.glow(v.x + 120, 330 - 60 * rise, 280, '#fff0c0', 0.36, 0.8, undefined, 0); road(p, v.x + 120, v.level + 112, 200, time, '#fff8dc', 0.4, 30);
   house(p, m, f); atSteps(p, f, 0, 9, time); ferry(p, row, mix(-760, 560, ease(2042, 2061, s)), 1.72, 0.9, time);
   for (let i = 0; i < 3; i++) row.put([-620, 420, 900][i]! - (s - 2041) * (10 + i * 5), 2 - i * 0.16, 150, (q) => { const k = 0.9 * q.size; p.plate('nouka', { x: q.x, y: q.y + (Math.sin(time * 1.4 + i) * 4 + answer('boats') * Math.sin(time * 6) * 6) * k, sx: (i % 2 ? -1 : 1) * k, sy: k }, { fog: f.fog(2) }); touchable('boats', q.x, q.y - 40 * k, 50 * k); });
-  row.draw(); for (let i = 0; i < 9; i++) { const u = time * 0.2 + hash(i, 9) * 6; bird(p, 195 + Math.sin(u) * (60 + hash(i, 10) * p.wide * 0.8), 240 + hash(i, 11) * 110 + Math.cos(u * 1.3) * 24, 6 + hash(i, 12) * 6, time * 5 + i * 1.7, '#fdfdf6', 0.9); } foot(p, '#1c3c38', 680, 0.5);
+  row.draw(); for (let i = 0; i < 9; i++) { const u = time * 0.2 + hash(i, 9) * 6; bird(p, 195 + Math.sin(u) * (60 + hash(i, 10) * p.wide * 0.8), 240 + hash(i, 11) * 110 + Math.cos(u * 1.3) * 24, 6 + hash(i, 12) * 6, time * 5 + i * 1.7, '#fdfdf6', 0.9); } foot(p, '#1c3c38', 680, 0.5); edge(p, 'reeds', { side: 1, size: 1, time, aside: -m.look * 110 + 240 * ease(2044, 2052, s), colour: '#16281f' }); edge(p, 'prow', { side: -1, size: 1, time, aside: -m.look * 110 - 260 * (1 - ease(2046, 2054, s)), colour: '#2c1c18' });
 }
 
 /** The first evening of the year. The steps and the bank are full, and the lamps are lit. */
@@ -58,7 +59,7 @@ export function vesper(p: Painter, m: Moving): void {
   const many = Math.ceil((p.wide * 2 * 2.6 + 300) / 46); for (let i = 0; i < many * 3; i++) { const lane = i % 3, span = many * 46, x = wrap(Math.floor(i / 3) * 46 + hash(i, 1) * 30 + (s - 2320) * (18 - lane * 14), span) - span / 2; row.put(x, bank - 0.02 + lane * 0.05 - (Math.abs(x) < 150 ? 0.1 : 0), 60, (q) => { p.plate('today', { x: q.x, y: q.y - Math.abs(Math.sin(s * 3 + i)) * 3 * q.size, sx: i % 2 ? 1 : -1, sy: 1 }, { part: [[1, 2, 3, 4, 6, 7][(i * 5 + lane) % 6]!, 8], size: 172 * q.size, fog: [blend(rgb(['#d8785c', '#7c6c94', '#d8a060', '#a8485c'][(i * 3 + lane) % 4]!), rgb('#3c2c54'), 0.5 * late), 0.64] }); if (i % 23 === 0) touchable('crowd', q.x, q.y - 60 * q.size, 50); if (i % 5 === 0) p.glow(q.x + 10 * q.size, q.y - 90 * q.size, 12, '#ffd890', lit, 1); }); }
   for (let i = 0; i < 26; i++) { const u = wrap(hash(i, 21) * 900 + time * (8 + hash(i, 22) * 8), 900) - 450; row.put(u * (p.wide / 195), 1.2 + hash(i, 23) * 1.2, 30, (q) => { flame(p, q.x, q.y, 11 * q.size, time + i, lit); p.glow(q.x, q.y + 12 * q.size, 50 * q.size, '#ffb050', 0.34 * lit, 0.5, undefined, 0); if (i % 9 === 0) touchable('lamps', q.x, q.y, 34); }); }
   ferry(p, row, mix(300, -760, ease(2322, 2338, s)), 1.66, 0.84, time, { flip: true, lit, fog: [rgb('#4c3458'), 0.3 * late] });
-  row.draw(); p.glow(195, 430, 420, '#ffb060', 0.12 * lit + answer('lamps') * 0.1, 0.5, undefined, 0); foot(p, '#141434', 680, 0.55);
+  row.draw(); p.glow(195, 430, 420, '#ffb060', 0.12 * lit + answer('lamps') * 0.1, 0.5, undefined, 0); foot(p, '#141434', 680, 0.55); edge(p, 'prow', { side: 1, size: 1, time, aside: -m.look * 110, colour: '#1c1428' });
 }
 
 /** Over the river to Belur, where the evening’s song has begun. */
@@ -70,5 +71,5 @@ export function across(p: Painter, m: Moving): void {
   // Monks on the steps swing lamps before the river.
   for (let i = 0; i < 9; i++) row.put((i - 4) * 92, bank + 0.02, 80, (q) => { const k = 0.72 * q.size, a = time * 1.6 + i; p.plate('train', { x: q.x, y: q.y, sx: i % 2 ? 1 : -1, sy: 1 }, { part: [i % TRAIN, TRAIN], size: 236 * k, fog: [rgb('#6c3c3c'), 0.2] }); flame(p, q.x + Math.cos(a) * 30 * k, q.y - (190 - Math.sin(a) * 22) * k, 17 * k, time + i, 1); if (i === 4) touchable('arati', q.x, q.y - 130 * k, 60 * k + 20); });
   ferry(p, row, mix(-340, 150, ease(2332, 2347, s)), mix(1.5, 2, come), 0.8, time, { lit: 1, fog: [rgb('#3c2c50'), 0.3] }); for (let i = 0; i < 20; i++) { const u = wrap(hash(i, 21) * 900 + time * 10, 900) - 450; row.put(u * (p.wide / 195), 1.1 + hash(i, 23) * 1.4, 30, (q) => { flame(p, q.x, q.y, 10 * q.size, time + i, 0.9); p.glow(q.x, q.y + 12 * q.size, 50 * q.size, '#ffb050', 0.3, 0.5, undefined, 0); }); }
-  groves(p, row, bank + 2.4, 2600, 620, time, [rgb('#40345c'), 0.6]); row.draw(); foot(p, '#121230', 680, 0.55);
+  groves(p, row, bank + 2.4, 2600, 620, time, [rgb('#40345c'), 0.6]); row.draw(); foot(p, '#121230', 680, 0.55); edge(p, 'reeds', { side: -1, size: 1, time, aside: -m.look * 110, colour: '#10142a' });
 }

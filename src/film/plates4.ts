@@ -1,6 +1,6 @@
 import { mix } from './numbers.ts';
 import { dice, person, through, type Brush } from './brush.ts';
-import { crown, curve, figure, oval, soft } from './plates3.ts';
+import { curve, figure, oval, soft } from './plates3.ts';
 import type { Plate } from './plates.ts';
 
 /** The still drawings of Prayag. */
@@ -91,34 +91,6 @@ function swan(b: Brush): void {
   b.shape([[-2.4, -54], [2.4, -54], [0, -63]], '#f0924a');
   for (const k of [-6, 0, 6]) curve(b, '#9fb0c8', 1, 0.7, [k, -12], [k * 1.2, 4], [k * 0.8, 20]);
 }
-
-/** King Harsha. First with all that he has on him, then in an old cloth, with his hands together. */
-const harsha = (plain: boolean) => (b: Brush): void => {
-  const gold = '#ffd27a', dark = plain ? '#3a2018' : '#4a1a2c';
-  figure(b, dark, '#ffe6b0', (c) => {
-    soft(b, c, [-20, -116], [-32, -76, -34, -40, -31, -10], [-22, -3, -10, -5, -4, -10], [0, -40, 2, -50, 4, -10], [12, -3, 26, -3, 32, -10], [34, -46, 30, -82, 20, -116]);
-    oval(b, -17, -3, 12, 4, c); oval(b, 18, -3, 12, 4, c);
-    soft(b, c, [-34, -160], [-28, -172, -12, -172, -6, -176], [-2, -178, 2, -178, 6, -176], [12, -172, 28, -172, 34, -160], [31, -142, 24, -128, 21, -110], [6, -106, -8, -106, -21, -110], [-24, -128, -31, -142, -34, -160]);
-    oval(b, 0, -190, 11.5, 15, c); if (plain) { oval(b, 0, -208, 7, 6, c); }
-    if (plain) for (const s of [-1, 1]) b.taper([[s * 31, -160], [s * 38, -134], [s * 3, -140]], [13, 10, 6], c);
-    else for (const s of [-1, 1]) b.taper([[s * 32, -160], [s * 54, -138], [s * 76, -142]], [13, 10, 6], c);
-  });
-  if (plain) {
-    b.taper([[1, -132], [0, -146], [0, -158]], [9, 8, 3], dark); b.line([[0, -134], [0, -157]], '#ffe6b0', 1, 0.8);
-    // One old cloth, pale and mended.
-    b.shape(through([[-22, -118], [0, -112], [22, -118], [31, -60], [34, -12], [0, -6], [-33, -12], [-31, -60], [-22, -118]], 8), '#cdb48c');
-    b.taper([[-24, -118], [0, -140], [30, -164]], [16, 15, 12], '#cdb48c');
-    for (const k of [-2, -1, 0, 1, 2]) curve(b, '#8a6c4c', 1.1, 0.7, [k * 8, -114], [k * 10, -66], [k * 13, -12]);
-    b.shape([[8, -66], [22, -68], [23, -50], [9, -48]], '#a98a60'); for (let i = 0; i < 4; i++) b.line([[9 + i * 4, -69], [9 + i * 4, -65]], '#5a4030', 1);
-    return;
-  }
-  for (const k of [-2, -1, 0, 1, 2]) curve(b, gold, 1.2, 0.7, [k * 7, -110], [k * 9, -66], [k * 12, -14]);
-  curve(b, gold, 4, 0.95, [-22, -115], [0, -109], [22, -115]); curve(b, gold, 2.4, 0.9, [-30, -18], [0, -10], [31, -18]);
-  for (const q of [9, 15, 22, 29]) curve(b, q % 2 ? gold : '#fff6dc', 1.8, 0.9, [-q, -169 + q * 0.1], [0, -169 + q * 1.1], [q, -169 + q * 0.1]);
-  for (const s of [-1, 1]) { b.line([[s * 39, -158], [s * 45, -145]], gold, 3); b.line([[s * 66, -147], [s * 67, -136]], gold, 3); oval(b, s * 12, -184, 2.4, 4, gold); }
-};
-/** His crown by itself, because it goes another way than he. */
-function diadem(b: Brush): void { crown(b, 0, 0, 14, 36, '#f0b850', '#8a3a20'); oval(b, 0, -9, 3, 3.6, '#e04a4a'); }
 /** A hall of thatch for what is to be given. */
 function hall(b: Brush): void {
   const r = dice(231), { g } = b;
@@ -187,9 +159,6 @@ export const PRAYAG = {
   ashram: { box: () => [-180, -140, 360, 146], paint: ashram },
   pushpaka: { box: () => [-146, -272, 292, 300], paint: pushpaka },
   swan: { box: () => [-18, -66, 36, 96], paint: swan },
-  harsha: { box: () => [-86, -214, 172, 220], paint: harsha(false) },
-  harshaPlain: { box: () => [-50, -220, 100, 226], paint: harsha(true) },
-  diadem: { box: () => [-20, -40, 40, 46], paint: diadem },
   hall: { box: () => [-138, -90, 276, 94], paint: hall },
   heap: { box: () => [-60, -64, 136, 68], paint: heap },
   monkey: { box: () => [-36, -50, 58, 54], paint: monkey },
@@ -198,4 +167,4 @@ export const PRAYAG = {
   pours: { box: () => [-108, -378, 216, 392], paint: pours },
 } as const satisfies Record<string, Plate>;
 export const PRAYAG_EVEN = { walkers: 1, tents: 1, bathers: 1 } as const;
-export const PRAYAG_LARGER = { pushpaka: 1.4, harsha: 1.6, harshaPlain: 1.6, diadem: 1.6, heap: 1.3, swan: 1.3, pours: 1.1 } as const;
+export const PRAYAG_LARGER = { pushpaka: 1.4, heap: 1.3, swan: 1.3, pours: 1.1 } as const;

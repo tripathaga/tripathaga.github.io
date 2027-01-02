@@ -7,6 +7,7 @@ import { HOUSES, TENDS } from './plates5.ts';
 import { bird } from './jahnu.ts';
 import { wrap } from './plain.ts';
 import { colours, DEPTHS, horizon, level, Row, seen, soft, tone, waves, type Seen, type View } from './prayag.ts';
+import { edge } from './fore.ts';
 import { touchable, type Moving } from './things.ts';
 
 /** Kashi from her water: the long curve of steps on her left bank, this morning and tonight. `s` is the second of the whole film. */
@@ -94,6 +95,7 @@ export function kashi(p: Painter, m: Moving): void {
   row.draw();
   // Pigeons go up from the roofs, all together.
   for (let i = 0; i < 22; i++) { const u = time * 0.3 + hash(i, 9) * 1.3, r = 70 + hash(i, 10) * 60; bird(p, 170 + Math.cos(u) * r * 1.5 - look * 30, v.level - 190 + Math.sin(u) * r * 0.5 + hash(i, 11) * 40, 6 + hash(i, 12) * 5, time * 7 + i, i % 3 ? '#fff8ea' : '#8a7484', 0.9); }
+  edge(p, 'prow', { side: 1, size: 1, time, aside: -look * 110 + 300 * (1 - ease(513, 516.5, s)), colour: '#1c1420', lit: { x: 300, y: 380, colour: '#ffd090' } });
 }
 
 const DUSK = colours('#1a2250', '#4a3c70', '#a85a68', '#f09a5c', '#f09a5c'), NIGHT = colours('#040819', '#0a1236', '#182150', '#34305e', '#34305e');

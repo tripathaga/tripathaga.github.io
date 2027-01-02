@@ -1,7 +1,7 @@
 import { readdirSync } from 'node:fs';
 import { expect, it } from 'vitest';
 import { PLATES } from '../src/film/plates.ts';
-import { NEEDS } from '../src/film/shots.ts';
+import { near } from '../src/film/needs.ts';
 import { MORE } from '../src/film/plates2.ts';
 import { LATER } from '../src/film/plates3.ts';
 import { PRAYAG } from '../src/film/plates4.ts';
@@ -26,8 +26,14 @@ it('no two drawings share a name', () => {
 it('every file of drawings is looked at', () => {
   expect(readdirSync('src/film').filter((f) => /^plates\d+\.ts$/.test(f))).toHaveLength(Object.keys(SETS).length);
 });
-it('every drawing is painted before it is seen', () => {
-  const here = [...Object.keys(PLATES), ...Object.values(SETS).flatMap((set) => Object.keys(set))];
-  // "seven" is an old sheet that no scene shows any more.
-  expect(here.filter((n) => n !== 'seven' && !(NEEDS as readonly string[]).includes(n))).toEqual([]);
+it('of every drawing it is known when it is seen, and none lies there unused', () => {
+  const here = [...Object.keys(PLATES), ...Object.values(SETS).flatMap((set) => Object.keys(set))], seen = near(0, 9999, 9999) as readonly string[];
+  // If this fails after a scene was changed, run scripts/needs.mjs.
+  expect(here.filter((n) => !seen.includes(n))).toEqual([]);
+  expect(seen.filter((n) => !here.includes(n))).toEqual([]);
+});
+it('only what is near is asked for, and the nearest first', () => {
+  for (let s = 0; s < 2599; s += 40) expect(near(s, 50, 90).length).toBeLessThan(75);
+  expect(near(590, 0, 0)).toContain('pyre');
+  expect(near(1700, 50, 90)).not.toContain('foot');
 });

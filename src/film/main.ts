@@ -12,7 +12,8 @@ import { Painter } from './painter.ts';
 import { close, isReading, read, whenClosed } from './read.ts';
 import { Reel } from './reel.ts';
 import { LENGTH } from './length.ts';
-import { EDGE, fetchLater, NEEDS, shoot } from './shots.ts';
+import { EDGE, fetchLater, shoot } from './shots.ts';
+import { near } from './needs.ts';
 import { Sound } from './sound.ts';
 import { learn, spoken } from './spoken.ts';
 import { backAt, type Place, placeAt, PLACES, timeAt } from './times.ts';
@@ -129,11 +130,24 @@ function film(first: Painter, at: number, complete: boolean): void {
 
   let [wide, high] = [1, 1];
   const pace = new Pace(Math.min(2, devicePixelRatio || 1));
-  // What comes later is painted while the visitor looks at the first light, one piece at a time.
-  let preparing = 0;
+  // The drawings that are near are painted before they are seen, one at a time, and those far behind or ahead are let go: a phone has little room.
+  let [preparing, prepared] = [0, 0];
+  const around = (back: number, on: number) => {
+    const l = near(reel.s, back, on);
+    // Where the visitor can choose a time, the beginning of each is at hand. On the way there, so is the place they come from.
+    for (const age of placeAt(reel.s)?.ages ?? []) l.push(...near(age.start, 3, 5));
+    if (trip) l.push(...near(trip.from, 2, 4));
+    return l;
+  };
   const prepare = () => {
     clearTimeout(preparing);
-    preparing = window.setTimeout(() => { if (asked === -1 || painter.ready(NEEDS)) prepare(); else if (all) body.dataset['ready'] = ''; else void more(); }, 24);
+    preparing = window.setTimeout(() => {
+      if (asked === -1 || painter.ready(around(24, 46))) { prepare(); return; }
+      painter.letGo(around(50, 90));
+      prepared = reel.s;
+      if (smooth) Object.assign(body.dataset, { room: painter.room.toFixed(0), late: String(painter.late) });
+      if (all) body.dataset['ready'] = ''; else void more();
+    }, 24);
   };
   /** The rest of the way comes when the beginning is painted. Whoever is already waiting for it goes on. */
   async function more(): Promise<void> {
@@ -198,6 +212,7 @@ function film(first: Painter, at: number, complete: boolean): void {
     }
     shoot(painter, { s: reel.s, time: clock, spin: reel.spin, rich: pace.rich, look: reel.look, answer: (id) => answers.get(id) ?? 0 }, trip);
     touch.draw(painter, seconds);
+    if (Math.abs(reel.s - prepared) > 5) { prepared = reel.s; prepare(); }
     sound.at(trip && trip.t < 0.5 ? trip.from : reel.s, reel.speed);
     tell();
     if (reel.moving || answers.size > 0 || touch.alive || trip || now - touched < (reel.still ? 300 : 90_000)) asked = requestAnimationFrame(frame);

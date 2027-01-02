@@ -7,11 +7,15 @@ import { KEEPERS } from './plates7.ts';
 import { bird } from './jahnu.ts';
 import { wrap } from './plain.ts';
 import { colours, horizon, level, Row, seen, soft, waves, type View } from './prayag.ts';
+import { PRAY, play, type Pose } from './act.ts';
+import { role } from './cast.ts';
+import { frame } from './fore.ts';
 import { touchable, type Moving } from './things.ts';
 
 /** Patna today: the wide river in the morning, and the evening, the night and the dawn of Chhath. `s` is the second of the whole film. */
 /** The road of light that Sun or Moon lays on the water, `long` units down from where the water begins. */
 export function road(p: Painter, x: number, y: number, long: number, time: number, c: string, much: number, n = 44): void {
+  if (much > 0.25) p.lit = { x, y: y - 90, colour: c, much: 1 };
   for (let i = 0; i < n; i++) { const d = hash(i, 2) ** 1.5, k = 0.3 + d * 1.5; p.glow(x + (hash(i, 3) - 0.5) * (26 + d * 130) + Math.sin(time + i) * 7, y + 5 + d * long, 18 * k, c, much * Math.max(0, Math.sin(time * 1.5 + i * 2)), 0.2, undefined, 0); }
 }
 export function clouds(p: Painter, y: number, time: number, look: number, c: readonly [string, string], much = 0.28): void {
@@ -54,9 +58,10 @@ export function east(p: Painter, m: Moving): void {
 const WEST = colours('#4a5a98', '#b08aa8', '#f4a880', '#ffd090', '#ffd090'), NIGHT = colours('#060c24', '#101a42', '#22285a', '#3a3468', '#3a3468');
 /** Chhath, the evening: people come down the steps with their baskets and stand before the Sun, whose light is on their faces. Then it is night, and lamps burn under the cane. */
 export function evening(p: Painter, m: Moving): void {
-  const { s, time, look, answer } = m, night = ease(950, 956.5, s), near = ease(952, 965, s), low = ease(939, 952, s);
+  const { s, time, look, answer } = m, night = ease(950, 956.5, s), low = ease(939, 952, s);
   const v: View = { x: 195 - look * 60, level: 396, high: 330, aside: mix(-50, 0, ease(939, 952, s)) + Math.sin(s * 0.4) * 16 };
-  p.near(195, 500, 1 + 0.42 * near, ease(951, 965, s));
+  // Everybody by the water; the hands that hold the fruit; the lamps under the cane; and one who still stands there when the Sun is gone.
+  p.near(...frame(s, [[939, 195, 422, 1], [944, 195, 430, 1.04], [948.4, 262, 560, 1.9], [951.6, 255, 550, 1.7], [955, 195, 480, 1.3], [958.6, 180, 480, 1.9], [961.4, 262, 560, 1.7], [965.6, 195, 470, 1.2]])); p.lit = night > 0.5 ? { x: 195, y: 520, colour: '#ffb460', much: 0.9 } : { x: -140, y: 520, colour: '#ffc878', much: 1 };
   p.sky(WEST.map((c, i) => blend(c, NIGHT[i]!, night)), [0.16, 0.3, 0.44]); starry(p, time, 330, night, look); clouds(p, 90, time, look, ['#ffc0a0', '#ffe4c0'], 0.24 * (1 - night));
   const haze = blend(rgb('#f4b890'), rgb('#2a2850'), night), dusk = (c: readonly Rgb[], much = 0.62) => c.map((x) => blend(x, rgb('#181638'), much * night));
   // Houses of the city behind the steps.
@@ -66,18 +71,20 @@ export function evening(p: Painter, m: Moving): void {
   for (let k = N - 1; k >= 0; k--) { const t = blend(top[k % 3]!, haze, k * 0.045), f = blend(face[k % 3]!, haze, k * 0.045), y0 = yAt(k + 1, zAt(k + 1)), y1 = v.level + v.high / zAt(k) - ((k + 1) * 26) / zAt(k), y2 = yAt(k); p.strip(`tread${k}`, [195 - w, Math.min(y0, y1) - 1, ...t, 1, 195 + w, Math.min(y0, y1) - 1, ...t, 1, 195 - w, y1, ...t, 1, 195 + w, y1, ...t, 1]); p.strip(`face${k}`, [195 - w, y1, ...f, 1, 195 + w, y1, ...f, 1, 195 - w, y2, ...f, 1, 195 + w, y2, ...f, 1]); }
   level(p, v, 'water', dusk(colours('#ffd8a0', '#e0a070', '#6a5068'), 0.7), undefined, undefined, { far: 2, near: 0.4 });
   waves(p, v, { gone: time * 0.05, time, n: 70, light: '#fff0c0', dark: '#5a3c50', alpha: 0.5, far: 1.4 });
-  p.glow(195 - look * 30, 860, 420, '#ffb050', 0.34 * (1 - night), 0.7, undefined, 0); road(p, 195 - look * 30, yAt(0), 330, time, '#ffe6a0', 0.75 * (1 - night), 40);
+  p.glow(-60 - look * 30, 700, 460, '#ffb050', 0.34 * (1 - night), 0.7, undefined, 0); road(p, 195 - look * 30, yAt(0), 330, time, '#ffe6a0', 0.75 * (1 - night), 40);
   const row = new Row(p, v), shade: readonly [Rgb, number] = [rgb('#241c40'), 0.42 * night];
   // They come down, each basket on somebody's head, and go in.
   for (let i = 0; i < 46; i++) {
     const k = i % N, x = (hash(i, 11) - 0.5) * 1900 * Math.max(1, p.wide / 260) + (k > 5 ? 60 : 0); if (night > 0.3 && k > 0 && k < 6 && Math.abs(x) < 120) continue;
-    row.put(x, zAt(k) + 0.15 + hash(i, 12) * 0.1, 60, (q) => { p.plate('keepers', { x: q.x, y: q.y - (k + 1) * 26 * q.size + 3, sx: i % 2 ? 1 : -1, sy: 1 + Math.sin(time * 1.4 + i) * 0.008 }, { part: [[2, 3, 4, 1, 5, 0][i % 6]!, KEEPERS], size: 250 * q.size, fog: [blend(haze, shade[0], night), 0.06 + k * 0.03 + shade[1]] }); if (i % 6 === 2 && night < 0.5) touchable('baskets', q.x, q.y - (k * 26 + 190) * q.size, 30); });
+    row.put(x, zAt(k) + 0.15 + hash(i, 12) * 0.1, 60, (q) => { p.plate('keepers', { x: q.x, y: q.y - (k + 1) * 26 * q.size + 3, sx: night > 0.5 && x < 0 ? 1 : -1, sy: 1 + Math.sin(time * 1.4 + i) * 0.008 }, { part: [[2, 3, 4, 1, 5, 0][i % 6]!, KEEPERS], size: 250 * q.size, fog: [blend(haze, shade[0], night), 0.06 + k * 0.03 + shade[1]] }); if (i % 6 === 2 && night < 0.5) touchable('baskets', q.x, q.y - (k * 26 + 190) * q.size, 30); });
   }
   // Those who fast stand in the water, one beside the other.
-  for (let i = 0; i < 17; i++) { const z = 1.34 + (i % 3) * 0.2, x = (i - 8) * 122 + hash(i, 13) * 30, go = night * 300; row.put(x + Math.sign(x + 1) * go * (1 - Math.min(1, Math.abs(x) / 900)), z, 70, (q) => { const part = [0, 1, 5][i % 3]!, lift = answer('keepers') * 8 * Math.sin(time * 5 + i); p.over(q.y + 3); p.plate('keepers', { x: q.x, y: q.y + 62 * q.size + Math.sin(time * 1.2 + i) * 2 - lift, sx: i % 2 ? 1 : -1, sy: 1 }, { part: [part, KEEPERS], size: 262 * q.size, fog: shade }); p.clip(); p.glow(q.x, q.y + 4, (56 + 6 * Math.sin(time * 2 + i)) * q.size, '#ffe8b8', 0.4, 0.14, undefined, 0); if (i % 3 === 0) { p.glow(q.x + (i % 2 ? 40 : -40) * q.size, q.y - 88 * q.size, 50 * q.size, '#ffc060', 0.4 + 0.3 * night, 1, undefined, 0); } if (Math.abs(x) < 260 && night < 0.6) touchable('keepers', q.x, q.y - 80 * q.size, 44 * q.size); }); }
+  for (let i = 0; i < 17; i++) { const z = 1.34 + (i % 3) * 0.2, x = (i - 8) * 122 + hash(i, 13) * 30, go = night * 300; row.put(x + Math.sign(x + 1) * go * (1 - Math.min(1, Math.abs(x) / 900)), z, 70, (q) => { const part = [0, 1, 5][i % 3]!, lift = answer('keepers') * 8 * Math.sin(time * 5 + i); p.over(q.y + 3); p.plate('keepers', { x: q.x, y: q.y + 62 * q.size + Math.sin(time * 1.2 + i) * 2 - lift, sx: -1, sy: 1 }, { part: [part, KEEPERS], size: 262 * q.size, fog: shade }); p.clip(); p.glow(q.x, q.y + 4, (56 + 6 * Math.sin(time * 2 + i)) * q.size, '#ffe8b8', 0.4, 0.14, undefined, 0); if (i % 3 === 0) { p.glow(q.x - 40 * q.size, q.y - 88 * q.size, 50 * q.size, '#ffc060', 0.4 + 0.3 * night, 1, undefined, 0); } if (Math.abs(x) < 260 && night < 0.6) touchable('keepers', q.x, q.y - 80 * q.size, 44 * q.size); }); }
   // The canopy of cane, and the lamps below it.
   const lit = ease(951, 955, s); if (lit > 0) for (const [i, x, k] of [[0, 0, 1], [1, -430, 2], [2, 400, 2], [3, -820, 3], [4, 800, 1], [5, -1250, 2], [6, 1260, 3]] as const) row.put(x, zAt(k) + 0.1, 130, (q) => { const g = (i ? 0.95 : 1.2) * q.size, y = q.y - (k + 1) * 26 * q.size + 4, glad = answer('kosi') * 0.25; p.glow(q.x, y - 40 * g, 230 * g, '#ffa040', (0.3 + glad) * lit, 0.8, undefined, 0); p.plate('cane', { x: q.x, y, sx: g, sy: g }, { alpha: lit }); for (let j = 0; j < 9; j++) { const u = (hash(j, i + 20) + time * (0.5 + hash(j, 21) * 0.4)) % 1; p.glow(q.x + (hash(j, 22) - 0.5) * 120 * g, y - (20 + u * 200) * g, 2.4, '#ffe0a0', (1 - u) * lit); } if (i < 3) touchable('kosi', q.x, y - 60 * g, 70 * g); });
   row.draw();
+  // One of them, near by: she holds the fruit out to the Sun, and when he has gone down she stays and folds her hands.
+  const stays = 1 - ease(964, 965.6, s), x = 300 - look * 90, y = 812; if (stays > 0) { const k = 1.5, tray = 1 - ease(953, 954.6, s), GIVES: Pose = { near: [48, -146], far: [52, -142], head: 0.02, open: 0.7 }; p.over(y - 130); role(p, 'faster', { x, y: y + 26, sx: -k, sy: k }, { bare: tray < 0.5, pose: play([[940, { near: [34, -112], far: [38, -110], head: 0.24 }], [945, { near: [34, -112], far: [38, -110], head: 0.24 }], [948, GIVES], [952, GIVES], [954.4, { near: [30, -110], far: [34, -108], head: 0.3 }], [956, PRAY], [958.6, { ...PRAY, head: 0.42 }], [961, { ...PRAY, head: -0.02 }]], s) }); p.clip(); for (const u of [0, 0.33, 0.66]) { const w = (u + time * 0.2) % 1; p.glow(x, y - 130, 70 + w * 170, '#ffe8b8', 0.4 * (1 - w), 0.13, undefined, 0); } touchable('keepers', x, y - 230, 60); }
   if (low > 0 && night > 0) for (let i = 0; i < 40; i++) { const x = 195 + (hash(i, 14) - 0.5) * p.wide * 2, y = yAt(0) + 8 + hash(i, 15) * 200; p.glow(x + Math.sin(time + i) * 4, y, 14, '#ffb050', night * 0.5 * Math.max(0, Math.sin(time * 1.3 + i)), 0.3, undefined, 0); }
 }
 
@@ -86,7 +93,8 @@ const FIRST = colours('#141a48', '#4a4480', '#c87080', '#ffb070', '#ffb070'), RI
 export function dawn(p: Painter, m: Moving): void {
   const { s, time, look, answer } = m, sun = ease(968.5, 982, s), near = ease(964, 984, s), lift = ease(969, 975, s);
   const v: View = { x: 195 - look * 60, level: 424, high: 300, aside: Math.sin(s * 0.35) * 26 };
-  p.near(195, 474, 1 + 0.06 * near, near);
+  // They wait; the edge of the Sun; her arms, which are tired and still go up; and everybody.
+  p.near(...frame(s, [[963, 195, 430, 1.02], [967.6, 165, 510, 1.34], [971, 160, 500, 1.6], [974.8, 165, 450, 1.56], [979, 195, 430, 1.1], [986, 195, 422, 1]])); void near; p.lit = { x: v.x + 60, y: v.level - 20, colour: '#ffc070', much: 0.4 + 0.6 * sun };
   p.sky(FIRST.map((c, i) => blend(c, RISEN[i]!, sun)), [0.2, 0.36, 0.5]); starry(p, time, 260, 1 - ease(963, 971, s), look); clouds(p, 130, time, look, ['#ff9a80', '#ffd0a0'], 0.3);
   const sx = v.x + 4, sy = v.level + 34 - 118 * sun; p.glow(sx, sy, 380, '#ffb050', 0.24 + 0.16 * sun, 1, undefined, 0); p.oval(sx, sy, 32, 32, blend(rgb('#ff7a3c'), rgb('#fffbe2'), sun), ease(0.02, 0.1, sun)); p.glow(sx, sy, 34, '#fffbe4', ease(0.3, 0.9, sun)); touchable('sun', sx, sy, 46);
   const grow = (a: readonly Rgb[], b: readonly Rgb[]) => a.map((c, i) => blend(c, b[i]!, sun)), haze = blend(rgb('#d87c70'), rgb('#ffe2a8'), sun);
@@ -98,8 +106,13 @@ export function dawn(p: Painter, m: Moving): void {
   // Boats with people rest a little way out.
   for (let i = 0; i < 9; i++) { const z = 4 + hash(i, 5) * 4; row.put((i - 4) * 620 + hash(i, 6) * 200, z, 130, (q) => { const k = 1.3 * q.size; p.plate('boat', { x: q.x, y: q.y + Math.sin(time * 1.4 + i) * 2 * k, sx: (i % 2 ? -1 : 1) * k, sy: k }, { fog: [haze, 0.3] }); }); }
   // Row behind row in the water, all with their backs to the visitor. The nearest stands a little to the side, so that the Sun is free.
-  for (let r = 0; r < 4; r++) for (let i = -n; i <= n; i++) { const z = 3.5 - r * 0.62, x = (i + (r % 2) * 0.5) * 200 + hash(i + 20, r) * 46; if (Math.abs(x) < 70 * (1 + r * 0.25)) continue; row.put(x, z, 100, (q) => { woman(p, q.x, q.y, 0.92 * q.size, time, i * 2 + r, lift * (0.8 + 0.2 * hash(i + 30, r)) + answer('keepers') * 0.16, [haze, 0.24 - r * 0.05], [dark, 0.34 * (1 - sun)]); if (r > 1 && Math.abs(i) < 3) touchable('keepers', q.x, q.y - 100 * q.size, 50 * q.size); }); }
-  for (const [x, i] of [[-122, 1], [150, 2]] as const) row.put(x, 1.16, 120, (q) => { woman(p, q.x, q.y, 1.02 * q.size, time, i, lift + answer('soop') * 0.14, [haze, 0], [dark, 0.3 * (1 - sun)]); touchable('soop', q.x, q.y - 290 * q.size, 50 * q.size); });
+  for (let r = 0; r < 4; r++) for (let i = -n; i <= n; i++) { const z = 3.5 - r * 0.62, x = (i + (r % 2) * 0.5) * 200 + hash(i + 20, r) * 46; if (Math.abs(x) < 70 * (1 + r * 0.25)) continue; row.put(x, z, 100, (q) => { woman(p, q.x, q.y, 0.92 * q.size, time, i * 2 + r, lift * (0.8 + 0.2 * hash(i + 30, r)) + answer('keepers') * 0.16, [haze, 0.24 - r * 0.05], [dark, 0.74 - 0.3 * sun]); if (r > 1 && Math.abs(i) < 3) touchable('keepers', q.x, q.y - 100 * q.size, 50 * q.size); }); }
+  // The nearest one: two days without food or water. The tray goes up slowly, sinks a little, and goes on up.
+  row.put(-96, 1.14, 140, (q) => {
+    const k = 1.62 * q.size, shakes = Math.sin(time * 15) * ease(969.4, 971, s) * (1 - ease(977, 978.4, s)) * 1.1, LOW: Pose = { near: [38, -118], far: [42, -116], head: 0.3, curl: 0.12, open: 0.6 }, MID: Pose = { near: [44, -164 + shakes], far: [47, -161 - shakes], head: 0, lean: -0.02, open: 0.7, brow: -0.6 }, SAG: Pose = { near: [46, -152 + shakes], far: [49, -149 - shakes], head: 0.2, lean: 0.06, open: 0.7, brow: -1 }, HIGH: Pose = { near: [30, -214 + shakes], far: [32, -212 - shakes], head: -0.24, lean: -0.05, open: 0.7, brow: 0.4 };
+    p.over(q.y + 3); role(p, 'faster', { x: q.x, y: q.y + 96 * k, sx: k, sy: k }, { fog: [dark, 0.3 * (1 - sun)], pose: play([[964, LOW], [969, LOW], [971, MID], [972, SAG], [972.8, SAG], [974.8, HIGH], [978, HIGH], [980, LOW], [982, { near: [32, -118], far: [36, -116], head: 0.06 }]], s) }); p.clip();
+    for (const u of [0, 0.33, 0.66]) { const w = (u + time * 0.2) % 1; p.glow(q.x, q.y + 3, (60 + w * 170) * k * 0.7, '#ffe8b8', 0.4 * (1 - w), 0.14, undefined, 0); } touchable('soop', q.x + 30 * k, q.y - 90 * k, 60 * k);
+  });
   row.draw();
   for (let i = 0; i < 46; i++) { const u = (hash(i, 15) + time * 0.05) % 1; p.glow(195 + (hash(i, 16) - 0.5) * p.wide * 2 + Math.sin(time * 0.5 + i) * 14, 690 - u * 470, 3 + hash(i, 17) * 3, '#ffe6a0', lift * 0.7 * Math.sin(u * 3.14)); }
   for (let i = 0; i < 15; i++) { const u = time * 0.2 + hash(i, 9) * 6; bird(p, 195 + Math.sin(u) * (70 + hash(i, 10) * p.wide * 0.8) - look * 40, 170 + hash(i, 11) * 170 + Math.cos(u * 1.3) * 26, 6 + hash(i, 12) * 7, time * 5 + i * 1.7, '#4a2c48', 0.8 * ease(969, 973, s)); }

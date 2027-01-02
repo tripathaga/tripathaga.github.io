@@ -8,6 +8,9 @@ import { bird } from './jahnu.ts';
 import { wrap } from './plain.ts';
 import { clouds, road, starry } from './patna.ts';
 import { colours, horizon, level, Row, seen, soft, waves, type View } from './prayag.ts';
+import { KNEEL, play, thing, walks, type Pose } from './act.ts';
+import { role } from './cast.ts';
+import { frame } from './fore.ts';
 import { touchable, type Moving } from './things.ts';
 
 /** From Patna to where she parts: the rock of Jahnu, those who carry her water, how she followed the wrong man, how her great stream went to the east, and the first of Bengal. `s` is the second of the whole film. */
@@ -68,6 +71,8 @@ export function stone(p: Painter, m: Moving): void {
 /** They fill their pots, and walk. The yokes sway, and there is no end to the people. */
 export function carry(p: Painter, m: Moving): void {
   const { s, time, look, answer } = m, gone = (s - 1008) * 0.62, v: View = { x: 195 - look * 60, level: 398, high: 300, aside: mix(-150, 40, ease(1010, 1018, s)) + Math.sin(s * 0.5) * 22 }, clear = ease(1016, 1029, s), glad = answer('bearers');
+  // From the pot down to their bare feet, then to those who carry.
+  p.near(...frame(s, [[1009, 195, 422, 1], [1018, 195, 735, 2], [1022.4, 195, 740, 2], [1025, 200, 590, 1.5], [1030, 195, 430, 1.02]])); p.lit = { x: 120, y: 330, colour: '#ffe4b0', much: 0.9 };
   p.sky(fade(MONSOON, colours('#5c8cb4', '#a4c4cc', '#f0dcb0', '#ffe4a8', '#ffe4a8'), clear), [0.2, 0.34, 0.46]); clouds(p, 70, time, look, ['#3c5468', '#fff4e0'], 0.34); p.glow(v.x - 90, 330, 300, '#ffe0a0', 0.2 + 0.2 * clear, 0.8, undefined, 0);
   const haze = rgb('#e8dcb4'), fog = (z: number): Fog => [haze, Math.min(0.78, z / 12.5)];
   level(p, v, 'field', colours('#c0cc98', '#7ca058', '#345c38'), undefined, undefined, { near: 0.4 }); horizon(p, v, rgb('#f0e0b8'), rgb('#7c987c'), 9);
@@ -84,7 +89,14 @@ export function carry(p: Painter, m: Moving): void {
     const z = 0.72 + wrap(i * 0.255 + hash(i, 1) * 0.1 - gone * 0.9 - time * 0.02, 11.2), lane = ((i * 2) % 5) - 2, x = way(z) + lane * 104 + hash(i, 2) * 34, hop = Math.abs(Math.sin(time * 3.3 + i * 1.9)) * (5 + glad * 12);
     row.put(x, z, 70, (q) => { const k = q.size; p.glow(q.x, q.y, 60 * k, '#2c2024', 0.34 * soft(z, 11.6, 0.95), 0.18, undefined, 0); p.plate('bearers', { x: q.x + Math.sin(time * 1.65 + i * 0.95) * 3 * k, y: q.y - hop * k, sx: i % 3 ? 1 : -1, sy: 1 }, { part: [i % 4, BEARERS], size: 262 * k, fog: fog(z), alpha: soft(z, 11.6, 0.95) }); if (z < 3.4 && z > 1.1) { touchable('bearers', q.x, q.y - 130 * k, 50 * k); if (i % 4 === 1) touchable('yoke', q.x - 50 * k, q.y - 170 * k, 26 * k); } });
   }
-  row.draw(); rain(p, time, 0.55 * (1 - clear)); for (let i = 0; i < 30; i++) { const u = (hash(i, 15) + time * 0.06) % 1; p.glow(195 + (hash(i, 16) - 0.5) * p.wide * 2, 640 - u * 330, 2.6, '#ffe2a0', clear * 0.7 * Math.sin(u * 3.14)); }
+  row.draw();
+  // Close by they cross the way, one after another, with the yoke on the shoulder and wet feet.
+  if (s > 1016) for (let i = 0; i < 9; i++) {
+    const k = 1.42 + (i % 3) * 0.08, x = 195 - p.wide - 420 + (s - 1016) * 92 - i * 176 + p.wide * 1.1 + 620, y = 806 + (i % 3) * 14; if (x > 195 + p.wide + 160 || x < 195 - p.wide - 160) continue;
+    const woman = i % 3 === 1, swing = Math.sin(time * 3.2 + i * 1.4) * 7; p.oval(x, y, 52 * k, 7 * k, rgb('#4a2c24'), 0.4); p.glow(x, y + 3, 90, '#f4f8f4', 0.4, 0.12, undefined, 0);
+    role(p, woman ? 'bearerWoman' : 'bearer', { x, y, sx: k, sy: k }, { pose: walks(x / k, 0.9, { near: [30, -166], far: [-26, -160], head: 0.1, curl: 0.06, open: 0.1 }), between: () => { thing(p, { x, y, sx: k, sy: k }, p.lit, (q) => { q.limb([[-88, -158], [0, -172], [92, -160]], [2.6, 3.4, 2.6], [0.62, 0.4, 0.2], { steps: 7 }); for (const e of [-84, 88]) { q.line([[e, -159], [e + swing * 0.5, -130], [e + swing, -108]], 1.4, [0.8, 0.6, 0.4], 0.9); q.loft([[e + swing - 6, -110], [e + swing - 6, -104], [e + swing - 14, -94], [e + swing - 12, -82], [e + swing - 5, -76]], [[e + swing + 6, -110], [e + swing + 6, -104], [e + swing + 14, -94], [e + swing + 12, -82], [e + swing + 5, -76]], [0.72, 0.4, 0.18]); q.limb([[e - 8, -160], [e + 8, -160]], [6, 6], [0.9, 0.5, 0.12], { steps: 3 }); } }); } });
+  }
+  rain(p, time, 0.55 * (1 - clear)); for (let i = 0; i < 30; i++) { const u = (hash(i, 15) + time * 0.06) % 1; p.glow(195 + (hash(i, 16) - 0.5) * p.wide * 2, 640 - u * 330, 2.6, '#ffe2a0', clear * 0.7 * Math.sin(u * 3.14)); }
   // One of them dips a pot, and the visitor is in it: the world is a round mouth, and she rocks from shoulder to shoulder. Then she is let go again.
   const pot = ease(1012.6, 1014.4, s) * (1 - ease(1018.4, 1020.4, s)); if (pot <= 0) return;
   p.camera = { x: 0, y: 0, size: 1 };
@@ -151,30 +163,45 @@ const grove = (p: Painter, row: Row, v: View, gone: number, time: number, haze: 
 /** Long before Rama: he goes ahead, and wherever his wheels have been, she comes. */
 export function led(p: Painter, m: Moving): void {
   const { s, time, look, answer } = m, gone = (s - 1042) * 1.25 + time * 0.03, v: View = { x: 195 - look * 60, level: 418, high: 300, aside: Math.sin(s * 0.5) * 40 }, haze = dry(p, m, v, gone, 90), lane = (z: number) => Math.sin((z + gone) * 0.5) * 50, cz = 2.5 - 0.5 * ease(1043, 1050, s) + Math.sin(s * 0.6) * 0.1, row = new Row(p, v);
+  p.near(...frame(s, [[1042, 195, 422, 1], [1046.6, 195, 440, 1.1], [1050, 195, 400, 1.9], [1053, 200, 620, 1.5], [1056, 180, 430, 1.1]]));
   comes(p, v, time, cz - 0.55, (z) => lane(z) - 230, (z) => lane(z) + 230); grove(p, row, v, gone, time, haze);
   row.put(lane(cz), cz, 120, (q) => { const k = 1.9 * q.size, glad = answer('chariot'); p.glow(q.x, q.y - 80 * k, 130 * k, '#ffe0a0', 0.22 + glad * 0.5, 1, undefined, 0); drives(p, q.x, q.y, k, time, [haze, 0.06]); touchable('chariot', q.x, q.y - 80 * k, 70 * k); }); row.draw();
   const q = seen(v, lane(1.2), 1.2); touchable('her', q.x, q.y, 60); if (answer('her') > 0) p.glow(q.x, q.y, 220, '#ffffff', 0.5 * answer('her'), 0.4, undefined, 0);
   for (let i = 0; i < 24; i++) { const u = (hash(i, 15) + time * 0.1) % 1; p.glow(195 + (hash(i, 16) - 0.5) * p.wide * 2, 720 - u * 330, 3, '#ffe8b0', 0.7 * Math.sin(u * 3.14)); }
 }
 
+/** The sage Padma with his staff, and the flower whose name he has. He walks to the left. */
+function sage(p: Painter, x: number, y: number, k: number, way: number, fog: Fog): void {
+  const at = { x, y, sx: -k, sy: k }, step = Math.sin(way * 0.05) * 6, j = role(p, 'padmaSage', at, { fog, pose: walks(way, 0.9, { near: [34 + step, -122], far: [20, -146], head: 0.06, curl: 0.06, open: 0.1 }) });
+  thing(p, { x: x + j.far[0] * -k, y: y + j.far[1] * k, sx: k, sy: k }, p.lit, (q) => { q.line([[-6, 10], [14, -14], [40, -40]], 2, [0.3, 0.44, 0.24], 1); for (let i = -2; i <= 2; i++) q.limb([[40, -38], [44 + i * 7, -48], [48 + i * 9, -62 + Math.abs(i) * 4]], [3, 5, 0.6], [0.86, 0.36, 0.5], { steps: 4 }); });
+}
+
 /** Another man walks here, to the east. She takes him for the king, and turns after him. */
 export function mistakes(p: Painter, m: Moving): void {
   const { s, time, look, answer } = m, go = ease(1056, 1071, s), v: View = { x: 195 - look * 60, level: 410, high: 320, aside: mix(40, -170, ease(1058, 1069, s)) + Math.sin(s * 0.4) * 16 }, haze = dry(p, m, v, 0, 130), row = new Row(p, v);
   const sx = mix(60, -560, go), sz = mix(1.75, 2.75, go), kz = mix(3, 9.5, ease(1053, 1066, s)), turn = (z: number) => sx * Math.min(1.3, Math.max(0, (z - 0.5) / (sz - 0.5))) ** 1.7, front = sz - mix(0.72, 0.36, go);
+  // He goes his own way, with his flower; behind his feet she turns; and the king, small, drives on alone.
+  p.near(...frame(s, [[1055, 195, 422, 1], [1058, 180, 480, 1.6], [1061, 160, 560, 1.4], [1064, 130, 540, 1.7], [1068, 195, 430, 1]])); p.lit = { x: v.x + 130, y: v.level - 40, colour: '#ffd890', much: 1 };
   comes(p, v, time, front, (z) => turn(z) - 200 - 30 * z, (z) => turn(z) + 200 + 30 * z); grove(p, row, v, 3.1, time, haze, 800);
   row.put(330, kz, 120, (q) => { const k = 1.9 * q.size; drives(p, q.x, q.y, k, time, [haze, Math.min(0.75, kz / 12)]); if (s < 1064) touchable('chariot', q.x, q.y - 80 * k, 60 * k + 10); });
-  row.put(sx, sz, 120, (q) => { const k = 1.95 * q.size, step = Math.abs(Math.sin(time * 2.6)) * 5, glad = answer('sage'); p.glow(q.x, q.y - 120 * k, 170 * k, '#fff0cc', 0.26 + glad * 0.5, 1, undefined, 0); p.glow(q.x, q.y + 2, 70 * k, '#4a2420', 0.4, 0.2, undefined, 0); p.plate('padma', { x: q.x, y: q.y - step * k, sx: -k, sy: k * (1 + Math.sin(time * 5.2) * 0.008) }, { fog: [haze, 0.05] }); touchable('sage', q.x, q.y - 130 * k, 60 * k); });
+  row.put(sx, sz, 120, (q) => { const k = 1.95 * q.size, step = Math.abs(Math.sin(time * 2.6)) * 5, glad = answer('sage'); p.glow(q.x, q.y - 120 * k, 170 * k, '#fff0cc', 0.26 + glad * 0.5, 1, undefined, 0); p.glow(q.x, q.y + 2, 70 * k, '#4a2420', 0.4, 0.2, undefined, 0); void step; sage(p, q.x, q.y, k * 0.92, s * 42, [haze, 0.05]); touchable('sage', q.x, q.y - 130 * k, 60 * k); });
   row.draw(); for (let i = 0; i < 7; i++) bird(p, v.x + Math.cos(time * 0.24 + i) * (80 + i * 14), 190 + Math.sin(time * 0.4 + i * 2) * 40, 7, time * 5 + i, '#6a3a44', 0.8);
 }
 
 /** He looks round, and there is only dry earth behind him. */
 export function calls(p: Painter, m: Moving): void {
-  const { s, time, look, answer } = m, near = ease(1067, 1081, s), plead = ease(1073.2, 1074.6, s), v: View = { x: 195 - look * 60, level: 452, high: 250, aside: mix(-90, 50, near) }, haze = dry(p, m, v, 0, -120); p.near(195, 470, 1 + 0.2 * near, near);
+  const { s, time, look, answer } = m, near = ease(1067, 1081, s), plead = ease(1073.2, 1074.6, s), v: View = { x: 195 - look * 60, level: 452, high: 250, aside: mix(-90, 50, near) }, haze = dry(p, m, v, 0, -120);
+  // He stands by his wheels and looks round; he runs; he falls on his knees in the dust; his folded hands.
+  p.near(...frame(s, [[1067, 215, 440, 1.1], [1069, 232, 470, 1.6], [1071, 190, 470, 1.1], [1073, 120, 560, 1.5], [1075.4, 132, 600, 2], [1078, 130, 590, 1.8], [1081, 195, 440, 1]])); p.lit = { x: v.x - 120, y: v.level - 40, colour: '#ffd890', much: 1 };
   // Far off, to the east, a thread of light goes away.
   const far: [number, number][] = Array.from({ length: 16 }, (_, i) => { const q = seen(v, mix(-180, -2600, (i / 15) ** 1.2), mix(3.4, 9.5, i / 15)); return [q.x, q.y + Math.sin(i + time) * 0.6]; }); p.line(far, 5, '#fff6d4', 0.75 * (1 - 0.5 * plead)); for (let i = 0; i < 12; i++) { const q = far[i]!; p.glow(q[0], q[1], 20, '#ffffff', 0.6 * Math.max(0, Math.sin(time * 2 + i)), 0.4, undefined, 0); }
   const row = new Row(p, v); grove(p, row, v, 1.7, time, haze, 700); row.put(250, 2.3, 120, (q) => { const k = 1.9 * q.size; for (const side of [-1, 1]) p.plate('horse', { x: q.x + side * 22 * k, y: q.y - 24 * k, sx: side * 0.92 * k, sy: 0.92 * k }, { fog: [haze, 0.2] }); p.plate('chariot', { x: q.x, y: q.y, sx: k, sy: k }, { fog: [haze, 0.2] }); touchable('chariot', q.x, q.y - 70 * k, 54 * k); }); row.draw();
-  const glad = answer('king'), x = 176 - look * 30, y = 690 + Math.sin(time * 1.3) * 1.5, k = 1.5, turn = 1 - 2 * ease(1070, 1070.9, s) * (1 - ease(1072.2, 1073, s)); p.glow(x, y - 180, 290, '#ffe4a8', 0.3 + glad * 0.4, 1, undefined, 0); p.glow(x, y, 120, '#4a2420', 0.5, 0.18, undefined, 0);
-  const sx = Math.sign(turn || 1) * Math.max(0.12, Math.abs(turn)) * k; if (plead < 1) p.plate('bhagiLooks', { x, y, sx: -sx, sy: k }, { alpha: 1 - plead }); p.plate('bhagiPrays', { x, y, sx: k, sy: k * (1 + Math.sin(time * 1.3) * 0.004) }, { alpha: plead }); touchable('king', x, y - 190, 90);
+  // She is not behind him any more. He runs back a few steps, sinks down, and calls after her.
+  const glad = answer('king'), runs = ease(1070, 1072.8, s), x = mix(262, 128, runs) - look * 30, y = mix(672, 700, runs), k = mix(1.24, 1.42, runs), face = mix(1, -1, ease(1068.9, 1069.5, s)), call = ease(1074.4, 1075, s);
+  p.glow(x, y - 130, 250, '#ffe4a8', 0.24 + glad * 0.4, 1, undefined, 0); p.oval(x, y, 50 * k, 8 * k, rgb('#4a2420'), 0.4);
+  const LOOKS: Pose = { near: [30, -176], far: [16, -98], head: -0.08, open: 0.9, brow: 0.8 }, RUN: Pose = { near: [62, -146], far: [-22, -116], lean: 0.24, head: -0.16, open: 1, brow: -1 }, FALLS: Pose = { ...KNEEL, near: [58, -98], far: [48, -84], lean: 0.24, head: -0.1, open: 1, brow: -1 }, CALLS: Pose = { ...KNEEL, near: [30, -128], far: [32, -128], lean: 0.04, head: -0.34, open: 0.1, brow: -1 };
+  role(p, 'bhagiratha', { x, y, sx: k * (Math.abs(face) < 0.36 ? 0.36 : face), sy: k }, { pose: s > 1070 && s < 1072.6 ? walks(-x * 1.7, 1.3, RUN) : play([[1067, { near: [26, -110] }], [1068.8, { near: [26, -110], head: 0.02 }], [1069.5, LOOKS], [1070, LOOKS], [1072.6, RUN], [1073.4, FALLS], [1074, FALLS], [1074.8, CALLS], [1077, CALLS], [1079, { ...CALLS, head: 0.4, curl: 0.24 }], [1080.6, { ...CALLS, head: -0.1 }]], s) }); touchable('king', x, y - 130 * k, 80);
+  if (call > 0) for (let i = 0; i < 4; i++) { const u = (i / 4 + time * 0.22) % 1; p.ring(x - 30, y - 150 * k, 16 + u * 250, 2.2, '#fff0c0', call * (1 - u) * 0.34 * (1 - ease(1078, 1080, s))); }
   // The wind carries dust over the empty ground.
   for (let i = 0; i < 16; i++) p.glow(195 - p.wide - 100 + wrap(hash(i, 1) * 1400 + time * (40 + hash(i, 2) * 50), p.wide * 2 + 200), 560 + hash(i, 3) * 200, 130, '#ffe0b4', 0.14, 0.3, undefined, 0);
 }
@@ -185,7 +212,7 @@ export function turns(p: Painter, m: Moving): void {
   const a = arms({ tip, at: 20, left: 330, right: 250, gone: 2 }), south = mix(0.5, 11, ease(1082, 1096.5, s) ** 1.5), one = ease(1080, 1084, s); grove(p, row, v, 1.7, time, haze, 1500);
   // The arm to the east was there first; then the one to the south fills.
   for (const part of ['bed', 'water'] as const) { comes(p, v, time, 11, a.bankL, (z) => mix(a.bankL(z) + 330, a.landL(z), one), 'east', part); comes(p, v, time + 3, south, (z) => mix(a.landL(z) - 60, a.landR(z), Math.min(1, Math.max(0, z - tip) * 3)), a.bankR, 'south', part); }
-  const ez = mix(4, 8, ease(1080, 1097, s)); row.put(a.landL(ez) - 165, ez + 0.5, 100, (q) => { const k = 1.95 * q.size; p.plate('padma', { x: q.x, y: q.y - Math.abs(Math.sin(time * 2.6)) * 4 * k, sx: -k, sy: k }, { fog: [haze, 0.34] }); touchable('sage', q.x, q.y - 120 * k, 50 * k + 8); });
+  const ez = mix(4, 8, ease(1080, 1097, s)); row.put(a.landL(ez) - 165, ez + 0.5, 100, (q) => { const k = 1.95 * q.size; sage(p, q.x, q.y, k * 0.92, s * 42, [haze, 0.34]); touchable('sage', q.x, q.y - 120 * k, 50 * k + 8); });
   const kz = mix(2.3, 9, ease(1086, 1097, s) ** 1.4), kx = (z: number) => (a.landR(z) + a.bankR(z)) / 2; row.put(kx(kz + 0.6), kz + 0.6, 120, (q) => { const k = 1.95 * q.size; drives(p, q.x, q.y, k, time, [haze, Math.min(0.7, kz / 12)]); touchable('chariot', q.x, q.y - 80 * k, 60 * k + 8); });
   // Her form, where the waters part, for a moment.
   const form = ease(1081, 1083.4, s) * (1 - ease(1089.5, 1092.5, s)); if (form > 0) row.put(20, 1.72, 160, (q) => { const k = 1.15 * q.size; p.glow(q.x, q.y - 170 * k, 330 * k, '#fff0c0', 0.5 * form, 1, undefined, 0); p.plate('devi', { x: q.x, y: q.y + 6 * k + Math.sin(time * 1.2) * 3, sx: k, sy: k }, { alpha: form * 0.94 }); for (let i = 0; i < 16; i++) { const u = (hash(i, 51) + time * 0.3) % 1; p.glow(q.x + (hash(i, 52) - 0.5) * 220 * k, q.y - u * 330 * k, 7 * k, '#ffffff', form * Math.sin(u * 3.14)); } touchable('ganga', q.x, q.y - 180 * k, 90 * k); });

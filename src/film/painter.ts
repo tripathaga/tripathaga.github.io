@@ -154,13 +154,23 @@ export class Painter {
     const name = names.find((n) => PLATES[n] && !this.plates.has(n));
     if (!name) return false;
     this.plate_(name);
+    this.late--;
     return true;
+  }
+  /** How many drawings had to be painted in the middle of a picture, and how much room all of them take now, in megabytes. */
+  late = 0;
+  get room(): number { let n = 0; for (const x of this.plates.values()) n += x.room; return n / 1e6; }
+  /** Lets go of every drawing but these. */
+  letGo(names: readonly PlateName[]): void {
+    const near = new Set(names);
+    for (const [name, x] of this.plates) if (!near.has(name)) { this.gl.deleteTexture(x.texture); this.plates.delete(name); }
   }
   private plate_(name: PlateName): Picture {
     let found = this.plates.get(name);
     if (!found) {
       const { canvas, box } = paintPlate(name, this.wide, this.sharpest);
-      found = { texture: texture(this.gl, canvas), x: box[0], y: box[1], w: box[2], h: box[3] };
+      found = { texture: texture(this.gl, canvas), x: box[0], y: box[1], w: box[2], h: box[3], room: canvas.width * canvas.height * 4 };
+      this.late++;
       this.plates.set(name, found);
     }
     return found;
@@ -183,15 +193,15 @@ export class Painter {
     colours.forEach((c, i) => { all.set(c, i * 3); });
     this.p.sky.use(this.m.full).set('uStops', ...stops).setAll('uColour[0]', all).draw(this.m.full);
   }
-  plate(name: PlateName, at: At, o: { alpha?: number; add?: boolean; fog?: readonly [Rgb, number]; show?: readonly [number, number, number]; part?: readonly [number, number]; size?: number; slice?: readonly [number, number] } = {}): void {
+  plate(name: PlateName, at: At, o: { alpha?: number; add?: boolean; fog?: readonly [Rgb, number]; show?: readonly [number, number, number]; part?: readonly [number, number]; size?: number; slice?: readonly [number, number, number?] } = {}): void {
     const alpha = o.alpha ?? 1;
-    if (alpha <= 0.003) return;
+    if (alpha <= 0.003 || this.cast?.(name, at, o)) return;
     const t = this.plate_(name), { gl } = this, [fog, much] = o.fog ?? NOFOG;
     gl.bindTexture(gl.TEXTURE_2D, t.texture);
     const program = this.start(this.p.plate, this.m.box, at);
     // One figure of several on the same plate stands on its feet, in the middle of its own place.
     if (o.part) { const [i, n] = o.part, tall = o.size ?? 100; const broad = (tall * t.w) / n / t.h; program.set('uBox', -broad / 2, -tall * 0.975, broad, tall).set('uCut', i / n + 0.002, 0, 1 / n - 0.004, 1); }
-    else if (o.slice) { const [i, n] = o.slice; program.set('uBox', t.x + (i * t.w) / n, t.y, t.w / n + 0.6, t.h).set('uCut', i / n, 0, 1 / n + 0.6 / t.w, 1); }
+    else if (o.slice) { const [i, n, over = 0.6] = o.slice, more = i < n - 1 ? over : 0; program.set('uBox', t.x + (i * t.w) / n, t.y, t.w / n + more, t.h).set('uCut', i / n, 0, 1 / n + more / t.w, 1); }
     else program.set('uBox', t.x, t.y, t.w, t.h).set('uCut', 0, 0, 1, 1);
     program.set('uFog', ...fog, much).set('uAlpha', alpha, o.add ? 0 : 1).set('uShow', ...(o.show ?? [0.5, 0.5, 99])).draw(this.m.box);
   }
@@ -261,6 +271,28 @@ export class Painter {
     m.count = points.length / 6;
     this.start(this.p.flat, m).set('uFog', ...BLACK, 0).set('uAlpha', alpha).draw(m);
   }
+  /** The same, from numbers that are ready, and set in its place: a figure that is made anew for each picture. With `keep` it is kept under that name, to be shown again. */
+  shape(points: Float32Array, at: At, alpha = 1, keep = ''): void {
+    const { gl } = this;
+    let m = keep ? undefined : this.changing.get('shape');
+    if (!m) { m = { buffer: gl.createBuffer(), count: 0, strip: true }; if (keep) this.extras.set(keep, m); else this.changing.set('shape', m); }
+    gl.bindBuffer(gl.ARRAY_BUFFER, m.buffer);
+    gl.bufferData(gl.ARRAY_BUFFER, points, keep ? gl.STATIC_DRAW : gl.DYNAMIC_DRAW);
+    m.count = points.length / 6;
+    if (!keep) this.start(this.p.flat, m, at).set('uFog', ...BLACK, 0).set('uAlpha', alpha).draw(m);
+  }
+  /** Shows a figure that was kept, with all its parts. Says whether there is one. */
+  again(name: string, at: At, alpha: number, fog: readonly [Rgb, number] = NOFOG): boolean {
+    if (!this.extras.has(`${name} 0`)) { if (this.extras.size > 700) { for (const m of this.extras.values()) this.gl.deleteBuffer(m.buffer); this.extras.clear(); } return false; }
+    for (let i = 0, m; (m = this.extras.get(`${name} ${i}`)); i++) this.start(this.p.flat, m, at).set('uFog', ...fog[0], fog[1]).set('uAlpha', alpha).draw(m);
+    return true;
+  }
+  private readonly extras = new Map<string, Mesh>();
+  /** The light that falls on people in this scene, and the time by which they breathe. */
+  lit = { x: 195, y: 150, colour: '#ffe0b0', much: 0.9 };
+  time = 0;
+  /** Those drawings that are people who can bend: shown by whoever plays them. */
+  cast: ((name: string, at: At, o: { alpha?: number; fog?: readonly [Rgb, number]; part?: readonly [number, number]; size?: number }) => boolean) | null = null;
   private readonly changing = new Map<string, Mesh>();
 
   marks(kind: 'flow' | 'cracks', o: { x: number; y: number; eye: number; half: number; gone: number; far: number; near: number; dark: Rgb; light: Rgb; alpha: number; add?: boolean }): void {

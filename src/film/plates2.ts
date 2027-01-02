@@ -45,10 +45,10 @@ function altar(b: Brush): void {
   }
 }
 
-type Face = 'jahnu' | 'sage' | 'woman' | 'sita';
-const DARK: Record<Face, string> = { jahnu: '#35110c', sage: '#3f1a10', woman: '#2a2038', sita: '#43181c' };
-const RIM: Record<Face, string> = { jahnu: '#ffc878', sage: '#ffe09a', woman: '#ffe3cf', sita: '#ffd9a0' };
-export const LINES: Record<Face, string> = { jahnu: '#e08a48', sage: '#c77a3c', woman: '#c08a86', sita: '#d8965c' };
+type Face = 'jahnu' | 'sage' | 'woman';
+const DARK: Record<Face, string> = { jahnu: '#35110c', sage: '#3f1a10', woman: '#2a2038' };
+const RIM: Record<Face, string> = { jahnu: '#ffc878', sage: '#ffe09a', woman: '#ffe3cf' };
+export const LINES: Record<Face, string> = { jahnu: '#e08a48', sage: '#c77a3c', woman: '#c08a86' };
 /** Whoever bends over the water, against the light. The eyes are drawn by the film, because they move. */
 const head = (face: Face) => (b: Brush): void => {
   const { g } = b, r = dice(111), dark = DARK[face];
@@ -317,9 +317,6 @@ function gates(b: Brush): void {
   g.globalCompositeOperation = 'source-over';
   for (let i = 0; i < ARCHES; i++) { const x = -112 + i * 56; g.strokeStyle = '#fff0cc'; g.lineWidth = 2; g.beginPath(); g.moveTo(x - 20, 6); g.lineTo(x - 20, -46); g.quadraticCurveTo(x, -76, x + 20, -46); g.lineTo(x + 20, 6); g.stroke(); }
 }
-
-const maitreya = (b: Brush): void => { person(b, 0, 0, 150, 'sit', '#3a1c18', { top: 'knot', beard: true, arms: 'teach', rim: '#ffe9b0', flip: true }); };
-const vidura = (b: Brush): void => { person(b, 0, 0, 100, 'man', '#2c1a24', { arms: 'pray', top: 'knot', beard: true, rim: '#ffe9b0' }); };
 /** A priest of the evening, who swings the lamp. The flames are the film's. */
 const priest = (b: Brush): void => {
   person(b, 0, 0, 100, 'man', '#2a0f1c', { top: 'knot', rim: '#ffc070' });
@@ -348,7 +345,6 @@ export const MORE = {
   jahnu: { box: () => HEAD, paint: head('jahnu') },
   sage: { box: () => HEAD, paint: head('sage') },
   woman: { box: () => HEAD, paint: head('woman') },
-  sita: { box: () => HEAD, paint: head('sita') },
   handOld: { box: () => HAND, paint: hand(['#5e2412', '#b8501f', '#ef9444']) },
   handNew: { box: () => HAND, paint: hand(['#4a2430', '#a4565a', '#eba08a']) },
   peaks: { box: (w) => [195 - w * 1.1, 150, w * 2.2, 410], paint: peaks },
@@ -363,8 +359,6 @@ export const MORE = {
   gates: { box: () => [-160, -110, 320, 118], paint: gates },
   folk: { box: () => [0, 0, 1024, 256], paint: folk },
   today: { box: () => [0, 0, 1024, 256], paint: today },
-  maitreya: { box: () => [-45, -105, 90, 110], paint: maitreya },
-  vidura: { box: () => [-20, -112, 40, 116], paint: vidura },
   priest: { box: () => [-22, -112, 48, 116], paint: priest },
   deer: { box: () => [-24, -74, 66, 78], paint: deer },
 } as const satisfies Record<string, Plate>;

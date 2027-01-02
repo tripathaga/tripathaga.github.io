@@ -3,14 +3,11 @@ import { ease, hash } from './brush.ts';
 import { around, blend, HERE, rgb, within, type At, type Rgb } from './gl.ts';
 import { between, path, type Becomes, type Painter } from './painter.ts';
 import { clouds, fall, fallenAt, FALLS } from './fall.ts';
-import { add, CROWD, LOOK, MAN, TOE, type PlateName } from './plates.ts';
+import { add, CROWD, LOOK, MAN, TOE } from './plates.ts';
 import { altar, drinks, hold, inside, lifted, outside } from './jahnu.ts';
 import { ride } from './ride.ts';
 import { ghat } from './ghat.ts';
 import { plain, risen } from './plain.ts';
-import { shantanu } from './shantanu.ts';
-import { hastina } from './hastina.ts';
-import { crossed, ferry, nowadays, prays } from './sita.ts';
 import { days } from './days.ts';
 import { HARIDWAR, RUNS } from './times.ts';
 import { things, touchable, type Moving } from './things.ts';
@@ -39,26 +36,11 @@ const skies: readonly (readonly [number, readonly [string, string, string, strin
 const DAWN: readonly Rgb[] = ['#48618c', '#8a7f92', '#c99a96', '#fbd49a', '#fbd9a6'].map(rgb);
 const HAZE: Rgb = rgb('#eebf98');
 
-/** Which plates each part needs, so that they are painted before they are seen. */
-export const NEEDS: readonly PlateName[] = ['foot', 'shell', 'crack', 'vimana', 'moon', 'land', 'man', 'shadow', 'crescent', 'outside', 'rocks', 'far', 'crowd', 'chariot', 'horse',
-  'altar', 'jahnu', 'handOld', 'peaks', 'deodar', 'sangam', 'sage', 'woman', 'handNew', 'broad', 'boat', 'low', 'grove', 'maitreya', 'vidura', 'deer', 'town', 'steps', 'gates', 'folk', 'today', 'priest',
-  'dolphin', 'gharial', 'hut', 'melons', 'reeds', 'king', 'kingSpeaks', 'devi', 'archer', 'youth', 'city', 'balarama', 'mound', 'forest', 'ferry', 'sita', 'palms',
-  'fort', 'trunk', 'walkers', 'ashram', 'pushpaka', 'swan', 'harsha', 'harshaPlain', 'diadem', 'hall', 'heap', 'monkey', 'tents', 'bathers', 'pours',
-  'houses', 'parasol', 'harishchandra', 'queen', 'queenGlad', 'rohita', 'gods', 'ramananda', 'kabirLies', 'kabirSits', 'poet', 'pyre', 'wood', 'tends', 'gateway',
-  'bay', 'raja', 'rajaPlain', 'asks', 'mother', 'buyer', 'keeper', 'loom', 'talkers', 'embrace', 'arch', 'emperor', 'courtiers', 'reciter', 'pair', 'doors',
-  'buddha', 'buddhaReach', 'monks', 'nun', 'cottage', 'stakes', 'tower', 'labour', 'ashoka', 'ashokaLifts', 'ashokaParts', 'bodhi', 'branch', 'vase', 'ship', 'rack', 'climber', 'store', 'patela', 'drum', 'keepers', 'cane', 'lifts', 'liftsRed', 'liftsGold', 'skyline', 'roofs',
-  'rock', 'blocks', 'carving', 'bearers', 'palmTrees', 'nouka', 'bhagiLooks', 'bhagiPrays', 'padma', 'sluice', 'bangla',
-  'kash', 'clay', 'puja', 'himavat', 'mena', 'gangaGirl', 'umaGirl', 'shiva', 'uma', 'menaAsks', 'children', 'lashed', 'suratha', 'samadhi', 'medhas', 'rides', 'buffalo', 'durga', 'eyes', 'earthen', 'surathaPrays', 'samadhiPrays', 'mansion', 'protima', 'strawed', 'clayed', 'potter', 'pandal', 'lampstand', 'boron', 'crane', 'frame',
-  'lamplit', 'kalika', 'golden', 'asuras', 'kaliWild', 'lies', 'kaliAlone', 'pot', 'scholar', 'scholarMakes', 'plasterer', 'kaliClay', 'liesClay', 'kali', 'clerk', 'page', 'bajra', 'singer', 'prasad', 'girl', 'prasadPrays', 'trolley', 'kalighat', 'templeHall', 'kaliQuiet',
-  'launch', 'mandir', 'advaitaGives', 'advaita', 'singers', 'shachiGlad', 'boyUp', 'boyOpen', 'offerings', 'shachiLaughs', 'gaj', 'victorSits', 'teaches', 'pupils', 'nitai', 'madhai', 'madhaiPrays', 'jagai', 'gauraOpen', 'shachiHolds', 'shachiWeeps', 'gauraPrays', 'barber', 'monkPrays', 'monkStaff', 'bharati', 'monkUp', 'nitaiAsks', 'dola', 'digs',
-  'navaratna', 'shivaTemple', 'officer', 'jele', 'barque', 'rani', 'raniSpeaks', 'jeleSad', 'raniSleeps', 'raniPrays', 'ramkumar', 'gadai', 'gadaiSits', 'weeps', 'gadaiOpen', 'gadaiHolds', 'gadaiThrows', 'majhi', 'majhiHits', 'gadaiHurt', 'gadaiBack', 'tota', 'totaSits', 'totaOpen', 'totaPrays',
-  'chandni', 'mugger', 'sarada', 'saradaPrays', 'steamer', 'keshab', 'thakurSits', 'doll', 'thakurUp', 'swamiThrows', 'swamiUrn', 'train', 'belur',
-  'tinHouse', 'bareHouse', 'going', 'hari', 'sarasvati', 'sarasvatiPulls', 'lakshmi', 'lakshmiBars', 'gangaSmiles', 'gangaCurses', 'khoka', 'dinghi', 'houseboat', 'rabi', 'gagan', 'ilish', 'manasa', 'manasaPleads', 'chand', 'chandThrows', 'smith', 'behula', 'behulaAsks', 'behulaDances', 'behulaHolds', 'lakhaiSleeps', 'lakhai', 'bhela', 'bhelaAlone', 'netaUp', 'netaDown', 'khuku', 'dinga'];
-
 /** Going to another time: from where, how far on, and whether it is back. The film itself already stands where it goes. */
 export interface Trip { from: number; t: number; back: boolean }
 export function shoot(p: Painter, m: Moving, trip?: Trip | null): void {
   p.begin();
+  p.time = m.time;
   things.length = 0;
   let [dark, grain] = [0.35, 0.15];
   if (trip) {
@@ -100,21 +82,21 @@ function picture(p: Painter, m: Moving): [number, number] {
 
 type Later = typeof import('./later.ts');
 let later: Later | null = null;
-/** Until the later stretches have come, the film goes only this far: just before today's Shringverpur melts into Prayag. */
-export const EDGE = 387.9;
+/** Until the later stretches have come, the film goes only this far: just before King Shantanu stands at the river. */
+export const EDGE = 238.5;
 export async function fetchLater(learn?: (words: Later['words']) => void): Promise<void> { const first = !later; later = await import('./later.ts'); add(later); if (first) learn?.(later.words); }
-const then = (name: Exclude<keyof Later, 'plates' | 'even' | 'larger' | 'words'>) => (p: Painter, m: Moving): void => { later?.[name](p, m); };
+const then = (name: Exclude<keyof Later, 'plates' | 'even' | 'larger' | 'words' | 'cast'>) => (p: Painter, m: Moving): void => { later?.[name](p, m); };
 
 /** One scene of the way: up to which second it goes, and how it becomes the next, from `over` seconds before that to as many after. Where nothing else is said the way leads through her: she rises over the eye, and when she falls again the next place stands there. That is only for where her water is the story. `via` is how one story ends and the next begins: the first draws back to a spot on the bank, the visitor is on her again and goes on, and the next opens from another spot. It names the picture of her, its second, and the two spots. */
 interface Shot { to: number; over?: number; draw: (p: Painter, m: Moving) => void; how?: Becomes; via?: readonly [(p: Painter, m: Moving) => void, number, readonly [number, number], readonly [number, number]] }
 const WAY: readonly Shot[] = [
   { to: 93.3, over: 0, draw: drinks }, { to: 101.9, over: 1.1, draw: inside }, { to: 108.6, over: 1.2, draw: outside },
   { to: 129.7, over: 1.1, draw: (p, m) => { ride(p, m); if (m.s > 128.3) hold(p, m); } }, { to: 144.9, over: 0, draw: lifted }, { to: HARIDWAR.from, over: 0, draw: ride },
-  { to: 209.8, over: 0, draw: leaves }, { to: 238.6, draw: plain }, { to: 302, over: 0, draw: shantanu }, { to: 343.5, draw: hastina, via: [plain, 222, [60, 420], [300, 440]] },
-  { to: 356.6, draw: ferry, how: [195, 520, 195, 330] }, { to: 367.4, draw: prays, how: [195, 690, 195, 540] }, { to: 378.2, draw: crossed }, { to: 389.4, draw: nowadays, how: 'along' },
+  { to: 209.8, over: 0, draw: leaves }, { to: 238.6, draw: plain }, { to: 302, over: 0, draw: then('shantanu') }, { to: 343.5, draw: then('hastina'), via: [plain, 222, [60, 420], [300, 440]] },
+  { to: 356.6, draw: then('ferry'), how: [195, 520, 195, 330] }, { to: 367.4, draw: then('prays'), how: [195, 690, 195, 540] }, { to: 378.2, draw: then('crossed') }, { to: 389.4, draw: then('nowadays'), how: 'along' },
   { to: 408.9, draw: then('meeting'), how: 'pass' }, { to: 428, draw: then('walk'), how: 'up' }, { to: 447.9, draw: then('flight'), how: 'down' }, { to: 469.1, draw: then('gives'), how: 'sun' },
   { to: 487, draw: then('tents'), how: [110, 248, 195, 300] }, { to: 507.2, draw: then('bathe'), how: 'along' },
-  { to: 531.1, draw: then('kashi'), how: [96, 390, 195, 430] }, { to: 546.8, draw: then('gift'), how: [195, 420, 130, 330] }, { to: 559.2, draw: then('exile'), how: 'pass' }, { to: 573.6, draw: then('parting'), how: [195, 420, 210, 580] },
+  { to: 531.1, draw: then('kashi'), how: [96, 390, 195, 430] }, { to: 546.8, draw: then('gift'), how: [195, 420, 130, 330] }, { to: 559.2, draw: then('exile'), how: 'pass' }, { to: 573.6, draw: then('parting'), how: [122, 425, 210, 580] },
   { to: 606.1, draw: then('burning'), via: [then('kashi'), 515, [70, 400], [120, 400]] },
   { to: 622.6, draw: then('loom'), how: [185, 420, 30, 280] }, { to: 656.1, draw: then('steps'), via: [then('kashi'), 522, [60, 400], [110, 400]] }, { to: 669, draw: then('court'), how: 'sun' }, { to: 681.4, draw: then('lane'), how: [195, 470, 195, 420] },
   { to: 708.1, draw: then('verses') }, { to: 745.6, draw: then('tonight'), how: [290, 175, 150, 400] },
@@ -176,6 +158,8 @@ function wayAt(s: number): [Shot, Shot | undefined, number] {
 function scene(p: Painter, draw: () => void): void {
   const from = things.length;
   p.camera = { x: 0, y: 0, size: 1 };
+  p.lit = { x: 195, y: 170, colour: '#ffe0b0', much: 0.9 };
+  p.cast = later ? (name, at, o) => later!.cast(p, name, at, o) : null;
   draw();
   const { x, y, size } = p.camera;
   for (const q of things.slice(from)) { q.x = (q.x - 195) * size + 195 + x; q.y = (q.y - 422) * size + 422 + y; q.r *= size; }

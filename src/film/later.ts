@@ -10,15 +10,20 @@ import { PEOPLE, PEOPLE_EVEN, PEOPLE_LARGER } from './plates13.ts';
 import { PARTING, PARTING_EVEN, PARTING_LARGER } from './plates8.ts';
 
 /**
- * The film from Prayag on: a file of its own, which comes once the beginning stands painted.
+ * The film from King Shantanu on: a file of its own, which comes once the beginning stands painted.
  * So the first picture does not wait for what is seen ten minutes later, however long the film grows.
  */
 export { words } from 'virtual:later';
+export { cast } from './cast.ts';
+export { shantanu } from './shantanu.ts';
+export { hastina } from './hastina.ts';
+export { crossed, ferry, nowadays, prays } from './sita.ts';
 export { flight, meeting, walk } from './prayag.ts';
 export { bathe, gives, tents } from './sand.ts';
 export { kashi, tonight } from './kashi.ts';
-export { court, exile, gift, lane, loom, parting } from './kashi-before.ts';
-export { burning, steps, verses } from './kashi-then.ts';
+export { court, lane, loom } from './kashi-before.ts';
+export { steps, verses } from './kashi-then.ts';
+export { burning, exile, gift, parting } from './harishchandra.ts';
 export { dawn, east, evening } from './patna.ts';
 export { branch, builders, crosses, daughter, fleet, godown, parts, remorse, ship, village } from './patna-then.ts';
 export { bed, bengal, calls, carry, fork, gates, led, mistakes, rock, stone, turns } from './parting.ts';

@@ -2,12 +2,15 @@ import { mix } from './numbers.ts';
 import { ease, hash } from './brush.ts';
 import { blend, rgb, type At, type Rgb } from './gl.ts';
 import type { Painter } from './painter.ts';
-import { FOLK } from './plates2.ts';
 import { CITY, CUT } from './plates3.ts';
 import { bird } from './jahnu.ts';
 import { pool, turning } from './ghat.ts';
 import { HASTINAPURA } from './times.ts';
+import { actor, inPicture, play, PRAY, STAND, thing, type Look, type Pose } from './act.ts';
+import { role } from './cast.ts';
+import { edge, frame } from './fore.ts';
 import { touchable, type Moving } from './things.ts';
+import { shadow } from './troupe.ts';
 
 /** Hastinapura. One place, and three times of it. `s` is the second of the whole film. */
 export const LATE = ['#6f9ab4', '#bccfc4', '#f2dcaa', '#fbe3b0', '#fbe3b0'].map(rgb);
@@ -19,7 +22,7 @@ export function hastina(p: Painter, m: Moving): void {
   const { s } = m;
   turning(p, m, HASTINAPURA, (which) => {
     const g: At = { x: -m.look * 30, y: 0, sx: 1, sy: 1 };
-    if (which === 0) { p.sky(LATE, [0.24, 0.44, 0.58]); ploughed(p, m, g); } else if (which === 1) { p.sky(STORM, [0.24, 0.44, 0.6]); flood(p, m, g); } else {
+    if (which === 0) { p.near(...frame(s, [[302, 195, 422, 1], [304.4, 160, 500, 1.3], [306.6, 195, 440, 1.04], [310, 195, 430, 1], [312, 250, 540, 1.7], [314.6, 240, 530, 1.6], [317, 195, 422, 1]])); p.lit = { x: 210, y: 330, colour: '#ffe8b0', much: 1 }; p.sky(LATE, [0.24, 0.44, 0.58]); ploughed(p, m, g); } else if (which === 1) { p.near(...frame(s, [[314, 195, 422, 1], [318.4, 195, 440, 1.04], [321.4, 200, 640, 1.7], [324.6, 170, 640, 1.5], [328, 195, 422, 1]])); p.sky(STORM, [0.24, 0.44, 0.6]); flood(p, m, g); } else {
       // First near to the cut, then the whole mound, and at the end into the far line of light.
       const into = ease(339.6, 345, s);
       if (into > 0) p.near(118 + g.x * 0.2, 473, 26 ** into, ease(339.6, 342.6, s)); else p.near(CUT[0] + g.x, CUT[1] - 40, 1 + 0.5 * ease(329.4, 331.6, s) * (1 - ease(333.4, 336.6, s)), ease(329.4, 331.6, s) * (1 - ease(333.4, 336.6, s)));
@@ -32,7 +35,7 @@ export function hastina(p: Painter, m: Moving): void {
 /** The city in upright slices, each of which can move by itself. */
 function city(p: Painter, x: number, y: number, k: number, fog: Fog, alpha: number, moved?: (x: number, i: number) => readonly [number, number]): void {
   if (!moved) { p.plate('city', { x, y, sx: k, sy: k }, { fog, alpha }); return; }
-  for (let i = 0; i < CITY.slices; i++) { const [dx, dy] = moved(x + (((i + 0.5) / CITY.slices) - 0.5) * CITY.wide * k, i); if (dy < 420) p.plate('city', { x: x + dx, y: y + dy, sx: k, sy: k }, { slice: [i, CITY.slices], fog, alpha }); }
+  for (let i = 0; i < CITY.slices; i++) { const [dx, dy] = moved(x + (((i + 0.5) / CITY.slices) - 0.5) * CITY.wide * k, i); if (dy < 420) p.plate('city', { x: x + dx, y: y + dy, sx: k, sy: k }, { slice: [i, CITY.slices, 16], fog, alpha }); }
 }
 function bank(p: Painter, top: number, low: number, a: Rgb, b: Rgb, alpha: number): void {
   const w = p.wide + 30, out: number[] = [];
@@ -72,6 +75,7 @@ export function ages(p: Painter, { s, time, look }: Moving): void {
 const reel = (s: number, time: number): number => ease(304.6, 307, s) * (0.14 + 0.085 * Math.sin(time * 1.25)) * (1 - 0.72 * ease(311.4, 314, s));
 const sway = (x: number, a: number, time: number): readonly [number, number] => [0, a * (x - 430) + Math.sin(time * 1.9 + x * 0.016) * 42 * a];
 
+const BALARAMA: Look = { dress: 'dhoti', cloth: '#243c84', hem: '#f0c868', over: '#2c4c9c', top: 'band', style: 'crown', gold: true, skin: '#a8b4cc', girth: 1.1 };
 /** Balarama has set his plough under the wall, and the city reels like a boat. */
 function ploughed(p: Painter, m: Moving, g: At): void {
   const { s, time, answer } = m, pulls = ease(304.4, 306, s) * (1 - ease(311.2, 312.6, s)) + answer('plough');
@@ -86,12 +90,16 @@ function ploughed(p: Painter, m: Moving, g: At): void {
   for (let i = 0; i <= 20; i++) { const u = i / 20, xx = mix(195 - p.wide - 30, x + 190, u), h = (1 - u ** 4) ** 0.5; out.push(xx, 650 - 22 * h, ...rgb('#d0a878'), 1, xx, 654 + 40 * h, ...rgb('#7c573a'), 1); }
   p.strip('spit', out);
   p.glow(x + 20, 500, 220, '#fff2d0', 0.45 * come);
-  p.plate('balarama', { x, y: 646, sx: 0.8, sy: 0.8 * (1 + Math.sin(time * 1.4) * 0.006) });
+  // He leans back with his whole weight, his feet against the ground.
+  const at: At = { x: x + 14, y: 650, sx: 1.5, sy: 1.5 }, heave = ease(304.4, 306, s) * (1 - ease(311.6, 312.8, s)), b = Math.sin(time * 2.6), SETS: Pose = { near: [62, -96], far: [54, -84], lean: 0.3, curl: 0.1, head: 0.06, open: 0, foot: [30, -5], foot2: [-20, -5] }, HAULS: Pose = { near: [66, -112 + 4 * b], far: [56, -98 + 4 * b], hip: [-18, -84 + 2 * b], lean: -0.26 - 0.07 * b, head: 0.16, open: 0, foot: [40, -5], foot2: [-16, -5], brow: -0.5 }, EASES: Pose = { near: [52, -104], far: [26, -96], lean: 0.02, head: 0.16, open: 0.2 };
+  shadow(p, at, p.lit); const pose = heave > 0.9 ? HAULS : play([[302.4, { ...STAND, near: [58, -104], far: [30, -96] }], [304, SETS], [304.6, SETS], [305.8, HAULS], [311.4, HAULS], [312.8, EASES]], s), plough = (j: { near: readonly [number, number] }) => { const [hx, hy] = inPicture(at, j.near), tx = x + 214, ty = 604; thing(p, { x: 0, y: 0, sx: 1, sy: 1 }, p.lit, (d) => { d.limb([[hx - 34, hy - 58], [hx, hy], [mix(hx, tx, 0.5), mix(hy, ty, 0.72)], [tx - 20, ty - 4]], [6, 8, 11, 9], [0.36, 0.2, 0.1], { steps: 8 }); d.limb([[tx - 30, ty - 12], [tx, ty - 2], [tx + 26, ty + 4]], [9, 7, 1], [0.8, 0.84, 0.9], { steps: 4 }); }); };
+  const j = actor(p, at, BALARAMA, pose, p.lit, { time }); plough(j);
   if (pulls > 0) for (let i = 0; i < 10; i++) { const v = (hash(i, 21) + time * 1.1) % 1; p.glow(x + 214 + (hash(i, 22) - 0.5) * 60 * v, 606 - Math.sin(v * 3.14) * 46, 9 * (1 - v) + 3, '#e8c48c', 0.75 * pulls * (1 - v), 1, undefined, 0); }
   if (come > 0.6) touchable('plough', x + 30, 480, 90);
   // Those of the city come out with folded hands.
   const ask = ease(310.4, 312, s);
-  for (let i = 0; i < 5; i++) p.plate('folk', { x: 268 + i * 30 + g.x + (1 - ask) * 60, y: 604 + (i % 2) * 5, sx: -1, sy: 1 }, { part: [(i * 2) % FOLK, FOLK], size: 70, fog: [rgb('#f2dcaa'), 0.08], alpha: ask });
+  for (let i = 0; i < 5; i++) { const fx = 262 + i * 27 + g.x + (1 - ask) * 60, at2: At = { x: fx, y: 607 + (i % 2) * 5, sx: -0.36, sy: 0.36 }; role(p, i % 2 ? 'samadhiPrays' : 'surathaPrays', at2, { alpha: ask, pose: i % 2 ? { ...PRAY, head: 0.4 } : { ...PRAY, lean: 0.34, curl: 0.3, near: [44, -112], far: [46, -112] } }); }
+  edge(p, 'grass', { side: 1, size: 1, time, aside: -m.look * 110, colour: '#2c3020' });
 }
 /** Lines of waves, one before the other. */
 function swell(p: Painter, time: number, top: number, high: number, colours: readonly [string, string], alpha: number, rows = 4): void {
