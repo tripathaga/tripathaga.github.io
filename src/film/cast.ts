@@ -1,7 +1,7 @@
 import { blend, rgb, type At, type Rgb } from './gl.ts';
 import { mix } from './numbers.ts';
 import type { Painter } from './painter.ts';
-import { actor, extra, HEELS, inPicture, joints, KNEEL, LAID, PRAY, SIT, thing, towards, type Joints, type Look, type Lit, type Pose } from './act.ts';
+import { actor, extra, HEELS, inPicture, joints, KNEEL, LAID, PRAY, SIT, thing, towards, walks, type Joints, type Look, type Lit, type Pose } from './act.ts';
 import { crocodile, elephant, rides } from './beasts.ts';
 import { staff } from './fore.ts';
 import { seen, type Row, type View } from './prayag.ts';
@@ -109,6 +109,27 @@ const SPADE: Prop = (p, at, j, lit) => { const [x, y] = inPicture(at, j.near); t
 const festive = (i: number, a: number, b: number): Pose => i < 2 ? { near: [50, -112 + 12 * b], far: [48, -88], lean: -0.1, head: -0.06 + 0.1 * a, hip: [4 * a, -100], foot: [14, -5 - Math.max(0, a) * 12], foot2: [-14, -5 - Math.max(0, -a) * 12], open: 0 } : i === 2 ? { near: [44, -124 + 4 * a], far: [36, -116 + 4 * a], head: 0.1, open: 0.5 } : i === 3 ? { near: [32, -170], far: [30, -164], head: -0.24, lean: -0.08, curl: -0.04, open: 0.1 } : i === 4 ? { near: [60, -128], far: [52, -104], lean: 0.1, head: 0.14, open: 0.6 } : i === 5 ? { ...dance(a * 0.5), near: [44 + 8 * a, -196], far: [-34 + 8 * a, -190], lean: 0.1 * a, open: 0.2 } : i === 6 ? { near: [24 + 6 * a, -216], far: [-10 + 6 * a, -212], head: -0.2, lean: 0.03 * a, open: 0.9 } : { hip: [-10, -92], lean: 0.74 + 0.1 * a, curl: 0.3, head: 0.1, near: [62, -58 + 10 * a], far: [40, -78 + 8 * a], foot: [24, -5], foot2: [-16, -5], open: 0 };
 const FESTIVE_PROPS: readonly (Prop | undefined)[] = [DHAK, DHAK, TRAY, SHANKH, PLANT, SMOKES, undefined, SPADE];
 
+/** A family that moves house: two with the tin of the roof on their heads, a woman with the youngest on her hip, a child with a hen. */
+/** Parts 4 to 7 are the same people standing still. */
+const GOERS: readonly Look[] = [dhoti('#34587c', '#8cb0d0', { top: 'bare' }), sari('#a03428', '#f0b068'), dhoti('#3c6844', '#98c090', { over: '#c08c30' }), { ...dhoti('#b87c30', '#f0d090', { top: 'bare' }), child: true }];
+const goes = (i: number, way: number, still: boolean): Pose => { const from: Pose = i % 2 === 0 ? { near: [24, -212], far: [-10, -212], head: 0.04, open: 0.5 } : i === 1 ? { near: [30, -122], far: [22, -130], head: 0.16, open: 0.3 } : { near: [32, -116], far: [34, -112], open: 0.3 }; return still ? from : walks(way, 0.8, from); };
+function goers(p: Painter, i: number, place: At, j: Joints): void {
+  if (i % 2 === 0) { const [x, y] = inPicture(place, [7, j.near[1] - 6]); thing(p, { ...place, x, y }, p.lit, (s) => { s.loft([[-62, -4], [62, -8]], [[-60, 7], [64, 3]], [0.55, 0.62, 0.68]); for (let u = -54; u < 62; u += 12) s.line([[u, -4], [u + 2, 5]], 1.6, [0.3, 0.36, 0.42], 0.8); }); }
+  else if (i === 1) { const [x, y] = inPicture(place, [26, -142]); actor(p, { x, y: y + 34 * place.sy, sx: place.sx * 0.42, sy: place.sy * 0.42 }, { dress: 'dhoti', cloth: '#d09c38', hem: '#ffe098', top: 'covered', over: '#d09c38', style: 'short', child: true, skin: SKIN }, { ...SIT, near: [20, -60], far: [20, -60], head: 0.3 }, p.lit, {}); }
+  else { const [x, y] = inPicture(place, [36, -118]); thing(p, { ...place, x, y }, p.lit, (s) => { s.loft([[-20, -18], [-10, -8], [6, -8], [14, -22], [20, -24]], [[-20, -14], [-10, 8], [6, 8], [17, -14], [24, -20]], [0.62, 0.24, 0.12]); }); }
+}
+/** A small boat with one man in it: he hauls his net, he sits with his head down, or he rows with one oar and sings. */
+function skiff(p: Painter, kind: 'jele' | 'jeleSad' | 'dinghi', at: At, alpha: number, fog?: readonly [Rgb, number]): void {
+  const time = p.time + at.x * 0.01, b = Math.sin(time * 1.5), dark = kind === 'dinghi', wood: [number, number, number] = dark ? [0.13, 0.1, 0.2] : [0.3, 0.16, 0.1], tone = (c: [number, number, number]): [number, number, number] => fog ? blend(c, fog[0], fog[1]) as [number, number, number] : c, f = fog ? { fog } : {};
+  const rim = [[-132, -36], [-86, -10], [0, -4], [86, -10], [132, -38]] as const;
+  thing(p, at, p.lit, (s) => { s.loft(rim.map(([x, y]) => [x, y] as const), rim.map(([x, y]) => [x * 0.94, Math.max(y + 9, -1)] as const), tone([wood[0] * 0.5, wood[1] * 0.5, wood[2] * 0.5])); }, alpha);
+  const k = 0.54, man = { x: at.x + (dark ? 6 : -14) * at.sx, y: at.y - 2 * at.sy, sx: at.sx * k, sy: at.sy * k }, sad = kind === 'jeleSad';
+  const j = role(p, sad ? 'jeleSad' : 'jele', sad ? { ...man, sx: man.sx * 1.2, sy: man.sy * 1.2 } : man, { alpha, ...f, ...(dark ? { look: { cloth: '#b0b4cc', hem: '#dce4f8', skin: '#1c1420' } } : {}), pose: sad ? { ...SIT, near: [30, -30], far: [34, -28], head: 0.62, curl: 0.3, brow: -1 } : dark ? { near: [46 + 12 * b, -140 + 6 * b], far: [30 + 12 * b, -172 + 6 * b], lean: 0.1 + 0.1 * b, head: -0.34, curl: -0.04, open: 0 } : { near: [50 - 14 * b, -116 - 12 * b], far: [56 + 14 * b, -96 + 12 * b], lean: 0.16 - 0.14 * b, head: 0.16, open: 0 } });
+  const hand = inPicture(man, j.near), hand2 = inPicture(man, j.far), w = at.sx;
+  if (dark) p.line([hand2, hand, [at.x + (92 - 16 * b) * w, at.y + 30 * at.sy]], 4 * at.sy, '#1c1830', alpha);
+  thing(p, at, p.lit, (s) => { s.loft(rim.map(([x, y]) => [x, y] as const), [[-112, 2], [-70, 17], [0, 21], [70, 17], [112, 0]], tone(wood)); s.line([[-130, -36], [-86, -10], [0, -4], [86, -10], [130, -38]], 3, tone(dark ? [0.6, 0.66, 0.9] : [0.82, 0.58, 0.36]), 0.9); }, alpha);
+  if (kind === 'jele') for (let i = 0; i < 7; i++) p.line([hand, [at.x + (64 + i * 9) * w, at.y - 34 * at.sy], [at.x + (74 + i * 12) * w, at.y + 18 * at.sy]], 1.1 * at.sy + 0.3, '#e8dcb8', 0.55 * alpha);
+}
 /** Stands between the scenes and the drawings: whoever is played by a figure that bends is shown that way. */
 export function cast(p: Painter, name: string, at: At, o: { alpha?: number; fog?: readonly [Rgb, number]; part?: readonly [number, number]; size?: number }): boolean {
   if (name === 'singers' || name === 'pupils') {
@@ -128,6 +149,11 @@ export function cast(p: Painter, name: string, at: At, o: { alpha?: number; fog?
     const i = o.part![0], k = (o.size ?? 250) / 250, place = { x: at.x, y: at.y, sx: at.sx * k, sy: at.sy * k }, step = Math.floor((((p.time * 0.8 + at.x * 0.004) % 1) + 1) % 1 * 8), a = Math.sin((step / 8) * 6.283);
     extra(p, place, `asura${i} ${step}`, ASURA[i % 4]!, () => ({ near: [34 + a * 12, -176 - a * 12], far: [36 - a * 10, -130], lean: 0.12 + a * 0.05, head: -0.06, hip: [a * 4, -98], foot: [26, -5 - Math.max(0, a) * 10], foot2: [-22, -5 - Math.max(0, -a) * 10], open: 0, brow: -1 }), p.lit, { alpha: o.alpha ?? 1, ...(o.fog ? { fog: o.fog } : {}) }); return true;
   }
+  if (name === 'going') {
+    const i = o.part![0] % 4, k = (o.size ?? 250) / 276 * 0.86 * (i === 3 ? 1.1 : 1), place = { x: at.x, y: at.y, sx: at.sx * k, sy: at.sy * k }, period = 54.4, way = at.x / k * Math.sign(at.sx), still = o.part![0] > 3, step = Math.floor((((way / period + i * 0.37) % 1) + 1) % 1 * 12);
+    const pose = goes(i, (step / 12) * period, still); extra(p, place, `going${i} ${still ? 'still' : step}`, GOERS[i]!, () => pose, p.lit, { alpha: o.alpha ?? 1, ...(o.fog ? { fog: o.fog } : {}) }); if ((o.alpha ?? 1) > 0.4) goers(p, i, place, joints(pose, GOERS[i]!)); return true;
+  }
+  if (name === 'jele' || name === 'jeleSad' || name === 'dinghi') { skiff(p, name, at, o.alpha ?? 1, o.fog); return true; }
   if (name === 'rides') { rides(p, { x: at.x, y: at.y, sx: at.sx * 1.1, sy: at.sy * 1.1 }, p.lit, { time: p.time, alpha: o.alpha ?? 1, ...(o.fog ? { look: { skin: tint('#a86a28', '#1a1020', o.fog[1]) } } : {}) }); return true; }
   if (name === 'gaj') { elephant(p, at, p.lit, { time: p.time + at.x * 0.002, walk: at.x * 0.02, alpha: o.alpha ?? 1 }); return true; }
   if (name === 'mugger') { crocodile(p, at, p.lit, { time: p.time, alpha: o.alpha ?? 1 }); return true; }
