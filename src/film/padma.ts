@@ -22,7 +22,7 @@ const NIGHT = colours('#060c28', '#101c48', '#243468', '#4c5c8c', '#4c5c8c'), HE
 const FALLS: readonly (readonly [number, number])[] = [[1138.4, 30], [1141.8, 74], [1145.4, 112], [1149.6, 150], [1155, 404]];
 /** The bank from the side: high and steep, and she cuts under it. Piece after piece it goes into her, and a family takes its house apart and goes. */
 export function eats(p: Painter, m: Moving): void {
-  const { s, time, look, answer } = m, w = p.wide + 60, near = ease(1134, 1146, s), TOP = 470, LOW = 596; p.near(mix(214, 250, near), 500, 1.02 + 0.12 * near, 1);
+  const { s, time, look, answer } = m, w = p.wide + 60, near = ease(1134, 1155, s), TOP = 470, LOW = 596; p.near(mix(214, 250, near), 500, 1.02 + 0.26 * near, 1);
   p.sky(RAINS, [0.2, 0.38, 0.52]); clouds(p, 70, time, look, ['#3c5468', '#fff0d8'], 0.34); p.glow(70, 380, 300, '#ffe4b0', 0.3, 0.7, undefined, 0);
   const sea = (y: number, c: Rgb, a = 1) => [195 - w * 1.4, y, ...c, a, 195 + w * 1.4, y, ...c, a]; p.strip('far', [...sea(452, rgb('#e8dcb8')), ...sea(500, rgb('#b0a080')), ...sea(620, rgb('#8c8064')), ...sea(1000, rgb('#3c443c'))]);
   for (let i = 0; i < 9; i++) { const x = 195 - w + wrap(i * 150 - s * 9, 2 * w); if (x < 40) p.plate('palmTrees', { x, y: 456, sx: 1, sy: 1 }, { part: [i % PALMS, PALMS], size: 54, fog: [rgb('#d4d0b4'), 0.66] }); }
