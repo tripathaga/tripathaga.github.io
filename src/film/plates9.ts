@@ -171,7 +171,7 @@ function himavat(b: Brush): void {
   // Two ledges over two hollows, the ridge between them, a shelf beneath, and the ice that hangs from it down to the valley.
   for (const q of [-1, 1]) { const y = q * 3; b.shape([[q * 17, -206 + y], [q * 34, -215 + y], [q * 50, -213 + y], [q * 69, -199 + y], [q * 54, -200 + y], [q * 38, -203 + y], [q * 27, -200 + y]], q < 0 ? '#5e7488' : dark); b.taper([[q * 12, -216 + y], [q * 30, -222 + y], [q * 44, -220 + y], [q * 78, -198 + y]], [2, 8, 6, 1], q < 0 ? snow : pale); }
   b.taper([[1, -244], [-4, -206], [-13, -168], [-9, -156]], [4, 6, 8, 2], pale); b.taper([[4, -236], [5, -200], [9, -168], [0, -155]], [2, 8, 10, 2], deep + 'd0');
-  for (let i = 0; i < 46; i++) { const u = (i / 45) * 2 - 1, x = u * 74, y = -138 + r.in(-7, 7) - (Math.abs(u) > 0.5 ? (Math.abs(u) - 0.5) * 80 : -8 * Math.cos(u * 3)), l = 150 * (1 - 0.5 * Math.abs(u)) * r.in(0.55, 1.1); b.taper([[x, y], [x + 3 * Math.sin(i * 2.3), y + l * 0.5], [x * 0.86 + Math.sin(i) * 9, y + l]], [r.in(4, 9), r.in(3, 7), 1], i % 3 === 0 ? stone : u < 0 && i % 2 ? snow : pale); }
+  for (let i = 0; i < 40; i++) { const u = (i / 39) * 2 - 1, x = u * 60, y = -150 + 70 * Math.abs(u) ** 1.5 + r.in(-4, 26), l = r.in(70, 150) * (1 - 0.6 * Math.abs(u)); b.taper([[x * 0.5, y - 8], [x, y + l * 0.4], [x * 0.9 + Math.sin(i) * 9, y + l]], [2, r.in(5, 11), 1], i % 3 === 0 ? stone : u < 0 && i % 2 ? snow : pale); }
   // Wind and rock go over all of it, so that it stays a mountain.
   for (let i = 0; i < 130; i++) { const x = r.in(-110, 110), y = r.in(-250, -60), l = r.in(12, 34); b.taper([[x, y], [x + x * 0.05 + 4, y + l * 0.5], [x + x * 0.1 + 3, y + l]], [r.in(1, 4), 2.4, 0.5], (x < 0 ? (i % 2 ? snow : stone) : i % 2 ? dark : stone) + '78'); }
   // Forest at his feet.
