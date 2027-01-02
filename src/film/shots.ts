@@ -3,7 +3,7 @@ import { ease, hash } from './brush.ts';
 import { around, blend, HERE, rgb, within, type At, type Rgb } from './gl.ts';
 import { between, path, type Becomes, type Painter } from './painter.ts';
 import { clouds, fall, fallenAt, FALLS } from './fall.ts';
-import { add, CROWD, LOOK, MAN, TOE, type PlateName } from './plates.ts';
+import { add, CROWD, LOOK, MAN, TOE } from './plates.ts';
 import { altar, drinks, hold, inside, lifted, outside } from './jahnu.ts';
 import { ride } from './ride.ts';
 import { ghat } from './ghat.ts';
@@ -38,22 +38,6 @@ const skies: readonly (readonly [number, readonly [string, string, string, strin
 ];
 const DAWN: readonly Rgb[] = ['#48618c', '#8a7f92', '#c99a96', '#fbd49a', '#fbd9a6'].map(rgb);
 const HAZE: Rgb = rgb('#eebf98');
-
-/** Which plates each part needs, so that they are painted before they are seen. */
-export const NEEDS: readonly PlateName[] = ['foot', 'shell', 'crack', 'vimana', 'moon', 'land', 'man', 'shadow', 'crescent', 'outside', 'rocks', 'far', 'crowd', 'chariot', 'horse',
-  'altar', 'jahnu', 'handOld', 'peaks', 'deodar', 'sangam', 'sage', 'woman', 'handNew', 'broad', 'boat', 'low', 'grove', 'maitreya', 'vidura', 'deer', 'town', 'steps', 'gates', 'folk', 'today', 'priest',
-  'dolphin', 'gharial', 'hut', 'melons', 'reeds', 'king', 'kingSpeaks', 'devi', 'archer', 'youth', 'city', 'balarama', 'mound', 'forest', 'ferry', 'sita', 'palms',
-  'fort', 'trunk', 'walkers', 'ashram', 'pushpaka', 'swan', 'harsha', 'harshaPlain', 'diadem', 'hall', 'heap', 'monkey', 'tents', 'bathers', 'pours',
-  'houses', 'parasol', 'harishchandra', 'queen', 'queenGlad', 'rohita', 'gods', 'ramananda', 'kabirLies', 'kabirSits', 'poet', 'pyre', 'wood', 'tends', 'gateway',
-  'bay', 'raja', 'rajaPlain', 'asks', 'mother', 'buyer', 'keeper', 'loom', 'talkers', 'embrace', 'arch', 'emperor', 'courtiers', 'reciter', 'pair', 'doors',
-  'buddha', 'buddhaReach', 'monks', 'nun', 'cottage', 'stakes', 'tower', 'labour', 'ashoka', 'ashokaLifts', 'ashokaParts', 'bodhi', 'branch', 'vase', 'ship', 'rack', 'climber', 'store', 'patela', 'drum', 'keepers', 'cane', 'lifts', 'liftsRed', 'liftsGold', 'skyline', 'roofs',
-  'rock', 'blocks', 'carving', 'bearers', 'palmTrees', 'nouka', 'bhagiLooks', 'bhagiPrays', 'padma', 'sluice', 'bangla',
-  'kash', 'clay', 'puja', 'himavat', 'mena', 'gangaGirl', 'umaGirl', 'shiva', 'uma', 'menaAsks', 'children', 'lashed', 'suratha', 'samadhi', 'medhas', 'rides', 'buffalo', 'durga', 'eyes', 'earthen', 'surathaPrays', 'samadhiPrays', 'mansion', 'protima', 'strawed', 'clayed', 'potter', 'pandal', 'lampstand', 'boron', 'crane', 'frame',
-  'lamplit', 'kalika', 'golden', 'asuras', 'kaliWild', 'lies', 'kaliAlone', 'pot', 'scholar', 'scholarMakes', 'plasterer', 'kaliClay', 'liesClay', 'kali', 'clerk', 'page', 'bajra', 'singer', 'prasad', 'girl', 'prasadPrays', 'trolley', 'kalighat', 'templeHall', 'kaliQuiet',
-  'launch', 'mandir', 'advaitaGives', 'advaita', 'singers', 'shachiGlad', 'boyUp', 'boyOpen', 'offerings', 'shachiLaughs', 'gaj', 'victorSits', 'teaches', 'pupils', 'nitai', 'madhai', 'madhaiPrays', 'jagai', 'gauraOpen', 'shachiHolds', 'shachiWeeps', 'gauraPrays', 'barber', 'monkPrays', 'monkStaff', 'bharati', 'monkUp', 'nitaiAsks', 'dola', 'digs',
-  'navaratna', 'shivaTemple', 'officer', 'jele', 'barque', 'rani', 'raniSpeaks', 'jeleSad', 'raniSleeps', 'raniPrays', 'ramkumar', 'gadai', 'gadaiSits', 'weeps', 'gadaiOpen', 'gadaiHolds', 'gadaiThrows', 'majhi', 'majhiHits', 'gadaiHurt', 'gadaiBack', 'tota', 'totaSits', 'totaOpen', 'totaPrays',
-  'chandni', 'mugger', 'sarada', 'saradaPrays', 'steamer', 'keshab', 'thakurSits', 'doll', 'thakurUp', 'swamiThrows', 'swamiUrn', 'train', 'belur',
-  'tinHouse', 'bareHouse', 'going', 'hari', 'sarasvati', 'sarasvatiPulls', 'lakshmi', 'lakshmiBars', 'gangaSmiles', 'gangaCurses', 'khoka', 'dinghi', 'houseboat', 'rabi', 'gagan', 'ilish', 'manasa', 'manasaPleads', 'chand', 'chandThrows', 'smith', 'behula', 'behulaAsks', 'behulaDances', 'behulaHolds', 'lakhaiSleeps', 'lakhai', 'bhela', 'bhelaAlone', 'netaUp', 'netaDown', 'khuku', 'dinga'];
 
 /** Going to another time: from where, how far on, and whether it is back. The film itself already stands where it goes. */
 export interface Trip { from: number; t: number; back: boolean }

@@ -154,13 +154,23 @@ export class Painter {
     const name = names.find((n) => PLATES[n] && !this.plates.has(n));
     if (!name) return false;
     this.plate_(name);
+    this.late--;
     return true;
+  }
+  /** How many drawings had to be painted in the middle of a picture, and how much room all of them take now, in megabytes. */
+  late = 0;
+  get room(): number { let n = 0; for (const x of this.plates.values()) n += x.room; return n / 1e6; }
+  /** Lets go of every drawing but these. */
+  letGo(names: readonly PlateName[]): void {
+    const near = new Set(names);
+    for (const [name, x] of this.plates) if (!near.has(name)) { this.gl.deleteTexture(x.texture); this.plates.delete(name); }
   }
   private plate_(name: PlateName): Picture {
     let found = this.plates.get(name);
     if (!found) {
       const { canvas, box } = paintPlate(name, this.wide, this.sharpest);
-      found = { texture: texture(this.gl, canvas), x: box[0], y: box[1], w: box[2], h: box[3] };
+      found = { texture: texture(this.gl, canvas), x: box[0], y: box[1], w: box[2], h: box[3], room: canvas.width * canvas.height * 4 };
+      this.late++;
       this.plates.set(name, found);
     }
     return found;

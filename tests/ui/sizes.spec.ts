@@ -30,3 +30,20 @@ for (const address of ['/', '/bn/']) test(`stays within its sizes: ${address}`, 
   expect(code).toBeLessThan(120 * KB);
   expect(sum(all)).toBeLessThan(600 * KB);
 });
+
+/** All drawings at once took about 400 megabytes on a phone. Only those near the visitor are kept, and none has to be painted in the middle of a picture while the film runs. */
+test('keeps only the drawings that are near', async ({ page }) => {
+  await page.addInitScript(() => { localStorage.setItem('tripathaga-place', 'songs-in-the-ledger 2'); });
+  await film(page, '/#smooth');
+  const say = async (what: 'room' | 'late') => Number(await page.evaluate((k) => document.body.dataset[k], what));
+  await page.waitForSelector('body[data-ready]', { state: 'attached', timeout: 60_000 });
+  expect(await say('room')).toBeLessThan(110);
+  await page.locator('#go-on').click();
+  await expect(page.locator('#title')).toBeHidden();
+  await page.waitForTimeout(3000);
+  const late = await say('late');
+  await page.keyboard.press('Space');
+  await page.waitForTimeout(12_000);
+  expect(await say('room')).toBeLessThan(110);
+  expect(await say('late')).toBe(late);
+});
