@@ -446,6 +446,8 @@ Weakest in this test: the quarrel of the three goddesses, where one sees that th
 
 **Not verified:** how smooth it is on the Galaxy F16; how the recordings and the new music sound, since nobody has listened to them; the new Bengali on the cards, read by no one but its writer; the test with the words hidden, by a real stranger.
 
+**After it was published (2027-01-02):** on the owner's phone the bookmark lay over "Pull down, then let go", because the browser's own bars make the page shorter than the sizes the test used. The name, the note and the bookmark now stand on the hint, and the test also looks at shorter pages. The owner then wrote "Cool, looks good" and had the thread closed. They said nothing in particular about the recordings, the smoothness or the story without words, so the list above still stands.
+
 **What got heavier:** the whole download is 586 KB of the 600 KB allowed on the Bengali side. The next stretch needs more room, or cards that load by part.
 
 ### F11 record
