@@ -22,6 +22,7 @@ export const WORDS: Readonly<Record<string, string>> = {
   'Pull down, then let go': 'নিচে টানুন, তারপর ছেড়ে দিন',
   'Bengal has more to tell.': 'বাংলার আরও গল্প বাকি।',
   'This is not the end, only the middle. Her way to the sea is still being made.': 'এটা শেষ নয়, মাঝপথ। সাগর পর্যন্ত গঙ্গার বাকি পথ এখনও তৈরি হচ্ছে।',
+  'You are here': 'আপনি এখন এখানে',
   'Choose a moment': 'কোনও মুহূর্ত বেছে নিন',
   'Again, from the first light': 'আবার, প্রথম আলো থেকে',
   'Sound': 'শব্দ',

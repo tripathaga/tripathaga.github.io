@@ -55,10 +55,19 @@ export function wholeWay(wishes: Wishes, top: Node[] = []): void {
     licences()));
 }
 
-/** Opens it, with the visitor's own place lit. */
+/** Opens it where the visitor is: their own place is lit, says so, and stands in the middle. */
 export function openWhole(at: string): void {
   if (menu.open) return;
-  for (const item of menu.querySelectorAll<HTMLElement>('.moments li')) item.classList.toggle('me', item.dataset['id'] === at);
+  let mine: HTMLElement | undefined;
+  for (const item of menu.querySelectorAll<HTMLElement>('.moments li')) {
+    const me = item.dataset['id'] === at, name = item.querySelector('button')!;
+    item.classList.toggle('me', me);
+    name.querySelector('small')?.remove();
+    if (!me) { name.removeAttribute('aria-current'); continue; }
+    name.setAttribute('aria-current', 'true');
+    name.append(make('small', {}, t('You are here')));
+    mine = item;
+  }
   menu.showModal();
-  menu.scrollTop = 0;
+  mine?.scrollIntoView({ block: 'center' });
 }

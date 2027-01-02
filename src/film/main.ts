@@ -323,12 +323,13 @@ function film(first: Painter, at: number, complete: boolean): void {
   find('pick').addEventListener('click', () => { openWhole(sceneAt(reel.s).id); });
   // Her line: a tap opens the whole way, a finger along it moves the film.
   const whole = find('whole');
-  let along = false;
-  whole.addEventListener('pointerdown', () => { along = false; reel.rest(); stir(); });
+  let [along, began] = [false, 0];
+  whole.addEventListener('pointerdown', (e) => { along = false; began = e.clientY; reel.rest(); stir(); });
   whole.addEventListener('pointermove', (e) => {
     if (!e.buttons) return;
     const box = whole.getBoundingClientRect(), s = ((e.clientY - box.top - 16) / (box.height - 32)) * LENGTH;
-    if (!along && Math.abs(s - reel.s) < 2.5) return;
+    // A finger that only taps trembles a little: the film must not jump for that.
+    if (!along && Math.abs(e.clientY - began) < 8) return;
     if (!along) whole.setPointerCapture(e.pointerId);
     along = true;
     reel.jump(s);

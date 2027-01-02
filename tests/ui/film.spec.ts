@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
+import { LENGTH } from '../../src/film/length.ts';
 import { film, second } from './open.ts';
 
 /** Pulls with one finger, down by `much` of the screen. */
@@ -139,6 +140,33 @@ for (const address of ['/', '/bn/']) test(`no words lie over others, at the begi
   await expect(page.locator('#end')).toBeVisible();
   await page.waitForTimeout(600);
   expect(await over(), 'at the end').toEqual([]);
+});
+
+test('a tap on her line opens the whole way where the visitor is, and the film does not jump for it', async ({ page }) => {
+  // A wide picture takes long where the film is drawn in software.
+  test.slow();
+  await film(page, '/#madhais-ghat');
+  await page.waitForSelector('body[data-ready]', { state: 'attached', timeout: 60_000 });
+  const at = await second(page), line = (await page.locator('#whole').boundingBox())!, x = line.x + line.width / 2;
+  // A finger that taps near the top of the line trembles a little.
+  await page.mouse.move(x, line.y + 30);
+  await page.mouse.down();
+  await page.mouse.move(x, line.y + 34);
+  await page.mouse.up();
+  const mine = page.locator('#menu .me');
+  await expect(mine).toContainText('You are here');
+  await expect(mine).toBeInViewport({ ratio: 1 });
+  await expect(page.locator('#menu .round')).toBeInViewport({ ratio: 1 });
+  await page.keyboard.press('Escape');
+  expect(await second(page)).toBe(at);
+  // A finger along it moves the film to where the finger is.
+  await page.mouse.move(x, line.y + 30);
+  await page.mouse.down();
+  await page.mouse.move(x, line.y + line.height / 2, { steps: 4 });
+  await page.mouse.up();
+  const half = LENGTH / 2;
+  await expect.poll(async () => Math.abs((await second(page)) - half)).toBeLessThan(40);
+  await expect(page.locator('#menu')).toBeHidden();
 });
 
 /** What belongs to the film whatever the screen: once, on the phone. */
