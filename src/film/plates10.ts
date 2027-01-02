@@ -130,7 +130,7 @@ export const SHYAMA = {
   bajra: { box: () => [-242, -180, 510, 216], paint: bajra },
   kalighat: { box: () => [-186, -380, 372, 412], paint: kalighat },
   trolley: { box: () => [-304, -28, 608, 76], paint: trolley },
-  hall: { box: () => [-220, -336, 440, 342], paint: hall },
+  templeHall: { box: () => [-220, -336, 440, 342], paint: hall },
   pot: { box: () => [-46, -102, 92, 110], paint: pot },
 } as const satisfies Record<string, Plate>;
 export const SHYAMA_EVEN = { asuras: 1 } as const;

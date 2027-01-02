@@ -371,6 +371,8 @@ Bengal's fourth stretch: Dakshineswar. It is 304 seconds long and stands before 
 - The day of the urn is told differently: early March 1898 in the life of 1920, 9 December elsewhere. The film says only 1898.
 - On the day of the sea of light he was near ending his life. The film does not show it. The record says that we left it out.
 
+**Mended the same day.** The owner saw that Shiva in the Durga Puja story had turned into a temple: a new drawing had the same name as his and took its place without a word. The same had happened unseen since F9 to Harsha's straw halls at Prayag, replaced by the hall of the burning ground. Both are back, a test now fails when two drawings share a name, and the drawings of F11 are painted before they are seen.
+
 **How the visitor goes:** stories open from her bank and end on her. Water fills the picture only where she is the story: where Ramakrishna melts into her, in Sarada's vision. Inside a story the change is chosen for it: a ring that opens on the steamer, trees that pass, the sun going round, along the bank. No hands were added: nobody in these scenes lifts her water for the visitor.
 
 **Verified, and how**
