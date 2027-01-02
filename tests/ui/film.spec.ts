@@ -118,7 +118,7 @@ for (const address of ['/', '/bn/']) test(`no words lie over others, at the begi
       if (!e.textContent.trim() || !e.checkVisibility({ visibilityProperty: true })) return false;
       for (let x: HTMLElement | null = e; x; x = x.parentElement) if (Number(getComputedStyle(x).opacity) < 0.2) return false;
       return true;
-    }).map((e) => { const r = document.createRange(); r.selectNodeContents(e); return [q, r.getBoundingClientRect()] as const; }));
+    }).map((e) => { if (q === '#go-on') return [q, e.getBoundingClientRect()] as const; const r = document.createRange(); r.selectNodeContents(e); return [q, r.getBoundingClientRect()] as const; }));
     return seen.flatMap(([a, r], i) => seen.slice(i + 1).filter(([, t]) => r.left < t.right - 1 && t.left < r.right - 1 && r.top < t.bottom - 1 && t.top < r.bottom - 1).map(([b]) => `${a} and ${b}`));
   });
   // Somebody who comes back, to the longest of all names.
@@ -133,6 +133,10 @@ for (const address of ['/', '/bn/']) test(`no words lie over others, at the begi
   await expect(page.locator('#calm')).toBeVisible();
   await page.waitForTimeout(1300);
   expect(await over()).toEqual([]);
+  // A browser's own bars take a good part of the screen (seen on the owner's phone, 2027-01-02).
+  const { width, height } = page.viewportSize()!;
+  for (const less of [60, 140, 240]) if (height - less > 280) { await page.setViewportSize({ width, height: height - less }); await page.waitForTimeout(200); expect(await over(), `${less} px shorter`).toEqual([]); }
+  await page.setViewportSize({ width, height });
   await page.goto('about:blank');
   await film(page, `${address}#sita-asks`);
   await pull(page, 0.1);
