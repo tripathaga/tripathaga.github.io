@@ -7,8 +7,8 @@ import * as S from './shaders.ts';
 type Path = readonly (readonly [number, number, number])[];
 /** How the eye falls: how far, how steeply it looks down, how long the stars are drawn out, and how far it has moved aside. */
 export interface Fall { fallen: number; tilt: number; streak: number; time: number; aside: number }
-/** How one picture becomes the next: her ripples break it up and settle as the other; the eye goes up or down; or a thing at one place opens, and is another thing at another place. */
-export type Becomes = 'ripples' | 'up' | 'down' | readonly [number, number, number, number];
+/** How one picture becomes the next: her ripples break it up and settle as the other; the eye goes up or down; or a thing at one place opens, and is another thing at another place. She can carry the eye `along` her bank, something near can `pass`, and the `sun` can go round over the same ground. */
+export type Becomes = 'ripples' | 'up' | 'down' | 'along' | 'pass' | 'sun' | readonly [number, number, number, number];
 const LENS = 520;
 const NOFOG: readonly [Rgb, number] = [[0, 0, 0], 0];
 const BLACK: Rgb = [0, 0, 0];
@@ -351,7 +351,7 @@ export class Painter {
     gl.bindTexture(gl.TEXTURE_2D, this.kept[0]!.texture);
     gl.activeTexture(gl.TEXTURE0);
     gl.bindTexture(gl.TEXTURE_2D, this.kept[1]!.texture);
-    this.p.becomes.use(this.m.full).whole('uNext', 1).set('uView', this.wide, this.high, this.sharp).set('uHow', typeof how === 'object' ? 1 : how === 'ripples' ? 0 : 2, t, time, how === 'down' ? -1 : 1).set('uFrom', ...thing).draw(this.m.full);
+    this.p.becomes.use(this.m.full).whole('uNext', 1).set('uView', this.wide, this.high, this.sharp).set('uHow', typeof how === 'object' ? 1 : { ripples: 0, up: 2, down: 2, along: 3, pass: 4, sun: 5 }[how], t, time, how === 'down' ? -1 : 1).set('uFrom', ...thing).draw(this.m.full);
   }
   /** Lays the kept picture over this one, as thickly as asked. */
   lay(alpha: number): void {

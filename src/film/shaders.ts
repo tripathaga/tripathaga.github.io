@@ -381,6 +381,11 @@ export const BECOMES = {
   v: SCREEN,
   f: `${KEPT}${NOISE}
 uniform sampler2D uPicture; uniform sampler2D uNext; uniform vec4 uHow; uniform vec4 uFrom; // which way, how far, time, up or down; the thing in the first picture, and in the second
+/** A place in a picture that goes by sideways. Past its edge it is mirrored, so that no edge smears. */
+vec2 back(float x, float y) { return vec2(1.0 - abs(1.0 - abs(x)), 1.0 - y / (2.0 * uView.y)); }
+vec2 inside(vec2 p) { vec2 q = into(p); return 1.0 - abs(1.0 - abs(q)); }
+/** The light in a picture, as a whole. */
+vec3 around(sampler2D of) { return (texture2D(of, vec2(0.2, 0.7)).rgb + texture2D(of, vec2(0.8, 0.62)).rgb + texture2D(of, vec2(0.5, 0.5)).rgb + texture2D(of, vec2(0.3, 0.3)).rgb + texture2D(of, vec2(0.7, 0.24)).rgb) * 0.2; }
 void main() {
   vec2 p = here(); float t = uHow.y, time = uHow.z, much = sin(t * 3.14159); vec3 a, b, c;
   if (uHow.x < 0.5) {
@@ -398,13 +403,40 @@ void main() {
     vec2 away = (p - o) / max(d, 1.0);
     // At the rim the light bends, as through a drop of her.
     float bend = exp(-abs(d - rim) / 26.0) * 22.0 * (1.0 - t * 0.6);
-    a = texture2D(uPicture, into(uFrom.xy + (p - o) / (1.0 + 0.55 * go) + away * bend)).rgb;
-    b = texture2D(uNext, into(mix(uFrom.zw + (p - o) * mix(1.9, 1.0, go), p, go * go) - away * bend)).rgb;
+    a = texture2D(uPicture, inside(uFrom.xy + (p - o) / (1.0 + 0.55 * go) + away * bend)).rgb;
+    b = texture2D(uNext, inside(mix(uFrom.zw + (p - o) * mix(1.9, 1.0, go), p, go * go) - away * bend)).rgb;
     c = mix(a, b, smoothstep(rim + 1.5, rim - 1.5, d));
     c += vec3(1.0, 0.9, 0.66) * (exp(-abs(d - rim) / 5.0) * 0.6 + exp(-abs(d - rim) / 34.0) * 0.22) * smoothstep(0.0, 0.08, t) * (1.0 - t);
+  } else if (uHow.x > 2.5) {
+    float go = t * t * t * (t * (t * 6.0 - 15.0) + 10.0), wide = 2.0 * uView.x, low = clamp(p.y / 844.0, 0.0, 1.0), from = 195.0 - uView.x, x = (p.x - from) / wide;
+    if (uHow.x < 3.5) {
+      // She carries the eye on along her bank: the near ground goes by before the far sky does.
+      float lead = 0.26 * (low - 0.4), seam = 1.3 - 1.6 * go - lead * (1.0 - abs(2.0 * go - 1.0)), soft = 0.2 - 0.09 * low, rough = (noise(vec2(p.x * 0.014, p.y * 0.011)) - 0.5) * 0.16;
+      a = texture2D(uPicture, back(x + 0.72 * go, p.y)).rgb; b = texture2D(uNext, back(x - 0.72 * (1.0 - go), p.y)).rgb;
+      c = mix(a, b, smoothstep(seam - soft, seam + soft, x + rough));
+    } else if (uHow.x < 4.5) {
+      // Something near goes by close to the eye, and behind it the next place has come.
+      a = texture2D(uPicture, back(x + 0.14 * go, p.y)).rgb; b = texture2D(uNext, back(x - 0.14 * (1.0 - go), p.y)).rgb;
+      float body = min(wide * 0.27, 190.0), at = from + mix(wide + body * 1.5, -body * 1.5, go);
+      c = p.x < at ? a : b;
+      vec3 dark = mix(around(uPicture), around(uNext), go) * 0.14 + vec3(0.12, 0.075, 0.055);
+      for (int i = 0; i < 3; i++) {
+        float k = float(i), half_ = body * (i == 1 ? 1.0 : 0.2), mid = at + (k - 1.0) * body * 2.6 * (1.3 - 0.5 * go), lean = (p.y - 422.0) * 0.02 * (k - 1.0), d = abs(p.x - mid - lean + (noise(vec2(p.y * 0.012, k * 7.0)) - 0.5) * half_ * 0.16);
+        float u = (p.x - mid - lean) / half_, bark = noise(vec2(u * 5.0 + k * 9.0, p.y * 0.011)) * 0.6 + noise(vec2(u * 17.0, p.y * 0.03)) * 0.4;
+        vec3 wood = dark * (0.45 + 1.1 * bark) + around(uNext) * 0.3 * smoothstep(0.62, 1.0, u) + around(uPicture) * 0.16 * smoothstep(-0.7, -1.0, u);
+        c = mix(c, wood, smoothstep(half_ + 9.0, half_ - 9.0, d));
+      }
+    } else {
+      // The sun goes round over the same ground, and behind it another time stands.
+      vec2 o = vec2(195.0, 440.0), q = p - o; float hand = mix(-0.5, 3.64159, t), turn = atan(abs(q.y) + 1.0, -q.x), m = smoothstep(hand + 0.2, hand - 0.34, turn);
+      a = texture2D(uPicture, into(p)).rgb; b = texture2D(uNext, into(p)).rgb; c = mix(a, b, m);
+      vec2 sun = o + vec2(-cos(hand) * min(uView.x * 0.86, 420.0), -sin(hand) * 300.0); float far = distance(p, sun), up = smoothstep(-0.12, 0.25, sin(hand));
+      float ray = exp(-abs(turn - hand) * 7.0) * smoothstep(900.0, 60.0, length(q));
+      c += vec3(1.0, 0.78, 0.44) * up * (exp(-far / 62.0) * 0.75 + exp(-far / 230.0) * 0.2 + ray * 0.2); c = mix(c, vec3(1.0, 0.97, 0.86), up * smoothstep(25.0, 21.0, far));
+    }
   } else {
     float go = t * t * t * (t * (t * 6.0 - 15.0) + 10.0), up = uHow.w, high = 2.0 * uView.y, seam = up > 0.0 ? go * high * 1.16 - high * 0.08 : high - go * high * 1.16 + high * 0.08;
-    a = texture2D(uPicture, into(p - vec2(0.0, up * go * high * 0.8))).rgb; b = texture2D(uNext, into(p + vec2(0.0, up * (1.0 - go) * high * 0.8))).rgb;
+    a = texture2D(uPicture, inside(p - vec2(0.0, up * go * high * 0.8))).rgb; b = texture2D(uNext, inside(p + vec2(0.0, up * (1.0 - go) * high * 0.8))).rgb;
     float edge = (noise(vec2(p.x * 0.012 + time * 0.1, p.y * 0.02)) - 0.5) * 150.0, m = smoothstep(-95.0, 95.0, (seam - p.y) * up + edge);
     c = mix(a, b, m) + vec3(1.0, 0.97, 0.9) * 0.55 * m * (1.0 - m);
   }
