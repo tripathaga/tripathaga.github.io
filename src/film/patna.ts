@@ -12,6 +12,7 @@ import { touchable, type Moving } from './things.ts';
 /** Patna today: the wide river in the morning, and the evening, the night and the dawn of Chhath. `s` is the second of the whole film. */
 /** The road of light that Sun or Moon lays on the water, `long` units down from where the water begins. */
 export function road(p: Painter, x: number, y: number, long: number, time: number, c: string, much: number, n = 44): void {
+  if (much > 0.25) p.lit = { x, y: y - 90, colour: c, much: 1 };
   for (let i = 0; i < n; i++) { const d = hash(i, 2) ** 1.5, k = 0.3 + d * 1.5; p.glow(x + (hash(i, 3) - 0.5) * (26 + d * 130) + Math.sin(time + i) * 7, y + 5 + d * long, 18 * k, c, much * Math.max(0, Math.sin(time * 1.5 + i * 2)), 0.2, undefined, 0); }
 }
 export function clouds(p: Painter, y: number, time: number, look: number, c: readonly [string, string], much = 0.28): void {

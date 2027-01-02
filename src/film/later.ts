@@ -14,6 +14,7 @@ import { PARTING, PARTING_EVEN, PARTING_LARGER } from './plates8.ts';
  * So the first picture does not wait for what is seen ten minutes later, however long the film grows.
  */
 export { words } from 'virtual:later';
+export { cast } from './cast.ts';
 export { flight, meeting, walk } from './prayag.ts';
 export { bathe, gives, tents } from './sand.ts';
 export { kashi, tonight } from './kashi.ts';

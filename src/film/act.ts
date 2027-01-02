@@ -27,7 +27,7 @@ export interface Look {
   skin?: string; hair?: string; cloth?: string; hem?: string; /** What lies over the shoulder or covers the upper body. */ over?: string;
   dress?: 'dhoti' | 'sari' | 'robe'; /** The upper body: bare with a band of cloth, or covered. */ top?: 'bare' | 'band' | 'covered';
   style?: 'short' | 'long' | 'loose' | 'bun' | 'knot' | 'veil' | 'shaven' | 'turban' | 'crown' | 'tuft' | 'locks';
-  beard?: 'short' | 'long'; grey?: boolean; gold?: boolean; child?: boolean; /** Broader or thinner than most. */ girth?: number; mark?: string;
+  beard?: 'short' | 'long'; grey?: boolean; gold?: boolean; child?: boolean; /** Broader or thinner than most. */ girth?: number; mark?: string; /** A demon's horns, and the club in his near hand. */ horns?: boolean; club?: boolean;
 }
 export interface Lit { x: number; y: number; colour: string; much?: number }
 /** What a pose comes to: every joint in its place, and where that is in the picture. */
@@ -211,6 +211,15 @@ export function actor(p: Painter, at: At, look: Look, pose: Pose, lit: Lit, o: {
     const end = [A[n - 1]!, half(A[n - 1]!, C[n - 1]!, 0.5), C[n - 1]!] as const, up = (q: Q): Q => [q[0], q[1] - 2.4];
     s.line([up(end[0]), [up(end[1])[0], up(end[1])[1] + 1.6], up(end[2])], folded ? 2 : 4, hem, 0.95, 5);
   };
+  /** Somebody who sits on the ground with the legs crossed: two rounded knees, one behind the other, a foot between them, and the cloth drawn tight over them. */
+  const sits = j.hip[1] > -24 && j.knee[1] > -26 && j.foot[0] < j.knee[0] - 8 && j.foot[1] > -12;
+  const lap = () => {
+    const [hx, hy] = j.hip, [kx, ky] = j.knee, [fx, fy] = j.knee2, back = dark(cloth, 0.36);
+    s.loft(smooth([[hx, hy - 8], [(hx + fx) / 2 + 6, fy - 14], [fx + 12, fy - 12], [fx + 21, fy - 1]]), smooth([[hx, 0], [(hx + fx) / 2, 0], [fx + 12, -1], [fx + 20, fy + 2]]), back);
+    s.loft(smooth([[hx - 17, hy + 3], [hx - 12, hy - 10], [hx + 8, hy - 9], [(hx + kx) / 2 + 6, ky - 13], [kx + 3, ky - 11], [kx + 11, ky + 1]]), smooth([[hx - 17, hy + 8], [hx - 15, 0], [hx + 6, 2], [(hx + kx) / 2, 2.6], [kx - 3, 2], [kx + 9, ky + 7]]), cloth);
+    for (let i = 0; i < 5; i++) s.line(smooth([[hx - 8 + i * 3, hy - 7 + i * 1.6], [(hx + kx) / 2 + i * 2, ky - 9 + i * 4], [kx + 2 - i * 2, ky - 6 + i * 4]]), 1.2, i % 2 ? pale(cloth) : dark(cloth, 0.5), i % 2 ? 0.34 : 0.5);
+    s.limb([[hx + 15, 0], [hx + 25, -2], [hx + 36, 0.5]], [3.6, 4, 2], skin, { steps: 3 }); s.line([[hx - 13, 0.6], [hx + 8, 2], [hx + 15, 1]], 2.4, hem, 0.9);
+  };
   /** Cloth round each leg, caught up between them, and its loose end in front. */
   const dhoti = (knee: Q, ankle: Q, far: boolean) => { const c = far ? dark(cloth, 0.4) : cloth, e = half(knee, ankle, 0.72); s.limb([j.hip, knee, e], k(16, 14, 10), c, { rim: far ? 0.5 : 1, round: [1, 0.2] }); for (let i = -1; i < 2; i++) s.line([[j.hip[0] + i * 7, j.hip[1]], [knee[0] + i * 7, knee[1]], [e[0] + i * 5, e[1]]], 1.2, i ? dark(c, 0.45) : pale(c), i ? 0.5 : 0.36); };
   const long = (from: Q, a: number, l: number, width: number, c: Rgb, n = 5) => { for (let i = 0; i < n; i++) { const q = from[0] + (i - n / 2) * (width / n), sway = Math.sin(time * 1.1 + i) * 2; s.limb([[q, from[1]], [q + Math.sin(a) * l * 0.5 + sway * 0.4, from[1] + Math.cos(a) * l * 0.5], [q + Math.sin(a) * l + sway, from[1] + Math.cos(a) * l * (0.9 + 0.1 * Math.sin(i * 2.3))]], [4.4, 4.6, 1.6], i % 2 ? c : dark(c, 0.25), { rim: 0.35, steps: 4 }); } };
@@ -219,10 +228,10 @@ export function actor(p: Painter, at: At, look: Look, pose: Pose, lit: Lit, o: {
   const size = 0.4 * (child ? 1.24 : 1), H = Math.cos(j.tilt), T = Math.sin(j.tilt), head = (x: number, y: number): Q => { const u = (x + 10) * size, v = (y - 50) * size; return [j.neck[0] + u * H - v * T, j.neck[1] + u * T + v * H]; }, heads = (q: readonly Q[]) => q.map(([x, y]) => head(x, y));
   arm(j.shoulder2, j.elbow2, j.far, true);
   if (look.style === 'long' || look.style === 'loose' || look.style === 'locks') long(head(-20, -26), -0.12 + w.lean * 0.2, look.style === 'loose' ? 84 : look.style === 'locks' ? 66 : 50, 17, hair, 6);
-  if (sari || robe) { foot(j.foot2, j.knee2, true); foot(j.foot, j.knee, false); } else { leg(j.knee2, j.foot2, true); foot(j.foot2, j.knee2, true); dhoti(j.knee2, j.foot2, true); }
+  if (sits) { /* The lap comes after the body. */ } else if (sari || robe) { foot(j.foot2, j.knee2, true); foot(j.foot, j.knee, false); } else { leg(j.knee2, j.foot2, true); foot(j.foot2, j.knee2, true); dhoti(j.knee2, j.foot2, true); }
   const trunk = (c: Rgb, more = 0, rim = 1) => s.limb([go(j.hip, w.lean * 0.5, 2), j.waist, j.chest, go(j.chest, w.lean + w.curl, 14)], k(11 + more, 10 + more, (sari ? 12 : 13) + more, 7 + more), c, { right: k(11 + more, 9 + more, (sari ? 16 : 14.5) + more, 7 + more), rim, steps: 7 });
   trunk(covered ? over : skin);
-  if (sari || robe) skirt(); else { leg(j.knee, j.foot, false); foot(j.foot, j.knee, false); dhoti(j.knee, j.foot, false); const q = go(j.hip, w.lean * 0.5, 8); s.limb([[q[0] - 11 * girth, q[1] + 1], [q[0] + 11 * girth, q[1] + 1]], [5, 5], cloth, { steps: 3, rim: 0.4 }); if (j.hip[1] < -75) { const e: Q = [j.hip[0] + 13, j.hip[1] + 62]; s.limb([[j.hip[0] + 9, j.hip[1] - 6], [j.hip[0] + 15, j.hip[1] + 26], e], [3, 5, 4], pale(cloth, 0.14), { rim: 0.6, steps: 4 }); } }
+  if (sits) lap(); else if (sari || robe) skirt(); else { leg(j.knee, j.foot, false); foot(j.foot, j.knee, false); dhoti(j.knee, j.foot, false); const q = go(j.hip, w.lean * 0.5, 8); s.limb([[q[0] - 11 * girth, q[1] + 1], [q[0] + 11 * girth, q[1] + 1]], [5, 5], cloth, { steps: 3, rim: 0.4 }); if (j.hip[1] < -75) { const e: Q = [j.hip[0] + 13, j.hip[1] + 62]; s.limb([[j.hip[0] + 9, j.hip[1] - 6], [j.hip[0] + 15, j.hip[1] + 26], e], [3, 5, 4], pale(cloth, 0.14), { rim: 0.6, steps: 4 }); } }
   // The band over the shoulder, or the folds of what covers the breast.
   if (look.top === 'band') { const a = go(j.chest, w.lean + w.curl, 13); s.limb([[a[0] + 3, a[1] - 1], [j.chest[0] + 6, j.chest[1] + 3], [j.waist[0] - 9, j.waist[1] + 8]], [4, 4.6, 4], over, { rim: 0.8, steps: 5 }); }
   if (covered) { const a = go(j.chest, w.lean + w.curl, 12); for (const i of [0, 1, 2]) s.line([[a[0] + 5 - i * 3, a[1] + i], [j.chest[0] + 11 - i * 7, j.chest[1] + 8], [j.waist[0] - 2 - i * 5, j.waist[1] + 6]], i ? 1.2 : 2.6, i ? dark(over, 0.45) : hem, i ? 0.55 : 0.9); }
@@ -232,7 +241,8 @@ export function actor(p: Painter, at: At, look: Look, pose: Pose, lit: Lit, o: {
   if (look.style === 'bun') { const q = head(-33, 6); s.limb([[q[0] - 1, q[1] - 3], [q[0], q[1] + 3]], [6.5, 6], hair, { steps: 3, rim: 0.6 }); }
   if (look.style === 'knot' || look.style === 'locks') { const a = head(-10, -56), b = head(-15, child ? -68 : -80); s.limb([a, b], [6, 5], hair, { steps: 4, rim: 0.7 }); s.line([head(-22, -61), head(4, -63)], 2, pale(hair, 0.4), 0.6, 2); }
   if (look.style === 'tuft') { const a = head(-29, -30); s.limb([a, head(-42, -16), head(-44, 4)], [3, 3, 1.4], hair, { steps: 4, rim: 0.5 }); }
-  s.loft(heads(child ? SMALL : FACE), heads(SKULL), skin);
+  const shorn = (q: readonly Q[]): Q[] => q.map(([x, y]) => [x, look.style === 'shaven' && y < -16 ? -16 + (y + 16) * 0.74 : y]);
+  s.loft(heads(shorn(child ? SMALL : FACE)), heads(shorn(SKULL)), skin);
   if (cap) s.loft(heads([[2, -62], [14, -56], [20, -46], [20, -39], [10, -36], [0, -28], [-6, -16], [-9, -2], [-12, 8], [-18, 20], [-20, 30]]), heads([[2, -62], [-12, -62], [-24, -55], [-31, -44], [-34, -32], [-35, -20], [-34, -8], [-33, 4], [-31, 14], [-28, 24], [-24, 32]]), hair, { rim: 0.8 });
   if (cap && !veil) for (let i = 0; i < 4; i++) s.line(heads([[10 - i * 5, -56 + i * 2], [-10 - i * 4, -44 + i * 5], [-20 - i * 2, -16 + i * 8]]), 0.9, pale(hair, 0.5), 0.3);
   // The ear, the closed eye, the brow, the mouth.
@@ -255,16 +265,30 @@ export function actor(p: Painter, at: At, look: Look, pose: Pose, lit: Lit, o: {
     for (let i = 0; i < 4; i++) { const x = 20 - i * 14; s.limb(heads([[x, -46 + i], [x - 1, -60 + i]]), [5, 1.4], GOLD, { steps: 3, rim: 0.8 }); }
     s.line(heads([[24, -38], [-4, -35], [-31, -34]]), 1.5, rgb('#7a2a20'), 0.9); s.line(heads([[8, -76], [-4, -74], [-18, -76]]), 1.6, GOLD, 1);
   }
+  if (look.horns) for (const d of [0, 8]) s.limb(heads([[-4 + d, -50], [-24 + d * 1.6, -70], [-26 + d * 2.4, -98], [-2 + d * 2.6, -116]]), [6, 5, 3.4, 0.6], d ? rgb('#c8b090') : rgb('#6c5848'), { steps: 6 });
   if (veil) { const e = go(j.chest, w.lean + w.curl, 6), low = Math.min(j.hip[1] + 26, -8), drop: Q = [j.waist[0] - 25 * girth + Math.sin(time * 1.2) * 1.5, Math.max(j.waist[1] + 12, low)]; s.loft([...heads([[10, -64], [19, -56], [17, -40], [4, -26], [-5, -6], [-8, 16], [-8, 34]]), [e[0] - 2, e[1]], [j.chest[0] - 9, j.chest[1] + 8], [j.waist[0] - 13 * girth, j.waist[1] + 4], [drop[0] + 7, drop[1] - 3]], [...heads([[10, -64], [-12, -68], [-30, -58], [-39, -40], [-41, -18], [-41, 6], [-42, 30]]), [e[0] - 19 * girth, e[1] + 6], [j.chest[0] - 21 * girth, j.chest[1] + 12], [j.waist[0] - 20 * girth, j.waist[1] + 8], drop], over); s.line(heads([[10, -64], [19, -56], [17, -40], [4, -26], [-5, -6], [-8, 16], [-8, 34]]), 2.6, hem, 0.95); for (let i = 0; i < 3; i++) s.line(heads([[-2 - i * 9, -60 + i * 4], [-16 - i * 7, -30 + i * 6], [-22 - i * 6, 20]]), 1.1, dark(over, 0.45), 0.5); }
   flush(p, at, alpha);
   o.between?.();
   s.n = 0;
+  if (look.club) { const a = Math.atan2(j.near[1] - j.elbow[1], j.near[0] - j.elbow[0]) - 0.9, d: Q = [Math.cos(a), Math.sin(a)], at2 = (u: number): Q => [j.near[0] + d[0] * u, j.near[1] + d[1] * u]; s.limb([at2(-20), at2(20), at2(52)], [2.6, 3, 4], rgb('#3c2218'), { steps: 3 }); for (let i = 0; i < 8; i++) { const e = (i / 8) * 6.283, c = at2(62); s.limb([c, [c[0] + Math.cos(e) * 19, c[1] + Math.sin(e) * 19]], [5, 0.6], rgb('#5c5058'), { steps: 2 }); } s.limb([at2(56), at2(68)], [12, 12], rgb('#4a4048'), { steps: 3 }); }
   arm(j.shoulder, j.elbow, j.near, false);
   flush(p, at, alpha);
   return j;
 }
 const GOLD = rgb('#e8b45a');
-function flush(p: Painter, at: At, alpha: number): void { if (shapes.n > 2) p.shape(shapes.data.subarray(0, shapes.n * 6), at, alpha); }
+function flush(p: Painter, at: At, alpha: number): void { if (shapes.n > 2) p.shape(shapes.data.subarray(0, shapes.n * 6), at, alpha, keeping ? `${keeping} ${keptParts++}` : ''); }
+let [keeping, keptParts] = ['', 0];
+/** One of a crowd. It is made once for each of its few poses and then only shown, so that fifty cost little. `key` says who it is and in which pose. */
+export function extra(p: Painter, at: At, key: string, look: Look, pose: () => Pose, lit: Lit, o: { alpha?: number; fog?: readonly [Rgb, number] } = {}): void {
+  // The light comes from one of eight sides, whatever way the figure faces.
+  const side = Math.round(Math.atan2(lit.y - (at.y - 100 * at.sy), (lit.x - at.x) * Math.sign(at.sx)) / (Math.PI / 4)), name = `${key} ${side} ${lit.colour}`;
+  if (p.again(name, at, o.alpha ?? 1, o.fog)) return;
+  const a = (side * Math.PI) / 4;
+  [keeping, keptParts] = [name, 0];
+  actor(p, { ...at }, look, pose(), { x: at.x + Math.cos(a) * 900 * Math.sign(at.sx) , y: at.y - 100 * at.sy + Math.sin(a) * 900, colour: lit.colour, much: lit.much ?? 1 }, { alpha: 0.004 });
+  keeping = '';
+  p.again(name, at, o.alpha ?? 1, o.fog);
+}
 
 /** Something with soft edges and a bright side, made of the same stuff as the people: a staff, a bundle, a pot. */
 export function thing(p: Painter, at: At, lit: Lit, draw: (s: Pick<Shapes, 'loft' | 'limb' | 'line'>) => void, alpha = 1): void {

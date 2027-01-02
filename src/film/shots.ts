@@ -43,6 +43,7 @@ const HAZE: Rgb = rgb('#eebf98');
 export interface Trip { from: number; t: number; back: boolean }
 export function shoot(p: Painter, m: Moving, trip?: Trip | null): void {
   p.begin();
+  p.time = m.time;
   things.length = 0;
   let [dark, grain] = [0.35, 0.15];
   if (trip) {
@@ -87,7 +88,7 @@ let later: Later | null = null;
 /** Until the later stretches have come, the film goes only this far: just before today's Shringverpur melts into Prayag. */
 export const EDGE = 387.9;
 export async function fetchLater(learn?: (words: Later['words']) => void): Promise<void> { const first = !later; later = await import('./later.ts'); add(later); if (first) learn?.(later.words); }
-const then = (name: Exclude<keyof Later, 'plates' | 'even' | 'larger' | 'words'>) => (p: Painter, m: Moving): void => { later?.[name](p, m); };
+const then = (name: Exclude<keyof Later, 'plates' | 'even' | 'larger' | 'words' | 'cast'>) => (p: Painter, m: Moving): void => { later?.[name](p, m); };
 
 /** One scene of the way: up to which second it goes, and how it becomes the next, from `over` seconds before that to as many after. Where nothing else is said the way leads through her: she rises over the eye, and when she falls again the next place stands there. That is only for where her water is the story. `via` is how one story ends and the next begins: the first draws back to a spot on the bank, the visitor is on her again and goes on, and the next opens from another spot. It names the picture of her, its second, and the two spots. */
 interface Shot { to: number; over?: number; draw: (p: Painter, m: Moving) => void; how?: Becomes; via?: readonly [(p: Painter, m: Moving) => void, number, readonly [number, number], readonly [number, number]] }
@@ -160,6 +161,8 @@ function wayAt(s: number): [Shot, Shot | undefined, number] {
 function scene(p: Painter, draw: () => void): void {
   const from = things.length;
   p.camera = { x: 0, y: 0, size: 1 };
+  p.lit = { x: 195, y: 170, colour: '#ffe0b0', much: 0.9 };
+  p.cast = later ? (name, at, o) => later!.cast(p, name, at, o) : null;
   draw();
   const { x, y, size } = p.camera;
   for (const q of things.slice(from)) { q.x = (q.x - 195) * size + 195 + x; q.y = (q.y - 422) * size + 422 + y; q.r *= size; }
