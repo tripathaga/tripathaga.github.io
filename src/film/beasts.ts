@@ -12,7 +12,7 @@ const INK: Rgb = [0.05, 0.03, 0.05], dark = (c: Rgb, t: number): Rgb => blend(c,
 
 /** A lion. `run` is how far it has gone in its stride; `leap` from 0, standing, to 1, in the air; `roar` opens the mouth. */
 export function lion(p: Painter, at: At, lit: Lit, o: { run?: number; leap?: number; roar?: number; time?: number; alpha?: number; colour?: string; mane?: string } = {}): void {
-  const { run = 0, leap = 0, roar = 0.5, time = 0, alpha = 1 } = o, c = rgb(o.colour ?? '#a86a30'), hair = rgb(o.mane ?? '#4c2414'), a = Math.sin(run), b = Math.cos(run), up = leap * 26 + Math.abs(a) * 3;
+  const { run = 0, leap = 0, roar = 0.5, time = 0, alpha = 1 } = o, c = rgb(o.colour ?? '#8c5426'), hair = rgb(o.mane ?? '#4c2414'), a = Math.sin(run), b = Math.cos(run), up = leap * 26 + Math.abs(a) * 3;
   const leg = (x: number, y: number, kx: number, fx: number, fy: number, back: boolean): readonly Q[] => back ? [[x, y], [x + 12 + kx * 0.3, y + 26], [x - 14 + kx * 0.6, (y + 26 + fy) / 2 + 4], [x + fx, fy - 4], [x + fx + 13, fy - 2]] : [[x, y], [x + 4 + kx * 0.5, (y + fy) / 2 - 4], [x + fx, fy - 5], [x + fx + 14, fy - 2]];
   thing(p, { ...at, y: at.y - up * at.sy }, lit, (s) => {
     const legs = (far: boolean): void => { const sg = far ? -1 : 1, t = far ? dark(c, 0.45) : c, sw = sg * a; s.limb(leg(-78 + (far ? 10 : 0), -64, mix(sw * 12, -26, leap), mix(sw * 24 - 4, -58 - (far ? 14 : 0), leap), mix(Math.min(0, -sg * b * 8 - 2), 12, leap), true), [20, 15, 8, 6, 5], t, { rim: far ? 0.4 : 1, round: [0.4, 1] }); s.limb(leg(40 + (far ? 10 : 0), -62, mix(-sw * 14, 40, leap), mix(-sw * 24, 66 + (far ? 16 : 0), leap), mix(Math.min(0, sg * b * 8 - 2), -34 - (far ? 10 : 0), leap), false), [17, 10, 6.5, 5.5], t, { rim: far ? 0.4 : 1, round: [0.4, 1] }); };
@@ -96,7 +96,7 @@ export function arms(p: Painter, at: At, j: Joints, lit: Lit, skin: string, far:
 }
 /** Durga on her lion. `pose` is what her own two arms do. */
 export function rides(p: Painter, at: At, lit: Lit, o: { time?: number; run?: number; leap?: number; roar?: number; alpha?: number; pose?: Pose; look?: Look; fog?: readonly [Rgb, number] } = {}): Joints {
-  const { time = 0, leap = 0.6, alpha = 1 } = o, k = 1.3, up = (leap * 26 + Math.abs(Math.sin(o.run ?? 0)) * 3) * k, look = { ...DURGA, ...o.look }, seat: At = { x: at.x - 14 * at.sx, y: at.y - (up + 58) * at.sy, sx: at.sx, sy: at.sy };
+  const { time = 0, leap = 0.6, alpha = 1 } = o, k = 1.3, up = (leap * 26 + Math.abs(Math.sin(o.run ?? 0)) * 3) * k, look = { ...DURGA, ...o.look }, seat: At = { x: at.x - 14 * at.sx, y: at.y - (up + 50) * at.sy, sx: at.sx * 1.28, sy: at.sy * 1.28 };
   const pose: Pose = { hip: [-4, -52], knee: [34, -46], foot: [30, -2], knee2: [28, -44], foot2: [20, -4], lean: 0.02, curl: 0.06, head: 0.1, near: [66, -120], far: [44, -150], open: 0.2, ...o.pose }, j = joints(pose, look), skin = look.skin!;
   // Her hair flies behind her.
   thing(p, seat, lit, (s) => { for (let i = 0; i < 9; i++) { const w = Math.sin(time * 2.6 + i * 0.7) * 9; s.limb([[j.head[0] - 8, j.head[1] - 4 + i * 2], [j.head[0] - 44, j.head[1] + i * 6 + w * 0.4], [j.head[0] - 86 - i * 3, j.head[1] - 6 + i * 11 + w]], [4, 5, 0.8], i % 2 ? [0.08, 0.04, 0.07] : [0.14, 0.07, 0.08], { steps: 5, rim: 0.5 }); } }, alpha);

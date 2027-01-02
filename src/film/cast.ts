@@ -1,7 +1,8 @@
-import type { At, Rgb } from './gl.ts';
+import { blend, rgb, type At, type Rgb } from './gl.ts';
 import { mix } from './numbers.ts';
 import type { Painter } from './painter.ts';
 import { actor, extra, HEELS, inPicture, joints, KNEEL, LAID, PRAY, SIT, thing, towards, type Joints, type Look, type Lit, type Pose } from './act.ts';
+import { crocodile, elephant, rides } from './beasts.ts';
 import { staff } from './fore.ts';
 import { seen, type Row, type View } from './prayag.ts';
 import { touchable } from './things.ts';
@@ -47,6 +48,7 @@ const PUPILS: readonly Look[] = [dhoti('#c0b498', '#e8d8b0', { over: '#3c6c54', 
 const SINGERS: readonly (readonly [Look, ('khol' | 'kartal')?])[] = [[dhoti('#d8ccb0', '#e8a040', { over: '#c87c2c', style: 'knot' })], [dhoti('#d8c088', '#e86834', { over: '#b84c28' })], [dhoti('#d0c4ac', '#c83c34', { over: '#98302c', style: 'knot' }), 'khol'], [dhoti('#c8b070', '#f0e0c0', { over: '#c8bca4', style: 'knot' }), 'khol'], [dhoti('#d8ccb8', '#e8a040', { over: '#c08430' }), 'kartal'], [dhoti('#c8b480', '#e88434', { over: '#b86428', style: 'long', beard: 'long', grey: true }), 'kartal'], [sari('#c07428', '#d83434', { style: 'bun' })], [sari('#d0c0b0', '#d83434')]];
 
 export const ROLES = {
+  plasterer: { look: sari('#a04028', '#f0a860', { style: 'loose', skin: '#1a1a34', hair: '#0c0a14' }), pose: { near: [52, -206], far: [56, -96], open: 0.9 }, over: (p, at, j, lit) => { for (const q of [j.near, j.far]) { const [x, y] = inPicture(at, q); thing(p, { ...at, x, y }, lit, (s) => { s.limb([[-3, -3], [8, -7]], [8, 7], [0.36, 0.26, 0.16], { steps: 3 }); }); } } },
   advaitaGives: { look: ADVAITA, pose: { ...HOLDS, near: [36, -136], far: [40, -134], head: 0.34, open: 0.9 } }, advaita: { look: ADVAITA, pose: { ...UP, lean: -0.1, curl: -0.1, head: -0.5 } },
   shachiGlad: { look: SHACHI, pose: { near: [30, -116], far: [34, -112], head: 0.42, curl: 0.16, open: 0.8 }, holds: (p, at, j, lit) => { const [x, y] = between(at, j); thing(p, { ...at, x, y }, lit, (s) => { s.limb([[-15, 2], [10, 0]], [7, 8], [0.85, 0.5, 0.24], { steps: 5 }); s.limb([[13, -3], [17, -5]], [6, 6], [0.5, 0.28, 0.15], { steps: 4 }); }); } },
   shachiLaughs: { look: SHACHI, pose: (t) => ({ ...OUT, lean: -0.06 + 0.02 * Math.sin(t * 5), head: -0.2, brow: 0.8 }) }, shachiHolds: { look: WIDOW, pose: { ...GIVES, head: 0.1, brow: -0.8 } }, shachiWeeps: { look: WIDOW, pose: { near: [26, -156], far: [22, -100], head: 0.55, curl: 0.34, brow: -1, open: 0.7 } },
@@ -70,18 +72,21 @@ export const ROLES = {
   himavat: { look: HIMAL, pose: HIP }, mena: { look: MENA, pose: HOLDS }, menaAsks: { look: MENA, pose: { ...GIVES, brow: -0.7 } }, gangaGirl: { look: GANGAGIRL, pose: (t) => ({ near: [34, -150 + 5 * Math.sin(t * 2)], far: [-20, -130], head: -0.1, open: 0.8 }), k: 0.86 }, umaGirl: { look: UMAGIRL, pose: (t) => ({ near: [30, -176 + 9 * Math.sin(t * 5)], far: [8, -90], head: -0.12, open: 0.9 }), k: 0.78 }, uma: { look: UMA, pose: HOLDS, over: LOTUS }, suratha: { look: SURATHA, pose: HIP }, samadhi: { look: SAMADHI, pose: { ...HIP, head: 0.3, curl: 0.2 } }, medhas: { look: SAGE, pose: { ...SIT, near: [44, -60], far: [30, -24] }, k: SITS }, surathaPrays: { look: SURATHA, pose: { ...KNEEL, ...PRAY, near: [24, -88], far: [26, -88], head: 0.3 }, k: 1.2 }, samadhiPrays: { look: SAMADHI, pose: { ...HEELS, near: [22, -62], far: [24, -62], head: 0.36 }, k: 1.2 },
   potter: { look: dhoti('#6c6050', '#b8a888', { top: 'bare', style: 'short', grey: true }), pose: { near: [58, -150], far: [30, -112], lean: 0.06, head: -0.06, open: 0.05 } }, boron: { look: sari('#d0c4b4', '#d83838', { gold: true }), pose: { near: [48, -160], far: [38, -116], head: -0.06, open: 0.6 } },
 } satisfies Record<string, Role>;
+export const ASURA: readonly Look[] = (['#26301f', '#3a2018', '#2c2338', '#4a1418'] as const).map((skin, i) => ({ dress: 'dhoti', cloth: ['#4c2420', '#2c2a48', '#4c3a1c', '#7c5420'][i]!, hem: '#c89048', over: '#4c1c2c', top: 'band', style: i === 3 ? 'crown' : 'locks', beard: 'long', girth: 1.3, horns: true, club: true, gold: true, skin, hair: '#120c10' } as const));
+/** A colour between two others. */
+export const tint = (a: string, b: string, t: number): string => `#${blend(rgb(a), rgb(b), Math.min(1, Math.max(0, t))).map((c) => Math.round(c * 255).toString(16).padStart(2, '0')).join('')}`;
 export type RoleName = keyof typeof ROLES;
 const roles: Record<string, Role> = ROLES;
 const poseOf = (r: Role, time: number): Pose => (typeof r.pose === 'function' ? r.pose(time) : r.pose);
 
 /** Shows somebody in the pose of their role, or on the way to another one of theirs, or in a pose that the scene gives. */
-export function role(p: Painter, name: RoleName, at: At, o: { alpha?: number; fog?: readonly [Rgb, number]; to?: RoleName; t?: number; pose?: Pose; look?: Look; light?: Lit; between?: () => void } = {}): Joints {
+export function role(p: Painter, name: RoleName, at: At, o: { alpha?: number; fog?: readonly [Rgb, number]; to?: RoleName; t?: number; pose?: Pose; look?: Look; light?: Lit; between?: () => void; /** With empty hands. */ bare?: boolean } = {}): Joints {
   const a = roles[name]!, b = o.to ? roles[o.to]! : a, t = o.t ?? 0, now = t > 0.5 ? b : a, k = mix(a.k ?? 1, b.k ?? 1, t), lit = o.light ?? p.lit, place = { x: at.x, y: at.y, sx: at.sx * k, sy: at.sy * k };
   let j: Joints | null = null;
-  const pose = o.pose ?? towards(poseOf(a, p.time + at.x * 0.01), poseOf(b, p.time + at.x * 0.01), t), some = now.holds;
+  const pose = o.pose ?? towards(poseOf(a, p.time + at.x * 0.01), poseOf(b, p.time + at.x * 0.01), t), some = o.bare ? undefined : now.holds;
   const made: Joints = actor(p, place, { ...now.look, ...o.look }, pose, lit, { time: p.time + at.x * 0.01, alpha: o.alpha ?? 1, ...(o.fog ? { fog: o.fog } : {}), between: o.between ?? (some && (o.alpha ?? 1) > 0.4 ? () => { some(p, place, j ?? joined(place, now.look, pose), lit, p.time); } : undefined) });
   j = made;
-  if (now.over && (o.alpha ?? 1) > 0.4) now.over(p, place, made, lit, p.time);
+  if (now.over && !o.bare && (o.alpha ?? 1) > 0.4) now.over(p, place, made, lit, p.time);
   return made;
 }
 const joined = (_: At, look: Look, pose: Pose): Joints => joints(pose, look);
@@ -96,22 +101,29 @@ export function cast(p: Painter, name: string, at: At, o: { alpha?: number; fog?
     if (plays === 'khol' && k * Math.abs(at.sy) > 0.3) KHOL(p, place, joints(pose, look), p.lit, p.time); else if (plays === 'kartal') KARTAL(p, place, joints(pose, look), p.lit, p.time);
     return true;
   }
+  if (name === 'asuras') {
+    const i = o.part![0], k = (o.size ?? 250) / 250, place = { x: at.x, y: at.y, sx: at.sx * k, sy: at.sy * k }, step = Math.floor((((p.time * 0.8 + at.x * 0.004) % 1) + 1) % 1 * 8), a = Math.sin((step / 8) * 6.283);
+    extra(p, place, `asura${i} ${step}`, ASURA[i % 4]!, () => ({ near: [34 + a * 12, -176 - a * 12], far: [36 - a * 10, -130], lean: 0.12 + a * 0.05, head: -0.06, hip: [a * 4, -98], foot: [26, -5 - Math.max(0, a) * 10], foot2: [-22, -5 - Math.max(0, -a) * 10], open: 0, brow: -1 }), p.lit, { alpha: o.alpha ?? 1, ...(o.fog ? { fog: o.fog } : {}) }); return true;
+  }
+  if (name === 'rides') { rides(p, { x: at.x, y: at.y, sx: at.sx * 1.1, sy: at.sy * 1.1 }, p.lit, { time: p.time, alpha: o.alpha ?? 1, ...(o.fog ? { look: { skin: tint('#a86a28', '#1a1020', o.fog[1]) } } : {}) }); return true; }
+  if (name === 'gaj') { elephant(p, at, p.lit, { time: p.time + at.x * 0.002, walk: at.x * 0.02, alpha: o.alpha ?? 1 }); return true; }
+  if (name === 'mugger') { crocodile(p, at, p.lit, { time: p.time, alpha: o.alpha ?? 1 }); return true; }
   if (!(name in roles)) return false;
   role(p, name as RoleName, at, o);
   return true;
 }
 
-export interface Plays { k?: number; left?: boolean; /** Turning round: from 1, to the right, to -1. */ face?: number; pose?: Pose; to?: RoleName; t?: number; look?: Look; alpha?: number; fog?: readonly [Rgb, number]; /** What a finger finds here, how far up it is and how far round it. */ id?: string; high?: number; round?: number; /** How deep in the water: 1 is to the waist. */ wet?: number; lift?: number; light?: Lit; between?: () => void; /** How long the shadow is. */ long?: number; before?: (at: At) => void; after?: (at: At, j: Joints) => void }
+export interface Plays { k?: number; left?: boolean; /** Turning round: from 1, to the right, to -1. */ face?: number; pose?: Pose; to?: RoleName; t?: number; look?: Look; alpha?: number; bare?: boolean; fog?: readonly [Rgb, number]; /** What a finger finds here, how far up it is and how far round it. */ id?: string; high?: number; round?: number; /** How deep in the water: 1 is to the waist. */ wet?: number; lift?: number; light?: Lit; between?: () => void; /** How long the shadow is. */ long?: number; before?: (at: At) => void; after?: (at: At, j: Joints) => void }
 export type Stage = (name: RoleName, x: number, z: number, o?: Plays) => At;
 /** Puts the people of a story on its ground, far to near, each with a shadow, or with her water round the waist. */
 export function stage(p: Painter, v: View, row: Row, answer: (id: string) => number): Stage {
   return (name, x, z, o = {}) => {
-    const q = seen(v, x, z), k = (o.k ?? 1.34) * q.size, wet = o.wet ?? 0, at: At = { x: q.x, y: q.y - (o.lift ?? 0) * q.size + 90 * wet * k, sx: o.face !== undefined ? k * (Math.abs(o.face) < 0.12 ? 0.12 : o.face) : o.left ? -k : k, sy: k }, a = o.alpha ?? 1;
+    const q = seen(v, x, z), k = (o.k ?? 1.34) * q.size, wet = o.wet ?? 0, at: At = { x: q.x, y: q.y - (o.lift ?? 0) * q.size + 90 * wet * k, sx: o.face !== undefined ? k * (Math.abs(o.face) < 0.36 ? 0.36 : o.face) : o.left ? -k : k, sy: k }, a = o.alpha ?? 1;
     if (a > 0.003) row.put(x, z, 130, () => {
       if (wet > 0.03) p.over(q.y); else if (o.long !== 0) shadow(p, { ...at, y: q.y }, o.light ?? p.lit, { long: o.long ?? 120, much: 0.42 * a });
       o.before?.(at);
       if (o.id && answer(o.id) > 0.01) p.glow(at.x, at.y - (o.high ?? 120) * k, 200 * k, (o.light ?? p.lit).colour, 0.5 * answer(o.id), 1, undefined, 0);
-      const j = role(p, name, at, { alpha: a, ...(o.fog ? { fog: o.fog } : {}), ...(o.to ? { to: o.to, t: o.t ?? 0 } : {}), ...(o.pose ? { pose: o.pose } : {}), ...(o.look ? { look: o.look } : {}), ...(o.light ? { light: o.light } : {}), ...(o.between ? { between: o.between } : {}) });
+      const j = role(p, name, at, { alpha: a, ...(o.fog ? { fog: o.fog } : {}), ...(o.to ? { to: o.to, t: o.t ?? 0 } : {}), ...(o.pose ? { pose: o.pose } : {}), ...(o.look ? { look: o.look } : {}), ...(o.bare ? { bare: true } : {}), ...(o.light ? { light: o.light } : {}), ...(o.between ? { between: o.between } : {}) });
       p.clip();
       if (wet > 0.03) for (const u of [0, 0.33, 0.66]) { const w = (u + p.time * 0.24) % 1; p.glow(q.x, q.y + 3, (70 + w * 200) * k, '#f4ffff', 0.5 * (1 - w) * wet * a, 0.13, undefined, 0); }
       o.after?.(at, j);

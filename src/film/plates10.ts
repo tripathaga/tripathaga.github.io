@@ -43,13 +43,15 @@ const kali = (o: Made) => (b: Brush): void => {
   if (o.crown) { crown(b, 0, -300, 29, 72, c('#ffe08c'), c('#a8401c')); for (const s of [-1, 1]) for (let i = 0; i < 6; i++) { const a = -0.3 + i * 0.34, x = s * 25, y = -304; b.shape([[x, y], [x + s * Math.cos(a) * 30, y - Math.sin(a) * 30], [x + s * (4 + Math.cos(a + 0.22) * 22), y - Math.sin(a + 0.22) * 22]], c(i % 2 ? '#fff4d8' : '#ffd684')); } oval(b, 0, -335, 5, 7, c(RED)); } else if (!o.clay) { soft(b, '#fffbe8', [-9, -322], [-2, -330, 12, -330, 17, -318], [9, -323, 2, -324, -9, -322]); }
   void g;
 };
-/** Shiva, who has lain down. His eyes are open: he looks up at her. */
+/** Shiva of clay, under the feet of her image: white, still, his eyes all but shut. */
 const lies = (clay: boolean) => (b: Brush): void => {
-  const c = (q: string) => (clay ? '#a89c90' : q), skin = c('#dfe8f0'), rim = clay ? '#dcd2c4' : '#ffffff';
+  const c = (q: string) => (clay ? '#a89c90' : q), skin = c('#c8d0dc'), rim = clay ? '#dcd2c4' : '#ffffff';
   const all = (q: string, d: number) => { b.taper([[-96, -24 + d], [-50, -26 + d], [-6, -24 + d]], [26, 36, 30], q); b.taper([[-6, -24 + d], [52, -24 + d], [104, -14 + d], [146, -10 + d]], [32, 26, 18, 11], q); b.taper([[0, -14 + d], [60, -8 + d], [140, -4 + d]], [22, 18, 11], q); oval(b, 152, -12 + d, 7, 11, q); oval(b, 146, -4 + d, 7, 8, q); b.taper([[-84, -14 + d], [-62, 0 + d], [-26, 0 + d]], [14, 11, 9], q); oval(b, -112, -30 + d, 19, 17, q); };
   for (let i = 0; i < 12; i++) curve(b, c(i % 3 ? '#3a2c34' : '#7c5c5c'), 6, 1, [-118, -36], [-136 - (i % 4) * 5, -30 + i * 1.6], [-146 - (i % 5) * 7, -4 + i * 0.6]); all(rim, -2); all(skin, 0); oval(b, -128, -44, 13, 11, c('#3a2c34')); soft(b, c('#fffbe8'), [-140, -52], [-132, -64, -116, -62, -112, -52], [-118, -58, -130, -58, -140, -52]);
   soft(b, c('#e0964a'), [-16, -42], [12, -46, 44, -42, 54, -36], [56, -16, 50, -2, 40, 0], [16, 2, -4, 2, -16, -2], [-22, -16, -22, -30, -16, -42]); for (let i = 0; i < 7; i++) curve(b, c('#4a2820'), 3, 0.9, [-10 + i * 9, -40], [-6 + i * 9, -24], [-11 + i * 9, -8]);
-  for (const k of [0, 1, 2]) curve(b, c('#b0503c'), 1.6, 0.7, [-122 + k * 3.6, -42], [-120 + k * 3.6, -36], [-122 + k * 3.6, -30]); for (const [x, y] of [[-108, -37], [-106, -25]] as const) { oval(b, x, y, 4.4, 2.6, '#fff'); oval(b, x + 1, y, 1.8, 2, '#1a1420'); curve(b, '#1a1420', 1.2, 0.9, [x - 5, y - 1], [x, y - 4], [x + 5, y - 1]); } curve(b, c('#a84a50'), 1.8, 0.9, [-97, -35], [-95.6, -31], [-97, -27]);
+  for (const k of [0, 1, 2]) curve(b, c('#b0503c'), 1.6, 0.7, [-122 + k * 3.6, -42], [-120 + k * 3.6, -36], [-122 + k * 3.6, -30]); // His eyes are all but shut. The edges of the body are shaded and the middle is left light, as the painters of Kalighat did it.
+  for (const [x, y] of [[-109, -37], [-107, -25]] as const) { curve(b, c('#2a2030'), 2, 0.9, [x - 5, y - 1.4], [x, y + 1.6], [x + 6, y - 0.6]); curve(b, c('#2a2030'), 1.3, 0.7, [x - 8, y - 3], [x - 5, y - 6], [x - 4, y - 8]); } curve(b, c('#5c4450'), 1.6, 0.8, [-97, -34], [-96, -31], [-97, -28]); curve(b, c('#5c6478'), 1.6, 0.6, [-103, -32], [-99.5, -31], [-103, -29.6]);
+  for (const [w, o] of [[5, 0.16], [2.4, 0.26]] as const) { curve(b, c('#4c5c80'), w, o, [-92, -9], [-50, -8], [-10, -8]); curve(b, c('#4c5c80'), w, o, [54, -8], [100, -4], [146, -2]); curve(b, c('#4c5c80'), w, o, [-60, -40], [-40, -30], [-58, -16]); curve(b, c('#4c5c80'), w, o, [60, -34], [100, -24], [144, -18]); }
   curve(b, c('#2c5a4c'), 6, 1, [-90, -44], [-74, -34], [-80, -14], [-92, -10]); for (let i = 0; i < 8; i++) oval(b, -88 + i * 3, -42 + i * 4.6, 2.6, 2.6, c('#8a4a2c')); b.line([[-66, 12], [150, 6]], c('#a8743c'), 4); for (const k of [-9, 0, 9]) curve(b, c('#e8f0f8'), 3.4, 1, [146, 6], [158, 6 + k], [176, 6 + k * 0.8]);
 };
 
