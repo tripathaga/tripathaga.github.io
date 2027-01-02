@@ -186,13 +186,13 @@ test.describe('once', () => {
     let arrive = (): void => {};
     const held = new Promise<void>((done) => { arrive = done; });
     await page.route(/\/later-.*\.js$/, async (r) => { await held; await r.continue(); });
-    await film(page, '/#shringverpur-today');
+    await film(page, '/#down-the-plain');
     await pull(page, 0.1);
-    await expect.poll(() => second(page), { timeout: 40_000 }).toBeGreaterThan(387.5);
+    await expect.poll(() => second(page), { timeout: 40_000 }).toBeGreaterThan(238);
     await page.waitForTimeout(1500);
-    expect(await second(page)).toBeLessThan(388.1);
+    expect(await second(page)).toBeLessThan(238.7);
     arrive();
-    await expect.poll(() => second(page), { timeout: 40_000 }).toBeGreaterThan(390);
+    await expect.poll(() => second(page), { timeout: 40_000 }).toBeGreaterThan(240.5);
   });
   test('fetches the later stretches again when they failed, and opens where it was asked', async ({ page }) => {
     let times = 0;
