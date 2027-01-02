@@ -28,7 +28,7 @@ it('every file of drawings is looked at', () => {
 });
 it('of every drawing it is known when it is seen, and none lies there unused', () => {
   const here = [...Object.keys(PLATES), ...Object.values(SETS).flatMap((set) => Object.keys(set))], seen = near(0, 9999, 9999) as readonly string[];
-  // If this fails after a scene was changed, run scripts/needs.cjs.
+  // If this fails after a scene was changed, run scripts/needs.mjs.
   expect(here.filter((n) => !seen.includes(n))).toEqual([]);
   expect(seen.filter((n) => !here.includes(n))).toEqual([]);
 });

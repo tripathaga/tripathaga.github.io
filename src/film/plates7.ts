@@ -1,56 +1,11 @@
-import { dice, hash, person, through, type Brush, type P } from './brush.ts';
+import { dice, hash, person, through, type Brush } from './brush.ts';
 import { curve, figure, oval, soft } from './plates3.ts';
 import type { Plate } from './plates.ts';
 
 /** The still drawings of Patna: the old teacher and his monks, a village that becomes a city, the king and the tree, the opium store, and Chhath. */
 
 const GOLD = '#ffd684';
-/** A robe that leaves one shoulder bare, with its folds. All who have left home wear it. */
-const robe = (b: Brush, x: number, f: number, k: number, c: string, dark: string, light: string): void => {
-  const q = (u: number, v: number): P => [x + u * k, f + v * k];
-  b.shape(through([q(-20, -158), q(4, -150), q(30, -164), q(36, -130), q(31, -80), q(34, -12), q(0, -6), q(-32, -12), q(-30, -70), q(-24, -112), q(-20, -158)], 7), c);
-  for (let i = 0; i < 7; i++) curve(b, i % 2 ? dark : light, 1.3 * k, 0.65, q(28 - i * 2, -158 + i * 4), q(4 - i * 2, -128 + i * 13), q(-24 - i * 0.6, -112 + i * 14));
-  for (let i = -2; i <= 3; i++) curve(b, i % 2 ? dark : light, 1.2 * k, 0.5, q(i * 6 + 2, -62), q(i * 8, -36), q(i * 9, -10));
-};
-const stands = (b: Brush, c: string, x = 0, f = 0, k = 1): void => {
-  const q = (u: number, v: number) => [x + u * k, f + v * k] as const, e = (...p: [number, number, number, number, number, number]) => [...q(p[0], p[1]), ...q(p[2], p[3]), ...q(p[4], p[5])] as const;
-  oval(b, x - 14 * k, f - 3 * k, 11 * k, 4 * k, c); oval(b, x + 15 * k, f - 3 * k, 11 * k, 4 * k, c);
-  for (const s of [-1, 1]) b.taper([q(s * 13, -20), q(s * 14, -2)], [13 * k, 9 * k], c);
-  soft(b, c, q(-32, -160), e(-27, -171, -12, -172, -6, -176), e(-2, -178, 2, -178, 6, -176), e(12, -172, 27, -171, 32, -160), e(34, -128, 30, -60, 33, -12), e(12, -4, -12, -4, -32, -12), e(-30, -60, -34, -128, -32, -160));
-  oval(b, x, f - 191 * k, 11.5 * k, 15 * k, c);
-};
-/** The Buddha, an old man on his last journey. Once with both hands at rest, once with an arm stretched out. */
-const buddha = (reach: boolean) => (b: Brush): void => {
-  const skin = '#8a4a2c', rim = '#ffe6ac';
-  figure(b, skin, rim, (c) => {
-    stands(b, c); oval(b, 0, -208, 7, 6.5, c); for (const s of [-1, 1]) oval(b, s * 12, -184, 2.4, 7, c);
-    if (reach) { b.taper([[-29, -160], [-64, -152], [-104, -160]], [13, 11, 6], c); for (const k of [-4, 0, 4]) b.line([[-102, -160], [-116, -162 + k]], c, 2.8); }
-    else { b.taper([[-29, -160], [-41, -128], [-37, -96]], [13, 10, 6], c); oval(b, -37, -91, 4, 6.5, c); }
-  }, 1.6, -1.1);
-  robe(b, 0, 0, 1, '#d8863a', '#8a4420', '#ffd48c'); b.taper([[30, -160], [41, -128], [22, -108]], [14, 13, 9], '#d8863a'); curve(b, '#ffd48c', 1.3, 0.8, [36, -154], [46, -128], [26, -112]); oval(b, 18, -108, 5, 4, skin);
-  // His hair in small curls, his eyes lowered, and his years.
-  for (let i = 0; i < 26; i++) { const a = Math.PI * (1.04 + (i % 13) / 13.6), r = i < 13 ? 1 : 0.72; oval(b, Math.cos(a) * 10.8 * r, -194 + Math.sin(a) * 12.4 * r, 2.2, 2.2, '#4a3a44'); } for (const [u, v] of [[-3, -209], [3, -209], [0, -213], [0, -206]] as const) oval(b, u, v, 2.6, 2.6, '#4a3a44');
-  for (const s of [-1, 1]) { curve(b, '#3a1c14', 1.3, 0.95, [s * 7.4, -190], [s * 4.6, -188.6], [s * 2, -190]); curve(b, '#3a1c14', 1, 0.7, [s * 7.6, -195], [s * 4.6, -197], [s * 2, -195]); curve(b, '#4a2618', 0.8, 0.6, [s * 7, -185], [s * 6, -180], [s * 7, -177]); }
-  curve(b, '#4a2618', 1, 0.8, [0, -193], [0.8, -186], [-0.6, -184]); curve(b, '#4a2618', 1.1, 0.9, [-3.6, -180], [0, -178.6], [3.6, -180]);
-};
-/** One who has left home: a shaven head, a robe, and a bowl. */
-const monk = (b: Brush, x: number, f: number, k: number, c: string, dark: string, light: string, skin: string, bowl: boolean): void => {
-  figure(b, skin, '#ffdca0', (q) => { stands(b, q, x, f, k); b.taper([[x - 29 * k, f - 158 * k], [x - 40 * k, f - 128 * k], [x - 10 * k, f - 114 * k]], [12 * k, 10 * k, 6 * k], q); }, 1.4, -1);
-  robe(b, x, f, k, c, dark, light); b.taper([[x + 29 * k, f - 158 * k], [x + 39 * k, f - 126 * k], [x + 10 * k, f - 112 * k]], [13 * k, 12 * k, 8 * k], c);
-  if (bowl) { soft(b, '#2a1a20', [x - 16 * k, f - 126 * k], [x - 15 * k, f - 100 * k, x + 15 * k, f - 100 * k, x + 16 * k, f - 126 * k], [x + 6 * k, f - 122 * k, x - 6 * k, f - 122 * k, x - 16 * k, f - 126 * k]); curve(b, '#ffdca0', 1.3, 0.8, [x - 16 * k, f - 126 * k], [x, f - 123 * k], [x + 16 * k, f - 126 * k]); }
-  else { oval(b, x, f - 120 * k, 5 * k, 9 * k, skin); curve(b, '#ffdca0', 1, 0.7, [x, f - 128 * k], [x, f - 112 * k]); }
-};
 export const MONKS = 4;
-function monks(b: Brush): void {
-  const all = [['#c8702e', '#7a3a1c', '#ffcf8a', '#6a3624', 1.1, true], ['#b85a2a', '#6a2e1c', '#ffc07a', '#4e2a22', 1.16, false], ['#d8903e', '#8a4c20', '#ffe0a0', '#7a4630', 1.06, true], ['#a84e30', '#5e2620', '#f8b47a', '#5a3026', 1.12, false]] as const;
-  for (const [i, [c, d, l, s, k, bowl]] of all.entries()) monk(b, 64 + i * 128, 250, k, c, d, l, s, bowl);
-}
-/** Sanghamitta, the king's daughter. */
-function nun(b: Brush): void {
-  const skin = '#8a5038'; figure(b, skin, '#ffe6b0', (c) => { stands(b, c); for (const s of [-1, 1]) b.taper([[s * 29, -158], [s * 40, -130], [s * 4, -132]], [11, 9, 6], c); }, -1.6, -1.1);
-  robe(b, 0, 0, 1, '#b8483a', '#6a1e28', '#ffb890'); for (const s of [-1, 1]) b.taper([[s * 30, -158], [s * 41, -130], [s * 12, -128]], [13, 13, 9], '#b8483a'); b.taper([[0, -124], [0, -136], [0, -150]], [9, 8, 4], skin); curve(b, '#ffe6b0', 1, 0.8, [0, -124], [0, -148]);
-  for (const s of [-1, 1]) { curve(b, '#3a1814', 1.2, 0.95, [s * 7, -190], [s * 4.6, -188.8], [s * 2.2, -190]); curve(b, '#3a1814', 0.9, 0.7, [s * 7, -195], [s * 4.6, -196.6], [s * 2.2, -195]); } curve(b, '#5a2a1c', 1, 0.9, [-3, -180], [0, -179], [3, -180]);
-}
 
 /** A house of the village: clay below, straw above. */
 function cottage(b: Brush): void {
@@ -79,48 +34,6 @@ function tower(b: Brush): void {
 }
 /** People at work on the bank, six on one plate: with a log, with a mallet, digging, tying a raft of basketwork, pointing over the water, and with a bundle. */
 export const LABOUR = 6;
-function labour(b: Brush): void {
-  const at = (i: number) => 64 + i * 128, rim = '#ffd49a', f = 250, dark = '#3a1c24';
-  person(b, at(0), f, 186, 'man', dark, { arms: 'up', top: 'turban', rim }); b.line([[at(0) - 60, 52], [at(0) + 60, 42]], '#6a3e2a', 15); b.line([[at(0) - 60, 46], [at(0) + 60, 36]], '#f0bc80', 2, 0.9); oval(b, at(0) + 60, 42, 4, 7.5, '#e0a468');
-  person(b, at(1), f, 190, 'man', '#4a2224', { arms: 'offer', top: 'bun', rim }); b.line([[at(1) + 40, 124], [at(1) + 52, 70]], '#8a5636', 4); b.line([[at(1) + 38, 66], [at(1) + 62, 74]], '#a8683e', 15);
-  person(b, at(2), f, 196, 'bend', dark, { arms: 'dip', rim }); b.line([[at(2) + 44, 214], [at(2) + 30, 250]], '#a8683e', 4);
-  person(b, at(3) - 10, f, 190, 'sit', '#3c2030', { rim }); b.g.strokeStyle = '#d8a058'; b.g.lineWidth = 3; for (let k = 0; k < 5; k++) { b.g.beginPath(); b.g.ellipse(at(3) + 26, 236, 40 - k * 7, 13 - k * 2.2, 0, 0, 7); b.g.stroke(); } for (let k = 0; k < 8; k++) b.line([[at(3) + 26, 236], [at(3) + 26 + Math.cos(k * 0.785) * 39, 236 + Math.sin(k * 0.785) * 12]], '#8a5630', 1.6); b.taper([[at(3) - 20, 172], [at(3) + 6, 196], [at(3) + 24, 222]], [9, 8, 5], '#3c2030');
-  person(b, at(4), f, 188, 'man', '#2c2034', { arms: 'down', top: 'turban', rim }); b.taper([[at(4) + 18, 108], [at(4) + 40, 92], [at(4) + 60, 84]], [9, 7, 4], '#2c2034');
-  person(b, at(5), f, 178, 'woman', '#6a2434', { arms: 'up', rim }); soft(b, '#c88a4a', [at(5) - 30, 66], [at(5) - 36, 36, at(5) + 36, 36, at(5) + 30, 66], [at(5) + 14, 74, at(5) - 14, 74, at(5) - 30, 66]); for (const k of [-10, 6]) curve(b, '#6a3a24', 2, 0.8, [at(5) + k, 42], [at(5) + k + 3, 56], [at(5) + k, 70]);
-}
-
-/** Ashoka, with the great turban that kings wear on the oldest reliefs. */
-function ashoka(b: Brush): void {
-  const skin = '#8a4c30', rim = '#ffe2a8';
-  figure(b, skin, rim, (c) => {
-    soft(b, c, [-20, -116], [-34, -76, -36, -40, -32, -12], [-22, -3, -10, -5, -4, -10], [0, -40, 2, -50, 4, -10], [12, -3, 26, -3, 32, -12], [36, -46, 32, -82, 20, -116]); oval(b, -17, -3, 12, 4, c); oval(b, 18, -3, 12, 4, c);
-    soft(b, c, [-37, -160], [-29, -173, -12, -173, -6, -177], [-2, -179, 2, -179, 6, -177], [12, -173, 29, -173, 37, -160], [33, -140, 26, -128, 23, -110], [6, -106, -8, -106, -23, -110], [-26, -128, -33, -140, -37, -160]); oval(b, 0, -191, 12, 15, c);
-    b.taper([[-33, -160], [-46, -130], [-38, -98]], [14, 11, 7], c); b.taper([[33, -160], [45, -132], [10, -138]], [14, 11, 7], c);
-  }, 1.6, -1.1);
-  b.shape(through([[-23, -118], [0, -111], [23, -118], [34, -70], [30, -16], [3, -26], [-30, -16], [-34, -70], [-23, -118]], 8), '#f0e2c4'); for (let i = -3; i <= 3; i++) curve(b, i % 2 ? '#a8845e' : '#fffaf0', 1.3, 0.75, [i * 6, -114], [i * 8.4, -68], [i * 8.8, -20]);
-  curve(b, '#c83a3a', 8, 1, [-23, -117], [0, -110], [23, -117]); curve(b, GOLD, 2, 1, [-23, -121], [0, -114], [23, -121]); b.taper([[2, -110], [6, -80], [2, -48]], [12, 9, 13], '#c83a3a');
-  b.taper([[-34, -162], [-4, -140], [26, -118]], [9, 13, 8], '#c83a3a'); curve(b, GOLD, 1.5, 0.9, [-34, -167], [-2, -146], [28, -124]); b.taper([[33, -160], [45, -132], [10, -138]], [14, 11, 7], skin);
-  for (const k of [11, 18, 25]) curve(b, k === 18 ? '#fff4d8' : GOLD, 2, 0.95, [-k, -167], [0, -165 + k * 0.9], [k, -167]); for (const s of [-1, 1]) { oval(b, s * 13, -183, 3.4, 4.4, GOLD); b.line([[s * 36, -150], [s * 47, -146]], GOLD, 3.6); }
-  turban(b, 0, -199, 1);
-  for (const s of [-1, 1]) { curve(b, '#2a1010', 1.4, 0.95, [s * 8, -191], [s * 5, -192.4], [s * 2, -191]); curve(b, '#2a1010', 1.6, 0.9, [s * 8.6, -195.6], [s * 5, -197.4], [s * 2, -195.4]); curve(b, '#241014', 2, 0.95, [0, -183], [s * 4, -184], [s * 8.6, -186]); } curve(b, '#4a2018', 1, 0.8, [0, -192], [1, -186], [-1, -185]); curve(b, '#4a2018', 1.1, 0.8, [-3, -179.6], [0, -179], [3, -179.6]);
-}
-function turban(b: Brush, x: number, y: number, k: number): void {
-  const q = (u: number, v: number): P => [x + u * k, y + v * k];
-  soft(b, '#f4e6c8', q(-15, 2), [...q(-22, -12), ...q(-14, -25), ...q(0, -24)], [...q(14, -25), ...q(22, -12), ...q(15, 2)], [...q(6, -4), ...q(-6, -4), ...q(-15, 2)]); oval(b, x, y - 28 * k, 10 * k, 10 * k, '#f4e6c8');
-  for (const [u, v] of [[-13, -3], [-15, -9], [-13, -16]] as const) curve(b, '#c84a3a', 1.6 * k, 0.8, q(u, v), q(0, v - 5), q(-u, v)); for (const v of [-32, -26]) curve(b, '#c84a3a', 1.5 * k, 0.8, q(-9, v), q(0, v - 3), q(9, v)); oval(b, x, y - 19 * k, 4 * k, 4 * k, GOLD); oval(b, x, y - 19 * k, 1.8 * k, 1.8 * k, '#c83a3a');
-}
-/** The king from behind, to the waist: with both arms raised under the vase, or with his hands joined before him. */
-const fromBehind = (lifts: boolean) => (b: Brush): void => {
-  const skin = '#7a402a';
-  figure(b, skin, '#ffe6b0', (c) => {
-    soft(b, c, [-66, -96], [-52, -118, -24, -120, -13, -126], [-4, -130, 4, -130, 13, -126], [24, -120, 52, -118, 66, -96], [62, -50, 52, -20, 50, 30], [20, 34, -20, 34, -50, 30], [-52, -20, -62, -50, -66, -96]); oval(b, 0, -152, 22, 28, c);
-    if (lifts) for (const s of [-1, 1]) { b.taper([[s * 56, -98], [s * 78, -150], [s * 46, -214]], [26, 20, 12], c); oval(b, s * 42, -220, 8, 10, c); }
-    else for (const s of [-1, 1]) b.taper([[s * 58, -98], [s * 84, -54], [s * 44, -30]], [26, 21, 14], c);
-  }, 2.2, -1.6);
-  b.taper([[56, -106], [0, -62], [-50, 0]], [18, 27, 17], '#c83a3a'); curve(b, GOLD, 2.6, 0.9, [60, -98], [6, -50], [-42, 12]); curve(b, '#4a2018', 2, 0.5, [0, -104], [-2, -50], [0, 20]); curve(b, GOLD, 3.4, 0.9, [-22, -118], [0, -108], [22, -118]);
-  for (const s of [-1, 1]) { b.line(lifts ? [[s * 64, -128], [s * 84, -134]] : [[s * 62, -76], [s * 82, -84]], GOLD, 5); oval(b, s * 22, -142, 5, 7, GOLD); }
-  turban(b, 0, -164, 1.9);
-};
 
 /** A leaf of the pipal: a heart with a long tip. */
 const leaf = (b: Brush, x: number, y: number, k: number, turn: number, c: string, vein: string): void => { const { g } = b; g.save(); g.translate(x, y); g.rotate(turn); soft(b, c, [0, 0], [-9 * k, -7 * k, -12 * k, 8 * k, -2 * k, 13 * k], [0, 16 * k, 0, 18 * k, 0, 22 * k], [0, 18 * k, 0, 16 * k, 2 * k, 13 * k], [12 * k, 8 * k, 9 * k, -7 * k, 0, 0]); b.line([[0, 0], [0, 17 * k]], vein, 0.9 * k, 0.7); g.restore(); };
@@ -194,20 +107,6 @@ function drum(b: Brush): void {
   person(b, -62, -8, 92, 'man', '#2a1822', { arms: 'staff', top: 'turban', rim, flip: true }); person(b, 34, -10, 124, 'sit', '#33202c', { top: 'turban', rim }); oval(b, 66, -24, 17, 15, '#8a3a2c'); oval(b, 66, -34, 17, 6, '#f4e2c0'); b.taper([[44, -54], [54, -58], [66, -40]], [6, 5, 3], '#33202c'); b.taper([[28, -52], [44, -68], [58, -58]], [6, 5, 3], '#33202c');
   soft(b, '#2a161e', [-116, -24], [-80, 14, 80, 14, 122, -28], [84, -8, -76, -8, -116, -24]); curve(b, '#f0b884', 2, 0.9, [-116, -24], [-70, -9], [76, -9], [122, -28]);
 }
-
-/** Saris, lit from in front. */
-const sari = (b: Brush, x: number, f: number, k: number, c: string, dark: string, border: string, arms: 'soop' | 'joined' | 'head'): void => {
-  const q = (u: number, v: number): P => [x + u * k, f + v * k], skin = '#6a3424';
-  figure(b, c, '#ffe2a0', (w) => {
-    b.shape(through([q(-18, -112), q(-30, -66), q(-34, -4), q(0, 2), q(34, -4), q(29, -66), q(19, -112), q(29, -132), q(27, -150), q(13, -158), q(15, -182), q(0, -196), q(-15, -182), q(-13, -158), q(-27, -150), q(-29, -132), q(-18, -112)], 6), w);
-    if (arms === 'soop') for (const u of [0, 1]) b.taper([q(20 - u * 30, -146), q(36 - u * 10, -120), q(58, -132)], [11 * k, 9 * k, 5 * k], w);
-    if (arms === 'joined') for (const s of [-1, 1]) b.taper([q(s * 25, -148), q(s * 37, -122), q(s * 3, -126)], [11 * k, 9 * k, 5 * k], w);
-    if (arms === 'head') for (const s of [-1, 1]) b.taper([q(s * 24, -148), q(s * 42, -176), q(s * 24, -212)], [11 * k, 9 * k, 5 * k], w);
-  }, 1.5, -1.1);
-  oval(b, x, f - 174 * k, 9 * k, 12 * k, skin); b.line([q(0, -189), q(0, -178)], '#ff6a2a', 3 * k); oval(b, x, f - 176 * k, 1.8 * k, 1.8 * k, '#ffe0a0'); curve(b, border, 2.6 * k, 0.95, q(-13, -156), q(-14, -178), q(0, -193), q(14, -178), q(13, -156));
-  for (let i = -3; i <= 3; i++) curve(b, i % 2 ? dark : border, 1.2 * k, 0.6, q(i * 4.4, -108), q(i * 7, -60), q(i * 9, -6)); b.taper([q(-22, -150), q(2, -124), q(22, -92)], [7 * k, 10 * k, 7 * k], dark); curve(b, border, 1.8 * k, 0.9, q(-23, -154), q(3, -129), q(24, -98)); curve(b, border, 3 * k, 0.9, q(-33, -8), q(0, -3), q(33, -8));
-  if (arms === 'joined') { b.taper([q(0, -118), q(0, -130), q(1, -144)], [8 * k, 7 * k, 3 * k], skin); }
-};
 /** A winnowing basket with fruit, sweet cakes and a lamp. */
 const soop = (b: Brush, x: number, y: number, k: number): void => {
   for (const [u, v, r, c] of [[-16, -9, 8, '#f0a030'], [-4, -13, 8, '#e0c040'], [9, -11, 8, '#d8502c'], [18, -8, 6, '#8ab04a'], [2, -6, 7, '#c8803c']] as const) { oval(b, x + u * k, y + v * k, r * k, r * k, c); oval(b, x + (u - 2) * k, y + (v - 3) * k, r * 0.3 * k, r * 0.3 * k, '#fff4d0'); }
@@ -216,15 +115,6 @@ const soop = (b: Brush, x: number, y: number, k: number): void => {
 };
 /** Those who keep Chhath, six on one plate. */
 export const KEEPERS = 6;
-function keepers(b: Brush): void {
-  const at = (i: number) => 64 + i * 128, f = 252;
-  sari(b, at(0) - 16, f, 1.14, '#f08a2a', '#b84a1e', '#fff0a8', 'soop'); soop(b, at(0) + 40, 102, 0.9);
-  sari(b, at(1), f, 1.18, '#f0c02e', '#c8801e', '#d8342c', 'joined');
-  person(b, at(2), f, 184, 'man', '#4a2430', { arms: 'up', rim: '#ffd890' }); b.shape([[at(2) - 20, 162], [at(2) + 20, 162], [at(2) + 23, 246], [at(2) - 23, 246]], '#fff0d0'); for (const k of [-10, 0, 10]) b.line([[at(2) + k, 166], [at(2) + k * 1.15, 242]], '#c89a78', 1.3, 0.8); soft(b, '#c88a44', [at(2) - 40, 34], [at(2) - 32, 66, at(2) + 32, 66, at(2) + 40, 34], [at(2) + 14, 42, at(2) - 14, 42, at(2) - 40, 34]); soft(b, '#f4d23a', [at(2) - 36, 34], [at(2) - 20, 14, at(2) + 20, 14, at(2) + 36, 34], [at(2) + 14, 42, at(2) - 14, 42, at(2) - 36, 34]); curve(b, '#d8342c', 2, 0.9, [at(2) - 26, 26], [at(2), 32], [at(2) + 26, 26]);
-  sari(b, at(3), f, 1.14, '#d83a3a', '#8a1a2c', '#ffdc7a', 'head'); soop(b, at(3), 22, 1);
-  person(b, at(4) - 8, f, 140, 'trousers', '#2c3a5c', { arms: 'offer', rim: '#ffd890' }); for (const k of [0, 9]) { b.line([[at(4) + 26 + k, 250], [at(4) + 34 + k, 30]], '#7a9a3c', 5); for (let y = 60; y < 250; y += 26) b.line([[at(4) + 24 + k + (250 - y) * 0.036, y], [at(4) + 30 + k + (250 - y) * 0.036, y]], '#d8e08a', 1.6); for (const s of [-1, 1]) curve(b, '#8ab84a', 3, 0.95, [at(4) + 34 + k, 34], [at(4) + 34 + k + s * 12, 8], [at(4) + 34 + k + s * 25, 26]); }
-  sari(b, at(5), f, 1.12, '#e85a8a', '#9a2454', '#ffe6a0', 'joined');
-}
 /** Five stalks of sugar cane tied together at the top, and lamps below: the kosi, on the night between. */
 function cane(b: Brush): void {
   for (let i = 0; i < 5; i++) { const x = -84 + i * 42; b.taper([[x, 2], [x * 0.45, -130], [x * -0.1, -236]], [7, 6, 5], i % 2 ? '#8aa040' : '#7a8a36'); for (let k = 1; k < 9; k++) { const t = k / 9, u = x * (1 - t) ** 1.1; b.line([[u - 4, -236 * t], [u + 4, -236 * t]], '#e0e890', 1.6, 0.9); } for (const s of [-1, 0, 1]) curve(b, '#9ac04e', 3.6, 0.95, [x * -0.1, -234], [x * -0.4 + s * 20, -284], [x * -0.8 + s * 46, -262 + Math.abs(s) * 8]); }
@@ -248,17 +138,9 @@ const skyline = (granary: boolean) => (b: Brush): void => {
 };
 
 export const PATNA = {
-  buddha: { box: () => [-50, -222, 102, 230], paint: buddha(false) },
-  buddhaReach: { box: () => [-122, -222, 174, 230], paint: buddha(true) },
-  monks: { box: () => [0, 0, 512, 256], paint: monks },
-  nun: { box: () => [-50, -212, 100, 220], paint: nun },
   cottage: { box: () => [-130, -172, 260, 178], paint: cottage },
   stakes: { box: () => [-158, -168, 316, 174], paint: stakes },
   tower: { box: () => [-86, -386, 172, 392], paint: tower },
-  labour: { box: () => [0, 0, 768, 256], paint: labour },
-  ashoka: { box: () => [-56, -242, 112, 250], paint: ashoka },
-  ashokaLifts: { box: () => [-96, -242, 192, 276], paint: fromBehind(true) },
-  ashokaParts: { box: () => [-98, -242, 196, 276], paint: fromBehind(false) },
   bodhi: { box: () => [-310, -540, 620, 552], paint: bodhi },
   branch: { box: () => [-90, -266, 180, 200], paint: branch },
   vase: { box: () => [-58, -86, 114, 92], paint: vase },
@@ -268,7 +150,6 @@ export const PATNA = {
   store: { box: () => [0, 0, 512, 256], paint: store },
   patela: { box: () => [-104, -402, 208, 430], paint: patela },
   drum: { box: () => [-120, -106, 246, 116], paint: drum },
-  keepers: { box: () => [0, 0, 768, 256], paint: keepers },
   cane: { box: () => [-112, -296, 224, 308], paint: cane },
   lifts: { box: () => [-92, -380, 184, 396], paint: lifts('#f08a2a', '#b84a1e', '#ffd060', '#d8542a') },
   liftsRed: { box: () => [-92, -380, 184, 396], paint: lifts('#d03a48', '#8a1a34', '#ff9a78', '#f0b040') },
@@ -276,5 +157,5 @@ export const PATNA = {
   skyline: { box: () => [-346, -128, 692, 138], paint: skyline(true) },
   roofs: { box: () => [-346, -128, 692, 138], paint: skyline(false) },
 } as const satisfies Record<string, Plate>;
-export const PATNA_EVEN = { monks: 1, labour: 1, store: 1, keepers: 1 } as const;
-export const PATNA_LARGER = { buddha: 1.6, buddhaReach: 1.6, nun: 1.5, ashoka: 1.6, ashokaLifts: 1.3, ashokaParts: 1.3, branch: 1.4, vase: 1.4, lifts: 1.3, liftsRed: 1.3, liftsGold: 1.3 } as const;
+export const PATNA_EVEN = { store: 1, } as const;
+export const PATNA_LARGER = { branch: 1.4, vase: 1.4, lifts: 1.3, liftsRed: 1.3, liftsGold: 1.3 } as const;

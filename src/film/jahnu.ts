@@ -7,8 +7,8 @@ import { LINES } from './plates2.ts';
 import { touchable, type Moving } from './things.ts';
 
 /** She drowns Jahnu's sacrifice, he drinks her, and she comes out by his ears. Then the scene in which people lift her in their hands. Here `s` is the second of the whole film. */
-export type Who = 'jahnu' | 'sage' | 'woman' | 'sita';
-const DARK: Record<Who, string> = { jahnu: '#35110c', sage: '#3f1a10', woman: '#2a2038', sita: '#43181c' };
+export type Who = 'jahnu' | 'sage' | 'woman';
+const DARK: Record<Who, string> = { jahnu: '#35110c', sage: '#3f1a10', woman: '#2a2038' };
 const SHUT = 263;
 
 /** Whoever bends over the water. `open`: the eyes. `mouth`: how wide it is open. */

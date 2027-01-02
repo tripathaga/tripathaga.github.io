@@ -1,6 +1,6 @@
 import { dice, person, type Brush, type P } from './brush.ts';
 import { crown, curve, oval, soft } from './plates3.ts';
-import { who, type Arms } from './plates9.ts';
+import { type Arms } from './plates9.ts';
 import type { Plate } from './plates.ts';
 
 /** The still drawings of Kali Puja: Kali as Bengal makes her, the demons, Shiva under her feet, the scholar and the woman at the wall, Ramprasad, and the places of today. */
@@ -54,15 +54,7 @@ const lies = (clay: boolean) => (b: Brush): void => {
   for (const [w, o] of [[5, 0.16], [2.4, 0.26]] as const) { curve(b, c('#4c5c80'), w, o, [-92, -9], [-50, -8], [-10, -8]); curve(b, c('#4c5c80'), w, o, [54, -8], [100, -4], [146, -2]); curve(b, c('#4c5c80'), w, o, [-60, -40], [-40, -30], [-58, -16]); curve(b, c('#4c5c80'), w, o, [60, -34], [100, -24], [144, -18]); }
   curve(b, c('#2c5a4c'), 6, 1, [-90, -44], [-74, -34], [-80, -14], [-92, -10]); for (let i = 0; i < 8; i++) oval(b, -88 + i * 3, -42 + i * 4.6, 2.6, 2.6, c('#8a4a2c')); b.line([[-66, 12], [150, 6]], c('#a8743c'), 4); for (const k of [-9, 0, 9]) curve(b, c('#e8f0f8'), 3.4, 1, [146, 6], [158, 6 + k], [176, 6 + k * 0.8]);
 };
-
-/** One of the demons: horns, fangs, a mace. */
-const demon = (skin: string, cloth: string, light: string, chief = false) => (b: Brush): void => {
-  who({ skin, cloth, dark: '#3a1420', light, rim: '#ffb070', arms: [[[-32, -160], [-52, -128], [-44, -100]], [[32, -160], [62, -152], [70, -184]]], hair: chief ? 'crown' : 'locks', hairy: '#241018', gold: true, shawl: chief ? '#a82838' : '#5c2c3c' })(b);
-  for (const s of [-1, 1]) { b.taper([[s * 11, -200], [s * 24, -212], [s * 24, -234]], [9, 6, 1], '#f4e4c4'); curve(b, '#14080c', 4.4, 1, [s * 2, -182], [s * 9, -181], [s * 17, -187]); b.shape([[s * 3, -178], [s * 6, -178], [s * 4.6, -171]], '#fff'); curve(b, '#14080c', 2.8, 1, [s * 2, -195], [s * 7, -197], [s * 13, -201]); oval(b, s * 5.8, -190, 2, 2, '#e83020'); }
-  b.taper([[68, -166], [74, -206], [80, -232]], [6, 9, 12], '#6a4430'); oval(b, 81, -240, 15, 17, '#8c7c84'); for (let i = 0; i < 8; i++) { const a = i * 0.785; b.shape([[81 + Math.cos(a - 0.2) * 14, -240 + Math.sin(a - 0.2) * 16], [81 + Math.cos(a) * 23, -240 + Math.sin(a) * 25], [81 + Math.cos(a + 0.2) * 14, -240 + Math.sin(a + 0.2) * 16]], '#d8ccd0'); } oval(b, 76, -245, 4, 5, '#d8ccd0');
-};
 export const ASURAS = 4;
-function asuras(b: Brush): void { const all = [demon('#6c8c54', '#8c3428', '#ffb060'), demon('#a85c3c', '#3c3458', '#ffd070'), demon('#6a5c84', '#8c5c24', '#ffc080'), demon('#c83c34', '#e0a040', '#fff0b0', true)]; all.forEach((f, i) => { b.g.save(); b.g.translate(i * 256 + 120, 250); b.g.scale(0.94, 0.94); f(b); b.g.restore(); }); }
 
 export interface Seat { skin: string; cloth: string; light: string; shawl: string; hair: string; arms: Arms; beard?: string; mark?: string; beads?: string; /** No knot of hair, and no sacred thread. */ plain?: boolean; /** The head bows, and the eyes look down. */ bow?: number }
 /** Somebody who sits with crossed legs, about 180 tall. */
@@ -75,15 +67,6 @@ export const sits = (o: Seat) => (b: Brush): void => {
   soft(b, o.hair, [-16, -158], [-20, -186, 20, -186, 16, -158], [9, -172, -9, -172, -16, -158]); if (!o.plain) oval(b, 0, -182, 9, 8, o.hair); if (o.beard) soft(b, o.beard, [-15, -154], [-16, -130, -6, -112, 0, -108], [6, -112, 16, -130, 15, -154], [8, -142, -8, -142, -15, -154]);
   for (const s of [-1, 1]) { if (o.bow) { curve(b, '#1a0a10', 1.9, 1, [s * 2.6, -156.4], [s * 8, -153.4], [s * 14, -156.8]); } else { soft(b, '#fff6e6', [s * 3, -156], [s * 6, -160, s * 11, -160, s * 13, -156], [s * 10, -153, s * 6, -153, s * 3, -156]); oval(b, s * 8, -156.6, 2.1, 2.2, '#1a0a10'); curve(b, '#1a0a10', 1.5, 1, [s * 2.6, -156], [s * 8, -160], [s * 14, -157]); } curve(b, '#1a0a10', 1.5, 0.9, [s * 3, -163], [s * 8, -165.6], [s * 14, -163]); } curve(b, '#5a2a20', 1.2, 0.8, [0, -156], [2, -149], [-1, -147]); curve(b, '#8c2c2c', 2, 0.9, [-5, -141], [0, -139.6], [5, -141]); if (o.mark) b.line([[0, -174], [0, -165]], o.mark, 3); if (o.bow) g.restore();
 };
-const desk = (b: Brush): void => { b.shape([[-76, -44], [76, -44], [88, -26], [-88, -26]], '#a8683c'); b.shape([[-88, -26], [88, -26], [88, -20], [-88, -20]], '#5c3020'); for (const x of [-78, 78]) b.shape([[x - 6, -20], [x + 6, -20], [x + 5, 8], [x - 5, 8]], '#6c3c24'); b.shape([[-44, -47], [0, -43], [0, -27], [-52, -30]], '#fff4d8'); b.shape([[44, -47], [0, -43], [0, -27], [52, -30]], '#f4e4bc'); b.line([[0, -43], [0, -27]], '#b88c5c', 2); for (let i = 0; i < 4; i++) { b.line([[-40 - i, -43 + i * 3.6], [-6, -40 + i * 3.6]], '#4a2c34', 1.1, 0.8); if (i < 2) b.line([[6, -40 + i * 3.6], [30 + i * 6, -42.5 + i * 3.6]], '#c8202c', 1.4, 0.95); } oval(b, 66, -40, 7, 4, '#3a3040'); };
-
-/** The woman at the wall, one foot on the plinth, both hands full of plaster. */
-function plasterer(b: Brush): void {
-  b.shape([[6, -30], [98, -30], [104, 0], [10, 0]], '#a8744c'); b.line([[6, -30], [98, -30]], '#e8b884', 4);
-  who({ sari: true, skin: '#3a2a3c', cloth: '#c84a34', dark: '#6c2030', light: '#ffd684', rim: '#ffd8a8', hair: 'long', hairy: '#0e0a14', arms: [[[-30, -161], [-56, -186], [-54, -232]], [[30, -160], [54, -134], [60, -100]]] })(b);
-  for (const s of [-1, 1]) for (let i = 0; i < 8; i++) curve(b, i % 3 ? '#0e0a14' : '#3a3048', 5, 1, [s * 8, -204], [s * (17 + i), -184], [s * (21 + i * 2.6), -150], [s * (17 + i * 4), -112 - i * 5]); b.taper([[10, -100], [44, -76], [46, -38]], [34, 30, 20], '#c84a34'); curve(b, '#ffd684', 3, 1, [30, -40], [46, -34], [60, -42]); curve(b, '#6c2030', 1.5, 0.8, [14, -104], [48, -80], [52, -44]); oval(b, 50, -32, 14, 5, '#3a2a3c');
-  b.taper([[30, -160], [54, -134], [60, -100]], [13, 10, 6], '#3a2a3c'); for (const [x, y] of [[-54, -238], [62, -96]] as const) { oval(b, x, y, 13, 10, '#6c5238'); oval(b, x - 3, y - 3, 6, 4, '#a08458'); } for (const [x, y] of [[-52, -222], [58, -110]] as const) b.line([[x - 6, y], [x + 6, y + 2]], '#fff4e4', 3);
-}
 /** A prince’s boat with a cabin, lamps and a peacock’s head. */
 function bajra(b: Brush): void {
   soft(b, b.grad(0, -40, 0, 30, [[0, '#a8402c'], [0.5, '#6c2430'], [1, '#2c1424']]), [-236, -50], [-180, -12, -100, -6, 0, -6], [110, -6, 180, -16, 228, -76], [226, -20, 170, 28, 60, 30], [-80, 30, -190, 26, -236, -50]); curve(b, GOLD, 4, 1, [-236, -50], [-160, -12], [0, -5], [150, -12], [228, -76]); curve(b, GOLD, 2, 0.8, [-214, -18], [-120, 10], [40, 14], [190, -6]);
@@ -108,7 +91,7 @@ function pot(b: Brush): void { oval(b, 0, -2, 34, 8, '#3a1c1c'); soft(b, b.grad(
 function page(b: Brush): void { const r = dice(1011); b.shape([[-164, -92], [0, -100], [164, -92], [168, 96], [0, 104], [-168, 96]], '#6c3424'); for (const s of [-1, 1]) { soft(b, b.grad(0, 0, s * 160, 0, [[0, '#d8c090'], [0.16, '#fff4d4'], [1, '#f4e0b0']]), [0, -94], [s * 50, -104, s * 110, -98, s * 156, -90], [s * 158, -30, s * 159, 30, s * 160, 90], [s * 110, 84, s * 50, 88, 0, 98]); b.line([[s * 84, -88], [s * 86, 82]], '#c88870', 1.2, 0.7); } for (let i = 0; i < 9; i++) { const y = -74 + i * 18; b.line([[-146, y], [-146 + r.in(22, 52), y + 1]], '#4a3438', 2, 0.85); for (let k = 0; k < 3; k++) curve(b, '#4a3438', 1.7, 0.85, [-70 + k * 16, y - 4], [-64 + k * 16, y - 1], [-68 + k * 16, y + 4]); if (i < 4) b.line([[18, y], [18 + r.in(20, 44), y + 1]], '#4a3438', 1.8, 0.5); }
   for (let i = 0; i < 7; i++) { const y = -60 + i * 20, l = 110 + r.in(-16, 16); b.line([[20, y - 6], [20 + l, y - 7]], '#b81828', 2.6); for (let x = 22; x < 14 + l; x += r.in(8, 13)) curve(b, '#b81828', 2.1, 1, [x, y - 6], [x + 1, y + 4], [x + 6, y + 2], [x + 5, y - 3]); } for (let i = 0; i < 5; i++) { const a = i * 1.257; oval(b, 132 + Math.cos(a) * 8, 72 + Math.sin(a) * 8, 6, 6, '#e0303c'); } oval(b, 132, 72, 3.4, 3.4, '#ffd060'); }
 
-const DARK = { skin: '#1e2848', rim: '#8cb4f4' } as const, MAN = { skin: '#9a6038', cloth: '#f0e4cc', dark: '#a08c74', light: '#fff8e4' } as const;
+const DARK = { skin: '#1e2848', rim: '#8cb4f4' } as const;
 export const SHYAMA = {
   kali: { box: () => [-200, -424, 400, 430], paint: kali({ ...DARK, crown: true, arch: true }) },
   kaliClay: { box: () => [-200, -424, 400, 430], paint: kali({ ...DARK, clay: true, crown: true, arch: true }) },
@@ -117,24 +100,12 @@ export const SHYAMA = {
   kaliQuiet: { box: () => [-150, -380, 300, 360], paint: kali({ ...DARK, crown: true, quiet: true }) },
   lies: { box: () => [-194, -72, 376, 96], paint: lies(false) },
   liesClay: { box: () => [-194, -72, 376, 96], paint: lies(true) },
-  asuras: { box: () => [0, 0, 1024, 256], paint: asuras },
-  kalika: { box: () => [-56, -232, 112, 242], paint: who({ sari: true, gold: true, skin: '#26304c', cloth: '#a81c30', dark: '#5c1024', light: '#ffd684', rim: '#a8c8ff', arms: 'pray', hair: 'crown' }) },
-  golden: { box: () => [-96, -232, 192, 242], paint: who({ sari: true, gold: true, skin: '#f8cc70', cloth: '#fff4d4', dark: '#d8a040', light: '#ffb030', rim: '#fffbe0', arms: 'open', hair: 'crown' }) },
   page: { box: () => [-170, -110, 340, 220], paint: page },
-  lamplit: { box: () => [-60, -226, 120, 236], paint: who({ sari: true, gold: true, skin: '#a86438', cloth: '#d8702c', dark: '#8c3424', light: '#ffe0a0', arms: 'hold', hair: 'veil', low: true }) },
-  scholar: { box: () => [-96, -196, 192, 206], paint: sits({ skin: '#a8703c', cloth: '#c83c2c', light: '#ffd684', shawl: '#a82430', hair: '#2c1c20', beard: '#3a282c', mark: '#e02a2a', beads: '#8c3c24', arms: [[[-38, -120], [-52, -84], [-20, -62]], [[38, -120], [52, -84], [20, -62]]] }) },
-  scholarMakes: { box: () => [-60, -226, 156, 236], paint: who({ skin: '#a8703c', cloth: '#c83c2c', dark: '#7c2028', light: '#ffd684', arms: 'ask', hair: 'knot', beard: '#3a282c', shawl: '#a82430' }) },
-  clerk: { box: () => [-100, -196, 200, 212], paint: (b) => { sits({ ...MAN, light: '#d8c0a0', shawl: '#c84834', hair: '#1e1218', mark: '#e02a2a', arms: [[[-38, -120], [-54, -84], [-22, -50]], [[38, -120], [54, -84], [18, -50]]] })(b); desk(b); b.line([[18, -52], [32, -74]], '#f4f0e4', 2.4); } },
-  prasad: { box: () => [-60, -226, 156, 236], paint: who({ ...MAN, arms: 'ask', hair: 'locks', hairy: '#241820', shawl: '#c84834' }) },
-  singer: { box: () => [-60, -226, 120, 236], paint: who({ ...MAN, arms: 'down', hair: 'locks', hairy: '#241820', shawl: '#c84834' }) },
-  prasadPrays: { box: () => [-60, -226, 120, 236], paint: who({ ...MAN, arms: 'pray', hair: 'locks', hairy: '#d8d0cc', beard: '#e4dcd4', shawl: '#c84834', low: true }) },
-  girl: { box: () => [-56, -226, 156, 236], paint: who({ sari: true, gold: true, skin: '#8c5434', cloth: '#e0343c', dark: '#8c1c2c', light: '#ffe08c', arms: 'ask', hair: 'long' }) },
-  plasterer: { box: () => [-76, -256, 186, 264], paint: plasterer },
   bajra: { box: () => [-242, -180, 510, 216], paint: bajra },
   kalighat: { box: () => [-186, -380, 372, 412], paint: kalighat },
   trolley: { box: () => [-304, -28, 608, 76], paint: trolley },
   templeHall: { box: () => [-220, -336, 440, 342], paint: hall },
   pot: { box: () => [-46, -102, 92, 110], paint: pot },
 } as const satisfies Record<string, Plate>;
-export const SHYAMA_EVEN = { asuras: 1 } as const;
-export const SHYAMA_LARGER = { kali: 1.4, kaliClay: 1.4, kaliAlone: 1.3, kaliWild: 1.5, kaliQuiet: 1.1, lies: 1.3, kalika: 1.6, golden: 1.4, page: 1.2, lamplit: 1.3, scholar: 1.5, scholarMakes: 1.4, clerk: 1.6, prasad: 1.5, prasadPrays: 1.8, singer: 2.2, girl: 1.3, plasterer: 1.6, pot: 1.4 } as const;
+export const SHYAMA_EVEN = {} as const;
+export const SHYAMA_LARGER = { kali: 1.4, kaliClay: 1.4, kaliAlone: 1.3, kaliWild: 1.5, kaliQuiet: 1.1, lies: 1.3, page: 1.2, pot: 1.4 } as const;

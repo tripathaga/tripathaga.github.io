@@ -1,6 +1,6 @@
 import { mix } from './numbers.ts';
 import { dice, person, through, type Brush } from './brush.ts';
-import { crown, curve, figure, oval, soft } from './plates3.ts';
+import { curve, oval, soft } from './plates3.ts';
 import { temple } from './plates2.ts';
 import type { Plate } from './plates.ts';
 
@@ -46,108 +46,6 @@ function parasol(b: Brush): void {
   curve(b, '#fff0c0', 1.8, 0.9, [3, -100], [30, -92], [57, -59]);
 }
 
-/** King Harishchandra as the burning ground has made him: an old cloth, a long staff. */
-function harishchandra(b: Brush): void {
-  const rim = '#ffc07a', dark = '#2c1420';
-  curve(b, rim, 5.6, 0.8, [50, 4], [54, -120], [50, -232]); curve(b, '#4a2a22', 4, 1, [51, 4], [55, -120], [51, -232]);
-  figure(b, dark, rim, (c) => {
-    soft(b, c, [-19, -116], [-30, -76, -31, -40, -27, -10], [-20, -3, -10, -5, -4, -10], [0, -40, 2, -50, 4, -10], [12, -3, 24, -3, 28, -10], [31, -46, 28, -82, 19, -116]);
-    oval(b, -16, -3, 12, 4, c); oval(b, 17, -3, 12, 4, c);
-    soft(b, c, [-32, -160], [-27, -171, -12, -172, -6, -176], [-2, -178, 2, -178, 6, -176], [12, -172, 27, -171, 32, -160], [29, -142, 22, -128, 19, -110], [6, -106, -8, -106, -19, -110], [-22, -128, -29, -142, -32, -160]);
-    oval(b, 0, -190, 11.5, 15, c); soft(b, c, [-12, -192], [-22, -176, -19, -160, -13, -152], [-4, -160, 4, -160, 13, -152], [19, -160, 22, -176, 12, -192], [8, -212, -8, -212, -12, -192]);
-    b.taper([[30, -160], [50, -140], [53, -152]], [12, 9, 6], c); b.taper([[-30, -160], [-40, -132], [-34, -100]], [12, 9, 6], c);
-  }, 1.6, -1.1);
-  // One rough cloth, and ash on him.
-  b.shape(through([[-21, -118], [0, -111], [21, -118], [30, -70], [25, -24], [0, -30], [-25, -24], [-29, -70], [-21, -118]], 8), '#7a5a4a');
-  for (let i = -3; i <= 3; i++) curve(b, i % 2 ? '#4a302c' : '#c8a080', 1.3, 0.7, [i * 5, -114], [i * 7.4, -70], [i * 7.6, -27]);
-  b.taper([[-27, -160], [0, -138], [20, -114]], [11, 13, 9], '#7a5a4a'); curve(b, '#d8b088', 1.2, 0.8, [-28, -164], [0, -144], [22, -118]);
-  for (const k of [0, 5, 10]) curve(b, '#d8c8c0', 1.4, 0.5, [-7, -196 - k * 0.5], [0, -195 - k * 0.5], [7, -196 - k * 0.5]);
-}
-/** The queen on the ground, and her son asleep in her lap. So she thinks of him, and so we drew him. */
-const queen = (holds: boolean) => (b: Brush): void => {
-  const rim = '#ffd0a0', dark = '#4a1a30';
-  figure(b, dark, rim, (c) => {
-    soft(b, c, [-62, 2], [-66, -26, -42, -44, -22, -50], [-30, -84, -26, -104, -14, -112], [-18, -142, -6, -156, 10, -152], [28, -148, 30, -126, 24, -112], [36, -98, 40, -70, 36, -48], [56, -40, 72, -22, 70, 2]);
-  }, -1.5, -1.1);
-  oval(b, 12, -128, 10, 13, '#2a1020'); curve(b, '#ffcf90', 2, 0.9, [-12, -112], [-14, -140], [8, -152], [26, -138], [24, -114]);
-  for (let i = 0; i < 7; i++) curve(b, i % 2 ? '#8a3a50' : '#ffb080', 1.3, 0.6, [-12 + i * 3, -108], [-20 + i * 5, -60], [-46 + i * 14, -4]);
-  if (!holds) {
-    b.taper([[26, -98], [46, -84], [30, -104], [24, -122]], [12, 10, 8, 4], '#6a2a40'); b.taper([[-12, -98], [-6, -82], [14, -100], [20, -122]], [12, 10, 8, 4], '#6a2a40'); curve(b, rim, 1.4, 0.9, [28, -102], [49, -84], [33, -104], [26, -122]);
-    return;
-  }
-  // The boy: a pale cloth over him, his head on her arm.
-  figure(b, '#e8d0b0', '#fff0d0', (c) => { soft(b, c, [-46, -34], [-30, -54, 14, -58, 40, -50], [44, -42, 40, -34, 30, -32], [0, -26, -26, -24, -46, -26]); }, -1, -1);
-  oval(b, 48, -53, 11, 11.5, '#3a1c20'); oval(b, 50, -60, 10, 7, '#1a0c14'); b.taper([[-44, -30], [-58, -22], [-70, -20]], [9, 7, 5], '#3a1c20');
-  for (let i = 0; i < 4; i++) curve(b, '#b08a70', 1.1, 0.7, [-34 + i * 16, -42], [-28 + i * 16, -34], [-34 + i * 16, -28]);
-  b.taper([[24, -98], [50, -74], [48, -46]], [13, 11, 8], dark); curve(b, rim, 1.3, 0.8, [26, -102], [54, -78], [53, -48]);
-};
-/** The boy on his feet again. */
-function rohita(b: Brush): void {
-  person(b, 0, 0, 118, 'man', '#5a2430', { arms: 'up', top: 'knot', rim: '#fff0c0' });
-  b.shape([[-13, -58], [13, -58], [17, -18], [-16, -18]], '#f0c060'); for (const k of [-8, 0, 8]) b.line([[k * 0.8, -56], [k, -20]], '#a8582c', 1.3, 0.8);
-  curve(b, '#ffe6a0', 2, 0.9, [-8, -92], [0, -84], [8, -92]);
-}
-/** Those who come down in light: Dharma in the middle, Indra and another of the gods beside him. */
-function gods(b: Brush): void {
-  const gold = '#ffe29a';
-  for (const [x, k, c] of [[-92, 0.86, '#7a4a6a'], [92, 0.86, '#3f5a86'], [0, 1, '#9a5638']] as const) {
-    b.g.save(); b.g.translate(x, 0); b.g.scale(k, k); b.glow(0, -150, 84, '#fff0c0', 0.75);
-    b.g.strokeStyle = gold; b.g.lineWidth = 2.4; b.g.beginPath(); b.g.arc(0, -152, 40, 0, 7); b.g.stroke(); for (let i = 0; i < 28; i++) { const a = (i / 28) * 6.283; b.line([[Math.cos(a) * 44, -152 + Math.sin(a) * 44], [Math.cos(a) * 52, -152 + Math.sin(a) * 52]], gold, 1.8, 0.8); }
-    figure(b, c, '#fff4d0', (q) => {
-      soft(b, q, [-34, -116], [-26, -130, -10, -130, -6, -136], [-2, -138, 2, -138, 6, -136], [10, -130, 26, -130, 34, -116], [30, -92, 24, -74, 26, -50], [34, -20, 40, 0, 20, 14], [6, 22, -8, 22, -22, 12], [-40, 0, -34, -20, -26, -50], [-24, -74, -30, -92, -34, -116]);
-      oval(b, 0, -152, 12.5, 16, q); for (const s of [-1, 1]) b.taper([[s * 30, -116], [s * 50, -88], [s * 42, -56]], [13, 10, 7], q);
-    });
-    crown(b, 0, -158, 14, 34, '#f4c058', '#9a4a30'); for (const s of [10, 17, 24]) curve(b, gold, 1.8, 0.85, [-s, -126], [0, -126 + s], [s, -126]);
-    curve(b, gold, 2.4, 0.9, [-24, -72], [0, -64], [24, -72]); for (let i = -3; i <= 3; i++) curve(b, gold, 1.3, 0.6, [i * 6, -66], [i * 8, -28], [i * 6, 10]);
-    for (const s of [-1, 1]) for (let i = 0; i < 9; i++) oval(b, s * 42 + ((i * 5) % 14) - 7, -50 + ((i * 7) % 12), 4, 3.4, ['#ff9a8a', '#fff6e0', '#ffc24a'][i % 3]!);
-    b.g.restore();
-  }
-}
-
-/** Ramananda goes down to bathe before it is light, with a small lamp. */
-function ramananda(b: Brush): void {
-  const rim = '#ffd08a';
-  figure(b, '#4a2030', rim, (c) => {
-    soft(b, c, [-17, -116], [-28, -76, -30, -40, -28, -8], [-20, -2, -8, -4, -4, -10], [0, -46, 2, -52, 6, -14], [14, -6, 24, -8, 28, -16], [30, -50, 28, -84, 19, -116]);
-    oval(b, -14, -3, 13, 4, c); oval(b, 21, -9, 13, 4, c);
-    soft(b, c, [-30, -158], [-26, -170, -12, -172, -6, -176], [-2, -178, 2, -178, 6, -176], [12, -172, 27, -170, 32, -158], [30, -140, 22, -126, 19, -110], [6, -106, -8, -106, -18, -110], [-20, -128, -28, -140, -30, -158]);
-    oval(b, 3, -190, 11.5, 15, c); oval(b, 0, -208, 6.5, 6.5, c);
-    b.taper([[28, -156], [44, -136], [66, -142]], [12, 10, 6], c); b.taper([[-27, -156], [-38, -128], [-30, -104]], [12, 9, 6], c);
-  }, 1.6, -0.9);
-  soft(b, '#f0e6dc', [-6, -186], [-8, -166, 0, -152, 7, -146], [14, -152, 18, -168, 15, -186], [10, -178, 0, -178, -6, -186]);
-  b.shape(through([[-19, -118], [0, -111], [20, -118], [29, -66], [25, -16], [4, -22], [-24, -12], [-28, -70], [-19, -118]], 8), '#e0783a');
-  for (let i = -3; i <= 3; i++) curve(b, i % 2 ? '#8a3a28' : '#ffd090', 1.3, 0.7, [i * 5, -114], [i * 7.4, -66], [i * 7.6, -20]);
-  b.taper([[-25, -160], [2, -140], [18, -116]], [13, 15, 9], '#e0783a'); curve(b, '#ffd8a0', 1.3, 0.8, [-26, -165], [2, -146], [22, -119]);
-  for (const k of [-3, 3]) b.line([[3 + k, -203], [4 + k * 0.5, -194]], '#fff6e0', 1.6); b.line([[3, -203], [4, -194]], '#ff6a4a', 1.4);
-  for (let i = 0; i < 11; i++) { const a = -0.1 + (i / 10) * 3.3; oval(b, 2 + Math.cos(a) * 15, -164 + Math.sin(a) * 18, 2, 2, '#7a3a24'); }
-  soft(b, '#c8843c', [57, -146], [60, -136, 76, -136, 80, -148], [74, -144, 64, -144, 57, -146]);
-}
-/** The weaver’s boy, first lying on the step, then sitting up. */
-const kabir = (sits: boolean) => (b: Brush): void => {
-  const rim = '#ffc890', dark = '#241a34', cloth = '#4a5a80';
-  if (sits) {
-    figure(b, dark, rim, (c) => { soft(b, c, [-46, 0], [-50, -14, -30, -24, -18, -26], [-24, -52, -24, -66, -16, -72], [-8, -78, 8, -78, 16, -72], [24, -66, 24, -52, 18, -26], [30, -24, 50, -14, 46, 0]); oval(b, 0, -92, 12, 15, c); b.taper([[-18, -66], [-26, -44], [0, -50]], [10, 8, 5], c); b.taper([[18, -66], [26, -44], [0, -50]], [10, 8, 5], c); });
-    b.taper([[0, -46], [0, -58], [1, -66]], [8, 7, 3], dark); soft(b, cloth, [-44, -2], [-46, -14, -26, -24, 0, -24], [26, -24, 46, -14, 44, -2]); for (let i = -4; i <= 4; i++) curve(b, i % 2 ? '#9ab0d8' : '#2a3454', 1.2, 0.7, [i * 5, -23], [i * 8, -13], [i * 10, -2]);
-    oval(b, 0, -102, 12.5, 7, '#f0e0c8'); return;
-  }
-  figure(b, dark, rim, (c) => { soft(b, c, [-58, 0], [-62, -12, -46, -20, -28, -22], [-14, -36, 14, -36, 30, -26], [38, -22, 40, -6, 36, 0]); oval(b, 48, -12, 13, 11.5, c); b.taper([[24, -20], [40, -2], [58, -3]], [9, 7, 5], c); });
-  soft(b, cloth, [-58, -1], [-60, -12, -44, -19, -28, -21], [-14, -33, 8, -34, 18, -30], [20, -18, 16, -6, 14, -1]); for (let i = 0; i < 6; i++) curve(b, i % 2 ? '#9ab0d8' : '#2a3454', 1.2, 0.7, [-46 + i * 11, -18 - i * 2], [-42 + i * 11, -10], [-46 + i * 11, -2]);
-  oval(b, 53, -18, 11, 7, '#f0e0c8', 0.35);
-};
-
-/** The poet and Lavangi, side by side on the highest step. */
-function poet(b: Brush): void {
-  const rim = '#ffe0ac';
-  person(b, -34, 0, 150, 'sit', '#3a2034', { top: 'bun', rim, beard: false });
-  // A leaf of his book in one hand, the other raised as he sings.
-  figure(b, '#3a2034', rim, (c) => { b.taper([[-50, -56], [-76, -76], [-84, -104]], [11, 9, 6], c); });
-  soft(b, '#f0dcb0', [-52, -24], [-40, -30, -16, -30, -6, -22], [-8, -16, -8, -12, -6, -10], [-18, -18, -40, -18, -54, -12], [-52, -16, -52, -20, -52, -24]); for (const k of [0, 4, 8]) curve(b, '#6a4030', 1, 0.8, [-49, -22 + k], [-30, -27 + k], [-9, -20 + k]);
-  b.taper([[-52, -62], [-34, -44], [-18, -18]], [8, 10, 7], '#e8a04a'); curve(b, '#fff0c0', 1.1, 0.8, [-53, -66], [-32, -47], [-14, -19]);
-  figure(b, '#1f5a5c', rim, (c) => { soft(b, c, [4, 0], [2, -18, 18, -26, 24, -32], [18, -56, 22, -70, 32, -74], [28, -98, 38, -110, 48, -108], [62, -106, 64, -86, 60, -74], [72, -64, 74, -44, 70, -28], [86, -20, 92, -8, 88, 0]); });
-  oval(b, 45, -88, 8.5, 11.5, '#3a2030'); curve(b, '#ffe2a0', 1.8, 0.9, [32, -74], [32, -98], [46, -106], [60, -96], [60, -76]);
-  for (let i = 0; i < 7; i++) curve(b, i % 2 ? '#8fd8c8' : '#123a42', 1.2, 0.7, [32 + i * 4, -70], [30 + i * 6, -36], [14 + i * 11, -3]); for (let i = 0; i < 9; i++) oval(b, 12 + i * 9, -5 - Math.sin(i / 2.6) * 2, 1.7, 1.7, '#ffe2a0');
-}
-
 /** Logs laid one over the other, and behind them the stack they are taken from. */
 function pyre(b: Brush): void {
   const r = dice(331);
@@ -180,19 +78,10 @@ function gateway(b: Brush): void {
 export const KASHI = {
   houses: { box: () => [0, 0, 1024, 512], paint: houses },
   parasol: { box: () => [-58, -106, 122, 112], paint: parasol },
-  harishchandra: { box: () => [-48, -238, 110, 246], paint: harishchandra },
-  queen: { box: () => [-76, -160, 152, 166], paint: queen(true) },
-  queenGlad: { box: () => [-76, -160, 152, 166], paint: queen(false) },
-  rohita: { box: () => [-34, -138, 68, 142], paint: rohita },
-  gods: { box: () => [-156, -214, 312, 240], paint: gods },
-  ramananda: { box: () => [-46, -220, 132, 226], paint: ramananda },
-  kabirLies: { box: () => [-66, -42, 132, 46], paint: kabir(false) },
-  kabirSits: { box: () => [-54, -114, 108, 118], paint: kabir(true) },
-  poet: { box: () => [-94, -116, 190, 122], paint: poet },
   pyre: { box: () => [-66, -44, 132, 52], paint: pyre },
   wood: { box: () => [-98, -106, 200, 110], paint: wood },
   tends: { box: () => [0, 0, 768, 256], paint: tends },
   gateway: { box: () => [-118, -352, 236, 362], paint: gateway },
 } as const satisfies Record<string, Plate>;
 export const KASHI_EVEN = { houses: 1, tends: 1 } as const;
-export const KASHI_LARGER = { harishchandra: 1.5, queen: 1.6, queenGlad: 1.6, rohita: 1.4, gods: 1.2, ramananda: 1.4, kabirLies: 1.6, kabirSits: 1.6, poet: 1.5 } as const;
+export const KASHI_LARGER = {} as const;

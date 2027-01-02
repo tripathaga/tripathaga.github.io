@@ -1,9 +1,9 @@
-// node scripts/needs.cjs: writes src/film/needs.ts, which says when each drawing is seen. Run it after a scene was changed, with probe.html in the root of the repo and vite on 5199.
-const { chromium } = require('playwright');
-const fs = require('fs');
+// node scripts/needs.mjs: writes src/film/needs.ts, which says when each drawing is seen. Run it after a scene was changed, with probe.html in the root of the repo and vite on 5199.
+import { chromium } from '@playwright/test';
+import fs from 'node:fs';
 (async () => {
   const length = Number(/LENGTH = (\d+)/.exec(fs.readFileSync('src/film/length.ts', 'utf8'))[1]);
-  const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'] });
+  const b = await chromium.launch({ ...(fs.existsSync('/opt/pw-browsers/chromium') ? { executablePath: '/opt/pw-browsers/chromium' } : {}), args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'] });
   const seen = {}, parts = 8, pieces = Array.from({ length: parts }, (_, i) => [(i * length) / parts, ((i + 1) * length) / parts]);
   const work = [[90, 200], [420, 200]].flatMap((v) => pieces.map((x) => [v, x]));
   await Promise.all([0, 1, 2, 3].map(async () => {
@@ -13,13 +13,14 @@ const fs = require('fs');
       await p.goto('http://localhost:5199/probe.html');
       await p.waitForFunction('window.ok');
       const found = await p.evaluate(([from, to]) => {
-        const o = {}, plate = painter.plate;
+        const o = {}, plate = painter.plate_;
         let s = 0;
-        painter.plate = function (name, at, how) { if ((how?.alpha ?? 1) > 0.003) { const l = (o[name] ??= []); if (l.at(-1) !== s) l.push(s); } return plate.call(this, name, at, how); };
+        // Only what is really painted: whoever is played by a bending figure (cast.ts) never comes this far.
+        painter.plate_ = function (name) { const l = (o[name] ??= []); if (l.at(-1) !== s) l.push(s); return plate.call(this, name); };
         for (s = Math.floor(from); s <= to; s += 0.5) show(s);
         return o;
       }, [from, to]);
-      for (const [n, l] of Object.entries(found)) (seen[n] ??= new Set()), l.forEach((x) => seen[n].add(x));
+      for (const [n, l] of Object.entries(found)) { const all = (seen[n] ??= new Set()); l.forEach((x) => all.add(x)); }
       await p.close();
     }
   }));
@@ -31,7 +32,7 @@ const fs = require('fs');
   }).sort((a, c) => a[1][0][0] - c[1][0][0]);
   fs.writeFileSync('src/film/needs.ts', `import type { PlateName } from './plates.ts';
 
-/** When each drawing is seen, in seconds of the film: from, to, and again from, to. Made by scripts/needs.cjs, not by hand. */
+/** When each drawing is seen, in seconds of the film: from, to, and again from, to. Made by scripts/needs.mjs, not by hand. */
 const SEEN = '${rows.map(([n, r]) => `${n} ${r.flat().join(' ')}`).join(',')}';
 const all = SEEN.split(',').map((x) => { const [name, ...at] = x.split(' '); return [name as PlateName, at.map(Number)] as const; });
 /** The drawings that are seen between two seconds, and the nearest to \`s\` first. */

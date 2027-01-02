@@ -88,6 +88,8 @@ export const ASURA: readonly Look[] = (['#26301f', '#3a2018', '#2c2338', '#4a141
 /** A colour between two others. */
 export const tint = (a: string, b: string, t: number): string => `#${blend(rgb(a), rgb(b), Math.min(1, Math.max(0, t))).map((c) => Math.round(c * 255).toString(16).padStart(2, '0')).join('')}`;
 export type RoleName = keyof typeof ROLES;
+/** Whoever bends is asked for like a drawing, by a name of their own, and has none. */
+export type Acted = RoleName | 'singers' | 'pupils' | 'puja' | 'talkers' | 'courtiers' | 'monks' | 'labour' | 'keepers' | 'asuras' | 'going' | 'jele' | 'jeleSad' | 'dinghi' | 'rides' | 'gaj' | 'mugger';
 const roles: Record<string, Role> = ROLES;
 const poseOf = (r: Role, time: number): Pose => (typeof r.pose === 'function' ? r.pose(time) : r.pose);
 

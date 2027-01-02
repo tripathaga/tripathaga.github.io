@@ -123,30 +123,6 @@ function earthen(b: Brush): void {
   for (let i = 0; i < 13; i++) { const a = (i / 12) * 3.14; oval(b, Math.cos(a) * 24, -100 + Math.sin(a) * 34, 4.6, 4.2, i % 2 ? '#f07a4a' : '#ffd27a'); }
 }
 
-/** She rides: the lion leaps to the right, and she sits on it with the spear raised. */
-function rides(b: Brush): void {
-  const { g } = b, edge = '#fff0c0', lion = '#f4c878', mane = '#c8702c', skin = '#f0b04e';
-  const leap = (q: string) => { soft(b, q, [-130, -66], [-120, -112, -50, -118, 10, -124], [50, -130, 84, -140, 92, -118], [90, -84, 40, -66, -10, -62], [-60, -54, -110, -44, -130, -66]); for (const [a, e, h] of [[[-112, -74], [-156, -40], [-182, -6]], [[-96, -72], [-124, -28], [-152, 2]], [[66, -106], [116, -92], [158, -106]], [[56, -92], [104, -66], [146, -70]]] as const) { b.taper([a, e, h], [30, 17, 10], q); oval(b, h[0], h[1], 11, 6, q); } curve(b, q, 8, 1, [-126, -84], [-170, -104], [-176, -146], [-206, -156]); };
-  g.save(); g.translate(-2, -2.6); leap(edge); g.restore(); leap(lion); oval(b, -208, -158, 11, 9, mane);
-  for (let i = 0; i < 30; i++) { const a = (i / 30) * 6.28, u = Math.cos(a), v = Math.sin(a); b.taper([[92 + u * 8, -140 + v * 8], [92 + u * 28, -140 + v * 28], [88 + Math.cos(a + 0.2) * 46, -138 + Math.sin(a + 0.2) * 44]], [18, 14, 1], i % 3 ? mane : '#8a4420'); } oval(b, 100, -140, 22, 22, lion); soft(b, lion, [106, -152], [126, -152, 136, -142, 134, -134], [126, -130, 112, -128, 104, -130]); soft(b, '#8a1c28', [108, -130], [120, -126, 130, -128, 133, -133], [128, -116, 114, -114, 108, -130]); for (const x of [112, 120, 127]) b.shape([[x - 2, -129], [x + 2, -129], [x, -122]], '#fff'); oval(b, 110, -147, 3, 2.4, '#2a1018'); oval(b, 133, -141, 3.4, 2.6, '#2a1018'); curve(b, '#8a4420', 2, 0.9, [102, -154], [110, -153], [117, -150]);
-  const at: readonly (readonly [number, number])[] = [[-78, -236], [-92, -270], [-84, -306], [-58, -336], [74, -230], [92, -262], [88, -300], [62, -334]];
-  for (const q of [edge, skin]) for (const [x, y] of at) { const s = Math.sign(x), o = q === edge ? 1.8 : 0; b.taper([[s * 18 - 8 + o, -238 - o], [x * 0.66 + o, mix2(-238, y, 0.5) + 10 - o], [x + o, y - o]], [13, 10, 6], q); }
-  for (const [i, [x, y]] of at.entries()) { const s = Math.sign(x); if (i % 4 === 0) curve(b, GOLD, 3.4, 1, [x, y - 34], [x + s * 15, y], [x, y + 32]); else if (i % 4 === 1) { g.strokeStyle = '#ffe9a0'; g.lineWidth = 4; g.beginPath(); g.arc(x + s * 3, y - 13, 12, 0, 7); g.stroke(); } else if (i % 4 === 2) b.taper([[x, y + 4], [x + s * 9, y - 24], [x + s * 20, y - 50]], [6, 8, 2], '#f4f8ff'); else { b.line([[x - 2, y + 20], [x + 2, y - 30]], '#8a4a20', 3.4); b.shape([[x - 8, y - 28], [x + 2, y - 46], [x + 11, y - 28]], '#f4f8ff'); } oval(b, x, y, 5, 5, skin); }
-  const body = (q: string) => { soft(b, q, [-32, -190], [-56, -160, -50, -126, -26, -116], [0, -108, 30, -108, 52, -78], [62, -66, 72, -66, 70, -78], [60, -112, 42, -150, 14, -190]); soft(b, q, [-36, -246], [-26, -260, 8, -260, 20, -246], [18, -226, 12, -208, 14, -188], [0, -182, -18, -182, -32, -190], [-28, -208, -32, -226, -36, -246]); }; g.save(); g.translate(-2, -2); body(edge); g.restore(); body('#c8202e');
-  for (let i = 0; i < 6; i++) curve(b, i % 2 ? '#7c1020' : GOLD, 1.7, 0.8, [-26 + i * 6, -186], [-30 + i * 11, -146], [-8 + i * 12, -112 + i * 5]); curve(b, GOLD, 4, 1, [-34, -192], [-10, -184], [14, -192]); for (const k of [10, 17, 24]) curve(b, GOLD, 2.4, 1, [-8 - k, -250], [-8, -252 + k], [-8 + k, -250]); b.taper([[-34, -248], [-82, -236], [-112, -206], [-150, -214]], [9, 15, 12, 2], '#f08a3a'); oval(b, 66, -70, 12, 6, skin);
-  // Hair in the wind, and the face.
-  for (let i = 0; i < 12; i++) curve(b, i % 3 ? '#1a0a14' : '#5a2c3c', 5 - i * 0.2, 1, [-12, -300 + i * 2], [-50, -296 + i * 7], [-84, -270 + i * 7], [-118 - i * 2, -284 + i * 11]); oval(b, -6, -284, 21, 25, edge); oval(b, -5, -283, 19.5, 23.5, skin); crown(b, -5, -298, 21, 46, '#ffe08c', '#a8401c');
-  for (const s of [-1, 1]) { const x = -3 + s * 8; soft(b, '#fff', [x - 6, -286], [x - 2, -291, x + 3, -291, x + 7, -287], [x + 2, -282, x - 2, -282, x - 6, -286]); oval(b, x + 1, -286.5, 2.6, 2.7, '#1a080c'); curve(b, '#1a080c', 1.7, 1, [x - 7, -286], [x, -291], [x + 8, -287]); curve(b, '#1a080c', 1.6, 1, [x - 6, -294 - s], [x + 1, -297], [x + 8, -294 + s]); } curve(b, '#a8321c', 1.1, 0.9, [-2, -284], [-1, -275], [-5, -274]); curve(b, '#d01c30', 2.6, 1, [-10, -268], [-3, -266], [4, -269]); soft(b, '#ffffff', [-3, -303], [0, -299, 0, -296, -3, -293], [-6, -296, -6, -299, -3, -303]); oval(b, -3, -298, 1.5, 2, '#1a080c');
-}
-/** Mahisha, the demon, as a buffalo in full charge, towards the left. */
-function buffalo(b: Brush): void {
-  const { g } = b, edge = '#ff9a5a', c = '#241826', r = dice(941);
-  const all = (q: string) => { soft(b, q, [-96, -150], [-60, -196, 10, -192, 60, -164], [120, -150, 168, -140, 176, -92], [176, -60, 120, -46, 60, -52], [0, -50, -60, -56, -84, -78]); oval(b, -50, -136, 64, 54, q); for (const [a, e, h] of [[[-60, -84], [-104, -52], [-140, -62]], [[-36, -78], [-66, -34], [-100, -18]], [[130, -84], [160, -46], [196, -20]], [[110, -74], [126, -30], [150, 2]]] as const) { b.taper([a, e, h], [36, 20, 13], q); oval(b, h[0], h[1], 10, 8, q); } soft(b, q, [-80, -160], [-116, -166, -146, -140, -160, -104], [-166, -84, -150, -72, -138, -76], [-116, -84, -84, -96, -70, -118]); curve(b, q, 6, 1, [172, -116], [204, -136], [200, -176], [224, -190]); };
-  g.save(); g.translate(-3, -3); all(edge); g.restore(); g.save(); g.translate(2, 2); all('#7a2a30'); g.restore(); all(c);
-  for (const [q, w] of [['#fff0c8', 20], ['#b89a84', 15]] as const) { b.taper([[-92, -160], [-70, -214], [-118, -250], [-150, -236]], [w, w * 0.8, w * 0.5, 1], q); b.taper([[-112, -152], [-160, -180], [-190, -160], [-196, -132]], [w, w * 0.8, w * 0.5, 1], q); } for (let i = 0; i < 90; i++) { const x = r.in(-90, 160), y = r.in(-170, -70); curve(b, i % 4 ? '#4a3044' : '#c8603c', 1.5, 0.5, [x, y], [x + 8, y + 5], [x + 17, y + 6]); }
-  b.glow(-118, -130, 16, '#ff5a2a', 1); oval(b, -118, -130, 4.4, 3.4, '#ffe08c'); oval(b, -119, -130, 1.8, 2, '#1a0808'); oval(b, -152, -90, 4, 3, '#5a1c20'); curve(b, '#ff9a5a', 2, 0.8, [-154, -80], [-140, -84], [-122, -94]); curve(b, '#ff9a5a', 2, 0.7, [-128, -144], [-116, -142], [-106, -134]);
-}
-
 /** Shiva on his mountain: ash on his skin, the young Moon in his hair, a tiger’s hide under him. */
 function shiva(b: Brush): void {
   const { g } = b, skin = '#8fa4bc', rim = '#f4fbff', hair = '#3a2c34'; soft(b, '#d8944c', [-96, 2], [-84, -22, 84, -22, 96, 2], [50, 12, -50, 12, -96, 2]); for (let i = 0; i < 13; i++) b.line([[-84 + i * 14, -8], [-80 + i * 14, 3]], '#3a2420', 3);
@@ -187,22 +163,6 @@ function kash(b: Brush): void {
 }
 /** People of Bengal at the festival, eight on one plate: two drummers, a woman with a plate, one who blows the conch, a priest with the plant that wears a sari, a dancer with smoke, one who lifts both arms, one who cuts clay. */
 export const PUJA = 8;
-function puja(b: Brush): void {
-  const f = 250, rim = '#ffe2ac', { g } = b, x = (i: number) => 64 + i * 128, skin = '#6a3424';
-  const sari = (i: number, c: string, e: string, h = 172): void => { const u = x(i), t = f - h; b.shape(through([[u - 16, t + 42], [u + 16, t + 42], [u + 17, t + 88], [u + 27, f], [u - 24, f], [u - 15, t + 88]], 5), c); curve(b, e, 5, 1, [u - 24, f - 2], [u, f + 1], [u + 27, f - 2]); b.taper([[u + 15, t + 38], [u, t + 62], [u - 15, t + 86]], [8, 16, 9], c); curve(b, e, 3.4, 1, [u + 11, t + 36], [u - 7, t + 60], [u - 19, t + 84]); for (const k of [-8, 2, 10]) b.line([[u + k, t + 92], [u + k * 1.6, f - 8]], '#c8a890', 1.2, 0.6); oval(b, u, t + 13, 10, 13, skin); oval(b, u - 1, t + 5, 11, 8, '#1a0c14'); oval(b, u - 9, t + 12, 6, 7, '#1a0c14'); b.line([[u + 1, t - 1], [u + 2, t + 5]], '#e0282c', 2.6); oval(b, u + 3, t + 11, 1.6, 1.6, '#e0282c'); };
-  const dhoti = (i: number, c: string, top = '', h = 176): void => { const u = x(i), t = f - h; b.shape(through([[u - 16, t + 84], [u + 16, t + 84], [u + 21, f - 22], [u + 3, f - 34], [u - 20, f - 22]], 5), c); for (const k of [-8, 0, 8]) b.line([[u + k, t + 88], [u + k * 1.4, f - 32]], '#b09078', 1.2, 0.7); if (top) b.shape(through([[u - 19, t + 40], [u + 19, t + 40], [u + 16, t + 88], [u - 16, t + 88]], 4), top); oval(b, u, t + 12, 9.6, 12.5, skin); oval(b, u, t + 4, 10, 6.4, '#1a0c14'); };
-  for (const i of [0, 1]) { const u = x(i), t = f - 176; person(b, u, f, 176, 'man', skin, { rim }); dhoti(i, '#f4ecdc', i ? '#e8943c' : '#c83a34'); g.save(); g.translate(u + 16, t + 92); g.rotate(-0.34 + i * 0.1); b.shape(through([[-34, -22], [0, -29], [36, -24], [36, 24], [0, 29], [-34, 22], [-34, -22]], 6), '#7c4426'); for (let k = -4; k <= 4; k++) b.line([[-32 + (k + 4) * 7.6, -24], [-26 + (k + 4) * 7.6, 24]], '#f8d8a0', 1.6, 0.8); oval(b, 37, 0, 8, 25, '#f4e4c8'); oval(b, 38, 0, 4, 11, '#3a2028'); oval(b, -35, 0, 6, 22, '#d8c0a0'); g.restore(); b.taper([[u + 2, t + 62], [u - 16, t + 46], [u + 6, t + 40]], [4, 4, 4], '#e0282c');
-    // White plumes stand on the drum.
-    for (let k = 0; k < 12; k++) curve(b, k % 3 ? '#ffffff' : '#f0d8b0', 3.4, 0.95, [u - 20, t + 84], [u - 34 - k * 1.6, t + 50 - k * 3], [u - 46 + k * 4.4, t + 4 - Math.sin(k * 0.26) * 20]); b.taper([[u + 18, t + 44], [u + 40, t + 60 + i * 10], [u + 50, t + 78 - i * 14]], [9, 8, 5], skin); b.line([[u + 49, t + 77 - i * 14], [u + 60, t + 96 - i * 26]], '#f4dca8', 2.6); }
-  person(b, x(2), f, 172, 'woman', skin, { rim, arms: 'offer' }); sari(2, '#fff6ea', '#d8242c'); b.taper([[x(2) + 13, 124], [x(2) + 26, 146], [x(2) + 43, 134]], [8, 8, 5], skin); oval(b, x(2) + 46, 130, 20, 5, '#e8b04e'); for (const [dx, c] of [[-10, '#f07a3a'], [0, '#fff4d8'], [9, '#d8242c']] as const) oval(b, x(2) + 46 + dx, 125, 6, 5, c); b.glow(x(2) + 50, 117, 18, '#ffc860', 1); oval(b, x(2) + 50, 118, 2.6, 5, '#fff4c0');
-  person(b, x(3), f, 170, 'woman', skin, { rim }); sari(3, '#fff6ea', '#d8242c', 170); for (const s of [-1, 1]) b.taper([[x(3) + s * 15, 124], [x(3) + s * 30, 116], [x(3) + 14 + s * 4, 96]], [8, 7, 4], skin); soft(b, '#fff4e4', [x(3) + 9, 96], [x(3) + 15, 82, x(3) + 34, 80, x(3) + 44, 74], [x(3) + 42, 92, x(3) + 26, 104, x(3) + 9, 96]); curve(b, '#d89a80', 1.6, 0.9, [x(3) + 18, 93], [x(3) + 24, 84], [x(3) + 30, 94]);
-  // The plant: a young banana tree in a white sari with a red border, its leaf bowed like a bride’s head.
-  { const u = x(4); person(b, u - 30, f, 168, 'man', skin, { rim }); g.save(); g.translate(-30, 0); dhoti(4, '#f4e0b0', '', 168); b.taper([[u - 16, 124], [u, 150], [u + 14, 170]], [6, 8, 5], '#e0782c'); g.restore(); b.shape(through([[u + 10, 94], [u + 38, 96], [u + 44, 160], [u + 50, 236], [u + 4, 236], [u + 8, 160]], 6), '#fff8ec'); for (const q of [[u + 6, 234, u + 50, 234], [u + 8, 168, u + 44, 172]] as const) b.line([[q[0], q[1]], [q[2], q[3]]], '#d8242c', 5); curve(b, '#d8242c', 4, 1, [u + 9, 118], [u + 12, 90], [u + 26, 80], [u + 40, 92], [u + 40, 120]); for (const [a, l] of [[-1.9, 54], [-1.3, 66], [-0.8, 56], [-2.5, 46]] as const) { const p: P[] = [[u + 25, 92], [u + 25 + Math.cos(a) * l * 0.7, 92 + Math.sin(a) * l], [u + 25 + Math.cos(a) * l * 1.3, 92 + Math.sin(a) * l * 0.78]]; b.taper(p, [5, 21, 2], '#5c9c48'); curve(b, '#d8e890', 1.5, 0.9, ...p); } b.taper([[u - 14, 126], [u + 6, 142], [u + 32, 136]], [9, 9, 6], skin); }
-  person(b, x(5), f, 176, 'man', skin, { rim, arms: 'up' }); dhoti(5, '#d83a34', '#f4ecdc'); b.taper([[x(5) + 16, 116], [x(5) + 30, 84], [x(5) + 22, 54]], [9, 8, 5], skin); b.taper([[x(5) - 16, 116], [x(5) - 32, 94], [x(5) - 38, 66]], [9, 8, 5], skin); for (const dx of [22, -38]) { const y = dx > 0 ? 46 : 60; soft(b, '#a8502c', [x(5) + dx - 11, y - 8], [x(5) + dx - 10, y + 5, x(5) + dx + 10, y + 5, x(5) + dx + 11, y - 8]); b.glow(x(5) + dx, y - 10, 17, '#ff8a3a', 1); }
-  person(b, x(6), f, 172, 'woman', skin, { rim, arms: 'up' }); sari(6, '#fff6ea', '#d8242c'); for (const s of [-1, 1]) b.taper([[x(6) + s * 15, 122], [x(6) + s * 27, 94], [x(6) + s * 17, 58]], [8, 7, 5], skin); oval(b, x(6), 91, 9, 11, '#d83a34', 0);
-  oval(b, x(6), 89, 8, 9, '#a8402c');
-  { const u = x(7); person(b, u - 10, f, 190, 'bend', skin, { arms: 'dip', rim }); b.shape(through([[u - 30, f - 90], [u + 6, f - 92], [u + 10, f - 34], [u - 32, f - 34]], 4), '#5a7ca8'); b.line([[u + 14, f - 62], [u + 44, f - 4]], '#8a5a34', 5); b.shape([[u + 38, f - 16], [u + 54, f - 10], [u + 48, f + 4], [u + 34, f]], '#b0b8c0'); }
-}
 /** A boat of Bengal laden with clay from the bank. */
 function clay(b: Brush): void {
   const r = dice(971); person(b, 104, -20, 96, 'man', '#5a2c22', { arms: 'staff', top: 'turban', rim: '#ffe6b4' }); b.shape(through([[93, -72], [115, -72], [118, -36], [91, -36]], 4), '#e8dcc8'); soft(b, b.grad(0, -72, 0, 0, [[0, '#a89484'], [1, '#54403c']]), [-92, -6], [-70, -40, -34, -66, 0, -62], [34, -64, 62, -36, 82, -8], [40, 4, -50, 4, -92, -6]);
@@ -236,34 +196,16 @@ function crane(b: Brush): void {
 function frame(b: Brush): void { const r = dice(981); for (const x of [-60, 0, 60]) b.line([[x, 0], [x * 0.9, -130]], '#8a6a3c', 6); for (const y of [-30, -84]) b.line([[-72, y], [72, y - 3]], '#a8844c', 6); b.taper([[0, -14], [-3, -64], [2, -104]], [34, 24, 28], '#c89a4c'); for (const s of [-1, 1]) for (let i = 0; i < 3; i++) b.taper([[s * 8, -96], [s * (34 + i * 8), -90 - i * 15], [s * (54 + i * 4), -96 - i * 24]], [10, 7, 3], '#b88c44'); oval(b, 0, -122, 11, 14, '#c89a4c'); for (let i = 0; i < 70; i++) { const x = r.in(-15, 15), y = r.in(-120, -18); b.line([[x, y], [x + r.in(-4, 4), y + 12]], i % 2 ? '#ffe0a0' : '#6a4824', 1.2, 0.7); } b.taper([[-16, -60], [10, -36], [-8, 0], [16, 24]], [7, 14, 10, 2], '#b8283a'); }
 /** A lamp with five flames, and a smoking bowl, as they stand before her. */
 function lamps(b: Brush): void { for (const [x, h] of [[-50, 90], [50, 90]] as const) { b.taper([[x, 0], [x, -h * 0.5], [x, -h]], [30, 6, 10], '#d89a3c'); oval(b, x, -2, 20, 6, '#8a5420'); for (let i = -2; i <= 2; i++) { const u = x + i * 11; curve(b, '#e8b04e', 3, 1, [x, -h + 14], [u, -h + 6], [u, -h - 5]); oval(b, u, -h - 6, 5, 2.6, '#ffe0a0'); b.glow(u, -h - 15, 20, '#ffb040', 1); oval(b, u, -h - 14, 2.6, 7, '#fff8d8'); } } }
-
-const SARI = { sari: true, gold: true } as const;
 export const DURGA = {
   protima: { box: () => [-236, -410, 472, 424], paint: image('paint') },
   strawed: { box: () => [-236, -410, 472, 424], paint: image('straw') },
   clayed: { box: () => [-236, -410, 472, 424], paint: image('clay') },
-  durga: { box: () => [-172, -390, 344, 404], paint: image('paint', true) },
   children: { box: () => [-214, -184, 428, 176], paint: image('paint', false, true) },
   eyes: { box: () => [-26, -326, 52, 36], paint: eyes },
   earthen: { box: () => [-80, -176, 160, 190], paint: earthen },
-  rides: { box: () => [-226, -388, 400, 404], paint: rides },
-  buffalo: { box: () => [-206, -262, 440, 276], paint: buffalo },
   shiva: { box: () => [-102, -222, 204, 236], paint: shiva },
   himavat: { box: () => [-226, -398, 452, 432], paint: himavat },
-  mena: { box: () => [-96, -226, 192, 236], paint: who({ ...SARI, skin: '#b8703c', cloth: '#c8502c', dark: '#7c2424', light: '#ffd684', arms: 'open', hair: 'veil' }) },
-  menaAsks: { box: () => [-52, -226, 152, 236], paint: who({ ...SARI, skin: '#b8703c', cloth: '#f4e8d8', dark: '#b89888', light: '#d8282c', arms: 'ask', hair: 'veil', low: true }) },
-  gangaGirl: { box: () => [-76, -244, 152, 254], paint: who({ ...SARI, skin: '#5aa0b0', cloth: '#2c8098', dark: '#1a5068', light: '#dff6f2', rim: '#f0fffa', arms: 'up', hair: 'long', hairy: '#184a60' }) },
-  umaGirl: { box: () => [-52, -226, 128, 236], paint: who({ ...SARI, skin: '#e0a04c', cloth: '#e87a2c', dark: '#a83c1c', light: '#fff0b0', arms: 'wave', hair: 'bun' }) },
-  uma: { box: () => [-56, -232, 112, 242], paint: who({ ...SARI, skin: '#eeae54', cloth: '#c8202e', dark: '#7c1020', light: '#ffd684', arms: 'pray', hair: 'crown' }) },
-  suratha: { box: () => [-56, -232, 112, 242], paint: who({ skin: '#7c4428', cloth: '#b83448', dark: '#6a1c34', light: '#ffd684', arms: 'down', hair: 'crown', shawl: '#d88a3c', gold: true, low: true }) },
-  surathaPrays: { box: () => [-56, -232, 112, 242], paint: who({ skin: '#7c4428', cloth: '#d8c09c', dark: '#8a6c50', light: '#fff0cc', arms: 'pray', hair: 'knot', shawl: '#b83448' }) },
-  samadhi: { box: () => [-56, -232, 112, 242], paint: who({ skin: '#8a5434', cloth: '#5a7c54', dark: '#34503c', light: '#f0dca8', arms: 'down', hair: 'turban', shawl: '#e8dcc0', low: true }) },
-  samadhiPrays: { box: () => [-56, -232, 112, 242], paint: who({ skin: '#8a5434', cloth: '#d4ccb4', dark: '#847c68', light: '#fff4dc', arms: 'pray', hair: 'short', shawl: '#5a7c54' }) },
-  medhas: { box: () => [-56, -232, 156, 242], paint: who({ skin: '#8a5838', cloth: '#e8a04c', dark: '#a85c28', light: '#fff0c0', arms: 'ask', hair: 'locks', hairy: '#e8e0dc', beard: '#f4eee8' }) },
-  boron: { box: () => [-60, -226, 120, 236], paint: who({ ...SARI, skin: '#a86034', cloth: '#fff4e6', dark: '#c8a894', light: '#d8242c', arms: 'cheek', hair: 'veil', low: true }) },
-  potter: { box: () => [-52, -226, 160, 236], paint: who({ skin: '#7a4228', cloth: '#5c84a8', dark: '#34506c', light: '#e8f0f4', arms: 'ask', hair: 'short', shawl: '#c84a3c' }) },
   kash: { box: () => [0, 0, 768, 256], paint: kash },
-  puja: { box: () => [0, 0, 1024, 256], paint: puja },
   clay: { box: () => [-176, -122, 346, 156], paint: clay },
   pandal: { box: () => [-246, -470, 492, 474], paint: pandal },
   mansion: { box: () => [-280, -236, 560, 262], paint: mansion },
@@ -272,5 +214,5 @@ export const DURGA = {
   frame: { box: () => [-80, -142, 160, 170], paint: frame },
   lampstand: { box: () => [-90, -128, 180, 134], paint: lamps },
 } as const satisfies Record<string, Plate>;
-export const DURGA_EVEN = { kash: 1, puja: 1 } as const;
-export const DURGA_LARGER = { eyes: 3, rides: 1.1, earthen: 1.5, shiva: 1.3, mena: 1.5, menaAsks: 1.7, gangaGirl: 1.3, umaGirl: 1.3, uma: 1.6, surathaPrays: 1.4, samadhiPrays: 1.4, boron: 1.5, potter: 1.5 } as const;
+export const DURGA_EVEN = { kash: 1, } as const;
+export const DURGA_LARGER = { eyes: 3, earthen: 1.5, shiva: 1.3, } as const;
