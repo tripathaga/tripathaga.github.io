@@ -163,7 +163,9 @@ function film(first: Painter, at: number, complete: boolean): void {
   };
 
   let [asked, last, touched, clock, dirty, movedBefore] = [0, 0, performance.now(), 0, true, false];
-  const awake = new Awake();
+  // A phone that will not keep its screen on says so once, so that nobody has to guess.
+  let dims = 0;
+  const awake = new Awake(() => { dims = -1; wake(); });
   let held = 0;
   /** While the film moves, every few seconds are enough. */
   const seenMoving = (now: number) => { if (now - held > 5000) { held = now; awake.here(); } };
@@ -272,8 +274,10 @@ function film(first: Painter, at: number, complete: boolean): void {
     const early = !reel.still && !(looked && touchedOne) && TIPS.some(([a, b]) => s > a && s < b), there = place !== undefined && !reel.still && s > place.opens + 0.6 && s < place.opens + 7 && !chose;
     if (reel.moving || answers.size > 0 || trip || isReading()) rested = performance.now();
     const waits = !reel.still && s > 2 && s < LENGTH - 1 && performance.now() - rested > 5000;
-    tip.hidden = !hint.hidden || !(early || there || waits);
-    if (!tip.hidden) tip.textContent = waits ? t('Pull down, and she carries you on') : there ? t('Choose a time, and she takes you there') : looked ? t('Touch what shines') : t('Drag sideways to look around. Touch what shines.');
+    if (dims === -1 && hint.hidden && s > 2) dims = performance.now() + 9000;
+    const dark = dims > performance.now();
+    tip.hidden = !hint.hidden || !(early || there || waits || dark);
+    if (!tip.hidden) tip.textContent = dark ? t('Your phone may let the screen go dark. Switch off battery saver, or open this in Chrome.') : waits ? t('Pull down, and she carries you on') : there ? t('Choose a time, and she takes you there') : looked ? t('Touch what shines') : t('Drag sideways to look around. Touch what shines.');
     const which = place ? PLACES.indexOf(place) * 10 + timeAt(s) : -1;
     if (which !== shown) {
       shown = which;
@@ -339,6 +343,8 @@ function film(first: Painter, at: number, complete: boolean): void {
   whole.addEventListener('click', () => { if (!along) openWhole(sceneAt(reel.s).id); along = false; });
   body.addEventListener('focusin', () => { stir(); });
   whenClosed(() => { stir(); wake(); });
+  // Whoever reads is here too.
+  for (const sign of ['pointerdown', 'keydown', 'scroll']) document.addEventListener(sign, () => { awake.here(); }, { capture: true, passive: true });
 
   // The film moves only as the visitor moves it. Whoever has asked their device for less movement is also offered its moments as still pictures.
   const steps = find<HTMLButtonElement>('steps');

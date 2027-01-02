@@ -17,6 +17,7 @@ export const WORDS: Readonly<Record<string, string>> = {
   'Choose a time, and she takes you there': 'একটা কাল বেছে নিন, গঙ্গা নিয়ে যাবেন সেখানে',
   'Touch what shines': 'যা জ্বলছে, ছুঁয়ে দেখুন',
   'Pull down, and she carries you on': 'নিচের দিকে টানুন, গঙ্গা আপনাকে নিয়ে চলবেন',
+  'Your phone may let the screen go dark. Switch off battery saver, or open this in Chrome.': 'ফোনের পর্দা নিভে যেতে পারে। ব্যাটারি সেভার বন্ধ রাখুন, বা ক্রোমে খুলুন।',
   'Show still pictures instead': 'বরং স্থির ছবি দেখান',
   'Let the pictures move': 'ছবি চলতে দিন',
   'Pull down, then let go': 'নিচে টানুন, তারপর ছেড়ে দিন',

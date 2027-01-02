@@ -430,6 +430,14 @@ test.describe('once', () => {
     await expect.poll(on).toEqual([false, true]);
   });
 
+  test('a phone that will not keep its screen on is told of', async ({ page }) => {
+    await page.addInitScript(() => { Object.defineProperty(navigator, 'wakeLock', { value: { request: () => Promise.reject(new Error('NotAllowedError')) } }); });
+    await film(page, '/#devprayag');
+    await pull(page, 0.1);
+    await expect(page.locator('#tip')).toContainText('battery saver');
+    await expect(page.locator('#tip:not([hidden])', { hasText: 'battery saver' })).toHaveCount(0, { timeout: 20_000 });
+  });
+
   test('between the places no time can be chosen', async ({ page }) => {
     await film(page, '/#devprayag');
     await expect(page.locator('#times')).toBeHidden();
