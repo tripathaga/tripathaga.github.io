@@ -86,7 +86,7 @@ export function gift(p: Painter, m: Moving): void {
 }
 const blendHex = (gives: number): string => (gives > 0.5 ? '#a87a78' : '#ffc890');
 /** The king's crown by itself. */
-function circlet(p: Painter, at: At, lit: Lit, alpha: number): void { p.oval(at.x, at.y, 12 * Math.abs(at.sx), 3 * at.sy, rgb('#6a3418'), alpha); for (let i = 0; i < 5; i++) { const x = (i - 2) * 5.4, h = 22 - Math.abs(i - 2) * 3.4; p.strip('circlet', [at.x + (x - 3) * at.sx, at.y, ...rgb('#b87830'), alpha, at.x + (x + 3) * at.sx, at.y, ...rgb('#b87830'), alpha, at.x + x * at.sx, at.y - h * at.sy, ...rgb(i > 2 && lit.x > at.x ? '#fff0b0' : '#f0c060'), alpha]); } p.line([[at.x - 13 * at.sx, at.y - 3 * at.sy], [at.x + 13 * at.sx, at.y - 3 * at.sy]], 5 * at.sy, '#e8b04c', alpha); }
+export function circlet(p: Painter, at: At, lit: Lit, alpha: number): void { p.oval(at.x, at.y, 12 * Math.abs(at.sx), 3 * at.sy, rgb('#6a3418'), alpha); for (let i = 0; i < 5; i++) { const x = (i - 2) * 5.4, h = 22 - Math.abs(i - 2) * 3.4; p.strip('circlet', [at.x + (x - 3) * at.sx, at.y, ...rgb('#b87830'), alpha, at.x + (x + 3) * at.sx, at.y, ...rgb('#b87830'), alpha, at.x + x * at.sx, at.y - h * at.sy, ...rgb(i > 2 && lit.x > at.x ? '#fff0b0' : '#f0c060'), alpha]); } p.line([[at.x - 13 * at.sx, at.y - 3 * at.sy], [at.x + 13 * at.sx, at.y - 3 * at.sy]], 5 * at.sy, '#e8b04c', alpha); }
 
 const LATE = colours('#4a6a9c', '#a89cb0', '#f0b080', '#ffd898', '#ffd898'), LOW = colours('#2c3466', '#7a5a80', '#e0785c', '#ffb468', '#ffb468');
 /** How far they have gone by now. At the end of the month they stand still. */

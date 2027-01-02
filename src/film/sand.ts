@@ -3,10 +3,14 @@ import { ease, hash } from './brush.ts';
 import { blend, rgb, type Rgb } from './gl.ts';
 import { path, type Painter } from './painter.ts';
 import { FOLK } from './plates2.ts';
-import { BATHERS, TENTS, WALKERS } from './plates4.ts';
+import { BATHERS, TENTS } from './plates4.ts';
 import { bird } from './jahnu.ts';
 import { wrap } from './plain.ts';
 import { BROWN, colours, GREEN, horizon, level, Row, seen, soft, waves, type View } from './prayag.ts';
+import { KNEEL, play, STAND, thing, walks, type Look, type Pose } from './act.ts';
+import { HARSHA, stage } from './cast.ts';
+import { edge, frame } from './fore.ts';
+import { circlet } from './harishchandra.ts';
 import { touchable, type Moving } from './things.ts';
 
 /** The sand that she leaves dry at Prayag: a king gives everything away, a city of tents stands for one month, and people bathe at dawn. */
@@ -15,8 +19,10 @@ const CLEAR = colours('#5c9ac6', '#a4cbd8', '#ecdfbc', '#f9e4b0', '#f9e4b0');
 /** Those of the old crowd who wear no European hat. */
 const OLD = [0, 1, 2, 4, 5, 6, 7] as const;
 export function gives(p: Painter, m: Moving): void {
-  const { s, time, look, answer } = m, near = ease(451, 463.5, s), gone = (s - 447) * 0.34 * (1 - near * 0.5);
+  const { s, time, look, answer } = m, near = ease(450, 457, s), gone = (s - 447) * 0.34 * (1 - near * 0.5);
   const v: View = { x: 195 - look * 60, level: mix(430, 404, near), high: mix(330, 250, near), aside: mix(-230, 10, ease(447, 458, s)) + Math.sin(s * 0.5) * 16 };
+  // First all the people, then his hands, his bare head, the old cloth; and at the end the one who writes it down.
+  p.near(...frame(s, [[447, 195, 422, 1], [451, 195, 430, 1], [454.6, 232, 490, 1.46], [457.6, 232, 490, 1.4], [460.2, 205, 430, 1.9], [461.6, 226, 490, 1.44], [462.6, 150, 500, 1.5], [464.6, 165, 500, 1.56], [466.4, 300, 480, 1.9], [469.2, 290, 475, 1.7]])); p.lit = { x: 255, y: 250, colour: '#fff0c8', much: 1 };
   p.sky(CLEAR, [0.22, 0.4, 0.52]);
   p.glow(v.x + 60, 250, 300, '#fff0c0', 0.3, 1, undefined, 0); p.glow(v.x + 60, 250, 30, '#fffdf0', 1);
   for (let i = 0; i < 6; i++) bird(p, 195 + Math.cos(time * 0.3 + i * 1.3) * (90 + i * 34) - look * 20, 220 + i * 15 + Math.sin(time * 0.35 + i) * 18, 8, time * 4 + i * 2, '#5a5a50', 0.8);
@@ -36,28 +42,31 @@ export function gives(p: Painter, m: Moving): void {
   }
   const kz = mix(2.3, 1.22, near), P = 1.5;
   // What was heaped up grows less and less.
-  const left = 1 - ease(453, 462, s);
+  const left = 1 - ease(453, 461, s);
   for (let i = 0; i < 6; i++) { const side = i % 2 ? 1 : -1, x = side * (150 + (i >> 1) * 92), z = kz + 0.35 + (i >> 1) * 0.36; const k0 = Math.max(0, Math.min(1, left * 6 - (5 - i) * 0.9)); if (k0 > 0) row.put(x, z, 70, (q) => { const k = 1.5 * q.size * k0; p.glow(q.x, q.y - 20 * k, 90 * k, '#ffe07a', 0.5, 0.7, undefined, 0); p.plate('heap', { x: q.x, y: q.y, sx: side * k, sy: k }); if (k0 > 0.5) touchable('heap', q.x, q.y - 26 * k, 46 * k + 8); }); }
-  for (let i = 0; i < 3; i++) row.put(mix(300, 214, near) + i * 78, kz + 0.45 + i * 0.3, 40, (q) => { const k = 1.7 * q.size, hop = answer('monkeys') * Math.abs(Math.sin(time * 7 + i)) * 30 * k; p.plate('monkey', { x: q.x, y: q.y - hop, sx: -k, sy: k * (1 + Math.sin(time * 2 + i) * 0.02) }, { fog: fogOf(2) }); touchable('monkeys', q.x, q.y - 24 * k, 26 * k + 8); });
-  const crowned = 1 - ease(461, 462.6, s), flown = ease(459.2, 462.6, s), lift = 1 + answer('harsha') * 0.03;
-  // His guest from China stands by and will write it down. His sister brings an old cloth.
-  row.put(-152, kz + 0.14, 60, (q) => { p.oval(q.x, q.y, 44 * q.size, 8 * q.size, rgb('#6a4a2a'), 0.35); p.plate('walkers', { x: q.x, y: q.y, sx: 1, sy: 1 + Math.sin(time * 1.2) * 0.005 }, { part: [3, WALKERS], size: 196 * P * q.size }); touchable('xuanzang', q.x, q.y - 150 * q.size, 70 * q.size); });
-  const give = ease(460, 462, s); if (give > 0) row.put(mix(420, 158, ease(459.6, 462.4, s)), kz + 0.1, 60, (q) => { p.plate('walkers', { x: q.x, y: q.y - Math.abs(Math.sin(s * 5)) * 4 * (1 - ease(462, 462.6, s)), sx: -1, sy: 1 }, { part: [1, WALKERS], size: 186 * P * q.size, alpha: give, fog: [rgb('#2f6a5a'), 0.62] }); });
-  row.put(0, kz, 90, (q) => {
-    const k = P * q.size, at = { x: q.x, y: q.y, sx: k, sy: k * lift };
-    p.glow(q.x, q.y - 120 * k, 210 * k, '#fff0b8', 0.3 + 0.35 * ease(462, 464, s), 1, undefined, 0);
-    p.oval(q.x, q.y, 52 * k, 9 * k, rgb('#6a4a2a'), 0.4);
-    if (crowned < 1) p.plate('harshaPlain', at, { alpha: Math.min(1, (1 - crowned) * 1.6) });
-    p.plate('harsha', at, { alpha: crowned });
-    // The crown goes last of all.
-    const cy = q.y - (203 + flown * 60) * k; p.plate('diadem', { x: q.x + flown * 90 * k, y: cy + flown ** 2 * 30 * k, sx: k, sy: k }, { alpha: 1 - ease(0.75, 1, flown) });
-    p.glow(q.x + flown * 90 * k, cy - 8 * k, 46 * k, '#ffe48a', 0.7 * (1 - flown));
-    touchable('harsha', q.x, q.y - 120 * k, 60 * k);
-  });
+  for (let i = 0; i < 3; i++) row.put(mix(360, 330, near) + i * 78, kz + 0.45 + i * 0.3, 40, (q) => { const k = 1.7 * q.size, hop = answer('monkeys') * Math.abs(Math.sin(time * 7 + i)) * 30 * k; p.plate('monkey', { x: q.x, y: q.y - hop, sx: -k, sy: k * (1 + Math.sin(time * 2 + i) * 0.02) }, { fog: fogOf(2) }); touchable('monkeys', q.x, q.y - 24 * k, 26 * k + 8); });
+  // One after another they come to him with empty hands. To each he gives with both of his. When nothing else is left he takes the crown from his own head.
+  const put = stage(p, v, row, answer), OFFER: Pose = { near: [66, -122], far: [60, -118], lean: 0.16, head: 0.16, open: 0.7 }, TAKES: Pose = { near: [30, -96], far: [34, -94], head: 0.24 }, EMPTY: Pose = { near: [42, -112], far: [-34, -106], head: 0.24, open: 1, brow: -0.3 }, LIFTS: Pose = { near: [15, -194], far: [3, -194], head: 0.1, open: 0.6 }, LOWER: Pose = { near: [42, -142], far: [44, -140], head: 0.3, curl: 0.1, open: 0.6 }, GIVE: Pose = { near: [66, -116], far: [64, -112], lean: 0.24, curl: 0.14, head: 0.22, open: 0.7 }, BEGS: Pose = { near: [60, -116], far: [56, -112], lean: 0.12, curl: 0.14, head: 0.34, open: 1, brow: -0.4 }, WEARS: Pose = { near: [22, -150], far: [18, -146], head: 0.1, lean: -0.02 };
+  const bare = s > 459.7, has = ease(460.9, 461.2, s), turn = mix(1, -1, ease(461.7, 462.3, s)), old = ease(463.5, 464.3, s);
+  const dress: Look = { ...(bare ? { style: 'long' } : {}), ...(s > 456.6 ? { gold: false } : {}), ...(s > 463.9 ? { over: '#6c6458', top: 'covered' } : {}) };
+  const first = (i: number) => 452.2 + i * 2.5, who = [['poorWoman', 0], ['poorMan', 1], ['poorWoman', 2]] as const;
+  for (const [name, i] of who) {
+    const a = first(i), last = i === 2, come = ease(a - 0.4, a + 1, s), go = last ? ease(461.4, 463.6, s) : ease(a + 2, a + 3.6, s), x = mix(470, 128, come) + 420 * go; if (s < a - 0.5 || go >= 1) continue;
+    const gift = last ? s > 461.1 : s > a + 1.6, hands: Pose = last ? { ...KNEEL, near: [50, -116], far: [46, -112], head: -0.16, open: 1 } : { near: [44, -116], far: [40, -112], head: -0.06, open: 1 }, keep: Pose = { near: [18, -136], far: [20, -130], head: 0.5, curl: 0.2 };
+    put(name, x, kz + (go > 0 ? 0.03 : 0), { k: P * (i === 2 ? 0.94 : 1), face: go > 0 ? 1 - 2 * (1 - ease(0, 0.14, go)) : -1, ...(last ? { look: { cloth: '#8c5c3c', hem: '#c89868' } } : {}), pose: go > 0.02 ? walks(x, 0.8, keep) : come < 1 ? walks(-x, 0.8, { near: [30, -104] }) : last ? play([[a + 1, { near: [44, -112], far: [40, -108], head: -0.06, open: 1 }], [459.2, { near: [44, -112], far: [40, -108], head: -0.06, open: 1 }], [460.4, hands], [461, hands], [461.4, { ...KNEEL, near: [22, -92], far: [24, -90], head: 0.5, curl: 0.24 }]], s) : play([[a + 1, hands], [a + 1.6, hands], [a + 2, keep]], s),
+      after: (at, j) => { if (gift) { if (last) circlet(p, { x: at.x + j.near[0] * at.sx, y: at.y + (j.near[1] - 8) * at.sy, sx: at.sy, sy: at.sy }, p.lit, 1); else p.glow(at.x + j.near[0] * at.sx, at.y + j.near[1] * at.sy, 34 * at.sy, '#ffe48a', 0.8, 1.2); } } });
+  }
+  const acts: (readonly [number, Pose])[] = [[449, STAND], [452.4, { near: [62, -140], far: [-44, -128], open: 1, head: -0.06 }]]; for (const i of [0, 1]) { const a = first(i); acts.push([a + 0.9, TAKES], [a + 1.5, OFFER], [a + 2, OFFER]); }
+  acts.push([457.2, TAKES], [458, EMPTY], [458.8, EMPTY], [459.5, LIFTS], [459.9, LIFTS], [460.4, LOWER], [460.9, GIVE], [461.3, GIVE], [461.9, STAND], [462.5, BEGS], [463.2, BEGS], [464, WEARS], [465, WEARS], [466.4, { head: 0.14 }]);
+  put('harsha', 0, kz, { k: P, id: 'harsha', face: turn, pose: play(acts, s), look: { ...HARSHA, ...dress }, before: (at) => { p.glow(at.x, at.y - 120 * at.sy, 200 * at.sy, '#fff0b8', 0.28, 1, undefined, 0); }, after: (at, j) => {
+    const x = at.x + ((j.near[0] + j.far[0]) / 2 + 3) * at.sx, y = at.y + (j.near[1] - 6) * at.sy; if (bare && has < 0.5) { p.glow(x, y - 8, 60 * at.sy, '#ffe48a', 0.6, 0.8, undefined, 0); circlet(p, { x, y, sx: at.sy, sy: at.sy }, p.lit, 1); }
+    for (const i of [0, 1]) { const a = first(i), on = ease(a + 0.9, a + 1.3, s) * (1 - ease(a + 1.6, a + 1.9, s)); if (on > 0) { p.glow(x, y, 40 * at.sy, '#ffe48a', on, 1.2); for (let q = 0; q < 7; q++) p.glow(x + (hash(q, 41) - 0.5) * 22 * at.sy, y - hash(q, 42) * 12 * at.sy, 7 * at.sy, ['#ffe07a', '#ffffff', '#ff9a8a'][q % 3]!, on); } } } });
+  // His sister brings an old cloth, and he draws it round himself.
+  const comes = ease(460.9, 462.6, s); if (comes > 0) { const x = mix(-420, -104, comes); put('rajyashri', x, kz + 0.02, { k: P * 0.95, pose: comes < 1 ? walks(x, 0.8, { near: [36, -112], far: [40, -108], head: 0.14 }) : play([[462.6, { near: [36, -112], far: [40, -108], head: 0.14 }], [463.2, { near: [62, -118], far: [58, -114], lean: 0.12, head: 0.2, open: 0.8 }], [463.9, { near: [58, -124], far: [54, -120], lean: 0.1, head: 0.2, open: 0.8 }], [465, { near: [26, -122], far: [24, -118], head: 0.4, curl: 0.16 }]], s), after: (at, j) => { if (old < 0.9) { const up = ease(463.2, 463.9, s), cx = at.x + (mix(j.near[0], 92, up) - 8) * at.sx, cy = at.y + mix(j.near[1], -150, up) * at.sy; thing(p, { x: cx, y: cy, sx: at.sx, sy: at.sy }, p.lit, (q) => { q.loft([[-20, -5], [-2, -8], [18, -5]], [[-16, 34], [0, 40 + 3 * Math.sin(time * 2)], [14, 32]], [0.42, 0.39, 0.34]); q.line([[-14, 26], [0, 31], [13, 25]], 1.4, [0.62, 0.56, 0.48], 0.7); }, 1 - old); } } }); }
+  // His guest from China stands by, and writes it down.
+  put('xuanzang', 214, kz + 0.66, { k: P * 1.02, left: true, id: 'xuanzang', pose: play([[449, { near: [22, -122], far: [26, -118], head: 0.06 }], [464.6, { near: [22, -122], far: [26, -118], head: 0.06 }], [465.8, { near: [34, -112], far: [44, -104], head: 0.42, curl: 0.12, open: 0.1 }], [467.8, { near: [44, -110], far: [44, -104], head: 0.42, curl: 0.12, open: 0.1 }], [468.6, { near: [40, -106], far: [44, -104], head: 0.02, open: 0.1 }]], s), after: (at, j) => { if (s > 464.8) thing(p, { x: at.x + 46 * at.sx, y: at.y - 102 * at.sy, sx: at.sx, sy: at.sy }, p.lit, (q) => { q.loft([[-14, -12], [20, -20]], [[-10, 2], [23, -5]], [0.9, 0.82, 0.62]); for (const u of [0, 1, 2]) q.line([[-9, -8 + u * 3.4], [17, -15 + u * 3.4]], 0.9, [0.3, 0.2, 0.16], 0.7); q.line([[j.near[0] - 46, j.near[1] + 102], [j.near[0] - 40, j.near[1] + 88]], 1.6, [0.3, 0.16, 0.1], 1); }, ease(464.8, 465.4, s)); } });
   row.draw();
-  // Jewels go from him to all sides.
-  const pour = Math.max(ease(452, 454, s) * (1 - ease(462.5, 464.5, s)), answer('heap'));
-  if (pour > 0) { const q = seen(v, 0, kz); for (let i = 0; i < 60; i++) { const u = (hash(i, 6) + time * (0.3 + hash(i, 7) * 0.2)) % 1, side = i % 2 ? 1 : -1, far = 120 + hash(i, 8) * p.wide; p.glow(q.x + side * (90 * q.size + u * far), q.y - 200 * q.size - Math.sin(u * 3.0) * (90 + hash(i, 9) * 80) + u * 60, 6 + hash(i, 10) * 5, ['#ffe07a', '#ffffff', '#ff9a8a', '#a8e8f0'][i % 4]!, pour * Math.sin(u * 3.14) * 0.95); } }
+  edge(p, 'backs', { side: 1, size: 1, time, aside: -look * 110 + 330 * ease(451, 453, s), colour: '#3c2418' }); edge(p, 'grass', { side: -1, size: 0.9, time, aside: -look * 110 - 240 * ease(461, 462, s), colour: '#4c3820' });
 }
 
 const DEEP = colours('#050818', '#0c1434', '#1c2450', '#4a3a5c', '#4a3a5c'), BEFORE = colours('#1c2c5a', '#5a5486', '#c07a80', '#f4b078', '#f4b078');
