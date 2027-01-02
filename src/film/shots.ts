@@ -114,7 +114,7 @@ const WAY: readonly Shot[] = [
   { to: 356.6, draw: ferry, how: [195, 520, 195, 330] }, { to: 367.4, draw: prays, how: [195, 690, 195, 540] }, { to: 378.2, draw: crossed }, { to: 389.4, draw: nowadays, how: 'along' },
   { to: 408.9, draw: then('meeting'), how: 'pass' }, { to: 428, draw: then('walk'), how: 'up' }, { to: 447.9, draw: then('flight'), how: 'down' }, { to: 469.1, draw: then('gives'), how: 'sun' },
   { to: 487, draw: then('tents'), how: [110, 248, 195, 300] }, { to: 507.2, draw: then('bathe'), how: 'along' },
-  { to: 531.1, draw: then('kashi'), how: [96, 390, 195, 430] }, { to: 546.8, draw: then('gift'), how: [195, 420, 130, 330] }, { to: 559.2, draw: then('exile'), how: 'pass' }, { to: 573.6, draw: then('parting'), how: [195, 420, 210, 580] },
+  { to: 531.1, draw: then('kashi'), how: [96, 390, 195, 430] }, { to: 546.8, draw: then('gift'), how: [195, 420, 130, 330] }, { to: 559.2, draw: then('exile'), how: 'pass' }, { to: 573.6, draw: then('parting'), how: [122, 425, 210, 580] },
   { to: 606.1, draw: then('burning'), via: [then('kashi'), 515, [70, 400], [120, 400]] },
   { to: 622.6, draw: then('loom'), how: [185, 420, 30, 280] }, { to: 656.1, draw: then('steps'), via: [then('kashi'), 522, [60, 400], [110, 400]] }, { to: 669, draw: then('court'), how: 'sun' }, { to: 681.4, draw: then('lane'), how: [195, 470, 195, 420] },
   { to: 708.1, draw: then('verses') }, { to: 745.6, draw: then('tonight'), how: [290, 175, 150, 400] },

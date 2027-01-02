@@ -2,10 +2,9 @@ import { mix } from './numbers.ts';
 import { ease, hash } from './brush.ts';
 import { blend, rgb, type Rgb } from './gl.ts';
 import type { Painter } from './painter.ts';
-import { TREES } from './plates2.ts';
 import { VOICES } from './plates6.ts';
 import { wrap } from './plain.ts';
-import { colours, horizon, level, Row, waves, type View } from './prayag.ts';
+import { colours } from './prayag.ts';
 import { touchable, type Moving } from './things.ts';
 
 /** Three stories of Kashi: a king who keeps his word, a boy on the dark steps, and a poet for whom she climbs. `s` is the second of the whole film. */
@@ -13,65 +12,8 @@ import { touchable, type Moving } from './things.ts';
 /** These scenes were drawn on a clock of their own. Each pair says which second of the film is which second there, so a story can be given more time where it needs it. */
 type Clock = readonly (readonly [number, number])[];
 const read = (clock: Clock, s: number): number => { const later = clock.findIndex(([x]) => x > s), k = later < 0 ? clock.length - 1 : Math.max(1, later), [a, b] = [clock[k - 1]!, clock[k]!]; return a[1] + ((b[1] - a[1]) * (s - a[0])) / (b[0] - a[0]); };
-const BURNING: Clock = [[573, 531.1], [577.5, 533.4], [580.5, 536], [585.5, 540.6], [589.5, 543.4], [592, 545.2], [597, 549.5], [599, 551], [606.1, 555], [609, 557]];
 const STEPS: Clock = [[622, 556.6], [625.5, 558.6], [634, 566.3], [636.4, 568.4], [638.6, 570.2], [649, 570.2], [654.6, 575.6], [658, 578]];
 const VERSES: Clock = [[680, 576.6], [687.6, 582.4], [700.6, 591.8], [705.4, 595.5], [709, 599.5], [712, 602]];
-
-/** Flames over some wood, and the smoke that goes up from it. */
-function fire(p: Painter, x: number, y: number, k: number, time: number, seed: number, alpha: number, leap = 1): void {
-  p.glow(x, y - 20 * k, 190 * k, '#ff8a3a', 0.4 * alpha, 0.9, undefined, 0);
-  for (let j = 0; j < 12; j++) { const u = (hash(j, seed) + time * (0.8 + hash(j, seed + 1) * 0.7)) % 1; p.glow(x + ((hash(j, seed + 2) - 0.5) * 70 * (1 - u * 0.8) + Math.sin(time * 5 + j) * 5 * u) * k, y - (24 + u * 90 * leap) * k, (25 - u * 17) * k, u < 0.3 ? '#fff0b0' : u < 0.65 ? '#ffae4a' : '#e8542a', 0.85 * (1 - u * 0.8) * alpha, 1.6, undefined, 0); }
-  for (let j = 0; j < 6; j++) { const u = (j / 6 + time * 0.06 + seed * 0.1) % 1; p.glow(x + (Math.sin(u * 5 + seed) * 30 * u + u * 70) * k, y - (70 + u * 330) * k, (34 + u * 110) * k, '#a88a98', 0.13 * Math.sin(u * 3.14) * alpha, 1, undefined, 0); }
-}
-const ASH = colours('#0c1030', '#2a2450', '#6a3c58', '#b0604e', '#b0604e'), HEAVEN = colours('#5a86c0', '#b8b4cc', '#f8cf9c', '#ffebb8', '#ffebb8');
-/** Treta yuga. The king who gave everything away keeps the burning ground. His queen brings their son. Then heaven opens. */
-export function burning(p: Painter, m: Moving): void {
-  const s = read(BURNING, m.s), { time, look, answer } = m, open = ease(545.2, 549.5, s), rise = ease(547.5, 550.5, s), near = ease(533, 546, s) * (1 - ease(545.5, 553, s));
-  const v: View = { x: 195 - look * 60, level: 452, high: 250, aside: mix(-90, 0, ease(531, 541, s)) + Math.sin(s * 0.4) * 14 };
-  p.near(195, 560, 1 + 0.2 * near, near);
-  p.sky(ASH.map((c, i) => blend(c, HEAVEN[i]!, open)), [0.2, 0.38, 0.535]);
-  for (let i = 0; i < 46; i++) p.glow(195 + (hash(i, 1) - 0.5) * p.wide * 2.1, hash(i, 2) * 400, 1.5 + hash(i, 3) * 1.6, '#eef0ff', (1 - open) * (0.3 + 0.6 * Math.sin(time + i * 2) ** 2));
-  p.glow(v.x, 300, 420, '#fff0c0', 0.16 * open, 1, undefined, 0);
-  const warm = (c: readonly Rgb[], to: string) => c.map((x) => blend(x, rgb(to), 0.5 * open));
-  // She goes by behind the ground.
-  level(p, v, 'her', warm(colours('#c87a62', '#6a4a6c', '#2a2c50'), '#a8d0cc'));
-  p.marks('flow', { x: v.x, y: v.level, eye: v.high, half: 1700, gone: time * 0.14, far: 11, near: 0.5, dark: rgb('#2a2c50'), light: rgb('#ffd0a0'), alpha: 0.2 });
-  waves(p, v, { gone: 0, time, n: 70, light: '#ffd8a8', dark: '#2a2848', alpha: 0.5 });
-  horizon(p, v, blend(rgb('#d07a5c'), rgb('#fff0c8'), open), blend(rgb('#4a2c48'), rgb('#b0a084'), open), 11);
-  level(p, v, 'ground', warm(colours('#7a5058', '#54384a', '#2c1e30'), '#d8b080'), undefined, undefined, { far: 2.9 });
-  p.marks('cracks', { x: v.x, y: v.level, eye: v.high, half: 1200, gone: 2, far: 2.9, near: 0.5, dark: rgb('#1e1222'), light: rgb('#ffb880'), alpha: 0.34 });
-  const haze = blend(rgb('#7a4050'), rgb('#f8dcae'), open), row = new Row(p, v), fog = (z: number): readonly [Rgb, number] => [haze, Math.min(0.6, Math.max(0, z - 1.2) / 5)];
-  for (const [i, x, z] of [[0, -560, 2.5], [1, 520, 2.7], [2, 250, 2.3], [3, -900, 2.2], [4, 980, 2.4], [5, -1400, 2.6], [6, 1500, 2.5]] as const) row.put(x, z, 140, (q) => { const k = 1.3 * q.size; p.plate('pyre', { x: q.x, y: q.y, sx: k, sy: k }, { fog: fog(z) }); fire(p, q.x, q.y, k, time, i * 5 + 3, 1 - open * 0.75, 1 + answer('fires') * 0.6); touchable('fires', q.x, q.y - 40 * k, 44 * k + 8); });
-  for (let i = 0; i < 5; i++) row.put([-760, 700, -1180, 1240, 420][i]!, 2.1 + hash(i, 5) * 0.5, 130, (q) => { p.plate('wood', { x: q.x, y: q.y, sx: q.size, sy: q.size }, { fog: fog(2.4) }); });
-  for (let i = 0; i < 8; i++) { const side = i % 2 ? 1 : -1; row.put(side * (1050 + (i >> 1) * 330), 2.75, 200, (q) => { p.plate('broad', { x: q.x, y: q.y, sx: 1, sy: 1 }, { part: [i % TREES, TREES], size: 330 * q.size, fog: [haze, 0.6] }); }); }
-  // He stands at his fire. She comes from the other side, and sits down with the boy.
-  const come = ease(536, 540.6, s), turn = ease(541.5, 544.5, s), arrive = ease(573.5, 578.5, m.s), kx = mix(mix(-250, -108, arrive), -88, turn), stoop = arrive * (1 - ease(583, 584.5, m.s));
-  // Until she comes he tends the fire, and sparks go up from it.
-  const stir = stoop * (0.5 + 0.5 * Math.sin(m.s * 2.4));
-  row.put(20, 1.5, 120, (q) => { const k = 1.12 * q.size; p.plate('pyre', { x: q.x, y: q.y, sx: k, sy: k }, { fog: [haze, 0.1] }); fire(p, q.x, q.y, k * 0.8, time, 50, 1 - open, 1 + answer('fires') * 0.6);
-    for (let i = 0; i < 18; i++) { const u = (hash(i, 60) + time * 0.5) % 1; p.glow(q.x + Math.sin(u * 7 + i) * 30 * u * k + (hash(i, 61) - 0.5) * 40 * k, q.y - (30 + u * 260) * k, 4.5 * k, '#ffc070', (0.3 + 0.7 * stir) * (1 - u) * (1 - open)); }
-    // Where the fire was, flowers.
-    for (let i = 0; i < 16; i++) p.glow(q.x + (hash(i, 30) - 0.5) * 130 * k, q.y - (8 + hash(i, 31) * 30) * k, 15 * k, ['#ff9a8a', '#fff6e0', '#ffc24a'][i % 3]!, open * 0.9); });
-  row.put(kx, 1.16, 90, (q) => { const k = 1.34 * q.size; p.oval(q.x, q.y, 46 * k, 8 * k, rgb('#140a18'), 0.4); p.glow(q.x, q.y - 120 * k, 170 * k, '#ffe6a8', open * 0.35, 1, undefined, 0); p.plate('harishchandra', { x: q.x + stir * 5 * k, y: q.y - (arrive > 0 && arrive < 1 ? Math.abs(Math.sin(m.s * 3.4)) * 5 * k : 0), sx: k, sy: k * (1 + Math.sin(time * 1.3) * 0.004) }); touchable('harishchandra', q.x, q.y - 120 * k, 54 * k); });
-  row.put(mix(430, 84, come), 1.13, 110, (q) => { const k = 1.3 * q.size, walk = come > 0 && come < 1 ? Math.abs(Math.sin(s * 4.4)) * 5 : 0; p.oval(q.x, q.y, 70 * k, 9 * k, rgb('#140a18'), 0.4); const sit = ease(0.8, 1, come);
-    p.plate('walkers', { x: q.x, y: q.y - walk, sx: -1, sy: 1 }, { part: [1, 4], size: 196 * k, alpha: 1 - sit });
-    p.plate('queen', { x: q.x, y: q.y, sx: -k, sy: k }, { alpha: sit * (rise < 1 ? 1 : 0) }); p.plate('queenGlad', { x: q.x, y: q.y, sx: -k, sy: k }, { alpha: rise });
-    touchable('queen', q.x, q.y - 90 * k, 60 * k); });
-  // The boy stands up, young and well.
-  if (rise > 0) row.put(4, 1.06, 60, (q) => { const k = 1.25 * q.size, hop = Math.abs(Math.sin(time * 4)) * 12 * ease(549.5, 551, s); p.glow(q.x, q.y - 70 * k, 130 * k, '#fff2c0', 0.5 * rise, 1, undefined, 0); p.plate('rohita', { x: q.x, y: q.y - hop, sx: k, sy: k * mix(0.6, 1, rise) }, { alpha: rise }); touchable('rohita', q.x, q.y - 70 * k, 50 * k); });
-  row.draw();
-  // They know each other.
-  const know = ease(587.6, 589, m.s) * (1 - ease(592, 594, m.s)); p.glow(200, 560, 210, '#ffe0a8', 0.5 * know, 0.8, undefined, 0);
-  if (open > 0) {
-    const y = mix(150, 352, open) + Math.sin(time * 0.9) * 5;
-    for (let i = 0; i < 9; i++) { const a = -2.7 + (i / 8) * 2.26, l = 420, c = (k: number) => [...rgb('#fff0b8'), k]; p.light([195 + Math.cos(a) * 60, y - 90, ...c(0.1 * open), 195 - Math.cos(a) * l - 50, y - Math.sin(a) * l, ...c(0), 195 - Math.cos(a) * l + 90, y - Math.sin(a) * l, ...c(0)]); }
-    p.plate('gods', { x: 195 - look * 20, y, sx: 0.98, sy: 0.98 }, { alpha: open });
-    for (let i = 0; i < 13; i++) p.glow(195 + (i - 6) * 34 + Math.sin(time * 0.5 + i) * 8, y + 6 + (i % 3) * 12, 84, '#fff6e4', 0.26 * open, 0.55, undefined, 0);
-    touchable('gods', 195, y - 110, 90);
-    const fall = ease(546.5, 549, s) * (1 + answer('gods')), n = Math.round(60 * Math.min(2, p.wide / 195));
-    for (let i = 0; i < n; i++) { const u = (hash(i, 40) + time * (0.1 + hash(i, 41) * 0.08)) % 1; p.glow(195 + (hash(i, 42) - 0.5) * p.wide * 2 + Math.sin(time * 1.4 + i) * 16, 300 + u * 420, 6 + hash(i, 43) * 6, ['#ff8a7a', '#fff4dc', '#ffc24a', '#ffb0b8'][i % 4]!, fall * 0.9 * Math.min(1, u * 5, (1 - u) * 4)); }
-  }
-}
 
 const BLACK = colours('#03050f', '#070c20', '#101a38', '#1a2444', '#1a2444'), PALE = colours('#25386a', '#6a6a9c', '#d89a94', '#ffd0a0', '#ffd0a0');
 /** About five hundred years ago, before it is light. A boy lies on the steps where the teacher comes down to bathe. */

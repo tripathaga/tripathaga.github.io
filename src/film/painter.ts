@@ -261,6 +261,16 @@ export class Painter {
     m.count = points.length / 6;
     this.start(this.p.flat, m).set('uFog', ...BLACK, 0).set('uAlpha', alpha).draw(m);
   }
+  /** The same, from numbers that are ready, and set in its place: a figure that is made anew for each picture. */
+  shape(points: Float32Array, at: At, alpha = 1): void {
+    const { gl } = this;
+    let m = this.changing.get('shape');
+    if (!m) { m = { buffer: gl.createBuffer(), count: 0, strip: true }; this.changing.set('shape', m); }
+    gl.bindBuffer(gl.ARRAY_BUFFER, m.buffer);
+    gl.bufferData(gl.ARRAY_BUFFER, points, gl.DYNAMIC_DRAW);
+    m.count = points.length / 6;
+    this.start(this.p.flat, m, at).set('uFog', ...BLACK, 0).set('uAlpha', alpha).draw(m);
+  }
   private readonly changing = new Map<string, Mesh>();
 
   marks(kind: 'flow' | 'cracks', o: { x: number; y: number; eye: number; half: number; gone: number; far: number; near: number; dark: Rgb; light: Rgb; alpha: number; add?: boolean }): void {
