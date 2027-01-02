@@ -1,0 +1,218 @@
+{
+  "id": "another-day-gone",
+  "kind": "event",
+  "at": 1789.6,
+  "from": 1788,
+  "said": [
+    1789.6,
+    1794.2
+  ],
+  "name": {
+    "en": "Another day gone",
+    "bn": "আর একটা দিন গেল"
+  },
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "Ramakrishna",
+      "bn": "রামকৃষ্ণ"
+    },
+    "go": {
+      "en": "To Kali yuga, some 170 years ago, to a young priest who wanted to see his goddess.",
+      "bn": "চলুন কলি যুগে, প্রায় ১৭০ বছর আগে, এক তরুণ পূজারির কাছে। মাকে তিনি চোখে দেখতে চান।"
+    }
+  },
+  "line": {
+    "en": "The brother becomes her priest. The world will call him Ramakrishna.",
+    "bn": "সেই ভাই হলেন মায়ের পূজারি। পরে সবাই বলবে রামকৃষ্ণ।"
+  },
+  "lines": [
+    {
+      "said": [
+        1795.4,
+        1799.4
+      ],
+      "line": {
+        "en": "He cooks on Ganga’s sand. Her water, he says, is God.",
+        "bn": "রাঁধেন গঙ্গার বালিতে। বলেন, গঙ্গাজলই ব্রহ্ম।"
+      }
+    },
+    {
+      "said": [
+        1800.8,
+        1805.4
+      ],
+      "line": {
+        "en": "Evening bells. He weeps: “Mother, another day without you!”",
+        "bn": "সন্ধের শাঁখ বাজে। কাঁদেন, “মা, আর একটা দিন গেল!”"
+      }
+    },
+    {
+      "said": [
+        1806.8,
+        1811
+      ],
+      "line": {
+        "en": "He can bear no more. Then house, doors, temple are gone.",
+        "bn": "আর সয় না। হঠাৎ ঘর, দোর, মন্দির, সব মুছে গেল।"
+      }
+    },
+    {
+      "said": [
+        1812.4,
+        1817.4
+      ],
+      "line": {
+        "en": "A sea of light, wave upon wave. In it he feels the Mother.",
+        "bn": "শুধু আলোর সমুদ্র, ঢেউয়ের পর ঢেউ। তার ভেতরে মা।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "gadadhar",
+      "kind": "tradition",
+      "name": {
+        "en": "Gadadhar, called Ramakrishna",
+        "bn": "গদাধর, পরে রামকৃষ্ণ"
+      },
+      "says": {
+        "en": "He did not want pictures or words of her. He wanted to see her.",
+        "bn": "মায়ের কথা শুনে সাধ মিটত না। চোখে দেখতে চাইতেন।"
+      }
+    },
+    {
+      "id": "pot",
+      "kind": "tradition",
+      "name": {
+        "en": "His pot",
+        "bn": "ভাতের হাঁড়ি"
+      },
+      "says": {
+        "en": "At first he would not eat the temple’s food. On her sand, his brother said, all is pure.",
+        "bn": "প্রথমে মন্দিরের অন্ন খেতেন না। দাদা বললেন, গঙ্গার বালিতে তো সবই শুদ্ধ।"
+      }
+    },
+    {
+      "id": "temple",
+      "kind": "tradition",
+      "name": {
+        "en": "The evening bells",
+        "bn": "সন্ধ্যারতি"
+      },
+      "says": {
+        "en": "To others they meant worship. To him, that one more day was lost.",
+        "bn": "অন্যের কাছে আরতি। তাঁর কাছে, আর একটা দিন বৃথা গেল।"
+      }
+    },
+    {
+      "id": "boats",
+      "name": {
+        "en": "Boats",
+        "bn": "নৌকো"
+      },
+      "says": {
+        "en": "Our drawing.",
+        "bn": "আমাদের আঁকা।"
+      }
+    },
+    {
+      "id": "sea",
+      "kind": "tradition",
+      "name": {
+        "en": "The sea of light",
+        "bn": "আলোর সমুদ্র"
+      },
+      "says": {
+        "en": "It had no shore. Great bright waves came at him from every side.",
+        "bn": "কূল নেই, কিনারা নেই। চারদিক থেকে ছুটে আসছে উজ্জ্বল ঢেউ।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "He became priest of Kali and wept for her like a child for its mother. When the conches sounded at evening he threw himself on the ground: one more day gone. People thought he had colic.",
+      "One day he felt he could not live on so. At that moment, he said later, house, door and temple vanished, and he saw a boundless sea of light, its waves rushing at him. He sank in it. How that day and the next went by he did not know; but within him was the Mother.",
+      "All his life he loved Ganga. He called her water Brahman in the form of water, and gave it to people to drink who had talked too long of money."
+    ],
+    "bn": [
+      "মা কালীর পূজারি হয়ে শিশুর মতো মায়ের জন্য কাঁদতেন। সন্ধেয় শাঁখ বাজলে মাটিতে লুটিয়ে পড়তেন, আর একটা দিন গেল। লোকে ভাবত পেটে শূলব্যথা।",
+      "একদিন মনে হল, এভাবে আর বাঁচা যায় না। ঠিক তখনই, পরে বলেছেন, ঘর দোর মন্দির সব মিলিয়ে গেল। চারদিকে কূলহীন আলোর সমুদ্র, ঢেউ ছুটে আসছে। ডুবে গেলেন। সে দিন, পরের দিন কীভাবে কাটল জানেন না; ভেতরে শুধু মা।",
+      "গঙ্গাকে ভালবাসতেন সারা জীবন। বলতেন ব্রহ্মবারি, জল হয়ে থাকা ব্রহ্ম। যে অনেকক্ষণ বিষয়-আশয়ের কথা বলেছে, তাকে একটু গঙ্গাজল খেতে বলতেন।"
+    ]
+  },
+  "withoutHer": "He stays at the temple only because her sand makes his food pure, and he calls her water God.",
+  "place": {
+    "world": "earth",
+    "lat": 22.66,
+    "lon": 88.36
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1856",
+    "sure": "about"
+  },
+  "people": [
+    "ramakrishna",
+    "kali"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "He agreed to stay when he could cook for himself on the sand of Ganga, and called her water Brahman in the form of water.",
+        "bn": "গঙ্গার বালিতে নিজে রেঁধে খাবেন, এই শর্তে থাকলেন। গঙ্গাজলকে বলতেন ব্রহ্মবারি।"
+      },
+      "source": {
+        "id": "great-master-1952",
+        "ref": {
+          "en": "Swami Saradananda, Sri Ramakrishna the Great Master, translated by Swami Jagadananda, 1952, page 123",
+          "bn": "স্বামী সারদানন্দ, শ্রীশ্রীরামকৃষ্ণলীলাপ্রসঙ্গ, স্বামী জগদানন্দের ইংরেজি অনুবাদ, ১৯৫২, ১২৩ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/dli.ernet.475773/page/n235"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "When the conches sounded at evening he wept that one more day had gone without her.",
+        "bn": "সন্ধেয় শাঁখ বাজলে কাঁদতেন, আর একটা দিন গেল, মা দেখা দিলেন না।"
+      },
+      "source": {
+        "id": "great-master-1952",
+        "ref": {
+          "en": "Swami Saradananda, Sri Ramakrishna the Great Master, translated by Swami Jagadananda, 1952, page 157",
+          "bn": "স্বামী সারদানন্দ, শ্রীশ্রীরামকৃষ্ণলীলাপ্রসঙ্গ, স্বামী জগদানন্দের ইংরেজি অনুবাদ, ১৯৫২, ১৫৭ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/dli.ernet.475773/page/n271"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "Everything vanished, and he saw a boundless sea of light whose waves rushed at him; within it he felt the Mother.",
+        "bn": "সব মিলিয়ে গেল, দেখলেন আলোর অনন্ত সমুদ্র, ঢেউ ছুটে আসছে; ভেতরে মা।"
+      },
+      "source": {
+        "id": "great-master-1952",
+        "ref": {
+          "en": "Swami Saradananda, Sri Ramakrishna the Great Master, translated by Swami Jagadananda, 1952, page 141",
+          "bn": "স্বামী সারদানন্দ, শ্রীশ্রীরামকৃষ্ণলীলাপ্রসঙ্গ, স্বামী জগদানন্দের ইংরেজি অনুবাদ, ১৯৫২, ১৪১ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/dli.ernet.475773/page/n255"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "The day on which it happened. He told it years later to his pupils.",
+    "bn": "কোন দিনের ঘটনা। বহু বছর পরে শিষ্যদের বলেছিলেন।"
+  },
+  "ours": {
+    "en": "That he sat outside by the river at that hour is ours; the book tells it of the temple. We also left out how near he was to ending his life.",
+    "bn": "সেই সময় তিনি নদীর ধারে বসে, এটা আমাদের আঁকা; বইয়ে ঘটনাটা মন্দিরের ভেতরে। সেদিন যে প্রাণটাই দিতে যাচ্ছিলেন, সে কথা ছবিতে রাখিনি।"
+  },
+  "media": []
+}

@@ -49,7 +49,8 @@ describe('the film', () => {
     expect([1155, 1180, 1250, 1310, 1380, 1400].map(timeAt)).toEqual([3, 0, 1, 2, 3, 3]);
     expect([1410, 1450, 1510, 1550].map(timeAt)).toEqual([2, 0, 1, 2]);
     expect([1557, 1600, 1640, 1680].map(timeAt)).toEqual([1, 0, 1, 1]);
-    expect([1695, 1720, 1790, 1845, 1870, 1940].map(timeAt)).toEqual([3, 0, 1, 2, 3, 3]);
+    expect([1695, 1720, 1800, 1900, 1980].map(timeAt)).toEqual([3, 0, 1, 2, 3]);
+    expect([1999, 2024, 2094, 2149, 2174, 2244].map(timeAt)).toEqual([3, 0, 1, 2, 3, 3]);
     expect(timeAt(100)).toBe(-1); expect(timeAt(215)).toBe(-1);
     for (const place of PLACES) place.ages.forEach((x, i) => {
       expect(timeAt(x.start)).toBe(i); expect(x.start).toBeLessThan(x.to);
@@ -67,6 +68,7 @@ describe('the film', () => {
 
 describe('the sound', () => {
   const every = Array.from({ length: LENGTH }, (_, s) => s);
+  it('every voice is written in the order of the film', () => { for (const [name, c] of Object.entries(VOICES)) c.forEach(([s], i) => { if (i) expect(s, `${name} after ${c[i - 1]![0]}`).toBeGreaterThanOrEqual(c[i - 1]![0]); }); });
   it('no voice goes on through place after place: each rests within a minute', () => {
     for (const [name, curve] of Object.entries(VOICES)) {
       let heard = 0;

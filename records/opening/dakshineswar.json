@@ -1,0 +1,159 @@
+{
+  "id": "dakshineswar",
+  "kind": "event",
+  "at": 1690.6,
+  "from": 1689,
+  "said": [
+    1690.6,
+    1694.8
+  ],
+  "name": {
+    "en": "Dakshineswar",
+    "bn": "দক্ষিণেশ্বর"
+  },
+  "line": {
+    "en": "Just above Kolkata, a temple with nine spires stands on her bank.",
+    "bn": "কলকাতার একটু আগে, তাঁর পাড়ে নয় চূড়ার মন্দির।"
+  },
+  "lines": [
+    {
+      "said": [
+        1696,
+        1700
+      ],
+      "line": {
+        "en": "Twelve small temples of Shiva stand beside the water.",
+        "bn": "জলের ধারে সার দিয়ে বারোটা শিবমন্দির।"
+      }
+    },
+    {
+      "said": [
+        1701.4,
+        1705.8
+      ],
+      "line": {
+        "en": "A widow built all this. Her story begins with fishermen.",
+        "bn": "সব গড়েছেন এক বিধবা। গল্পের শুরু জেলেদের নিয়ে।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "temple",
+      "kind": "history",
+      "name": {
+        "en": "The temple of Kali",
+        "bn": "মা কালীর মন্দির"
+      },
+      "says": {
+        "en": "Nine spires, more than a hundred feet high.",
+        "bn": "নয় চূড়া, উঁচু একশো ফুটেরও বেশি।"
+      }
+    },
+    {
+      "id": "shivas",
+      "kind": "history",
+      "name": {
+        "en": "The twelve of Shiva",
+        "bn": "বারো শিবমন্দির"
+      },
+      "says": {
+        "en": "They stand in a row along the river, six on each side of the steps.",
+        "bn": "ঘাটের দু’পাশে ছ’টা করে, নদীর ধারে এক সারিতে।"
+      }
+    },
+    {
+      "id": "ghat",
+      "kind": "history",
+      "name": {
+        "en": "The steps",
+        "bn": "ঘাট"
+      },
+      "says": {
+        "en": "Whoever comes by boat goes up here, through an open hall with pillars.",
+        "bn": "নৌকোয় এলে এখানেই নামা, থামওলা চাঁদনির তলা দিয়ে।"
+      }
+    },
+    {
+      "id": "bathers",
+      "name": {
+        "en": "Those who bathe",
+        "bn": "স্নানের মানুষ"
+      },
+      "says": {
+        "en": "We drew them; people bathe here every morning.",
+        "bn": "আমাদের আঁকা। রোজ সকালেই এখানে স্নান হয়।"
+      }
+    },
+    {
+      "id": "ferry",
+      "name": {
+        "en": "The ferry",
+        "bn": "ফেরি"
+      },
+      "says": {
+        "en": "It goes over to Belur. This one is our drawing.",
+        "bn": "ওপারে বেলুড় যায়। এটা আমাদের আঁকা।"
+      }
+    },
+    {
+      "id": "boats",
+      "name": {
+        "en": "Boats",
+        "bn": "নৌকো"
+      },
+      "says": {
+        "en": "We drew them, as they go here.",
+        "bn": "আমাদের আঁকা, এখানে যেমন চলে।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "The temple of Kali at Dakshineswar stands on the eastern bank. Between it and the river are twelve temples of Shiva, and between those a hall with pillars, from which the steps go down into the water."
+    ],
+    "bn": [
+      "দক্ষিণেশ্বরের কালীমন্দির গঙ্গার পূব পাড়ে। মন্দির আর নদীর মাঝে বারোটি শিবমন্দির, তাদের মাঝখানে চাঁদনি, সেখান থেকে সিঁড়ি নেমেছে জলে।"
+    ]
+  },
+  "withoutHer": "The temple was put here because she flows here, and its steps end in her.",
+  "place": {
+    "world": "earth",
+    "lat": 22.66,
+    "lon": 88.36
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "kali",
+    "shiva",
+    "rashmoni"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "The temple has nine spires, stands more than 100 feet high, and has twelve Shiva temples on the side of the river.",
+        "bn": "মন্দিরের নয় চূড়া, উচ্চতা ১০০ ফুটের বেশি, নদীর দিকে বারোটি শিবমন্দির।"
+      },
+      "source": {
+        "id": "banglapedia-dakshineswar",
+        "ref": {
+          "en": "Banglapedia, Dakshineswar Temple",
+          "bn": "বাংলাপিডিয়া, দক্ষিণেশ্বর মন্দির"
+        },
+        "url": "https://en.banglapedia.org/index.php/Dakshineswar_Temple"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How many people come on an ordinary day; we found no count.",
+    "bn": "রোজ কত মানুষ আসেন, তার হিসেব পাইনি।"
+  },
+  "ours": {
+    "en": "The river is drawn nearer and the temples closer together than they are. The boats and the people are ours.",
+    "bn": "নদী আর মন্দির আঁকায় একটু কাছাকাছি এসেছে। নৌকো আর মানুষজন আমাদের আঁকা।"
+  },
+  "media": []
+}

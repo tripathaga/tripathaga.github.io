@@ -1,0 +1,174 @@
+{
+  "id": "no-deep-water",
+  "kind": "event",
+  "at": 1851.6,
+  "from": 1850,
+  "said": [
+    1851.6,
+    1856
+  ],
+  "name": {
+    "en": "No deep water",
+    "bn": "কোথাও ডুবজল নেই"
+  },
+  "line": {
+    "en": "Tota Puri, a wandering monk, teaches: only the formless One is real.",
+    "bn": "পরিব্রাজক তোতাপুরী শেখান, সত্য শুধু নিরাকার ব্রহ্ম।"
+  },
+  "lines": [
+    {
+      "said": [
+        1857.4,
+        1861.4
+      ],
+      "line": {
+        "en": "He laughs at the Mother. Then a long sickness wears him down.",
+        "bn": "মা-কে মানেন না, হাসেন। তারপর ধরল কঠিন অসুখ।"
+      }
+    },
+    {
+      "said": [
+        1863.4,
+        1867.4
+      ],
+      "line": {
+        "en": "One night he walks into Ganga, to leave his body there.",
+        "bn": "এক রাতে গঙ্গায় নামলেন, শরীরটা সেখানেই রেখে আসবেন।"
+      }
+    },
+    {
+      "said": [
+        1868.6,
+        1872.4
+      ],
+      "line": {
+        "en": "He walks and walks. Nowhere is she deep enough.",
+        "bn": "হাঁটছেন তো হাঁটছেন। কোথাও ডুবজল নেই।"
+      }
+    },
+    {
+      "said": [
+        1873.6,
+        1878.4
+      ],
+      "line": {
+        "en": "Then he sees the Mother: in water, on land, in all things.",
+        "bn": "তখন দেখলেন মাকে: জলে, ডাঙায়, সবকিছুতে।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "tota",
+      "kind": "tradition",
+      "name": {
+        "en": "Tota Puri",
+        "bn": "তোতাপুরী"
+      },
+      "says": {
+        "en": "He never stayed more than three days anywhere. Here he stayed eleven months.",
+        "bn": "তিন দিনের বেশি থাকতেন না কোথাও। এখানে থেকে গেলেন এগারো মাস।"
+      }
+    },
+    {
+      "id": "gadadhar",
+      "kind": "tradition",
+      "name": {
+        "en": "Ramakrishna",
+        "bn": "রামকৃষ্ণ"
+      },
+      "says": {
+        "en": "He learnt in days what had cost his teacher forty years.",
+        "bn": "গুরুর চল্লিশ বছরের সাধনা শিখে নিলেন ক’দিনে।"
+      }
+    },
+    {
+      "id": "formless",
+      "kind": "tradition",
+      "name": {
+        "en": "The One without form",
+        "bn": "নিরাকার"
+      },
+      "says": {
+        "en": "It cannot be drawn. This ring is only a sign.",
+        "bn": "আঁকা যায় না। এই বলয় শুধু একটা চিহ্ন।"
+      }
+    },
+    {
+      "id": "fire",
+      "kind": "tradition",
+      "name": {
+        "en": "His fire",
+        "bn": "ধুনি"
+      },
+      "says": {
+        "en": "He kept it burning day and night.",
+        "bn": "দিনরাত জ্বলত।"
+      }
+    },
+    {
+      "id": "mother",
+      "kind": "tradition",
+      "name": {
+        "en": "The Mother",
+        "bn": "মা"
+      },
+      "says": {
+        "en": "“Mother of the universe, in water and on land.”",
+        "bn": "“জলে মা, স্থলে মা।”"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Tota Puri taught that the world and its gods are a dream and only the One without form is real. Ramakrishna took him for his teacher. But when he bowed to Kali, the monk laughed.",
+      "Bengal made him ill. One night the pain would not let him think of God. This body is a burden, he thought, I will give it to Ganga. He walked in, farther and farther, almost to the other side, and the water did not rise above him. What play is this, he wondered. Then it was as if a veil was drawn away, and wherever he looked there was the Mother. He waded back. In the morning he told Ramakrishna, and bowed to Kali."
+    ],
+    "bn": [
+      "তোতাপুরী শেখাতেন, জগৎ আর তার দেবদেবী স্বপ্ন, সত্য শুধু নিরাকার ব্রহ্ম। রামকৃষ্ণ তাঁকে গুরু করলেন। তবে রামকৃষ্ণ মা কালীকে প্রণাম করলে তিনি হাসতেন।",
+      "বাংলার জলহাওয়া সইল না। এক রাতে যন্ত্রণায় মন আর ব্রহ্মে বসে না। ভাবলেন, এ শরীর বোঝা, গঙ্গায় দিয়ে দিই। নামলেন, হাঁটলেন, প্রায় ওপার অবধি, জল আর মাথা ছাড়ায় না। এ কী খেলা! তখনই যেন পর্দা সরে গেল, যেদিকে তাকান, মা। ফিরে এলেন হেঁটে। সকালে রামকৃষ্ণকে সব বললেন, আর প্রণাম করলেন মা কালীকে।"
+    ]
+  },
+  "withoutHer": "She does not let him drown, and in her water he sees whom he had denied.",
+  "place": {
+    "world": "earth",
+    "lat": 22.66,
+    "lon": 88.36
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1865",
+    "sure": "about"
+  },
+  "people": [
+    "tota-puri",
+    "ramakrishna",
+    "kali"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "He waded in at night to give up his body, found no deep water almost to the other bank, saw the Mother everywhere, and came back.",
+        "bn": "দেহ দিতে রাতে জলে নামেন, প্রায় ওপার অবধি ডুবজল পাননি, সর্বত্র মাকে দেখে ফিরে আসেন।"
+      },
+      "source": {
+        "id": "great-master-1952",
+        "ref": {
+          "en": "Swami Saradananda, Sri Ramakrishna the Great Master, translated by Swami Jagadananda, 1952, page 487",
+          "bn": "স্বামী সারদানন্দ, শ্রীশ্রীরামকৃষ্ণলীলাপ্রসঙ্গ, স্বামী জগদানন্দের ইংরেজি অনুবাদ, ১৯৫২, ৪৮৭ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/dli.ernet.475773/page/n609"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Whether the river was so shallow that night. At low tide there are sand-banks; the book says nothing of them.",
+    "bn": "সে রাতে নদী সত্যিই অত অগভীর ছিল কি না। ভাটায় চর জাগে, তবে বইয়ে সে কথা নেই।"
+  },
+  "ours": {
+    "en": "The ring, the light in the water and the fire under the tree are ours. He wore nothing; we let his hair and the river cover him.",
+    "bn": "বলয়, জলের আলো, গাছতলার আগুন আমাদের আঁকা। তিনি থাকতেন উলঙ্গ; আমরা জটা আর জলে ঢেকেছি।"
+  },
+  "media": []
+}

@@ -1,11 +1,11 @@
 {
   "id": "bhasan",
   "kind": "event",
-  "at": 1925,
-  "from": 1910,
+  "at": 2229,
+  "from": 2214,
   "said": [
-    1923.2,
-    1927.8
+    2227.2,
+    2231.8
   ],
   "name": {
     "en": "She goes back",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        1911.6,
-        1916.4
+        2215.6,
+        2220.4
       ],
       "line": {
         "en": "The tenth day. Women wipe her face and hold sweets to her lips.",
@@ -28,8 +28,8 @@
     },
     {
       "said": [
-        1917.4,
-        1922.2
+        2221.4,
+        2226.2
       ],
       "line": {
         "en": "They colour one another with red sindur. Then, to the river.",

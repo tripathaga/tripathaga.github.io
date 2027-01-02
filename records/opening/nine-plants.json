@@ -1,11 +1,11 @@
 {
   "id": "nine-plants",
   "kind": "event",
-  "at": 1884,
-  "from": 1876.4,
+  "at": 2188,
+  "from": 2180.4,
   "said": [
-    1883,
-    1888.4
+    2187,
+    2192.4
   ],
   "name": {
     "en": "Nine plants",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        1877.6,
-        1882
+        2181.6,
+        2186
       ],
       "line": {
         "en": "Early on the seventh day drums go down to the river.",

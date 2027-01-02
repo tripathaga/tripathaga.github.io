@@ -1,0 +1,186 @@
+{
+  "id": "rashmonis-chain",
+  "kind": "event",
+  "at": 1710.6,
+  "from": 1709,
+  "said": [
+    1710.6,
+    1715
+  ],
+  "name": {
+    "en": "Rashmoni’s chain",
+    "bn": "রাসমণির শিকল"
+  },
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "Rashmoni",
+      "bn": "রাসমণি"
+    },
+    "go": {
+      "en": "To Kali yuga, to the days of the Company and a widow who locked the river.",
+      "bn": "চলুন কলি যুগে, কোম্পানির আমলে, যে বিধবা নদীতে তালা দিয়েছিলেন তাঁর কাছে।"
+    }
+  },
+  "line": {
+    "en": "The Company rules. Whoever fishes in Ganga must now pay.",
+    "bn": "কোম্পানির রাজত্ব। গঙ্গায় মাছ ধরলেও কর।"
+  },
+  "lines": [
+    {
+      "said": [
+        1716,
+        1720.2
+      ],
+      "line": {
+        "en": "The fishermen go to Rani Rashmoni, a rich widow.",
+        "bn": "জেলেরা গেলেন রানি রাসমণির কাছে, ধনী বিধবা।"
+      }
+    },
+    {
+      "said": [
+        1721.4,
+        1725.6
+      ],
+      "line": {
+        "en": "For a great sum she leases the river itself.",
+        "bn": "অনেক টাকা দিয়ে তিনি নদীটাই ইজারা নিলেন।"
+      }
+    },
+    {
+      "said": [
+        1727.2,
+        1731.8
+      ],
+      "line": {
+        "en": "Then she has chains laid across. The ships are stuck.",
+        "bn": "তারপর নদীতে পড়ল শিকল। আটকে গেল জাহাজ।"
+      }
+    },
+    {
+      "said": [
+        1733.4,
+        1738.6
+      ],
+      "line": {
+        "en": "“Your ships scare my fish,” she says. The tax is dropped.",
+        "bn": "রানি বললেন, “জাহাজে আমার মাছ পালায়।” কর উঠে গেল।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "rashmoni",
+      "kind": "tradition",
+      "name": {
+        "en": "Rani Rashmoni",
+        "bn": "রানি রাসমণি"
+      },
+      "says": {
+        "en": "She ran her dead husband’s estate. Many of the fishermen were her tenants.",
+        "bn": "স্বামীর মৃত্যুর পর জমিদারি চালাতেন নিজেই। অনেক জেলেই তাঁর প্রজা।"
+      }
+    },
+    {
+      "id": "fishermen",
+      "kind": "tradition",
+      "name": {
+        "en": "The fishermen",
+        "bn": "জেলেরা"
+      },
+      "says": {
+        "en": "They lived by the river, and could not pay.",
+        "bn": "নদীতেই রুজি। কর দেওয়ার সাধ্য ছিল না।"
+      }
+    },
+    {
+      "id": "officer",
+      "kind": "tradition",
+      "name": {
+        "en": "The Company’s man",
+        "bn": "কোম্পানির সাহেব"
+      },
+      "says": {
+        "en": "His government thought of money, and took hers gladly.",
+        "bn": "সরকার টাকার কথাই ভেবেছিল, রানির টাকা নিল খুশি হয়েই।"
+      }
+    },
+    {
+      "id": "chain",
+      "kind": "tradition",
+      "name": {
+        "en": "The chain",
+        "bn": "শিকল"
+      },
+      "says": {
+        "en": "She had paid for the river. So she closed what was hers.",
+        "bn": "নদীর দাম দিয়েছেন। নিজের জিনিস তাই নিজেই বেঁধেছেন।"
+      }
+    },
+    {
+      "id": "ships",
+      "kind": "tradition",
+      "name": {
+        "en": "The ships",
+        "bn": "জাহাজ"
+      },
+      "says": {
+        "en": "The trade of Calcutta came and went on this water.",
+        "bn": "কলকাতার ব্যবসা চলত এই জলপথেই।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "The Company’s government had put a tax on fishing in Ganga. The fishermen came to Rani Rashmoni. She took the river on lease for a large sum, and then had chains drawn across it in many places, so that ships could hardly come in. Asked why, she said that the coming and going of ships drove away her fish, and that she had paid for them. The government gave in and dropped the tax.",
+      "So it was told two generations later by Swami Saradananda."
+    ],
+    "bn": [
+      "গঙ্গায় মাছ ধরার ওপর কোম্পানি সরকার কর বসিয়েছিল। জেলেরা এলেন রানি রাসমণির কাছে। রানি মোটা টাকায় নদী ইজারা নিলেন, তারপর জায়গায় জায়গায় শিকল টেনে দিলেন, জাহাজ ঢোকাই দায়। কেন, জিজ্ঞেস করলে বললেন, জাহাজের আনাগোনায় মাছ পালায়, আর মাছের দাম তো তিনি দিয়েছেন। সরকার হার মেনে কর তুলে নিল।",
+      "দু’প্রজন্ম পরে এ গল্প লিখেছেন স্বামী সারদানন্দ।"
+    ]
+  },
+  "withoutHer": "The quarrel is about who may live from her.",
+  "place": {
+    "world": "earth",
+    "lat": 22.6,
+    "lon": 88.35
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1840",
+    "sure": "about"
+  },
+  "people": [
+    "rashmoni"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "Rashmoni leased the river for a large sum, laid chains across it, and the tax on the fishermen was given up.",
+        "bn": "রাসমণি মোটা টাকায় নদী ইজারা নেন, শিকল টানেন, আর জেলেদের কর উঠে যায়।"
+      },
+      "source": {
+        "id": "great-master-1952",
+        "ref": {
+          "en": "Swami Saradananda, Sri Ramakrishna the Great Master, translated by Swami Jagadananda, 1952, page 115",
+          "bn": "স্বামী সারদানন্দ, শ্রীশ্রীরামকৃষ্ণলীলাপ্রসঙ্গ, স্বামী জগদানন্দের ইংরেজি অনুবাদ, ১৯৫২, ১১৫ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/dli.ernet.475773/page/n227"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "The year, the sum and the exact place. Later writers name ten thousand rupees, and Ghusuri and Metiabruz. We found no paper of the Company about it.",
+    "bn": "কোন সাল, কত টাকা, ঠিক কোথায়। পরের লেখায় আছে দশ হাজার টাকা, আর ঘুসুড়ি থেকে মেটিয়াবুরুজ। কোম্পানির কোনও কাগজ আমরা পাইনি।"
+  },
+  "ours": {
+    "en": "One chain stands for many. The officer, the boats and the faces are ours, and the year “about 1840” is only our guess.",
+    "bn": "অনেক শিকলের বদলে একটা এঁকেছি। সাহেব, নৌকো, মুখ আমাদের আঁকা। “১৮৪০-এর কাছাকাছি” সালটাও আন্দাজ।"
+  },
+  "media": []
+}

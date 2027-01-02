@@ -1,0 +1,191 @@
+{
+  "id": "lantern-on-the-steps",
+  "kind": "event",
+  "at": 1881.6,
+  "from": 1880,
+  "said": [
+    1881.6,
+    1886.2
+  ],
+  "name": {
+    "en": "A lantern on the steps",
+    "bn": "ঘাটে লণ্ঠন"
+  },
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "Sarada",
+      "bn": "সারদা"
+    },
+    "go": {
+      "en": "To Kali yuga, some 150 years ago, to a woman who bathed before the birds woke.",
+      "bn": "চলুন কলি যুগে, প্রায় ১৫০ বছর আগে, পাখি জাগার আগে যিনি স্নানে নামতেন।"
+    }
+  },
+  "line": {
+    "en": "Sarada Devi, his wife, bathes at three, unseen by anyone.",
+    "bn": "সারদা দেবী, তাঁর স্ত্রী। রাত তিনটেয় স্নান, কেউ দেখে না।"
+  },
+  "lines": [
+    {
+      "said": [
+        1887.4,
+        1891.4
+      ],
+      "line": {
+        "en": "Once, in the dark, a crocodile lies on the steps.",
+        "bn": "একদিন অন্ধকারে সিঁড়িতে শুয়ে এক কুমির।"
+      }
+    },
+    {
+      "said": [
+        1892.6,
+        1895.8
+      ],
+      "line": {
+        "en": "After that she carries a lantern.",
+        "bn": "তারপর থেকে হাতে লণ্ঠন।"
+      }
+    },
+    {
+      "said": [
+        1897,
+        1901.2
+      ],
+      "line": {
+        "en": "“Even the Moon has spots,” she prays. “Let me have none.”",
+        "bn": "বলেন, “চাঁদেও কলঙ্ক আছে। আমার যেন না থাকে।”"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "sarada",
+      "kind": "tradition",
+      "name": {
+        "en": "Sarada Devi",
+        "bn": "সারদা দেবী"
+      },
+      "says": {
+        "en": "A man of the temple once said: we hear that she lives here, but we have never seen her.",
+        "bn": "মন্দিরের এক কর্মচারী বলতেন, শুনি তিনি আছেন, কখনও দেখিনি।"
+      }
+    },
+    {
+      "id": "crocodile",
+      "kind": "tradition",
+      "name": {
+        "en": "The crocodile",
+        "bn": "কুমির"
+      },
+      "says": {
+        "en": "She almost stepped on it. It slid into the water.",
+        "bn": "আর একটু হলেই পা পড়ত। সে সরসর করে জলে নেমে গেল।"
+      }
+    },
+    {
+      "id": "lantern",
+      "kind": "tradition",
+      "name": {
+        "en": "The lantern",
+        "bn": "লণ্ঠন"
+      },
+      "says": {
+        "en": "She did not give up the early bath.",
+        "bn": "ভোরের স্নান কিন্তু ছাড়েননি।"
+      }
+    },
+    {
+      "id": "moon",
+      "kind": "tradition",
+      "name": {
+        "en": "The Moon in the river",
+        "bn": "জলে চাঁদ"
+      },
+      "says": {
+        "en": "She looked at it in the water and prayed to be as clear.",
+        "bn": "জলে চাঁদের ছায়া দেখে বলতেন, মনটা অমন নির্মল হোক।"
+      }
+    },
+    {
+      "id": "ghat",
+      "kind": "tradition",
+      "name": {
+        "en": "The steps",
+        "bn": "ঘাট"
+      },
+      "says": {
+        "en": "The same steps are there today.",
+        "bn": "সেই সিঁড়ি আজও আছে।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "She lived for years in a tiny room at Dakshineswar, its door so low that she often struck her head. She rose at three, bathed in Ganga and was back before others woke.",
+      "Once on the dark steps she almost trod on a crocodile. After that she took a lantern. On moonlit nights she looked at the Moon in the river and prayed: there are spots even on the Moon; make me without spot."
+    ],
+    "bn": [
+      "দক্ষিণেশ্বরে বহু বছর ছিলেন এক চিলতে ঘরে, দরজা এত নিচু যে মাথা ঠুকে যেত। রাত তিনটেয় উঠে গঙ্গাস্নান সেরে ফিরতেন, কেউ জাগার আগেই।",
+      "একদিন অন্ধকার সিঁড়িতে পা পড়তে যাচ্ছিল কুমিরের গায়ে। তারপর থেকে লণ্ঠন নিতেন। জ্যোৎস্নায় গঙ্গার জলে চাঁদ দেখে বলতেন, চাঁদেও কলঙ্ক আছে, আমার মনে যেন দাগ না থাকে।"
+    ]
+  },
+  "withoutHer": "She comes down to her every night, and prays to the Moon that lies in her water.",
+  "place": {
+    "world": "earth",
+    "lat": 22.66,
+    "lon": 88.36
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1875",
+    "sure": "about"
+  },
+  "people": [
+    "sarada"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "Going to the ghat before dawn she stumbled upon a crocodile, and after that carried a lantern; seeing the Moon in Ganga she prayed to be spotless.",
+        "bn": "ভোরের আগে ঘাটে নামতে গিয়ে কুমির, তারপর থেকে লণ্ঠন; গঙ্গায় চাঁদ দেখে নিষ্কলঙ্ক হওয়ার প্রার্থনা।"
+      },
+      "source": {
+        "id": "holy-mother-1942",
+        "ref": {
+          "en": "The Holy Mother, 1942, page 42",
+          "bn": "দ্য হোলি মাদার (ইংরেজি), ১৯৪২, ৪২ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.21216/page/n54"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "Hardly anybody saw her, though she lived there so long.",
+        "bn": "এত বছর ছিলেন, তবু কেউ প্রায় দেখেইনি।"
+      },
+      "source": {
+        "id": "holy-mother-1942",
+        "ref": {
+          "en": "The Holy Mother, 1942, page 36",
+          "bn": "দ্য হোলি মাদার (ইংরেজি), ১৯৪২, ৩৬ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.21216/page/n48"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "The year of the crocodile.",
+    "bn": "কুমিরের ঘটনা কোন সালের।"
+  },
+  "ours": {
+    "en": "That the crocodile slid into the river is ours; the book only says that it lay there.",
+    "bn": "কুমির জলে নেমে গেল, এটা আমাদের আঁকা; বইয়ে শুধু আছে সে শুয়ে ছিল।"
+  },
+  "media": []
+}

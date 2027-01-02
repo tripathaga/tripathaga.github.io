@@ -1,0 +1,149 @@
+{
+  "id": "on-his-shoulder",
+  "kind": "event",
+  "at": 1953.6,
+  "from": 1952,
+  "said": [
+    1953.6,
+    1958
+  ],
+  "name": {
+    "en": "On his shoulder",
+    "bn": "কাঁধে করে"
+  },
+  "line": {
+    "en": "1898. Along her bank Vivekananda carries his teacher’s ashes.",
+    "bn": "১৮৯৮। গঙ্গার পাড় ধরে গুরুর ভস্ম কাঁধে চলেছেন বিবেকানন্দ।"
+  },
+  "lines": [
+    {
+      "said": [
+        1959.2,
+        1963.8
+      ],
+      "line": {
+        "en": "“Where you carry me on your shoulder, there I will live.”",
+        "bn": "“কাঁধে করে যেখানে নিয়ে যাবি, সেখানেই থাকব।”"
+      }
+    },
+    {
+      "said": [
+        1965,
+        1969
+      ],
+      "line": {
+        "en": "That place is Belur, the home of his monks today.",
+        "bn": "সেই জায়গাই বেলুড় মঠ।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "vivekananda",
+      "kind": "history",
+      "name": {
+        "en": "Vivekananda",
+        "bn": "বিবেকানন্দ"
+      },
+      "says": {
+        "en": "He had crossed the ocean and come back famous. That morning he bathed in Ganga first.",
+        "bn": "সাগর পেরিয়ে ফিরেছেন জগৎজোড়া নাম নিয়ে। সেদিন আগে গঙ্গাস্নান।"
+      }
+    },
+    {
+      "id": "urn",
+      "kind": "history",
+      "name": {
+        "en": "The urn",
+        "bn": "কলস"
+      },
+      "says": {
+        "en": "What was left of Ramakrishna.",
+        "bn": "রামকৃষ্ণের যেটুকু রয়ে গেছে।"
+      }
+    },
+    {
+      "id": "monks",
+      "kind": "history",
+      "name": {
+        "en": "The monks",
+        "bn": "সন্ন্যাসীরা"
+      },
+      "says": {
+        "en": "Their conches and gongs were heard across the river.",
+        "bn": "তাঁদের শাঁখ আর ঘণ্টা শোনা গিয়েছিল ওপার থেকে।"
+      }
+    },
+    {
+      "id": "temple",
+      "name": {
+        "en": "Dakshineswar",
+        "bn": "দক্ষিণেশ্বর"
+      },
+      "says": {
+        "en": "It stands on the other bank. We drew it nearer than it is.",
+        "bn": "ওপারে। আমাদের আঁকায় একটু কাছে এসেছে।"
+      }
+    },
+    {
+      "id": "boats",
+      "name": {
+        "en": "Boats",
+        "bn": "নৌকো"
+      },
+      "says": {
+        "en": "Our drawing.",
+        "bn": "আমাদের আঁকা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "New land had been bought for the monks a little way along the river. Vivekananda bathed in Ganga, worshipped, and carried the urn there on his right shoulder, the others behind him with conches and gongs. On the way he told a pupil what his teacher had once promised: I will live wherever you carry me on your shoulder, be it under a tree or in a hut."
+    ],
+    "bn": [
+      "মঠের জন্য নদীর ধারেই একটু দূরে জমি কেনা হয়েছে। গঙ্গাস্নান আর পুজো সেরে বিবেকানন্দ ডান কাঁধে কলস তুলে নিলেন, পেছনে শাঁখ-ঘণ্টা নিয়ে অন্যরা। পথে এক শিষ্যকে বললেন গুরুর কথা: কাঁধে করে আমায় যেখানে নিয়ে যাবি সেখানেই থাকব, গাছতলা হোক কি কুটির।"
+    ]
+  },
+  "withoutHer": "The way goes along her, and the new home stands on her bank.",
+  "place": {
+    "world": "earth",
+    "lat": 22.63,
+    "lon": 88.36
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1898",
+    "sure": "year"
+  },
+  "people": [
+    "vivekananda",
+    "ramakrishna"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "In 1898 Vivekananda carried the urn on his right shoulder along the bank of Ganga to the ground of the new monastery, and told of Ramakrishna’s promise.",
+        "bn": "১৮৯৮-এ বিবেকানন্দ ডান কাঁধে কলস নিয়ে গঙ্গার পাড় ধরে নতুন মঠের জমিতে যান, পথে বলেন রামকৃষ্ণের কথা।"
+      },
+      "source": {
+        "id": "life-vivekananda-1920",
+        "ref": {
+          "en": "The Life of the Swami Vivekananda by his Eastern and Western Disciples, volume 2, 1920, page 735",
+          "bn": "দ্য লাইফ অব স্বামী বিবেকানন্দ (ইংরেজি), দ্বিতীয় খণ্ড, ১৯২০, ৭৩৫ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.102424/page/n257"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "The day. This old edition sets it early in March 1898; other books tell it of 9 December.",
+    "bn": "কোন দিন। এই পুরনো সংস্করণে মার্চের গোড়া, অন্য বইয়ে ৯ ডিসেম্বর।"
+  },
+  "ours": {
+    "en": "The flowers on the way and the faces are ours.",
+    "bn": "পথের ফুল আর মুখ আমাদের আঁকা।"
+  },
+  "media": []
+}

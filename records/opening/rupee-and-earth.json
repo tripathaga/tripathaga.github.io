@@ -1,0 +1,146 @@
+{
+  "id": "rupee-and-earth",
+  "kind": "event",
+  "at": 1825.4,
+  "from": 1824,
+  "said": [
+    1825.4,
+    1829.6
+  ],
+  "name": {
+    "en": "Rupee and earth",
+    "bn": "টাকা আর মাটি"
+  },
+  "line": {
+    "en": "By the water: a rupee in one hand, earth in the other.",
+    "bn": "গঙ্গার ধারে। এক হাতে টাকা, এক হাতে মাটি।"
+  },
+  "lines": [
+    {
+      "said": [
+        1830.8,
+        1836
+      ],
+      "line": {
+        "en": "“Rupee is earth, earth is rupee.” Both go into Ganga.",
+        "bn": "“টাকা মাটি, মাটি টাকা।” দুটোই গেল গঙ্গায়।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "gadadhar",
+      "kind": "tradition",
+      "name": {
+        "en": "Ramakrishna",
+        "bn": "রামকৃষ্ণ"
+      },
+      "says": {
+        "en": "Afterwards he was a little afraid that he had insulted Lakshmi, who gives wealth.",
+        "bn": "পরে একটু ভয় হয়েছিল, মা লক্ষ্মী রাগ করলেন না তো!"
+      }
+    },
+    {
+      "id": "rupee",
+      "kind": "tradition",
+      "name": {
+        "en": "The rupee",
+        "bn": "টাকা"
+      },
+      "says": {
+        "en": "It can buy rice and a house, he thought, but not the sight of God.",
+        "bn": "ভাবলেন, টাকায় ভাত হয়, বাড়ি হয়, ভগবান মেলে না।"
+      }
+    },
+    {
+      "id": "earth",
+      "kind": "tradition",
+      "name": {
+        "en": "The earth",
+        "bn": "মাটি"
+      },
+      "says": {
+        "en": "Rice grows in it. So which of the two is worth more?",
+        "bn": "ধান তো এতেই ফলে। তবে কোনটার দাম বেশি?"
+      }
+    },
+    {
+      "id": "tree",
+      "kind": "tradition",
+      "name": {
+        "en": "The Panchavati",
+        "bn": "পঞ্চবটী"
+      },
+      "says": {
+        "en": "Five holy trees by the river, where he used to sit.",
+        "bn": "নদীর ধারে পাঁচ পবিত্র গাছ। এখানেই বসতেন।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "He wanted nothing to stand between him and the goddess, and looked at what people hold on to. He sat by Ganga near the Panchavati with a rupee in one hand and a lump of earth in the other, said to himself many times that the one was the other, and threw both into the river.",
+      "Telling it later he laughed. He had grown afraid that Lakshmi would stop his food, and so he asked her to live in his heart instead."
+    ],
+    "bn": [
+      "মা আর তাঁর মাঝে কিছু থাকুক, চাইতেন না। মানুষ কী আঁকড়ে থাকে, তা-ই ভাবতেন। পঞ্চবটীর কাছে গঙ্গার ধারে বসে এক হাতে টাকা, এক হাতে মাটি নিয়ে বারবার বললেন টাকা মাটি, মাটি টাকা। তারপর দুটোই ছুড়ে দিলেন জলে।",
+      "পরে হাসতে হাসতে বলতেন, ভয় হয়েছিল মা লক্ষ্মী খাওয়া বন্ধ করে দেবেন। তাই বলেছিলেন, মা, তুমি হৃদয়ে থাকো।"
+    ]
+  },
+  "withoutHer": "He gives both to her, and she takes the one like the other.",
+  "place": {
+    "world": "earth",
+    "lat": 22.66,
+    "lon": 88.36
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1857",
+    "sure": "about"
+  },
+  "people": [
+    "ramakrishna",
+    "lakshmi"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "He said over and over “rupee, earth; earth, rupee” and threw both into Ganga.",
+        "bn": "বারবার “টাকা মাটি, মাটি টাকা” বলে দুটোই গঙ্গায় ছুড়ে দেন।"
+      },
+      "source": {
+        "id": "great-master-1952",
+        "ref": {
+          "en": "Swami Saradananda, Sri Ramakrishna the Great Master, translated by Swami Jagadananda, 1952, page 137",
+          "bn": "স্বামী সারদানন্দ, শ্রীশ্রীরামকৃষ্ণলীলাপ্রসঙ্গ, স্বামী জগদানন্দের ইংরেজি অনুবাদ, ১৯৫২, ১৩৭ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/dli.ernet.475773/page/n251"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "He told it himself: on the bank near the Panchavati, and his small fear of Lakshmi after it.",
+        "bn": "নিজের মুখে বলা: পঞ্চবটীর কাছে গঙ্গার ধারে, তারপর লক্ষ্মীকে নিয়ে একটু ভয়।"
+      },
+      "source": {
+        "id": "gospel-1942",
+        "ref": {
+          "en": "The Gospel of Sri Ramakrishna, translated by Swami Nikhilananda, New York 1942, in the scanned text: his talk with Mahima",
+          "bn": "শ্রীশ্রীরামকৃষ্ণকথামৃতের ইংরেজি অনুবাদ, স্বামী নিখিলানন্দ, নিউ ইয়র্ক ১৯৪২, স্ক্যান করা পাঠে: মহিমাচরণের সঙ্গে কথা"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.462256"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How often he did it. The book says over and over again.",
+    "bn": "কতবার করেছিলেন। বইয়ে আছে, বারবার।"
+  },
+  "ours": {
+    "en": "The coin, the clod and the throw are drawn larger than life.",
+    "bn": "টাকা, মাটির ঢেলা, ছোড়া, সবই একটু বড় করে আঁকা।"
+  },
+  "media": []
+}

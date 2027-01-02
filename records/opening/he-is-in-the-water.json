@@ -1,0 +1,165 @@
+{
+  "id": "he-is-in-the-water",
+  "kind": "event",
+  "at": 1931.8,
+  "from": 1930,
+  "said": [
+    1931.8,
+    1936.4
+  ],
+  "name": {
+    "en": "He is in the water",
+    "bn": "এ যে ঠাকুরের দেহ"
+  },
+  "line": {
+    "en": "He died in 1886. Sarada later lives beside Ganga at Belur.",
+    "bn": "১৮৮৬-তে তিনি দেহ রাখলেন। পরে সারদা থাকেন বেলুড়ে, গঙ্গার ধারে।"
+  },
+  "lines": [
+    {
+      "said": [
+        1937.6,
+        1941.6
+      ],
+      "line": {
+        "en": "There she sees him walk into the river, and melt.",
+        "bn": "একদিন দেখলেন, ঠাকুর গঙ্গায় নামলেন, গলে গেলেন জলে।"
+      }
+    },
+    {
+      "said": [
+        1942.8,
+        1947
+      ],
+      "line": {
+        "en": "His pupil Vivekananda throws that water over countless people.",
+        "bn": "শিষ্য বিবেকানন্দ সেই জল ছিটিয়ে দিচ্ছেন অগুনতি মানুষের গায়ে।"
+      }
+    },
+    {
+      "said": [
+        1948,
+        1951.4
+      ],
+      "line": {
+        "en": "For days she cannot set foot in Ganga.",
+        "bn": "ক’দিন আর গঙ্গায় পা দিতে পারলেন না।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "sarada",
+      "kind": "tradition",
+      "name": {
+        "en": "Sarada Devi",
+        "bn": "সারদা দেবী"
+      },
+      "says": {
+        "en": "“This is his body. How can I put my foot in it?”",
+        "bn": "“এ যে ঠাকুরের দেহ। কী করে আমি এতে পা দিই?”"
+      }
+    },
+    {
+      "id": "ramakrishna",
+      "kind": "tradition",
+      "name": {
+        "en": "Ramakrishna",
+        "bn": "রামকৃষ্ণ"
+      },
+      "says": {
+        "en": "He had called this water God. Now he is in it.",
+        "bn": "এই জলকেই বলতেন ব্রহ্ম। এবার নিজেই তাতে।"
+      }
+    },
+    {
+      "id": "light",
+      "kind": "tradition",
+      "name": {
+        "en": "The water",
+        "bn": "গঙ্গার জল"
+      },
+      "says": {
+        "en": "At once his body was gone in it.",
+        "bn": "নামতেই দেহ মিলিয়ে গেল।"
+      }
+    },
+    {
+      "id": "vivekananda",
+      "kind": "tradition",
+      "name": {
+        "en": "Vivekananda",
+        "bn": "বিবেকানন্দ"
+      },
+      "says": {
+        "en": "He threw it with both hands and called: “Victory to Ramakrishna!”",
+        "bn": "দুই হাতে ছিটোচ্ছেন আর বলছেন, “জয় রামকৃষ্ণ!”"
+      }
+    },
+    {
+      "id": "people",
+      "kind": "tradition",
+      "name": {
+        "en": "The people",
+        "bn": "মানুষ"
+      },
+      "says": {
+        "en": "Whoever the water touched was free. There was no gap anywhere, so many were they.",
+        "bn": "জল যার গায়ে লাগল সে-ই মুক্ত। এত লোক, কোথাও ফাঁক নেই।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "After his death Sarada Devi stayed for a time in a rented house at Belur, on the western bank. One day she saw him go down into Ganga, and his body melted in the water. Vivekananda, calling out his name, threw the water with both hands over people without number, and whoever it touched went away free.",
+      "It stayed so clear before her eyes that for days she would not step into the river."
+    ],
+    "bn": [
+      "ঠাকুরের দেহত্যাগের পর কিছুদিন ছিলেন পশ্চিম পাড়ে, বেলুড়ে নীলাম্বরবাবুর ভাড়াবাড়িতে। একদিন দেখলেন, ঠাকুর গঙ্গায় নামলেন, আর দেহ গলে গেল জলে। বিবেকানন্দ জয় রামকৃষ্ণ বলে দু’হাতে সেই জল ছিটিয়ে দিচ্ছেন অসংখ্য লোকের মাথায়, জল লাগতেই তারা মুক্ত হয়ে চলে যাচ্ছে।",
+      "সে ছবি এমন গেঁথে গেল যে ক’দিন গঙ্গায় নামতেই পারেননি।"
+    ]
+  },
+  "withoutHer": "In this vision her water and he are one.",
+  "place": {
+    "world": "earth",
+    "lat": 22.63,
+    "lon": 88.36
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1888",
+    "sure": "about"
+  },
+  "people": [
+    "sarada",
+    "ramakrishna",
+    "vivekananda"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "verse": "এ যে ঠাকুরের দেহ; কি করে আমি এতে পা দিই?",
+      "says": {
+        "en": "At the house in Belur she saw him go into Ganga and melt, and Vivekananda sprinkle the water on countless people, who were set free.",
+        "bn": "বেলুড়ের বাড়িতে দেখেন, ঠাকুর গঙ্গায় নেমে গলে গেলেন, স্বামীজি সেই জল ছিটোচ্ছেন অসংখ্য লোকের মাথায়, তারা মুক্ত হচ্ছে।"
+      },
+      "source": {
+        "id": "mayer-katha-1",
+        "ref": {
+          "en": "Sri Sri Mayer Katha, part 1, Udbodhan, Calcutta, in the introduction, page image n20",
+          "bn": "শ্রীশ্রীমায়ের কথা, প্রথম ভাগ, উদ্বোধন, কলকাতা, ভূমিকা, পাতার ছবি n20"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.357560/page/n20"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "The day and the year. She stayed in that house more than once.",
+    "bn": "কোন দিন, কোন সাল। ও বাড়িতে তিনি একাধিকবার ছিলেন।"
+  },
+  "ours": {
+    "en": "The light in the river and the faces are ours, and so is the year “about 1888”.",
+    "bn": "নদীর আলো, মুখ আমাদের আঁকা। “১৮৮৮-র কাছাকাছি” সালটাও আন্দাজ।"
+  },
+  "media": []
+}

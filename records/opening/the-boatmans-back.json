@@ -1,0 +1,119 @@
+{
+  "id": "the-boatmans-back",
+  "kind": "event",
+  "at": 1839.2,
+  "from": 1838,
+  "said": [
+    1839.2,
+    1843
+  ],
+  "name": {
+    "en": "The boatman’s back",
+    "bn": "মাঝির পিঠ"
+  },
+  "line": {
+    "en": "At the steps two boatmen quarrel. One strikes the other’s back.",
+    "bn": "ঘাটে দুই মাঝির ঝগড়া। একজন চড় মারল আর একজনের পিঠে।"
+  },
+  "lines": [
+    {
+      "said": [
+        1844.2,
+        1848.6
+      ],
+      "line": {
+        "en": "Ramakrishna cries out. The mark is on his own back.",
+        "bn": "চিৎকার করে উঠলেন রামকৃষ্ণ। দাগ তাঁরই পিঠে।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "boatmen",
+      "kind": "tradition",
+      "name": {
+        "en": "Two boatmen",
+        "bn": "দুই মাঝি"
+      },
+      "says": {
+        "en": "Their boats lay side by side at the temple’s steps.",
+        "bn": "মন্দিরের ঘাটে পাশাপাশি বাঁধা দুই নৌকো।"
+      }
+    },
+    {
+      "id": "gadadhar",
+      "kind": "tradition",
+      "name": {
+        "en": "Ramakrishna",
+        "bn": "রামকৃষ্ণ"
+      },
+      "says": {
+        "en": "He had been looking at the river, and had forgotten himself.",
+        "bn": "গঙ্গার দিকে চেয়ে ছিলেন। নিজেকে আর মনে ছিল না।"
+      }
+    },
+    {
+      "id": "mark",
+      "kind": "tradition",
+      "name": {
+        "en": "The mark",
+        "bn": "দাগ"
+      },
+      "says": {
+        "en": "Red and swollen, his nephew Hriday saw it. “Show me the man who hit you!”",
+        "bn": "ভাগ্নে হৃদয় এসে দেখেন, পিঠ লাল, ফুলে উঠেছে। “কে মেরেছে, দেখিয়ে দাও!”"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "He stood at the great ghat, looked at Ganga and was lost in thought. Two boatmen at anchor fell out, and the stronger one slapped the other hard on the back. Ramakrishna cried out in pain. His nephew Hriday came running from the temple and found his back red and swollen.",
+      "The writer Girish Ghosh heard it from Ramakrishna himself."
+    ],
+    "bn": [
+      "বড় ঘাটে দাঁড়িয়ে গঙ্গার দিকে চেয়ে ভাবে ডুবে ছিলেন। ঘাটে বাঁধা দুই নৌকোর মাঝি ঝগড়া বাধাল, জোয়ান জন অন্যের পিঠে কষিয়ে চড় মারল। ব্যথায় চেঁচিয়ে উঠলেন রামকৃষ্ণ। মন্দির থেকে ছুটে এসে ভাগ্নে হৃদয় দেখেন, মামার পিঠ লাল, ফুলে উঠেছে।",
+      "নাট্যকার গিরিশ ঘোষ এ কথা শুনেছিলেন রামকৃষ্ণের মুখেই।"
+    ]
+  },
+  "withoutHer": "He is looking at her, and the boatmen live on her.",
+  "place": {
+    "world": "earth",
+    "lat": 22.66,
+    "lon": 88.36
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1863",
+    "sure": "about"
+  },
+  "people": [
+    "ramakrishna",
+    "hriday"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "When one boatman struck another at the ghat, Ramakrishna cried out, and his own back was red and swollen.",
+        "bn": "ঘাটে এক মাঝি আর একজনকে মারলে রামকৃষ্ণ চিৎকার করেন, পিঠ লাল হয়ে ফুলে ওঠে।"
+      },
+      "source": {
+        "id": "great-master-1952",
+        "ref": {
+          "en": "Swami Saradananda, Sri Ramakrishna the Great Master, translated by Swami Jagadananda, 1952, page 262",
+          "bn": "স্বামী সারদানন্দ, শ্রীশ্রীরামকৃষ্ণলীলাপ্রসঙ্গ, স্বামী জগদানন্দের ইংরেজি অনুবাদ, ১৯৫২, ২৬২ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/dli.ernet.475773/page/n380"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "The year. Hriday himself asked whether such a thing can be.",
+    "bn": "কোন সাল। হৃদয় নিজেও ভেবেছিলেন, এমনও হয়?"
+  },
+  "ours": {
+    "en": "The hand on his back is our way to show the mark.",
+    "bn": "পিঠে পাঁচ আঙুলের ছাপ আমাদের আঁকা, দাগটা বোঝাতে।"
+  },
+  "media": []
+}

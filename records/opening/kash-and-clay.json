@@ -1,11 +1,11 @@
 {
   "id": "kash-and-clay",
   "kind": "place",
-  "at": 1698,
-  "from": 1689,
+  "at": 2002,
+  "from": 1993,
   "said": [
-    1696,
-    1700.8
+    2000,
+    2004.8
   ],
   "name": {
     "en": "Autumn",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        1690.6,
-        1695
+        1994.6,
+        1999
       ],
       "line": {
         "en": "Autumn. The rain is over, and white kash opens on her banks.",
@@ -28,8 +28,8 @@
     },
     {
       "said": [
-        1701.8,
-        1706.4
+        2005.8,
+        2010.4
       ],
       "line": {
         "en": "It becomes Durga. For Bengal she is a daughter, coming home.",

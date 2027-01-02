@@ -1,0 +1,230 @@
+{
+  "id": "the-first-of-january",
+  "kind": "event",
+  "at": 1971.8,
+  "from": 1970,
+  "said": [
+    1971.8,
+    1976.2
+  ],
+  "name": {
+    "en": "The first of January",
+    "bn": "পয়লা জানুয়ারি"
+  },
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "today",
+      "bn": "আজ"
+    },
+    "go": {
+      "en": "And back to today. It is still Kali yuga.",
+      "bn": "আবার আজকের দিনে। এখনও কলি যুগ।"
+    }
+  },
+  "line": {
+    "en": "1 January 2027. Lakhs of people come to Dakshineswar.",
+    "bn": "১ জানুয়ারি ২০২৭। দক্ষিণেশ্বরে লাখো মানুষ।"
+  },
+  "lines": [
+    {
+      "said": [
+        1977.4,
+        1981.4
+      ],
+      "line": {
+        "en": "On this day in 1886 he blessed his friends: “Awake!”",
+        "bn": "১৮৮৬-র এই দিনে আশীর্বাদ করেছিলেন, “তোমাদের চৈতন্য হোক।”"
+      }
+    },
+    {
+      "said": [
+        1983.8,
+        1988.4
+      ],
+      "line": {
+        "en": "Over the river at Belur, the evening lamps are lit.",
+        "bn": "ওপারে বেলুড়ে জ্বলে উঠেছে সন্ধ্যারতির আলো।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "crowd",
+      "kind": "history",
+      "name": {
+        "en": "The crowd",
+        "bn": "ভিড়"
+      },
+      "says": {
+        "en": "About five lakh by noon, the police said.",
+        "bn": "পুলিশের হিসেবে দুপুর অবধি প্রায় পাঁচ লাখ।"
+      }
+    },
+    {
+      "id": "temple",
+      "kind": "history",
+      "name": {
+        "en": "The temple",
+        "bn": "মন্দির"
+      },
+      "says": {
+        "en": "They waited in line since the night.",
+        "bn": "লাইন পড়েছিল রাত থেকেই।"
+      }
+    },
+    {
+      "id": "shivas",
+      "kind": "history",
+      "name": {
+        "en": "The twelve of Shiva",
+        "bn": "বারো শিবমন্দির"
+      },
+      "says": {
+        "en": "Their doors open to the river side and the court.",
+        "bn": "এক পাশে নদী, এক পাশে উঠোন।"
+      }
+    },
+    {
+      "id": "ghat",
+      "kind": "history",
+      "name": {
+        "en": "The steps",
+        "bn": "ঘাট"
+      },
+      "says": {
+        "en": "Rashmoni’s steps, and Sarada’s.",
+        "bn": "রাসমণির ঘাট, সারদারও।"
+      }
+    },
+    {
+      "id": "lamps",
+      "name": {
+        "en": "Lamps on the water",
+        "bn": "জলে প্রদীপ"
+      },
+      "says": {
+        "en": "We drew them.",
+        "bn": "আমাদের আঁকা।"
+      }
+    },
+    {
+      "id": "ferry",
+      "kind": "history",
+      "name": {
+        "en": "The ferry",
+        "bn": "ফেরি"
+      },
+      "says": {
+        "en": "It goes between the two banks, from his temple to his monks.",
+        "bn": "এপার থেকে ওপার, মায়ের মন্দির থেকে মঠ।"
+      }
+    },
+    {
+      "id": "belur",
+      "kind": "history",
+      "name": {
+        "en": "Belur Math",
+        "bn": "বেলুড় মঠ"
+      },
+      "says": {
+        "en": "Its builders put arches of many faiths into one house.",
+        "bn": "এক বাড়িতে নানা ধর্মের খিলান আর গম্বুজ।"
+      }
+    },
+    {
+      "id": "arati",
+      "kind": "history",
+      "name": {
+        "en": "The evening worship",
+        "bn": "সন্ধ্যারতি"
+      },
+      "says": {
+        "en": "It is known far and wide. The lamps by the water we drew.",
+        "bn": "দূর দূর থেকে লোক আসে। জলের ধারের প্রদীপ আমাদের আঁকা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "On 1 January 1886, already very ill, he walked in a garden at Cossipore in Calcutta, touched those who were there and wished that they might awake. Since then the day is called Kalpataru, after the tree that grants wishes, and crowds come to all his places.",
+      "Belur lies a little farther down on the other bank. Boats go over."
+    ],
+    "bn": [
+      "১ জানুয়ারি ১৮৮৬, শরীর তখন খুব খারাপ। কলকাতার কাশীপুরের বাগানে হাঁটতে হাঁটতে কাছের মানুষদের ছুঁয়ে আশীর্বাদ করলেন, চৈতন্য হোক। সেই থেকে দিনটার নাম কল্পতরু, ইচ্ছাপূরণের গাছ। তাঁর সব জায়গাতেই ভিড় নামে।",
+      "বেলুড় একটু ভাটিতে, ওপারে। নৌকো যায়।"
+    ]
+  },
+  "withoutHer": "Her two banks are one place on this day, and boats join them.",
+  "place": {
+    "world": "earth",
+    "lat": 22.66,
+    "lon": 88.36
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "ramakrishna",
+    "kali"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "On 1 January 2027 about five lakh people had come to Dakshineswar by noon, by the count of the police.",
+        "bn": "১ জানুয়ারি ২০২৭, পুলিশের হিসেবে দুপুর অবধি প্রায় পাঁচ লাখ মানুষ দক্ষিণেশ্বরে।"
+      },
+      "source": {
+        "id": "etv-kalpataru-2027",
+        "ref": {
+          "en": "ETV Bharat, 1 January 2027: the crowd at Dakshineswar on Kalpataru day",
+          "bn": "ইটিভি ভারত, ১ জানুয়ারি ২০২৭: কল্পতরু উৎসবে দক্ষিণেশ্বরে ভিড়"
+        },
+        "url": "https://www.etvbharat.com/bn/state/huge-crowd-gathered-for-kalpataru-utsav-in-dakshineswar-wbs27010101759"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "On 1 January 1886 he blessed all who were there with the wish for spiritual awakening.",
+        "bn": "১ জানুয়ারি ১৮৮৬ উপস্থিত সবাইকে চৈতন্যলাভের আশীর্বাদ করেন।"
+      },
+      "source": {
+        "id": "great-master-1952",
+        "ref": {
+          "en": "Swami Saradananda, Sri Ramakrishna the Great Master, translated by Swami Jagadananda, 1952, page 890",
+          "bn": "স্বামী সারদানন্দ, শ্রীশ্রীরামকৃষ্ণলীলাপ্রসঙ্গ, স্বামী জগদানন্দের ইংরেজি অনুবাদ, ১৯৫২, ৮৯০ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/dli.ernet.475773/page/n1026"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The bank of Ganga at Belur Math is known for its evening arati.",
+        "bn": "বেলুড় মঠের গঙ্গার ঘাট সন্ধ্যারতির জন্য পরিচিত।"
+      },
+      "source": {
+        "id": "howrah-belur",
+        "ref": {
+          "en": "District Howrah, Belur Math",
+          "bn": "হাওড়া জেলা, বেলুড় মঠ"
+        },
+        "url": "https://howrah.gov.in/tourist-place/belur-math/"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How many came in the whole day.",
+    "bn": "সারা দিনে মোট কত মানুষ এসেছিলেন।"
+  },
+  "ours": {
+    "en": "The crowd, the lamps on the water and the monks with lamps are ours, not a picture of that evening.",
+    "bn": "ভিড়, জলে প্রদীপ, প্রদীপ হাতে সন্ন্যাসী আমাদের আঁকা, সেই সন্ধের ছবি নয়।"
+  },
+  "media": []
+}

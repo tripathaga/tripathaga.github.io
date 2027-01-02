@@ -22,9 +22,11 @@ const KALI: Place = { from: 1423, opens: 1405.4, closes: 1556.4, wipes: [], ages
   { id: 'kali-steps-out', from: 1423, to: 1487.5, start: 1425.7 }, { id: 'the-first-image', from: 1490, to: 1538.5, start: 1492.7 }, { id: 'a-handful-of-earth', from: 1541, to: 1556.4, start: 1543.7 }] };
 const HALISAHAR: Place = { from: 1559, opens: 1556.5, closes: 1688.9, wipes: [], ages: [
   { id: 'songs-in-the-ledger', from: 1559, to: 1626.5, start: 1561.7 }, { id: 'boro-ma', from: 1629, to: 1688.9, start: 1631.7 }] };
-const PUJA: Place = { from: 1709, opens: 1689.6, closes: 1943, wipes: [], ages: [
-  { id: 'two-sisters', from: 1709, to: 1768.5, start: 1711.7 }, { id: 'king-and-merchant', from: 1771, to: 1834.5, start: 1773.7 }, { id: 'image-on-two-boats', from: 1837, to: 1855.5, start: 1839.7 }, { id: 'the-eyes-last', from: 1858, to: 1943, start: 1860.7 }] };
-export const PLACES: readonly Place[] = [HARIDWAR, HASTINAPURA, SHRINGAVERAPURA, PRAYAG, KASHI, PATNA, PARTING, NABADWIP, KALI, HALISAHAR, PUJA];
+const DAKSHINESWAR: Place = { from: 1709, opens: 1689.6, closes: 1992.9, wipes: [], ages: [
+  { id: 'rashmonis-chain', from: 1709, to: 1785.5, start: 1711.7 }, { id: 'another-day-gone', from: 1788, to: 1877.5, start: 1790.7 }, { id: 'lantern-on-the-steps', from: 1880, to: 1967.5, start: 1882.7 }, { id: 'the-first-of-january', from: 1970, to: 1992.9, start: 1972.7 }] };
+const PUJA: Place = { from: 2013, opens: 1993.6, closes: 2247, wipes: [], ages: [
+  { id: 'two-sisters', from: 2013, to: 2072.5, start: 2015.7 }, { id: 'king-and-merchant', from: 2075, to: 2138.5, start: 2077.7 }, { id: 'image-on-two-boats', from: 2141, to: 2159.5, start: 2143.7 }, { id: 'the-eyes-last', from: 2162, to: 2247, start: 2164.7 }] };
+export const PLACES: readonly Place[] = [HARIDWAR, HASTINAPURA, SHRINGAVERAPURA, PRAYAG, KASHI, PATNA, PARTING, NABADWIP, KALI, HALISAHAR, DAKSHINESWAR, PUJA];
 /** Where the film goes to another time by itself, so many days and nights fly by. */
 export const RUNS: readonly { from: number; to: number; back: boolean }[] = [{ from: 153.4, to: 158.6, back: true }, { from: 236, to: 241, back: true }, { from: 340.6, to: 345, back: true }, { from: 375.8, to: 380.4, back: false },
   { from: 406.4, to: 411.4, back: true }, { from: 445.4, to: 450.4, back: false }, { from: 466.6, to: 471.6, back: false },
@@ -32,7 +34,8 @@ export const RUNS: readonly { from: number; to: number; back: boolean }[] = [{ f
   { from: 763.6, to: 768.6, back: true }, { from: 827.6, to: 832.6, back: false }, { from: 898.6, to: 903.6, back: false }, { from: 937.6, to: 942.6, back: false },
   { from: 1041, to: 1046, back: true }, { from: 1093.5, to: 1098.5, back: false }, { from: 1115.5, to: 1120.5, back: false },
   { from: 1167.5, to: 1172.5, back: true }, { from: 1230.5, to: 1235.5, back: false }, { from: 1299.5, to: 1304.5, back: false }, { from: 1369.5, to: 1374.5, back: false }, { from: 1420.5, to: 1425.5, back: true }, { from: 1487.5, to: 1492.5, back: false }, { from: 1538.5, to: 1543.5, back: false },
-  { from: 1556.5, to: 1561.5, back: true }, { from: 1626.5, to: 1631.5, back: false }, { from: 1706.5, to: 1711.5, back: true }, { from: 1768.5, to: 1773.5, back: true }, { from: 1834.5, to: 1839.5, back: false }, { from: 1855.5, to: 1860.5, back: false }];
+  { from: 1556.5, to: 1561.5, back: true }, { from: 1626.5, to: 1631.5, back: false }, { from: 1706.5, to: 1711.5, back: true }, { from: 1785.5, to: 1790.5, back: false }, { from: 1877.5, to: 1882.5, back: false }, { from: 1967.5, to: 1972.5, back: false },
+  { from: 2010.5, to: 2015.5, back: true }, { from: 2072.5, to: 2077.5, back: true }, { from: 2138.5, to: 2143.5, back: false }, { from: 2159.5, to: 2164.5, back: false }];
 
 /** The place with several times where the film is now. There a time can be chosen. */
 export const placeAt = (s: number): Place | undefined => PLACES.find((x) => s >= x.opens && s <= x.closes);

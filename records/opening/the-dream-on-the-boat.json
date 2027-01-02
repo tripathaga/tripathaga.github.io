@@ -1,0 +1,156 @@
+{
+  "id": "the-dream-on-the-boat",
+  "kind": "event",
+  "at": 1743.6,
+  "from": 1742,
+  "said": [
+    1743.6,
+    1748
+  ],
+  "name": {
+    "en": "The dream on the boat",
+    "bn": "নৌকোয় স্বপ্ন"
+  },
+  "line": {
+    "en": "She sets out for Kashi, her boats full. At night she dreams.",
+    "bn": "নৌকো বোঝাই করে কাশী চলেছেন রানি। রাতে স্বপ্ন।"
+  },
+  "lines": [
+    {
+      "said": [
+        1749.8,
+        1754.4
+      ],
+      "line": {
+        "en": "Kali says: “Not Kashi. Give me a house beside Ganga.”",
+        "bn": "মা কালী বলেন, “কাশী নয়। গঙ্গার পাড়েই আমার ঘর করো।”"
+      }
+    },
+    {
+      "said": [
+        1756.4,
+        1760.4
+      ],
+      "line": {
+        "en": "So the money for the journey will build a temple.",
+        "bn": "তীর্থের টাকায় তাই মন্দির উঠবে।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "kali",
+      "kind": "tradition",
+      "name": {
+        "en": "Kali",
+        "bn": "মা কালী"
+      },
+      "says": {
+        "en": "“There I will take what you offer, every day.”",
+        "bn": "“সেখানেই রোজ তোমার পুজো নেব।”"
+      }
+    },
+    {
+      "id": "rashmoni",
+      "kind": "tradition",
+      "name": {
+        "en": "Rani Rashmoni",
+        "bn": "রানি রাসমণি"
+      },
+      "says": {
+        "en": "She had wished for years to see Kashi.",
+        "bn": "কতকাল ধরে কাশী যাওয়ার সাধ।"
+      }
+    },
+    {
+      "id": "boats",
+      "kind": "tradition",
+      "name": {
+        "en": "The loaded boats",
+        "bn": "বোঝাই নৌকো"
+      },
+      "says": {
+        "en": "They never went.",
+        "bn": "সে নৌকো আর কাশী যায়নি।"
+      }
+    },
+    {
+      "id": "house",
+      "kind": "tradition",
+      "name": {
+        "en": "What she saw",
+        "bn": "যা দেখলেন"
+      },
+      "says": {
+        "en": "A temple on the bank of the Bhagirathi, which is Ganga.",
+        "bn": "ভাগীরথীর, মানে গঙ্গার পাড়ে মন্দির।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "She had long wanted to go to Kashi and had put money aside for it. Everything was ready. In the night before, the goddess came in a dream: there was no need to go; she should set up her stone image in a fine place on the bank of the Bhagirathi. Others say that Rashmoni had already left, and dreamt it in her boat, at the village of Dakshineswar.",
+      "She looked for land on the western bank first. The landlords there would not sell: they would not go down to Ganga by steps that another had paid for."
+    ],
+    "bn": [
+      "কাশী যাওয়ার সাধ বহুদিনের, টাকাও জমিয়েছিলেন। সব তৈরি। আগের রাতে স্বপ্নে দেবী বললেন, কাশী যাওয়ার দরকার নেই, ভাগীরথীর পাড়ে ভাল জায়গা দেখে আমার পাথরের মূর্তি বসাও। কেউ বলেন, রানি রওনা হয়ে গিয়েছিলেন, স্বপ্ন দেখেন দক্ষিণেশ্বর গ্রামের ঘাটে, নৌকোতেই।",
+      "জমি খুঁজেছিলেন আগে পশ্চিম পাড়ে। জমিদাররা দিলেন না: অন্যের গড়া ঘাট দিয়ে তাঁরা গঙ্গায় নামবেন না।"
+    ]
+  },
+  "withoutHer": "The goddess asks for her bank, and by one telling the dream comes on her water.",
+  "place": {
+    "world": "earth",
+    "lat": 22.66,
+    "lon": 88.36
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1847",
+    "sure": "about"
+  },
+  "people": [
+    "rashmoni",
+    "kali"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "In the night before she left, or in the boat at Dakshineswar, Kali told her not to go to Kashi but to set up her image on the bank of the Bhagirathi.",
+        "bn": "রওনা হওয়ার আগের রাতে, বা দক্ষিণেশ্বরে নৌকোয়, মা কালী কাশী না গিয়ে ভাগীরথীর পাড়ে মূর্তি বসাতে বলেন।"
+      },
+      "source": {
+        "id": "great-master-1952",
+        "ref": {
+          "en": "Swami Saradananda, Sri Ramakrishna the Great Master, translated by Swami Jagadananda, 1952, page 116",
+          "bn": "স্বামী সারদানন্দ, শ্রীশ্রীরামকৃষ্ণলীলাপ্রসঙ্গ, স্বামী জগদানন্দের ইংরেজি অনুবাদ, ১৯৫২, ১১৬ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/dli.ernet.475773/page/n228"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "The landlords of the western bank would not sell; so she bought land on the eastern bank.",
+        "bn": "পশ্চিম পাড়ের জমিদাররা জমি দেননি, তাই পূব পাড়ে কেনা।"
+      },
+      "source": {
+        "id": "great-master-1952",
+        "ref": {
+          "en": "Swami Saradananda, Sri Ramakrishna the Great Master, translated by Swami Jagadananda, 1952, page 122",
+          "bn": "স্বামী সারদানন্দ, শ্রীশ্রীরামকৃষ্ণলীলাপ্রসঙ্গ, স্বামী জগদানন্দের ইংরেজি অনুবাদ, ১৯৫২, ১২২ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/dli.ernet.475773/page/n234"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Where she dreamt it. The book itself says that it cannot tell how far the story is true.",
+    "bn": "কোথায় দেখেছিলেন স্বপ্ন। বইটিই বলছে, গল্প কতখানি সত্যি তা বলা যায় না।"
+  },
+  "ours": {
+    "en": "The words of the dream are made short. The boat with the peacock’s head and the temple in the dream are ours.",
+    "bn": "স্বপ্নের কথা ছোট করে বলা। ময়ূরপঙ্খি আর স্বপ্নের মন্দির আমাদের আঁকা।"
+  },
+  "media": []
+}

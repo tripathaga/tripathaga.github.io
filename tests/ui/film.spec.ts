@@ -71,7 +71,7 @@ test('everything works by keyboard', async ({ page }) => {
   await expect(page.locator('#view')).toBeFocused();
   await page.locator('#whole').focus();
   await page.keyboard.press('Enter');
-  await expect(page.locator('#menu .moments li')).toHaveCount(86);
+  await expect(page.locator('#menu .moments li')).toHaveCount(99);
   await page.getByRole('button', { name: 'Gomukh' }).click();
   await expect.poll(() => second(page)).toBeCloseTo(57.3, 0);
 });
@@ -136,7 +136,7 @@ for (const address of ['/', '/bn/']) test(`no words lie over others, at the begi
   await page.locator('#view').focus();
   await page.keyboard.press('ArrowRight');
   await expect.poll(() => second(page), { timeout: 20_000 }).toBe(384);
-  for (let i = 0; i < 61; i++) { await page.keyboard.press('ArrowRight'); await page.waitForTimeout(500); expect(await over(), `moment ${i} after the crossing`).toEqual([]); }
+  for (let i = 0; i < 74; i++) { await page.keyboard.press('ArrowRight'); await page.waitForTimeout(500); expect(await over(), `moment ${i} after the crossing`).toEqual([]); }
   await expect(page.locator('#end')).toBeVisible();
   await page.waitForTimeout(600);
   expect(await over(), 'at the end').toEqual([]);
@@ -266,7 +266,7 @@ test.describe('once', () => {
       HTMLCanvasElement.prototype.getContext = function (this: HTMLCanvasElement, kind: string) { return kind === '2d' ? get.call(this, kind) : null; } as typeof get;
     });
     await page.goto('/');
-    await expect(page.locator('#menu .moments li')).toHaveCount(86);
+    await expect(page.locator('#menu .moments li')).toHaveCount(99);
     await page.locator('#menu .moments button').nth(4).click();
     await expect(reading(page)).toContainText('as vast as the Himalaya');
   });
@@ -294,6 +294,9 @@ test.describe('once', () => {
     'at Kashi': ['kashi', 'harishchandra', 'kabir-on-the-steps', 'ganga-lahari', 'fires-of-manikarnika', 'night-of-lamps'],
     'at Patna': ['towards-patna', 'gotamas-ferry', 'the-tree-goes', 'opium-boats', 'chhath'],
     'where she parts': ['jahnus-rock', 'bol-bam', 'she-parts', 'padma-the-sage', 'the-stream-turns', 'farakka', 'into-bengal'],
+    'in Rani Rashmoni’s story': ['dakshineswar', 'rashmonis-chain', 'the-dream-on-the-boat', 'who-will-serve-her'],
+    'in Ramakrishna’s story': ['another-day-gone', 'rupee-and-earth', 'the-boatmans-back', 'no-deep-water'],
+    'from Sarada Devi to today': ['lantern-on-the-steps', 'the-salt-doll', 'he-is-in-the-water', 'on-his-shoulder', 'the-first-of-january'],
     'in the stories of Durga': ['kash-and-clay', 'two-sisters', 'king-and-merchant', 'image-on-two-boats'],
     'at Durga Puja today': ['the-eyes-last', 'nine-plants', 'puja-nights', 'bhasan', 'next-year'],
     'in the stories of Kali': ['fourteen-lamps', 'kali-steps-out', 'every-drop-a-demon', 'shiva-lies-down'],

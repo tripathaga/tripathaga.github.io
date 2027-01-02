@@ -138,14 +138,19 @@ const WAY: readonly Shot[] = [
   { to: 1574, draw: then('ledger'), how: [130, 565, 165, 460] }, { to: 1590.6, draw: then('sings'), how: 'along' }, { to: 1604.6, draw: then('fence'), how: 'pass' }, { to: 1629, draw: then('enters'), how: 'along' },
   { to: 1644, draw: then('tall'), how: 'down' },
   { to: 1659.6, draw: then('oldbed'), how: [150, 470, 215, 540] }, { to: 1672.4, draw: then('pyres'), how: 'along' }, { to: 1689, draw: then('given'), how: 'sun' },
+  // Dakshineswar: today, Rani Rashmoni, Ramakrishna, Sarada Devi, and today again as far as Belur.
+  { to: 1709, draw: then('arrives'), how: [95, 560, 195, 440] }, { to: 1742, draw: then('chains'), how: 'sun' }, { to: 1762, draw: then('dreams'), how: 'along' }, { to: 1788, draw: then('raises'), via: [then('arrives'), 1703, [195, 400], [60, 480]] },
+  { to: 1824, draw: then('longs'), how: 'ripples' }, { to: 1838, draw: then('rupee'), how: 'along' }, { to: 1850, draw: then('struck'), how: 'pass' }, { to: 1862, draw: then('formless'), how: 'down' }, { to: 1880, draw: then('wadesIn'), how: 'sun' },
+  { to: 1902, draw: then('lantern'), how: [290, 282, 195, 420] }, { to: 1913, draw: then('steams'), how: [168, 480, 195, 430] }, { to: 1930, draw: then('salt') }, { to: 1952, draw: then('melts'), how: 'along' },
+  { to: 1970, draw: then('carries'), how: 'sun' }, { to: 1982, draw: then('vesper'), how: 'along' }, { to: 1993, draw: then('across'), how: 'sun' },
   // Kolkata, and the next autumn: Durga.
-  { to: 1709, draw: then('autumn'), how: 'up' }, { to: 1723.4, draw: then('sisters'), how: [100, 620, 110, 560] }, { to: 1735.2, draw: then('taken'), how: 'up' }, { to: 1748, draw: then('kailasa'), how: 'down' },
-  { to: 1758, draw: then('asks'), how: 'along' },
-  { to: 1771, draw: then('comesHome'), how: 'pass' }, { to: 1791.6, draw: then('wood'), how: [195, 590, 280, 560] }, { to: 1800, draw: then('light'), how: [300, 590, 200, 480] }, { to: 1813.2, draw: then('slays'), how: 'down' },
-  { to: 1837, draw: then('sandbank'), how: 'along' },
-  { to: 1858, draw: then('regatta'), how: [215, 420, 195, 400] }, { to: 1876.4, draw: then('maker'), how: 'along' }, { to: 1892, draw: then('nine'), how: 'sun' }, { to: 1910, draw: then('nights'), how: [190, 620, 195, 560] },
-  { to: 1919.2, draw: then('farewell'), how: 'along' },
-  { to: 1929, draw: then('into') }, { to: Infinity, draw: then('after') },
+  { to: 2013, draw: then('autumn'), how: 'up' }, { to: 2027.4, draw: then('sisters'), how: [100, 620, 110, 560] }, { to: 2039.2, draw: then('taken'), how: 'up' }, { to: 2052, draw: then('kailasa'), how: 'down' },
+  { to: 2062, draw: then('asks'), how: 'along' },
+  { to: 2075, draw: then('comesHome'), how: 'pass' }, { to: 2095.6, draw: then('wood'), how: [195, 590, 280, 560] }, { to: 2104, draw: then('light'), how: [300, 590, 200, 480] }, { to: 2117.2, draw: then('slays'), how: 'down' },
+  { to: 2141, draw: then('sandbank'), how: 'along' },
+  { to: 2162, draw: then('regatta'), how: [215, 420, 195, 400] }, { to: 2180.4, draw: then('maker'), how: 'along' }, { to: 2196, draw: then('nine'), how: 'sun' }, { to: 2214, draw: then('nights'), how: [190, 620, 195, 560] },
+  { to: 2223.2, draw: then('farewell'), how: 'along' },
+  { to: 2233, draw: then('into') }, { to: Infinity, draw: then('after') },
 ];
 
 const TAKES: Partial<Record<string, number>> = { along: 1.6, pass: 1.3, sun: 1.7 };

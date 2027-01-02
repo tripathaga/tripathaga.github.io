@@ -1,0 +1,204 @@
+{
+  "id": "who-will-serve-her",
+  "kind": "event",
+  "at": 1763.6,
+  "from": 1762,
+  "said": [
+    1763.6,
+    1768
+  ],
+  "name": {
+    "en": "Who will serve her?",
+    "bn": "কে করবে পুজো?"
+  },
+  "line": {
+    "en": "For seven or eight years they build beside the river.",
+    "bn": "নদীর ধারে সাত-আট বছর ধরে চলে গাঁথনি।"
+  },
+  "lines": [
+    {
+      "said": [
+        1769.4,
+        1774.2
+      ],
+      "line": {
+        "en": "But Rashmoni is called low-born. No good Brahmin will serve here.",
+        "bn": "কিন্তু রানি নাকি নিচু জাত। ভাল ব্রাহ্মণ কেউ পুজো করবেন না।"
+      }
+    },
+    {
+      "said": [
+        1775.6,
+        1779.8
+      ],
+      "line": {
+        "en": "One scholar, Ramkumar, finds a way, and comes himself.",
+        "bn": "পথ বাতলালেন পণ্ডিত রামকুমার। শেষে এলেন নিজেই।"
+      }
+    },
+    {
+      "said": [
+        1781,
+        1785.4
+      ],
+      "line": {
+        "en": "31 May 1855: Kali moves in. Ramkumar’s young brother watches.",
+        "bn": "৩১ মে ১৮৫৫। মা এলেন। দেখছেন রামকুমারের ছোট ভাই।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "temple",
+      "kind": "history",
+      "name": {
+        "en": "The temple",
+        "bn": "মন্দির"
+      },
+      "says": {
+        "en": "It was not quite finished in 1855. She feared she would not live to see it.",
+        "bn": "১৮৫৫-তেও কাজ বাকি। রানির ভয়, দেখে যেতে পারবেন না।"
+      }
+    },
+    {
+      "id": "builders",
+      "name": {
+        "en": "The builders",
+        "bn": "মিস্ত্রি-মজুর"
+      },
+      "says": {
+        "en": "We drew them. Nobody wrote down their names.",
+        "bn": "আমাদের আঁকা। তাঁদের নাম কেউ লিখে রাখেনি।"
+      }
+    },
+    {
+      "id": "learned",
+      "kind": "tradition",
+      "name": {
+        "en": "The learned men",
+        "bn": "পণ্ডিতেরা"
+      },
+      "says": {
+        "en": "They would not even bow to a god whom a Shudra had set up.",
+        "bn": "শূদ্রের বসানো ঠাকুরকে তাঁরা প্রণামও করতেন না।"
+      }
+    },
+    {
+      "id": "rashmoni",
+      "kind": "tradition",
+      "name": {
+        "en": "Rani Rashmoni",
+        "bn": "রানি রাসমণি"
+      },
+      "says": {
+        "en": "She owned the land and the temple, and could not offer a plate of rice.",
+        "bn": "জমি তাঁর, মন্দির তাঁর, অথচ অন্নভোগ দেওয়ার অধিকার নেই।"
+      }
+    },
+    {
+      "id": "ramkumar",
+      "kind": "tradition",
+      "name": {
+        "en": "Ramkumar",
+        "bn": "রামকুমার"
+      },
+      "says": {
+        "en": "His way: give the temple to a Brahmin first. Then food may be offered.",
+        "bn": "তাঁর বিধান: আগে মন্দির কোনও ব্রাহ্মণকে দান করুন, তবে অন্নভোগ চলবে।"
+      }
+    },
+    {
+      "id": "gadadhar",
+      "kind": "tradition",
+      "name": {
+        "en": "Gadadhar",
+        "bn": "গদাধর"
+      },
+      "says": {
+        "en": "Nineteen years old, from the village of Kamarpukur.",
+        "bn": "বয়স উনিশ, বাড়ি কামারপুকুর গ্রামে।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Rashmoni came of a caste that the Brahmins of the time ranked among the Shudras. Priests of good name refused to serve a goddess whom she had installed. Ramkumar, a teacher in Calcutta, answered that it could be done if the temple was first given to a Brahmin. He led the worship on the first day, and stayed."
+    ],
+    "bn": [
+      "রানি যে জাতের, সেকালের ব্রাহ্মণরা তাকে শূদ্র বলতেন। তাঁর বসানো দেবীর পুজো করতে নামী পুরোহিতরা রাজি হলেন না। কলকাতার টোলের পণ্ডিত রামকুমার বিধান দিলেন, মন্দির আগে কোনও ব্রাহ্মণকে দান করলে দোষ নেই। প্রথম দিনের পুজো তিনিই করলেন, তারপর রয়ে গেলেন।"
+    ]
+  },
+  "withoutHer": "The house was built for her bank, and the image came on the day of a holy bath.",
+  "place": {
+    "world": "earth",
+    "lat": 22.66,
+    "lon": 88.36
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1855-05-31",
+    "sure": "day"
+  },
+  "people": [
+    "rashmoni",
+    "ramkumar",
+    "ramakrishna",
+    "kali"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "The building took seven or eight years and was not finished when the goddess was installed on 31 May 1855.",
+        "bn": "সাত-আট বছরের কাজ; ৩১ মে ১৮৫৫ প্রতিষ্ঠার দিনেও শেষ হয়নি।"
+      },
+      "source": {
+        "id": "great-master-1952",
+        "ref": {
+          "en": "Swami Saradananda, Sri Ramakrishna the Great Master, translated by Swami Jagadananda, 1952, page 116",
+          "bn": "স্বামী সারদানন্দ, শ্রীশ্রীরামকৃষ্ণলীলাপ্রসঙ্গ, স্বামী জগদানন্দের ইংরেজি অনুবাদ, ১৯৫২, ১১৬ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/dli.ernet.475773/page/n228"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "Brahmins of good family would not serve in a temple set up by a Shudra.",
+        "bn": "শূদ্রের প্রতিষ্ঠিত মন্দিরে সদ্‌ব্রাহ্মণরা পুজো করতেন না।"
+      },
+      "source": {
+        "id": "great-master-1952",
+        "ref": {
+          "en": "Swami Saradananda, Sri Ramakrishna the Great Master, translated by Swami Jagadananda, 1952, page 118",
+          "bn": "স্বামী সারদানন্দ, শ্রীশ্রীরামকৃষ্ণলীলাপ্রসঙ্গ, স্বামী জগদানন্দের ইংরেজি অনুবাদ, ১৯৫২, ১১৮ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/dli.ernet.475773/page/n230"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "Ramkumar led the worship on the day of the installation.",
+        "bn": "প্রতিষ্ঠার দিনে পুজো করেন রামকুমার।"
+      },
+      "source": {
+        "id": "great-master-1952",
+        "ref": {
+          "en": "Swami Saradananda, Sri Ramakrishna the Great Master, translated by Swami Jagadananda, 1952, page 120",
+          "bn": "স্বামী সারদানন্দ, শ্রীশ্রীরামকৃষ্ণলীলাপ্রসঙ্গ, স্বামী জগদানন্দের ইংরেজি অনুবাদ, ১৯৫২, ১২০ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/dli.ernet.475773/page/n232"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "When exactly the building began.",
+    "bn": "কাজ ঠিক কবে শুরু হয়েছিল।"
+  },
+  "ours": {
+    "en": "The temple rises here in a few breaths. The learned men and the builders are ours.",
+    "bn": "এখানে মন্দির উঠছে কয়েক নিমেষে। পণ্ডিত আর মজুররা আমাদের আঁকা।"
+  },
+  "media": []
+}

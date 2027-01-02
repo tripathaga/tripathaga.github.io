@@ -1,0 +1,190 @@
+{
+  "id": "the-salt-doll",
+  "kind": "event",
+  "at": 1903.6,
+  "from": 1902,
+  "said": [
+    1903.6,
+    1908
+  ],
+  "name": {
+    "en": "The steamer and the salt doll",
+    "bn": "স্টিমার আর নুনের পুতুল"
+  },
+  "line": {
+    "en": "1882. Keshab Sen of Calcutta fetches him in a steamer.",
+    "bn": "১৮৮২। কলকাতার কেশব সেন স্টিমারে তাঁকে নিতে এলেন।"
+  },
+  "lines": [
+    {
+      "said": [
+        1909.2,
+        1913
+      ],
+      "line": {
+        "en": "Educated men crowd round. He tells them simple stories.",
+        "bn": "চারপাশে শিক্ষিত বাবুরা। তিনি বলেন সহজ সব গল্প।"
+      }
+    },
+    {
+      "said": [
+        1914.6,
+        1919
+      ],
+      "line": {
+        "en": "Like this one: a doll of salt goes to measure the sea.",
+        "bn": "যেমন, নুনের পুতুল গেল সমুদ্র মাপতে।"
+      }
+    },
+    {
+      "said": [
+        1921,
+        1925.6
+      ],
+      "line": {
+        "en": "It melts. Who will come back and say how deep?",
+        "bn": "গলে গেল। কত গভীর, কে এসে বলবে?"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "steamer",
+      "kind": "history",
+      "name": {
+        "en": "The steamer",
+        "bn": "স্টিমার"
+      },
+      "says": {
+        "en": "27 October 1882, about four in the afternoon.",
+        "bn": "২৭ অক্টোবর ১৮৮২, বিকেল চারটে নাগাদ।"
+      }
+    },
+    {
+      "id": "keshab",
+      "kind": "history",
+      "name": {
+        "en": "Keshab Chandra Sen",
+        "bn": "কেশবচন্দ্র সেন"
+      },
+      "says": {
+        "en": "A famous speaker, who prayed to one God without images. He came to listen.",
+        "bn": "নামকরা বক্তা, মূর্তি মানতেন না। তিনিই আসতেন শুনতে।"
+      }
+    },
+    {
+      "id": "ramakrishna",
+      "kind": "history",
+      "name": {
+        "en": "Ramakrishna",
+        "bn": "রামকৃষ্ণ"
+      },
+      "says": {
+        "en": "He could scarcely write. A schoolteacher on board wrote down his words that evening.",
+        "bn": "লেখাপড়া সামান্যই। তাঁর কথা লিখে রেখেছেন সেদিনের যাত্রী এক ইস্কুলমাস্টার।"
+      }
+    },
+    {
+      "id": "guests",
+      "kind": "history",
+      "name": {
+        "en": "The passengers",
+        "bn": "যাত্রীরা"
+      },
+      "says": {
+        "en": "So many pressed into the cabin that some looked in through the windows.",
+        "bn": "কেবিনে এত ভিড়, অনেকে দেখছিলেন জানলা দিয়ে।"
+      }
+    },
+    {
+      "id": "doll",
+      "kind": "tradition",
+      "name": {
+        "en": "The doll of salt",
+        "bn": "নুনের পুতুল"
+      },
+      "says": {
+        "en": "Whoever wholly finds God, he meant, is no longer there to tell of it.",
+        "bn": "বলতে চেয়েছেন, ঈশ্বরকে পুরো জানলে বলার জন্য আর কেউ থাকে না।"
+      }
+    },
+    {
+      "id": "sea",
+      "kind": "tradition",
+      "name": {
+        "en": "The sea",
+        "bn": "সমুদ্র"
+      },
+      "says": {
+        "en": "Ganga goes there too. It is not far now.",
+        "bn": "গঙ্গাও যাচ্ছে সেখানেই। আর বেশি দূর নয়।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "On 27 October 1882 Keshab Chandra Sen came up from Calcutta with his friends. A small boat brought Ramakrishna out to the steamer. He went into a deep trance, and then he talked until evening while the river carried them down to the city. Mahendranath Gupta, a schoolteacher, was there and wrote it down.",
+      "The story of the salt doll he had told a few weeks before, in the house of the scholar Vidyasagar."
+    ],
+    "bn": [
+      "২৭ অক্টোবর ১৮৮২। কেশবচন্দ্র সেন বন্ধুদের নিয়ে কলকাতা থেকে এলেন। ছোট নৌকোয় রামকৃষ্ণ গেলেন স্টিমারে। প্রথমে গভীর সমাধি, তারপর সন্ধে অবধি কথা, নদী বয়ে নিয়ে চলল শহরের দিকে। যাত্রী মহেন্দ্রনাথ গুপ্ত, ইস্কুলমাস্টার, সব লিখে রেখেছেন।",
+      "নুনের পুতুলের গল্পটা বলেছিলেন কয়েক সপ্তাহ আগে, বিদ্যাসাগরের বাড়িতে।"
+    ]
+  },
+  "withoutHer": "She brings the city to him and carries their talk, and she herself goes to the sea of the story.",
+  "place": {
+    "world": "earth",
+    "lat": 22.66,
+    "lon": 88.36
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1882-10-27",
+    "sure": "day"
+  },
+  "people": [
+    "ramakrishna",
+    "keshab-sen"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "On Friday 27 October 1882 Keshab came by steamer, and Ramakrishna was brought on board from a small boat.",
+        "bn": "শুক্রবার ২৭ অক্টোবর ১৮৮২ কেশব স্টিমারে আসেন, রামকৃষ্ণকে ছোট নৌকোয় এনে তোলা হয়।"
+      },
+      "source": {
+        "id": "gospel-1942",
+        "ref": {
+          "en": "The Gospel of Sri Ramakrishna, translated by Swami Nikhilananda, New York 1942, page 132",
+          "bn": "শ্রীশ্রীরামকৃষ্ণকথামৃতের ইংরেজি অনুবাদ, স্বামী নিখিলানন্দ, নিউ ইয়র্ক ১৯৪২, ১৩২ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.462256/page/n161"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "A salt doll went to measure the depth of the ocean and melted; who was there to report it?",
+        "bn": "নুনের পুতুল সমুদ্রের গভীরতা মাপতে গিয়ে গলে গেল, খবর দেবে কে?"
+      },
+      "source": {
+        "id": "gospel-1942",
+        "ref": {
+          "en": "The Gospel of Sri Ramakrishna, translated by Swami Nikhilananda, New York 1942, page 103",
+          "bn": "শ্রীশ্রীরামকৃষ্ণকথামৃতের ইংরেজি অনুবাদ, স্বামী নিখিলানন্দ, নিউ ইয়র্ক ১৯৪২, ১০৩ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.462256/page/n134"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "What the steamer looked like, and whether he told this story on board too.",
+    "bn": "স্টিমারটা কেমন ছিল, আর গল্পটা সেদিনও বলেছিলেন কি না।"
+  },
+  "ours": {
+    "en": "The steamer and the doll are drawn by us. On the day itself he sat in the cabin, not on the open deck.",
+    "bn": "স্টিমার আর পুতুল আমাদের আঁকা। সেদিন তিনি বসেছিলেন কেবিনে, খোলা ডেকে নয়।"
+  },
+  "media": []
+}
