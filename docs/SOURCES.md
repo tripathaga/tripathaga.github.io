@@ -214,7 +214,7 @@ For the last one, Vishnu Purana 4.21 is said to name Ganga in the same story. Th
 | Ishvara Puri at Halisahar | Told in a commentary on [Chaitanya Bhagavata 1.9.170](https://www.wisdomlib.org/hinduism/book/chaitanya-bhagavata/d/doc1097033.html). The verse on Mahaprabhu taking the earth of the place was found and is on the site: `a-handful-of-earth` | Verified |
 | Chaitanya at Kumarahatta, then Kanchanapalli | Chaitanya Charitamrita, Madhya 16.205 names only [Kumarahatta](https://vedabase.io/en/library/cc/madhya/16/205/). Kanchanapalli is in the commentary | Read online |
 | Kanchrapara workshop, 1863 | The year agrees on a [railway enthusiasts' page](https://irfca.org/members/sites/mrinal/kanchrapara.html), which names a railway that came later as its founder. An official railway document is needed | Read online |
-| Plassey, 23 June 1757 | Lead | Lead |
+| Plassey, 23 June 1757 | In F13 | Verified (`orme-1861`, `nadia-gazetteer-1910`) |
 | Farakka | The India-Bangladesh water treaty of 1996 [ended on 12 December 2026 without renewal](https://currentaffairs.adda247.com/india-bangladesh-ganga-water-treaty-expires-after-30-years/), as reported that day. Check again before publishing | Read online |
 
 ### Rashmoni's chains
@@ -437,11 +437,11 @@ Asked for by the owner on 2026-12-29: nearly all that is significant in scriptur
 | Pataliputra between two rivers, described by Megasthenes | Patna | L |
 | Xuanzang at Prayag and Kannauj, 7th century | | L |
 | Her main flow moves to the Padma | Bengal | R |
-| Bandel, Chinsurah, Chandannagar, Serampore, Calcutta | Hooghly | L |
-| Plassey 1757; Buxar 1764 | | L |
+| Bandel, Chinsurah, Chandannagar, Serampore (told in F13), Calcutta | Hooghly | L |
+| Plassey 1757 (told in F13); Buxar 1764 | | L |
 | Children given to the water at Sagar, and the Company's ban of 1802 ([page](https://hindubooks.org/temples/bengal/kapilmuni/page7.htm)) | Gangasagar | R |
-| Widow burning on her banks, Rammohun Roy, and the ban of 1829 | Hooghly | L |
-| Indentured workers shipped overseas from Calcutta | Garden Reach | L |
+| Widow burning on her banks, Rammohun Roy, and the ban of 1829 (told in F13) | Hooghly | L |
+| Indentured workers shipped overseas from Calcutta (told in F13) | Garden Reach | L |
 | Opium from Patna carried down her | Patna to Calcutta | L |
 | Rashmoni's chains; Dakshineswar | Calcutta | R |
 | Ganges Canal, 1854; the agreement of 1916 | Haridwar | R |
