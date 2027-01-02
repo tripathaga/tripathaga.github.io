@@ -487,7 +487,7 @@ The hard history of the Hooghly, made on the owner's word of 2027-01-02 ("Cool d
 
 **Verified.** The numbers, names and quotations against the books named in [SOURCES.md](SOURCES.md): for most on the page images, for some pages in the machine-read text only (each row says which). Strips of the moving film at phone size, still frames at 360x800, 800x360 and 1440x900, the changes between scenes, the loudness of the four parts.
 
-**Not verified.** Four web pages (Suriname Ghat, Ganga Talao twice, and the press page of the book by Lal) were read through a tool, not with our own eyes. How it runs on the owner's phone, how the new sounds sound (they were measured, nobody listened), and the Bengali, which nobody else has read.
+**Not verified.** Three web pages (Suriname Ghat, and Ganga Talao twice) were read through a tool, not with our own eyes. How it runs on the owner's phone, how the new sounds sound (they were measured, nobody listened), and the Bengali, which nobody else has read.
 
 **Left out.** Buxar, Nandakumar, the famine of 1770, the indigo planters, the wage paid to the workers and the deaths on single ships where we had only bad scans. The goddess Sati, Kalighat and Ganga Sagar belong to the next stretch.
 
