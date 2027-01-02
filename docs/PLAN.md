@@ -485,7 +485,7 @@ The hard history of the Hooghly, made on the owner's word of 2027-01-02 ("Cool d
 
 **New in the code.** `plassey.ts`, `towns.ts`, `rammohun.ts` and `ships.ts`. Their seconds count from the start of each part: `NEW` in `length.ts` says where each begins, and `moved` in `shots.ts` shifts the scenes after an inserted part, so old scenes keep the seconds they were written in. Three new sounds at their second: a cannon, the letter-cutter's punch, a fall into the water.
 
-**Verified.** The numbers, names and quotations against the books named in [SOURCES.md](SOURCES.md): for most on the page images, for some pages in the machine-read text only (each row says which). Strips of the moving film at phone size, still frames at 360x800, 800x360 and 1440x900, the changes between scenes, the loudness of the four parts.
+**Verified.** The numbers, names and quotations against the books named in [SOURCES.md](SOURCES.md): for most on the page images, for some pages in the machine-read text only (each row says which). Strips of the moving film at phone size, still frames at 360x800, 800x360 and 1440x900, the changes between scenes, the loudness of the four parts. Unit tests, records, lint and types pass. In the full browser run 104 tests passed and one failed: the last picture moved too little. It got waves from the sea, and that test and the tests near it then passed. Before any tap the Bengali side weighs 564 KB of the 600 allowed.
 
 **Not verified.** Three web pages (Suriname Ghat, and Ganga Talao twice) were read through a tool, not with our own eyes. How it runs on the owner's phone, how the new sounds sound (they were measured, nobody listened), and the Bengali, which nobody else has read.
 
