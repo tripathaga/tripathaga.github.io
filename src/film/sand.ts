@@ -106,6 +106,7 @@ export function tents(p: Painter, m: Moving): void {
   // Beyond the last tents only lights are seen.
   for (let i = 0; i < 64 * Math.min(1.8, p.wide / 195); i++) { const q = 195 + (hash(i, 13) - 0.5) * p.wide * 2.1 + (v.x - 195) * 0.3, y = v.level + 3 + hash(i, 14) ** 2 * 40 * (0.5 + up); p.glow(q, y, 3 + hash(i, 15) * 5, i % 5 ? '#ffc070' : '#ffffff', (0.5 + 0.5 * Math.sin(time * (1 + hash(i, 16)) + i)) * (0.9 - 0.4 * dawn)); }
   for (let i = 0; i < 9; i++) { const u = (i / 9 + time * 0.03) % 1; p.glow(v.x + (hash(i, 17) - 0.5) * p.wide * 2, v.level + 90 - u * 190, 90 + u * 60, '#d8a088', 0.14 * Math.sin(u * 3.14), 0.5, undefined, 0); }
+  edge(p, 'backs', { side: 0, size: 1, time, aside: -look * 110, y: 844 + 220 * (1 - ease(471, 474, s)) + 220 * ease(482, 485, s), lit: { x: 195, y: 480, colour: '#ffb870' }, colour: '#120e20' });
 }
 
 const RISE = colours('#4a6a9c', '#b894a8', '#f8b488', '#ffe0a0', '#ffe0a0'), BRIGHT = colours('#6a9ac4', '#d8c4b8', '#fcd498', '#fff0c0', '#fff0c0');

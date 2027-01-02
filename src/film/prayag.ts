@@ -6,6 +6,7 @@ import { FOLK, TREES } from './plates2.ts';
 import { WALKERS } from './plates4.ts';
 import { bird } from './jahnu.ts';
 import { wrap } from './plain.ts';
+import { edge } from './fore.ts';
 import { touchable, type Moving } from './things.ts';
 
 /** Prayag, where the Yamuna comes to her: the meeting of the waters, the three who hear it, and their way home. `s` is the second of the whole film. */
@@ -99,6 +100,8 @@ export function meeting(p: Painter, m: Moving): void {
   row.draw();
   const w = seen(v, seam(Math.max(2, tip + 0.6)), Math.max(2, tip + 0.6)); touchable('waters', w.x, w.y, 50);
   for (let i = 0; i < 13; i++) { const u = time * 0.24 + hash(i, 9) * 6; bird(p, 195 + Math.sin(u) * (70 + hash(i, 10) * p.wide * 0.8) - look * 40, 300 + hash(i, 11) * 210 + Math.cos(u * 1.3) * 30, 8 + hash(i, 12) * 9, time * 5 + i * 1.7, '#fdfdf6', 0.9); }
+  // The boat that carries the visitor.
+  edge(p, 'prow', { side: 1, size: 1.1, time, aside: -look * 110 + 300 * (1 - ease(390, 393, s)) + 300 * ease(405.5, 408, s), lit: { x: 195, y: 300, colour: '#fff4d0' } });
 }
 
 const LATE = colours('#33406e', '#8a5a7c', '#e8875c', '#fcc878', '#fcc878'), FIRST = colours('#0f1638', '#2b2c5c', '#6a4670', '#c9705a', '#c9705a');
@@ -145,6 +148,7 @@ export function walk(p: Painter, m: Moving): void {
   row.draw();
   // Fireflies, and light between the trunks.
   for (let i = 0; i < 24; i++) { const u = time * 0.3 + i; p.glow(195 + Math.sin(u + i * 2.3) * p.wide, 420 + hash(i, 16) * 320 + Math.cos(u * 1.7) * 30, 4, '#ffe9a0', (0.3 + 0.7 * late) * Math.sin(time * 1.6 + i * 3) ** 2); }
+  edge(p, 'trunk', { side: -1, size: 1, time, aside: -look * 110 - 120 * ease(417, 423, s), lit: { x: 215, y: 430, colour: '#ff9c58' }, colour: '#1c0f18' });
 }
 
 const ALOFT = colours('#3f83bd', '#7fb8d8', '#cfe3e0', '#f6e6c2', '#f6e6c2');
