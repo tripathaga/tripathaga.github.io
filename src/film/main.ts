@@ -4,8 +4,10 @@ import { say, t } from '../text/t.ts';
 import { kindMark, make, draw } from '../ui/make.ts';
 import { Smooth } from '../ui/smooth.ts';
 import { Awake } from './awake.ts';
+import { keep, kept } from './bookmark.ts';
 import { ease } from './brush.ts';
 import { Hands } from './hands.ts';
+import { Pace } from './pace.ts';
 import { Painter } from './painter.ts';
 import { close, isReading, read, whenClosed } from './read.ts';
 import { Reel } from './reel.ts';
@@ -125,8 +127,8 @@ function film(first: Painter, at: number, complete: boolean): void {
     quiet = window.setTimeout(() => { if (reel.moving && !isReading()) body.classList.remove('awake'); else if (!reel.still) stir(); }, 3000);
   }
 
-  // Sharpness and richness: if the phone cannot keep up, draw a little less rather than less smoothly.
-  let [wide, high, most, ratio, rich, slow] = [1, 1, 1, 0, 1, 0];
+  let [wide, high] = [1, 1];
+  const pace = new Pace(Math.min(2, devicePixelRatio || 1));
   // What comes later is painted while the visitor looks at the first light, one piece at a time.
   let preparing = 0;
   const prepare = () => {
@@ -142,31 +144,20 @@ function film(first: Painter, at: number, complete: boolean): void {
     prepare();
     if (wanted) { go(wanted); wanted = 0; } else if (waiting) { reel.carry(); wake(); }
   }
-  const size = () => { painter.resize(wide * ratio, high * ratio, high * most); };
+  const size = () => { painter.resize(wide * pace.ratio, high * pace.ratio, high * pace.most); };
   const resize = () => {
     [wide, high] = [canvas.clientWidth, canvas.clientHeight];
     if (!wide || !high) return;
-    most = Math.min(2, devicePixelRatio || 1);
-    ratio = Math.min(ratio || most, most);
+    pace.fit(Math.min(2, devicePixelRatio || 1));
     size();
     prepare();
     wake();
   };
-  const measure = (ms: number) => {
-    slow = Math.min(40, Math.max(0, slow + (ms > 34 ? 1 : -0.5)));
-    if (slow < 20) return;
-    slow = 0;
-    if (rich > 0.5) { rich -= 0.25; return; }
-    if (ratio <= 0.8) return;
-    ratio = Math.max(0.75, ratio * 0.85);
-    size();
-  };
-
   let [asked, last, touched, clock, dirty, movedBefore] = [0, 0, performance.now(), 0, true, false];
   // A phone that will not keep its screen on says so once, so that nobody has to guess.
   let dims = 0;
   const awake = new Awake(() => { dims = -1; wake(); });
-  let held = 0;
+  let held = 0, noted = 0;
   /** While the film moves, every few seconds are enough. */
   const seenMoving = (now: number) => { if (now - held > 5000) { held = now; awake.here(); } };
   function wake(): void {
@@ -186,9 +177,10 @@ function film(first: Painter, at: number, complete: boolean): void {
     hands.frame = ms;
     // When the film comes to rest, the quiet things are there.
     if (movedBefore && !moving) stir();
-    if (moving && movedBefore && last) { measure(ms); smooth?.add(ms, now, { triangles: painter.triangles, ratio }); }
+    if (moving && movedBefore && last) { if (pace.took(ms)) size(); smooth?.add(ms, now, { triangles: painter.triangles, ratio: pace.ratio }); }
     movedBefore = moving;
     if (moving) seenMoving(now);
+    if (reel.moving && !trip && now - noted > 2000) { noted = now; keep(reel.s); }
     last = now;
     dirty = false;
     if (!reel.still) clock += seconds;
@@ -204,7 +196,7 @@ function film(first: Painter, at: number, complete: boolean): void {
       const then = backAt(reel.s, chosen.place, chosen.age);
       if (then === 'back') travel(chosen.place, chosen.place.ages.length - 1); else if (then === 'over') chosen = null;
     }
-    shoot(painter, { s: reel.s, time: clock, spin: reel.spin, rich, look: reel.look, answer: (id) => answers.get(id) ?? 0 }, trip);
+    shoot(painter, { s: reel.s, time: clock, spin: reel.spin, rich: pace.rich, look: reel.look, answer: (id) => answers.get(id) ?? 0 }, trip);
     touch.draw(painter, seconds);
     sound.at(trip && trip.t < 0.5 ? trip.from : reel.s, reel.speed);
     tell();
@@ -295,6 +287,14 @@ function film(first: Painter, at: number, complete: boolean): void {
     if (over === end.hidden) { end.hidden = !over; body.classList.toggle('ended', over); stir(); }
   }
 
+  // Whoever comes back is offered the place where they stopped. Nothing goes there by itself, and an address that names a moment comes first.
+  const on = find<HTMLButtonElement>('go-on'), mine = at === 0 && !wanted ? kept() : null;
+  if (mine) {
+    on.textContent = t('Go on from “{place}”').replace('{place}', say(mine.scene.name));
+    on.hidden = false;
+    on.addEventListener('click', () => { canvas.focus(); go(mine.s); });
+  }
+
   /** Goes to another moment at once, through a short dark. */
   let going = 0;
   function go(s: number): void {
@@ -352,7 +352,7 @@ function film(first: Painter, at: number, complete: boolean): void {
   steps.addEventListener('click', () => { reel.still = !reel.still; reel.rest(); offer(); stir(); wake(); });
   calm.addEventListener('change', offer);
   offer();
-  document.addEventListener('visibilitychange', () => { reel.rest(); clearTimeout(after); sound.hide(document.hidden); wake(); });
+  document.addEventListener('visibilitychange', () => { if (document.hidden && Math.abs(reel.s - start) > 1) keep(reel.s); reel.rest(); clearTimeout(after); sound.hide(document.hidden); wake(); });
   window.addEventListener('hashchange', () => { const x = scenes.find((y) => `#${y.id}` === location.hash); if (x) go(x.at); });
   canvas.addEventListener('webglcontextlost', (e) => { e.preventDefault(); cancelAnimationFrame(asked); asked = -1; });
   canvas.addEventListener('webglcontextrestored', () => { painter = new Painter(canvas); asked = 0; size(); prepare(); wake(); });

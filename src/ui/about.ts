@@ -12,7 +12,7 @@ export const kinds = (): Node[] => [
 
 export const privacy = (): Node[] => [
   h('Your privacy'),
-  p('Nothing you do here is stored or sent. There are no cookies, no counters and no requests to other sites. A link to a source opens only when you tap it. GitHub, which hosts the site, can see the internet address of every visitor.'),
+  p('Nothing you do here is sent anywhere. One thing is kept, on your own device only: the moment where you stopped, so that you can go on from there. You can forget it with one tap. There are no cookies, no counters and no requests to other sites. A link to a source opens only when you tap it. GitHub, which hosts the site, can see the internet address of every visitor.'),
 ];
 
 export function licences(): HTMLElement {

@@ -1,8 +1,13 @@
 Tripathaga uses the work of others. Their licences follow.
 
-== Sound of her bank near Rishikesh ==
-J. F. Cavro, radio aporee, 12 June 2008. Public Domain Mark 1.0: https://creativecommons.org/publicdomain/mark/1.0/
-https://archive.org/details/aporee_56016_64041
+== Recordings ==
+All are cut shorter and made quieter or louder. Each is under the licence named here.
+Creative Commons Attribution 4.0: https://creativecommons.org/licenses/by/4.0/
+AnneshaGhosh, dhaak of Durga Puja, Kolkata, 2021, CC BY 4.0: https://freesound.org/people/AnneshaGhosh/sounds/592301/
+Calcuttan, Kalighat Temple crowd, CC BY 4.0: https://freesound.org/people/Calcuttan/sounds/186745/
+kevp888, evening puja at Varanasi, 2007, CC BY 4.0: https://freesound.org/people/kevp888/sounds/440138/
+phonoflora, silk handloom at Bhagalpur, 2013, CC BY 4.0: https://freesound.org/people/phonoflora/sounds/201178/
+zoneblanche, oars at Benares, 2017, CC0 1.0 (given to everyone): https://freesound.org/people/zoneblanche/sounds/414141/
 
 == Letters: Anek Latin ==
 ﻿Copyright 2021 The Anek Project Authors (https://github.com/EkType/Anek)

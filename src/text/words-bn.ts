@@ -6,10 +6,12 @@ export const WORDS: Readonly<Record<string, string>> = {
   'She who goes by three paths.': 'তিন পথে যিনি বয়ে চলেন।',
   'Play the film': 'ছবিটা চালান',
   'Sound is off': 'শব্দ বন্ধ',
-  'This journey needs JavaScript to run. Nothing is sent or stored.': 'এই যাত্রা চলতে জাভাস্ক্রিপ্ট লাগে। কিছুই পাঠানো হয় না, জমিয়েও রাখা হয় না।',
+  'This journey needs JavaScript to run. Nothing you do is sent anywhere.': 'এই যাত্রা চলতে জাভাস্ক্রিপ্ট লাগে। আপনি যা করেন তার কিছুই কোথাও পাঠানো হয় না।',
+  'Go on from “{place}”': 'যেখানে থেমেছিলেন: “{place}”',
+  'Forget where I stopped': 'কোথায় থেমেছিলাম, মুছে দিন',
 
   // The film.
-  'How Ganga came down: a drawn film that your finger moves, from Vamana’s toe through Shiva’s hair and Gomukh, down to the evening lamps of Haridwar. Every moment says where it is told.': 'গঙ্গা কীভাবে নেমে এলেন: আঁকা ছবি, চলে আপনার আঙুলের টানে। বামনের পায়ের আঙুল থেকে শিবের জটা আর গোমুখ হয়ে হরিদ্বারের সন্ধ্যার প্রদীপ পর্যন্ত। কোথায় কী লেখা আছে, প্রতিটি মুহূর্তের সঙ্গে বলা আছে।',
+  'A drawn film that your finger moves, down Ganga through her places and times: from Vamana’s toe and Shiva’s hair to Kashi, Patna, the Padma and the Durga Puja of Kolkata. Every moment says where it is told.': 'আঁকা ছবি, চলে আপনার আঙুলের টানে। গঙ্গার সঙ্গে নানা জায়গা আর নানা কালের মধ্যে দিয়ে: বামনের পায়ের আঙুল আর শিবের জটা থেকে কাশী, পাটনা, পদ্মা আর কলকাতার দুর্গাপুজো। কোথায় কী লেখা আছে, প্রতিটি মুহূর্তের সঙ্গে বলা আছে।',
   'The film of how she came down and where she goes. Hold the down arrow to go on and the up arrow to go back. Left and right go to the moment before and the next. Space stops and starts her. A and D look aside. T touches something in the picture. Enter reads about the moment you are at.': 'গঙ্গার নেমে আসা আর পথ চলার ছবি। নিচের তিরচিহ্ন ধরে রাখলে এগোয়, উপরেরটায় পিছোয়। বাঁ আর ডান তিরচিহ্নে আগের বা পরের মুহূর্ত। স্পেস টিপলে থামে, আবার চলে। A আর D টিপলে পাশে তাকানো যায়। T টিপলে ছবির কিছু একটা ছোঁয়া হয়। যেখানে আছেন সেখানকার কথা পড়তে এন্টার টিপুন।',
   'Drag sideways to look around. Touch what shines.': 'পাশে টেনে চারপাশ দেখুন। যা জ্বলছে, ছুঁয়ে দেখুন।',
   'For the smoothest film, switch off battery saver and “Remove animations” on your device.': 'ছবিটা সবচেয়ে ভালো চলবে ফোনের ব্যাটারি সেভার আর “অ্যানিমেশন সরান” বন্ধ রাখলে।',
@@ -39,7 +41,12 @@ export const WORDS: Readonly<Record<string, string>> = {
   'What is drawn, and what is told': 'কতটা আঁকা, কতটা শাস্ত্রের কথা',
   'Every picture here is drawn by us, and your phone paints it as you watch. What the texts say, and what is only our picture, stands with each moment: touch the screen, then the name below.': 'সব ছবি আমাদের আঁকা, আপনি দেখতে দেখতেই আপনার ফোন সেগুলো এঁকে চলে। কোনটা শাস্ত্রের কথা আর কোনটা শুধু আমাদের কল্পনা, প্রতিটি মুহূর্তের সঙ্গেই লেখা আছে: পর্দা ছুঁয়ে দিন, তারপর নিচের নামটা।',
   'The verses and the old reports are read from scanned pages in the Internet Archive. Each has a link to its page.': 'শ্লোক আর পুরনো প্রতিবেদনগুলো ইন্টারনেট আর্কাইভে রাখা বইয়ের পাতার ছবি থেকে পড়া। প্রত্যেকটার সঙ্গে সেই পাতার লিঙ্ক আছে।',
-  'We made all the sounds and the music too. Nothing in them is a recording.': 'সব শব্দ আর সুরও আমাদের তৈরি। এর কোনোটাই রেকর্ড করা নয়।',
+  'We made the music and nearly all the sounds, on your own device. Eight pieces are recordings, and each is heard only in its own scene:': 'সুর আর প্রায় সব শব্দ আমাদের তৈরি, আপনার ফোনেই তৈরি হয়। আটটা টুকরো রেকর্ড করা, প্রতিটা শুধু নিজের দৃশ্যেই বাজে:',
+  'The dhak of Durga Puja and Kali Puja: recorded in Kolkata on Dashami, October 2021.': 'দুর্গাপুজো আর কালীপুজোর ঢাক: কলকাতায় দশমীর দিন রেকর্ড করা, অক্টোবর ২০২১।',
+  'Kalighat: the temple on a Sunday morning, Kolkata, published 2013.': 'কালীঘাট: রবিবার সকালের মন্দির, কলকাতা, প্রকাশ ২০১৩।',
+  'The night of the lamps: the evening puja for Ganga, Varanasi, September 2007.': 'প্রদীপের রাত: বারাণসীতে গঙ্গার সন্ধ্যারতি, সেপ্টেম্বর ২০০৭।',
+  'Kashi by day: oars of a wooden boat on Ganga, Varanasi, published 2017.': 'দিনের কাশী: গঙ্গায় কাঠের নৌকোর দাঁড়, বারাণসী, প্রকাশ ২০১৭।',
+  'Kabir’s loom: a handloom for silk, from further down Ganga, Bhagalpur, published 2013.': 'কবীরের তাঁত: রেশমের হাততাঁত, গঙ্গার আরও ভাটিতে ভাগলপুর থেকে, প্রকাশ ২০১৩।',
 
   // On the way.
 
@@ -61,7 +68,7 @@ export const WORDS: Readonly<Record<string, string>> = {
   'What this is': 'এটা কী',
   'How to tell what supports a thing': 'কোন কথার ভিত্তি কী, চিনবেন কীভাবে',
   'Your privacy': 'আপনার গোপনীয়তা',
-  'Nothing you do here is stored or sent. There are no cookies, no counters and no requests to other sites. A link to a source opens only when you tap it. GitHub, which hosts the site, can see the internet address of every visitor.': 'এখানে আপনি যা করেন তার কিছুই জমা থাকে না, কোথাও পাঠানোও হয় না। কুকি নেই, কে কবার এল তার হিসেব নেই, অন্য কোনও সাইটেও কিছু যায় না। সূত্রের লিঙ্ক শুধু আপনি ছুঁলেই খোলে। সাইটটা রাখা আছে গিটহাবে, তারা প্রত্যেকের ইন্টারনেট ঠিকানা (আইপি) দেখতে পায়।',
+  'Nothing you do here is sent anywhere. One thing is kept, on your own device only: the moment where you stopped, so that you can go on from there. You can forget it with one tap. There are no cookies, no counters and no requests to other sites. A link to a source opens only when you tap it. GitHub, which hosts the site, can see the internet address of every visitor.': 'এখানে আপনি যা করেন তার কিছুই কোথাও পাঠানো হয় না। একটা জিনিসই থাকে, তাও শুধু আপনার নিজের ফোনে বা কম্পিউটারে: কোথায় থেমেছিলেন, যাতে সেখান থেকে আবার শুরু করতে পারেন। এক ছোঁয়াতেই সেটা মুছে ফেলা যায়। কুকি নেই, কে কবার এল তার হিসেব নেই, অন্য কোনও সাইটেও কিছু যায় না। সূত্রের লিঙ্ক শুধু আপনি ছুঁলেই খোলে। সাইটটা রাখা আছে গিটহাবে, তারা প্রত্যেকের ইন্টারনেট ঠিকানা (আইপি) দেখতে পায়।',
   'Whose work this stands on': 'যাঁদের কাজের উপর দাঁড়িয়ে',
   'The licences in full': 'পুরো লাইসেন্স',
   'How this site is made': 'সাইটটা কীভাবে তৈরি',

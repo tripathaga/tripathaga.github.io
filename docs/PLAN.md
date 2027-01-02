@@ -18,7 +18,8 @@ Last updated 2027-01-02. **Status: on 2026-12-29 the owner chose a film that the
 | F10. The film: Chaitanya at Nabadwip | The green Jalangi beside brown Ganga, Advaita who calls from the water, the birth in an eclipse, the boy at the ghat, the proud scholar and his verse on Ganga, Jagai and Madhai, how he leaves, and today: the pond of Halisahar, the two birthplaces, his birthday | Published 2027-01-02, accepted the same day ([record](#f10-record)) |
 | C2. Corrections up to Nabadwip | Bengal in river order (Nabadwip, Halisahar, Kolkata), the river as the thread between the stories, a way of its own for each change, hands at Advaita's offering and inside a pilgrim's pot, all long lines shortened | Published 2027-01-02, accepted the same day ([record](#corrections-up-to-nabadwip)) |
 | F11. The film: Dakshineswar | Rashmoni's chain across the river, her dream in the boat, the temple nobody would serve, Ramakrishna's longing and the sea of light, rupee and earth, the boatman's back, Tota Puri who finds no deep water, Sarada's lantern, the steamer and the salt doll, the urn carried to Belur, and the first of January 2027 | Published 2027-01-02. **Approved the same day**: "Go broski" ([record](#f11-record)) |
-| F12. The film: the river's own people | The village she eats and the char that rises, the Padma in Bangladesh, the quarrel of Ganga, Sarasvati and Lakshmi, a boatman's song at two in the night, the postman's tune, the hilsa, the twenty-two nights, the gates of Farakka; then Tribeni, and Behula with her dead husband | Published 2027-01-02, **waiting for the owner's word** ([record](#f12-record)) |
+| F12. The film: the river's own people | The village she eats and the char that rises, the Padma in Bangladesh, the quarrel of Ganga, Sarasvati and Lakshmi, a boatman's song at two in the night, the postman's tune, the hilsa, the twenty-two nights, the gates of Farakka; then Tribeni, and Behula with her dead husband | Published 2027-01-02 and **approved**: "Looks good though" ([record](#f12-record)) |
+| C3. The critique, applied to the whole film | Sound that belongs to its place, people who act, a lighter memory, Bengal without the cartoon look, framing that changes | In work since 2027-01-02, published step by step ([record](#c3-record)) |
 | F13 and on. The rest of the film | From Kolkata to the sea, in the same style, one stretch per thread. Bengal gets several ([what the owner wants there](#bengal-in-the-film)) | Go for the whole way given 2027-01-01. Each stretch starts on the owner's word |
 | M2. The whole journey | From Vamana's toe to Gangasagar and below | Not started |
 | M3. The time slider | Three stretches of time, the changing land, Kali's sky | Not started |
@@ -393,6 +394,19 @@ What stood after second 1134 moved on by 214 seconds, and what stood after 1541 
 **Not verified:** how any of it sounds to an ear; how smooth it is on the Galaxy F16; the Bengali, which nobody but its writer has read. Pages 103 and 104 of the Behula book were read in the scanned text only. We found no source for what Tribeni looks like today, so the ghat is drawn freely.
 
 **Left out for now**, and to be told: the boat race and the bhatiyali of today, the Padma bridge, the weavers and jute, the Sundarbans; Gaur; Saptagram as a port; other tellings of Behula.
+
+### C3 record
+
+A critic looked at the whole film on the owner's word (2027-01-02), and the owner then asked for everything it found to be mended in one pass. The work order is not in this repository. Words, sources, order, the opening's look and the clean water stay as they were.
+
+**Step 1, sound, sharpness, preview, bookmark.**
+
+- Ganga has a theme of her own. It comes back at ten moments, where the story is hers, each time as that moment needs it. `src/film/score.ts` holds it, the other songs, and the silences at the peaks.
+- The dhak leads on the nights of Puja, stroke by stroke, with the low body of the drum moved up to where a phone can play it. Measured through a model of a phone's loudspeaker, it was up to 20 dB under the rest and now lies above it.
+- Five recordings, each used once and never repeated: the dhak of Kolkata, the crowd at Kalighat, an evening puja and oars at Kashi, a loom at Bhagalpur. The credits stand under "The whole journey".
+- The picture could only lose sharpness when a phone was slow for a moment. Now it comes back (`src/film/pace.ts`).
+- A link to the site shows a picture and a description that is no longer out of date.
+- The film remembers, on the device alone, where the visitor stopped, and offers it at the title.
 
 ### F11 record
 

@@ -2,6 +2,8 @@ import { describe, expect, it } from 'vitest';
 import { Reel } from '../src/film/reel.ts';
 import { LENGTH } from '../src/film/length.ts';
 import { at, MOODS, VOICES } from '../src/film/voices.ts';
+import { Pace } from '../src/film/pace.ts';
+import { HUSH, KHOL, music, round, ROUNDS, SONGS, TAKES } from '../src/film/score.ts';
 import { backAt, HARIDWAR, HASTINAPURA, PLACES, RUNS, timeAt } from '../src/film/times.ts';
 
 describe('the film', () => {
@@ -82,4 +84,27 @@ describe('the sound', () => {
     a.forEach((x, i) => { expect([x.tone, x.key, x.notes, x.loud], `up to ${x.to}`).not.toEqual([b[i]!.tone, b[i]!.key, b[i]!.notes, b[i]!.loud]); expect(x.to).toBeLessThan(b[i]!.to); });
   });
   it('it is never silent', () => { for (const s of every) expect(Object.values(VOICES).reduce((sum, c) => sum + at(c, s), 0) + MOODS.find((x) => s < x.to)!.loud * 0.3, `at ${s}`).toBeGreaterThan(0.08); });
+});
+
+describe('how sharp it is drawn', () => {
+  const run = (p: Pace, seconds: number, ms: number) => { for (let t = 0; t < seconds * 1000; t += ms) p.took(ms); };
+  it('gives way when the phone is slow, and comes back when it is not', () => {
+    const p = new Pace(2);
+    run(p, 18, 50);
+    expect(p.ratio).toBeLessThan(1); expect(p.rich).toBe(0.5);
+    run(p, 60, 16.7);
+    expect(p.ratio).toBe(2); expect(p.rich).toBe(1);
+  });
+  it('does not go up and down for ever on a phone that is fast only when it draws less', () => {
+    const p = new Pace(2); let changes = 0, before = p.ratio, late = 0;
+    for (let t = 0; t < 600_000;) { const ms = p.ratio > 1.5 || p.rich > 0.5 ? 42 : 16.7; p.took(ms); t += ms; if (p.ratio !== before) { changes++; if (t > 300_000) late++; before = p.ratio; } }
+    expect(changes).toBeLessThan(24); expect(late).toBeLessThan(5);
+  });
+  it('never asks for more than the screen can show', () => { const p = new Pace(1); run(p, 30, 16.7); p.fit(2); expect(p.ratio).toBe(2); p.fit(1); expect(p.ratio).toBe(1); });
+});
+describe('the recordings', () => {
+  it('none is played twice, and each only while its picture is there', () => { TAKES.forEach((x, i) => { expect(x.to).toBeGreaterThan(x.from); expect(x.to - x.from).toBeLessThan(25); if (i) expect(x.from).toBeGreaterThanOrEqual(TAKES[i - 1]!.to); }); });
+  it('her theme comes at ten moments, and no two songs overlap', () => { expect(SONGS.filter((x) => x.what.startsWith('her theme'))).toHaveLength(10); SONGS.forEach((x, i) => { if (i) expect(x.from, x.what).toBeGreaterThanOrEqual(SONGS[i - 1]!.to); }); });
+  it('in a hush no tune is heard', () => { for (const [a, b] of HUSH) { expect(b - a).toBeGreaterThanOrEqual(2.9); expect(music((a + b) / 2)).toBe(0); } expect(music(300)).toBe(1); });
+  it('each round of the drums has sixteen steps', () => { for (const [name] of ROUNDS) expect(round(name)).toHaveLength(16); for (const k of KHOL) expect(k).toHaveLength(16); expect(new Set(ROUNDS.map(([n]) => n)).size).toBeGreaterThan(2); expect(new Set(ROUNDS.map(([, f]) => f)).size).toBe(2); });
 });

@@ -89,6 +89,12 @@ A test reads this table. A record, picture or sound may use only an id that is m
 | `pari-kumartuli` | Sinchita Maji, [Journey through Kumartuli](https://wagtail.ruralindiaonline.org/en/articles/journey-through-kumartuli/), People’s Archive of Rural India, 2016, read on 2027-01-01 through a tool that quotes: clay from the river’s bank, the eyes on Mahalaya | Facts, in our words | Verified |
 | `federal-clay-2026` | Shubham Ghosh, The Federal, [31 May 2026](https://thefederal.com/category/states/east/west-bengal/durga-puja-clay-crisis-kumartuli-idol-makers-bengal-244983), read on 2027-01-01 through a tool that quotes: nauka mati, the boats that stopped. How it ended was not found | Facts, in our words | Verified |
 | `outlook-kash` | Outlook Traveller, [Kaash Phool, The Harbinger Of Autumn](https://www.outlooktraveller.com/experiences/nature/did-you-know-about-bengals-kaash-phool-the-harbinger-of-autumn), read on 2027-01-01 through a tool that quotes | Facts, in our words | Verified |
+| `freesound-592301` | AnneshaGhosh, [dhaak beats heavy, Durga Puja, Dashami, Kolkata](https://freesound.org/people/AnneshaGhosh/sounds/592301/), recorded in Kolkata in October 2021. Four cuts of 15 to 18 seconds from the listening copy (MP3), in `src/film/takes/` | CC BY 4.0, read on its page on 2027-01-02. Credited on the site | Verified: licence, maker and place. Searched for words by a machine, none found. Nobody has listened |
+| `freesound-186745` | Calcuttan, [Kalighat Temple crowd](https://freesound.org/people/Calcuttan/sounds/186745/), a Sunday at about eleven in the morning, published 28 April 2013. One cut of 14 seconds | CC BY 4.0, read on its page on 2027-01-02. Credited on the site | Verified: licence, maker and place. People can be heard; it plays once and never repeats. Nobody has listened |
+| `freesound-440138` | kevp888, [evening puja at Varanasi](https://freesound.org/people/kevp888/sounds/440138/), September 2007. One cut of 19 seconds | CC BY 4.0, read on its page on 2027-01-02. Credited on the site | Verified: licence, maker and place. Searched for words by a machine, none found. Nobody has listened |
+| `freesound-414141` | zoneblanche, [oars on a wooden boat between the two banks of Benares](https://freesound.org/people/zoneblanche/sounds/414141/), 24 December 2017. One cut of 22 seconds | CC0, read on its page on 2027-01-02. Credited all the same | Verified: licence, maker and place. Nobody has listened |
+| `freesound-201178` | phonoflora, [a silk handloom at Bhagalpur](https://freesound.org/people/phonoflora/sounds/201178/), 23 September 2013. One cut of 8 seconds, under Kabir's loom. The loom is of a town on Ganga, not of Kashi, and of our time | CC BY 4.0, read on its page on 2027-01-02. Credited on the site | Verified: licence, maker and place. Searched for words by a machine, none found. Nobody has listened |
+| `met-khol` | The Metropolitan Museum of Art, [Khol](https://www.metmuseum.org/art/collection/search/503302), read on 2027-01-02: the drum that goes with kirtan | Facts, in our words | Verified |
 | `outlook-saptami-2026` | Outlook India, [17 October 2026](https://www.outlookindia.com/national/in-photos-from-kolabou-snan-to-dhaak-processions-bengal-marks-maha-saptami), read on 2027-01-01 through a tool that summarises: the bath of the nine plants, the dhak | Facts, in our words. Its photos are not used | Verified |
 | `ians-dashami-2024` | IANS, [12 October 2024](https://ianslive.in/women-in-bengal-bids-farewell-to-maa-durga-with-vermillion--20241012175405), read on 2027-01-01 through a tool that quotes: betel leaf, sweets, sindur, “more like a daughter at home” | Facts, in our words; one short quotation | Verified |
 | `deccan-dashami-2026` | Press Trust of India in [Deccan Chronicle](https://www.deccanchronicle.com/amp/nation/bengals-grand-durga-puja-farewell-women-smear-sindoor-as-goddess-embarks-on-her-final-journey-1997590), 21 October 2026, read on 2027-01-01 | Facts, in our words | Verified |
@@ -302,7 +308,7 @@ What the land data really shows, from four tiles that we downloaded:
 | Need | Found | Status |
 |---|---|---|
 | M1 photo | Bourne's photograph of Gomukh, see [On the site](#on-the-site). Wikimedia Commons answered our cloud with "too many requests", so its files were not used | Done |
-| Sound | None. The recording of her bank near Rishikesh (`aporee_56016_64041`, public domain) was used until 2027-01-01 and removed: the owner heard people talking in it, again and again. All sound is made by our code | Done |
+| Sound | Made by our code, and since 2027-01-02 eight short cuts from five recordings (`freesound-…` under [On the site](#on-the-site)), on the owner’s word of that day: "Use recordings if cool no issues". Each plays once where its picture is and never repeats. The recording of her bank near Rishikesh (`aporee_56016_64041`) was removed on 2027-01-01: the owner heard people talking in it, again and again | Done |
 | Anek Latin, Anek Bangla, Anek Devanagari (text) | Open Font License, its text read in the package | Verified |
 | Tiro Devanagari Sanskrit and Tiro Bangla (names and verses), as in Khagola | Open Font License, its text read in the package | Verified |
 | Khagola's own code | The owner's. Neither repository has a licence file | See question 9 in the plan |
@@ -477,7 +483,7 @@ Read on 2027-01-01 to sort them (see "Bengal in the film" in [PLAN.md](PLAN.md))
 
 - Except for what stands under "On the site", no verse, licence or document has been read on a page image. All of "Read online" came through a tool that summarises a page.
 - No printed panjika was compared with the festival times.
-- Nobody has listened to the sound.
+- Nobody has listened to the sound made by our code, nor to the five recordings. A machine measured their loudness and searched them for words.
 
 ## Leads kept for later
 

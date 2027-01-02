@@ -114,14 +114,21 @@ for (const address of ['/', '/bn/']) test(`no words lie over others, at the begi
   await page.emulateMedia({ reducedMotion: 'reduce' });
   /** Pairs of texts that are seen and cover each other. */
   const over = () => page.evaluate(() => {
-    const seen = ['.mark', '.line', '#calm', '#said', '#tip', '#hint', '#answer', '#here', '#bell', '#steps', '#language', '#times', '#end p', '#again', '#pick'].flatMap((q) => [...document.querySelectorAll<HTMLElement>(q)].filter((e) => {
+    const seen = ['.mark', '.line', '#go-on', '#calm', '#said', '#tip', '#hint', '#answer', '#here', '#bell', '#steps', '#language', '#times', '#end p', '#again', '#pick'].flatMap((q) => [...document.querySelectorAll<HTMLElement>(q)].filter((e) => {
       if (!e.textContent.trim() || !e.checkVisibility({ visibilityProperty: true })) return false;
       for (let x: HTMLElement | null = e; x; x = x.parentElement) if (Number(getComputedStyle(x).opacity) < 0.2) return false;
       return true;
     }).map((e) => { const r = document.createRange(); r.selectNodeContents(e); return [q, r.getBoundingClientRect()] as const; }));
     return seen.flatMap(([a, r], i) => seen.slice(i + 1).filter(([, t]) => r.left < t.right - 1 && t.left < r.right - 1 && r.top < t.bottom - 1 && t.top < r.bottom - 1).map(([b]) => `${a} and ${b}`));
   });
+  // Somebody who comes back, to the longest of all names.
   await film(page, address);
+  await page.evaluate(() => { localStorage.setItem('tripathaga-place', 'the-tree-goes 5'); });
+  await page.goto('about:blank');
+  await film(page, address);
+  await expect(page.locator('#go-on')).toBeVisible();
+  const on = (await page.locator('#go-on').boundingBox())!;
+  expect(on.height).toBeGreaterThanOrEqual(44); expect(on.y + on.height).toBeLessThan(page.viewportSize()!.height);
   await expect(page.locator('#hint')).toBeVisible();
   await expect(page.locator('#calm')).toBeVisible();
   await page.waitForTimeout(1300);
@@ -194,7 +201,7 @@ test.describe('once', () => {
     await expect.poll(() => second(page), { timeout: 50_000 }).toBeGreaterThan(507);
   });
 
-  for (const address of ['/', '/bn/']) test(`asks nothing, stores nothing and speaks only to this site: ${address}`, async ({ page, context }) => {
+  for (const address of ['/', '/bn/']) test(`asks nothing, keeps nothing but the place, and speaks only to this site: ${address}`, async ({ page, context }) => {
     const elsewhere: string[] = [], refused: string[] = [];
     page.on('request', (r) => { if (new URL(r.url()).origin !== 'http://localhost:4173') elsewhere.push(r.url()); });
     page.on('console', (m) => { if (/Content Security Policy|Refused/.test(m.text())) refused.push(m.text()); });
@@ -231,13 +238,54 @@ test.describe('once', () => {
     expect(refused).toEqual([]);
     expect(await page.evaluate(() => (window as unknown as { asked: string[] }).asked)).toEqual([]);
     expect(await context.cookies()).toEqual([]);
-    expect(await page.evaluate(async () => [localStorage.length, sessionStorage.length, (await indexedDB.databases()).length, (await caches.keys()).length, (await navigator.serviceWorker.getRegistrations()).length])).toEqual([0, 0, 0, 0, 0]);
+    // Only the place where the visitor stopped may be kept, and only on this device.
+    expect((await page.evaluate(() => Object.keys(localStorage))).filter((k) => k !== 'tripathaga-place')).toEqual([]);
+    expect(await page.evaluate(async () => [sessionStorage.length, (await indexedDB.databases()).length, (await caches.keys()).length, (await navigator.serviceWorker.getRegistrations()).length])).toEqual([0, 0, 0, 0]);
     // The moment is in the address only after the visitor sends it to someone.
     expect(new URL(page.url()).hash).toBe('');
     await page.evaluate(() => { Object.defineProperty(Navigator.prototype, 'share', { value: () => Promise.resolve() }); });
     await page.locator('#whole').click();
     await page.locator('#menu .do').click();
     expect(new URL(page.url()).hash).toBe('#out-through-gomukh');
+  });
+
+  test('whoever comes back can go on from where they stopped, or forget it', async ({ page }) => {
+    const on = page.locator('#go-on'), place = () => page.evaluate(() => localStorage.getItem('tripathaga-place'));
+    await film(page);
+    await expect(on).toBeHidden();
+    await film(page, '/#kashi');
+    await page.reload();
+    await page.waitForSelector('body[data-ready]', { state: 'attached', timeout: 60_000 });
+    await pull(page, 0.1);
+    await expect.poll(place, { timeout: 30_000 }).toMatch(/^kashi \d/);
+    await page.goto('about:blank');
+    await film(page);
+    await expect(on).toHaveText('Go on from “Kashi”');
+    // Nothing goes there by itself.
+    expect(await second(page)).toBe(0);
+    await on.focus();
+    await page.keyboard.press('Enter');
+    await expect.poll(() => second(page), { timeout: 60_000 }).toBeGreaterThan(510);
+    // An address that names a moment comes first, and a place that is no longer there is not offered.
+    await page.goto('about:blank');
+    await film(page, '/#devprayag');
+    await expect(on).toBeHidden();
+    await page.locator('#whole').click();
+    await page.getByRole('button', { name: 'Forget where I stopped' }).click();
+    await expect(page.getByRole('button', { name: 'Forget where I stopped' })).toBeHidden();
+    expect(await place()).toBeNull();
+    await page.evaluate(() => { localStorage.setItem('tripathaga-place', 'no-such-moment 4'); });
+    await page.goto('about:blank');
+    await film(page);
+    await expect(on).toBeHidden();
+  });
+  test('with storage refused the film works as before', async ({ page }) => {
+    await page.addInitScript(() => { Object.defineProperty(window, 'localStorage', { get: () => { throw new DOMException('no', 'SecurityError'); } }); });
+    await film(page, '/#devprayag');
+    await expect(page.locator('#go-on')).toBeHidden();
+    const from = await second(page);
+    await pull(page, 0.1);
+    await expect.poll(() => second(page), { timeout: 30_000 }).toBeGreaterThan(from + 2);
   });
 
   test('silent until the bell is tapped, and the same bell silences it', async ({ page }) => {
@@ -256,7 +304,7 @@ test.describe('once', () => {
     await expect(bell).toHaveAttribute('aria-pressed', 'true');
     await expect.poll(states).toEqual(['running']);
     await page.waitForTimeout(1500);
-    // Every sound is made on the phone.
+    // Every sound here is made on the phone. A recording comes only when its scene is near.
     expect(asked).toEqual([]);
     await bell.click();
     await expect.poll(states).toEqual(['suspended']);
@@ -474,7 +522,7 @@ test.describe('once', () => {
         const text = walk.currentNode.textContent ?? '';
         if (/[A-Za-z]{2}/.test(text) && !walk.currentNode.parentElement?.closest('script, noscript, [lang="en"]')) found.push(text.trim());
       }
-      return found.filter((s) => !/aporee/.test(s));
+      return found;
     });
     await page.locator('#here').click();
     await expect(page.locator('#paper h2')).toHaveText('বামনের পায়ের আঙুল');

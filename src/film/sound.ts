@@ -1,7 +1,7 @@
 import { t } from '../text/t.ts';
 import type { Voices } from './voices.ts';
 
-/** Every sound is made here, on the phone. Nothing is made, and not even the list of her voices is fetched, before the bell is tapped. The same bell silences it. */
+/** Nearly every sound is made here, on the phone; a few are recordings from our own site. Nothing is made, and not even the list of her voices is fetched, before the bell is tapped. The same bell silences it. */
 export class Sound {
   on = false;
   private ctx: AudioContext | null = null;
@@ -25,12 +25,14 @@ export class Sound {
     if (!this.ctx) {
       try { this.ctx = new AudioContext(); } catch { this.turn(false); return; }
       const ctx = this.ctx, soft = ctx.createDynamicsCompressor();
+      // It holds only the loudest in check, so that a night of drums stays louder than a boat.
+      [soft.threshold.value, soft.knee.value, soft.ratio.value] = [-12, 10, 10];
       soft.connect(ctx.destination);
       void import('./voices.ts').then((made) => {
         this.made = made;
         // One after another, so that the picture does not stand still meanwhile.
         let wait = 0;
-        this.all = made.voices(ctx, (make) => { setTimeout(make, wait); wait += 90; });
+        this.all = made.voices(ctx, (make) => { setTimeout(make, wait); wait += 90; }, async (file) => ctx.decodeAudioData(await (await fetch(made.TAPES[file])).arrayBuffer()));
         this.all.out.connect(soft);
         this.told = 0;
         this.at(this.s, 0);

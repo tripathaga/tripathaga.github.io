@@ -1,4 +1,5 @@
 import { ease } from './brush.ts';
+import { KHOL, music as left, round, ROUNDS, SONGS, TAKES, type Take, type Tone, type Tune } from './score.ts';
 
 /** How loud each voice is at each moment: `[second of the film, loudness]`, and in between a straight line. */
 type Curve = readonly (readonly [number, number])[];
@@ -68,14 +69,13 @@ export const VOICES = {
   /** The fires of the burning ground: a low breath, and wood that cracks. */
   fire: [[572, 0], [575, 0.34], [591.6, 0.34], [595.6, 0.06], [603, 0], [708.6, 0], [713.6, 0.36], [721.6, 0.36], [725.1, 0], [1490, 0], [1493, 0.14], [1501, 0.12], [1504, 0], [1769, 0], [1772, 0.3], [1776, 0.24], [1781, 0], [2011, 0], [2014, 0.34], [2021, 0.32], [2025, 0], [2140, 0], [2142.4, 0.18], [2150, 0.14], [2153, 0], [2201.6, 0], [2204, 0.28], [2212, 0.26], [2214.6, 0], [2435, 0], [2440, 0.28], [2446, 0.26], [2449, 0], [2475.5, 0], [2478, 0.24], [2484, 0.2], [2488, 0]],
   /** The dhak, the big drum of Bengal, with its little gong: in the war with Mahisha, far off in 2155, and on the days of Durga. */
-  dhak: [[1363.3, 0], [1447, 0], [1450, 0.3], [1456, 0.34], [1460, 0.1], [1462, 0], [1600, 0], [1603, 0.2], [1609, 0.14], [1615, 0], [1659, 0], [1661, 0.18], [1669, 0.3], [1685, 0.34], [1687, 0.6], [1694.6, 0.66], [1696, 0], [1856, 0], [1859, 0.3], [1866, 0.26], [1869, 0], [1883.6, 0], [1885.6, 0.66], [1890.6, 0.6], [1893, 0], [1958, 0], [1961, 0.16], [1967, 0.08], [1970, 0], [1980, 0], [1983, 0.7], [1993, 0.66], [1997, 0.1], [2000, 0], [2012, 0], [2015, 0.14], [2021, 0.12], [2024, 0], [2025.4, 0.4], [2029, 0.3], [2032, 0], [2133, 0], [2135, 0.16], [2138, 0.1], [2140, 0], [2454, 0], [2456, 0.16], [2467, 0.24], [2469.5, 0], [2494, 0], [2497, 0.14], [2511, 0.12], [2514, 0], [2532, 0], [2535, 0.6], [2546, 0.5], [2549, 0.95], [2562, 0.95], [2566, 0.12], [2572, 0.1], [2575.5, 0.6], [2578.5, 0.14], [2582, 0.06], [2584, 0]],
+  dhak: [[1363.3, 0], [1447, 0], [1450, 0.3], [1456, 0.34], [1460, 0.1], [1462, 0], [1659, 0], [1661, 0.18], [1669, 0.3], [1685, 0.34], [1687, 0.6], [1694.6, 0.66], [1696, 0], [1883.6, 0], [1885.6, 0.85], [1890.6, 0.8], [1893, 0], [1958, 0], [1961, 0.24], [1967, 0.16], [1971, 0], [1979.6, 0], [1982, 0.9], [1993.4, 0.95], [1997, 0.1], [2000, 0], [2012, 0], [2015, 0.12], [2021, 0.1], [2024, 0.1], [2024.2, 0.12], [2026, 0.85], [2029.4, 0.8], [2032, 0], [2133, 0], [2135, 0.16], [2138, 0.1], [2140, 0], [2454, 0], [2456, 0.16], [2467, 0.24], [2469.5, 0], [2493, 0], [2496, 0.74], [2511, 0.74], [2514, 0], [2532, 0], [2534.4, 0.9], [2545.5, 0.8], [2548, 0.95], [2563, 1], [2566, 0.6], [2568, 0.5], [2575, 0.9], [2579, 0.5], [2583, 0.12], [2585, 0]],
+  /** Khol and kartal, the clay drum and the small cymbals of kirtan: far off where Advaita's friends sing, in Nimai's street, on his birthday, and where Behula dances. */
+  khol: [[1490, 0], [1492, 0.3], [1495, 0.1], [1496, 0], [1552, 0], [1554, 0.12], [1560, 0.1], [1564, 0], [1600, 0], [1602, 0.72], [1610, 0.7], [1615.6, 0.6], [1618, 0], [1856, 0], [1859, 0.6], [1866, 0.56], [1869, 0]],
 } as const satisfies Record<string, Curve>;
 
-/** What plays the tune: a plucked string, hammered strings, a flute, a bowl that is struck. */
-type Tone = 'veena' | 'santoor' | 'flute' | 'bowl';
 /** The music of one part of the film, up to second `to`: the notes it may take, in half tones above its own Sa, and about how many seconds lie between them. */
 interface Mood { to: number; key: number; tone: Tone; notes: readonly number[]; each: number; loud: number; /** A melody of its own instead: each note and how long it lasts, `each` times a second. A null is a breath. */ tune?: Tune }
-type Tune = readonly (readonly [number | null, number])[];
 /** Three melodies that we made. The boatman's: it climbs, holds its high note as the songs of boatmen do, and comes down with the stream. */
 const BOATMAN: Tune = [[7, 0.9], [9, 0.7], [12, 3.2], [14, 0.6], [12, 0.6], [10, 0.6], [9, 0.7], [7, 2.8], [null, 0.9], [5, 0.7], [7, 0.7], [9, 1.5], [7, 0.6], [5, 0.6], [4, 0.9], [2, 0.7], [0, 3], [null, 1.4], [12, 0.7], [14, 0.7], [16, 3], [14, 0.7], [12, 0.8], [9, 2.4], [null, 1]];
 /** Behula's: as she floats away with him, and the same steps, no longer sad, when Ganga bears her and when all come home. */
@@ -171,9 +171,14 @@ export const MOODS: readonly Mood[] = [
 ];
 
 export interface Voices { set: (s: number, speed: number, when: number) => void; out: GainNode }
+/** What the drums push aside while they lead: water, birds, the wind, and every tune. */
+const GIVES_WAY: readonly string[] = ['note', 'fall', 'wind', 'within', 'roar', 'strings', 'stream', 'laps', 'birds', 'crickets', 'conch', 'bells'];
+/** Voices a check wants to have silent, so that it can hear the others alone. */
+export const MUTE = new Set<string>();
+export const aside = (s: number): number => 1 - 0.93 * Math.min(1, Math.max(0, Math.max(at(VOICES.dhak, s), at(VOICES.khol, s)) - 0.25) / 0.3);
 
 /** Builds the voices into any sound context, so that a test can listen to them without a loudspeaker. */
-export function voices(ctx: BaseAudioContext, later: (make: () => void) => void = (make) => { make(); }): Voices {
+export function voices(ctx: BaseAudioContext, later: (make: () => void) => void = (make) => { make(); }, fetched?: (file: Take['file']) => Promise<AudioBuffer>): Voices {
   const out = ctx.createGain();
   const noise = ctx.createBuffer(1, ctx.sampleRate * 5, ctx.sampleRate), data = noise.getChannelData(0);
   for (let i = 0; i < data.length; i++) data[i] = Math.random() * 2 - 1;
@@ -201,7 +206,7 @@ export function voices(ctx: BaseAudioContext, later: (make: () => void) => void 
     o.start();
   };
 
-  const level = { note: gain(0), fall: gain(0), wind: gain(0), within: gain(0), roar: gain(0), heart: gain(0), bells: gain(0), conch: gain(0), strings: gain(0), stream: gain(0), laps: gain(0), birds: gain(0), crickets: gain(0), fire: gain(0), dhak: gain(0) };
+  const level = { note: gain(0), fall: gain(0), wind: gain(0), within: gain(0), roar: gain(0), heart: gain(0), bells: gain(0), conch: gain(0), strings: gain(0), stream: gain(0), laps: gain(0), birds: gain(0), crickets: gain(0), fire: gain(0), dhak: gain(0), khol: gain(0) };
   const music = gain(1);
   music.connect(out);
   for (const g of Object.values(level)) g.connect(out);
@@ -283,11 +288,8 @@ export function voices(ctx: BaseAudioContext, later: (make: () => void) => void 
   const bell = (t: number, f: number) => (t < 0 ? 0 : [[1, 0.5, 2], [2.02, 0.3, 3], [2.74, 0.22, 4.5], [5.1, 0.1, 9]].reduce((a, [n, loud, short]) => a + Math.sin(6.2832 * f * n! * t) * loud! * Math.exp(-t * short!), 0) * Math.min(1, t * 400));
   again(3.2, level.bells, (t) => [0, 0.4, 0.8, 1.2, 1.6, 2, 2.4, 2.8].reduce((a, from, i) => a + bell(t - from, i % 2 ? 784 : 587) * 0.16, 0) + bell(t - 0.1, 294) * 0.3);
 
-  // The drummers in the picture rise and fall every 0.58 seconds, and their sticks with them. Two skins: a deep one, and a bright one under two thin canes.
-  const beat = Math.PI / 5.4, deepOnes = [0, 2, 3, 4, 6], canes = [0.5, 0.75, 1, 1.5, 1.75, 2.5, 2.75, 3.25, 3.5, 3.75, 4.5, 4.75, 5, 5.5, 5.75, 6.5, 6.75, 7, 7.25, 7.5, 7.75];
-  const cane = (t: number) => (t < 0 || t > 0.2 ? 0 : ((Math.random() * 2 - 1) * 0.5 * Math.exp(-t * 90) + Math.sin(6.2832 * 340 * t) * 0.4 * Math.exp(-t * 34)));
-  again(beat * 8, level.dhak, (t) => deepOnes.reduce((a, b) => a + thump(t - b * beat, 92) * 0.42, 0) + canes.reduce((a, b) => a + cane(t - b * beat) * 0.34, 0) + [1, 3, 5, 7].reduce((a, b) => a + bell(t - b * beat, 1180) * 0.07, 0));
-
+  /** The step of the drummers in the picture, who rise and fall every 0.58 seconds. */
+  const beat = Math.PI / 5.4;
   const wave = (turns: number) => Math.sin(6.2832 * turns);
   // Blown for four seconds: it swells, climbs a little, and sinks away.
   again(9, level.conch, (t) => { if (t > 4.4) return 0; const swell = Math.min(1, t / 0.9) * Math.min(1, (4.4 - t) / 1.1), x = 294 * t - 9 * Math.exp(-t * 3.5); return swell * (wave(x) * 0.5 + wave(x * 2) * 0.3 + wave(x * 3) * 0.14 + wave(x * 4) * 0.07) * 0.5; });
@@ -298,14 +300,16 @@ export function voices(ctx: BaseAudioContext, later: (make: () => void) => void 
 
   /** One note of the tune, `f` turns a second, at the moment `when`. */
   const play = (tone: Tone, f: number, when: number, loud: number, to: AudioNode, lasts = 0, before = f * 0.97): void => {
-    const long = tone === 'flute' && lasts ? lasts + 0.35 : { veena: 2.6, santoor: 1.5, flute: 1.9, bowl: 5 }[tone], swells = Math.min(0.28, long * 0.25);
-    const parts = { veena: [[1, 0.5], [2, 0.3], [3, 0.16], [4, 0.1], [5, 0.05]], santoor: [[2, 0.4], [4.01, 0.16], [6.03, 0.07]], flute: [[2, 0.5], [4, 0.08], [6, 0.03]], bowl: [[1, 0.4], [2.71, 0.16], [5.1, 0.05]] }[tone];
+    const sung = tone === 'flute' || tone === 'bow', long = tone === 'flute' && lasts ? lasts + 0.35 : { veena: 2.6, santoor: 1.5, flute: 1.9, bowl: 5, bow: Math.max(0.3, lasts) + 0.16 }[tone], swells = Math.min(0.28, long * 0.25);
+    const parts = { veena: [[1, 0.5], [2, 0.3], [3, 0.16], [4, 0.1], [5, 0.05]], santoor: [[2, 0.4], [4.01, 0.16], [6.03, 0.07]], flute: [[2, 0.5], [4, 0.08], [6, 0.03]], bowl: [[1, 0.4], [2.71, 0.16], [5.1, 0.05]], bow: [[1, 0.2], [2, 0.34], [3, 0.2], [4, 0.12], [5, 0.1], [7, 0.04]] }[tone];
     for (const [n, part] of parts as [number, number][]) {
       const o = ctx.createOscillator(), g = ctx.createGain(), a = part * loud * 0.42;
-      o.frequency.setValueAtTime((tone === 'flute' ? before : f) * n, when);
-      if (tone === 'flute') o.frequency.linearRampToValueAtTime(f * n, when + 0.16);
+      o.frequency.setValueAtTime((sung ? before : f) * n, when);
+      if (sung) o.frequency.linearRampToValueAtTime(f * n, when + 0.16);
+      // A bowed note trembles a little, as a voice does.
+      if (tone === 'bow' && long > 0.5) for (let x = when + 0.34, up = 1; x < when + long; x += 0.09, up = -up) o.frequency.linearRampToValueAtTime(f * n * (1 + 0.006 * up), x);
       g.gain.setValueAtTime(0, when);
-      if (tone === 'flute') { g.gain.linearRampToValueAtTime(a, when + swells); g.gain.setValueAtTime(a, when + Math.max(swells, long * (lasts ? 0.62 : 0.45))); g.gain.linearRampToValueAtTime(0, when + long); }
+      if (sung) { g.gain.linearRampToValueAtTime(a, when + swells); g.gain.setValueAtTime(a, when + Math.max(swells, long * (lasts ? 0.62 : 0.45))); g.gain.linearRampToValueAtTime(0, when + long); }
       else { g.gain.linearRampToValueAtTime(a, when + 0.006); g.gain.exponentialRampToValueAtTime(0.0001, when + long / (1 + 0.25 * (n - 1))); }
       o.connect(g).connect(to);
       o.start(when);
@@ -337,8 +341,64 @@ export function voices(ctx: BaseAudioContext, later: (make: () => void) => void 
   blow('cloth', 0.7, (t) => rough() * 1.3 * Math.exp(-t * 34) + thump(t, 120) * 0.5 + (t > 0.09 ? rough() * 0.4 * Math.exp(-(t - 0.09) * 9) : 0));
   // The oar turns in its rope, a dry creak, and then the blade goes in.
   blow('oar', 1.5, (t) => { const turns = t < 0.5 ? Math.sin(t * 6.2832) * 0.3 * (((t * (46 + 30 * t)) % 1) < 0.16 ? 1 : 0) * wave(430 * t) : 0, u = t - 0.55; return turns + (u > 0 ? rough() * 0.8 * Math.min(1, u * 14) * Math.exp(-u * 6) : 0); });
+  /** The drums, one stroke at a time, so that no round comes back the same. A phone hears nothing below about 200 turns a second, so each skin has its voice above that too. */
+  type Stroke = 'deep' | 'cane' | 'soft' | 'gong' | 'left' | 'right' | 'cymbal';
+  const strokes: Partial<Record<Stroke, AudioBuffer>> = {};
+  const stroke = (name: Stroke, seconds: number, sound: (t: number) => number): void => { later(() => { const rate = 22050, b = ctx.createBuffer(1, Math.round(rate * seconds), rate), d = b.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = sound(i / rate) * Math.min(1, (d.length - i) / 300); strokes[name] = b; }); };
+  const skin = (t: number, f: number, falls: number, parts: readonly (readonly [number, number, number])[]) => parts.reduce((a, [n, loud, short]) => a + Math.sin(6.2832 * n * (f * t + falls * (1 - Math.exp(-t * 22)) / 22)) * loud * Math.exp(-t * short), 0) * Math.min(1, t * 500);
+  stroke('deep', 0.5, (t) => skin(t, 88, 60, [[1, 0.24, 11], [2.1, 0.36, 14], [3.3, 0.38, 18], [4.7, 0.28, 24], [6.4, 0.18, 30]]) + rough() * 0.3 * Math.exp(-t * 60));
+  stroke('cane', 0.18, (t) => rough() * 0.62 * Math.exp(-t * 62) + skin(t, 470, 90, [[1, 0.5, 34], [1.6, 0.3, 44], [2.3, 0.2, 60]]));
+  stroke('soft', 0.12, (t) => rough() * 0.3 * Math.exp(-t * 90) + skin(t, 520, 60, [[1, 0.24, 50], [1.7, 0.14, 60]]));
+  stroke('gong', 0.5, (t) => bell(t, 1180) * 0.34 * Math.exp(-t * 7) + bell(t, 1765) * 0.16 * Math.exp(-t * 10));
+  stroke('left', 0.5, (t) => skin(t, 128, -46, [[1, 0.6, 7], [2, 0.44, 9], [3, 0.24, 14], [4.1, 0.12, 20]]));
+  stroke('right', 0.3, (t) => skin(t, 640, 0, [[1, 0.44, 16], [2.01, 0.24, 22], [3.02, 0.12, 30]]) + rough() * 0.2 * Math.exp(-t * 160));
+  stroke('cymbal', 0.5, (t) => (bell(t, 2150) * 0.16 + bell(t, 2890) * 0.12) * (t < 0.03 ? 1 : 0.5 + 0.5 * Math.sin(t * 210)));
+  const hits = (name: Stroke, when: number, loud: number, to: AudioNode): void => { const b = strokes[name]; if (!b) return; const q = ctx.createBufferSource(); q.buffer = b; q.playbackRate.value = 0.98 + Math.random() * 0.04; q.connect(gain(loud * (0.85 + 0.3 * Math.random()))).connect(to); q.start(Math.max(when, ctx.currentTime)); };
+  const drum = { at: 0, place: 0, round: 0 }, clay = { at: 0, place: 0, round: 0 };
+  const dhaks = (when: number): void => {
+    for (drum.at = Math.max(drum.at, when); drum.at < when + 0.6;) {
+      const [name, fast] = ROUNDS[drum.round % ROUNDS.length]!, q = round(name)[drum.place]!, each = (beat / 4) * fast, t = drum.at, accent = drum.place % 8 === 0 ? 1 : 0.8;
+      if (q === 'd' || q === 'b') hits('deep', t, accent, level.dhak);
+      if (q === 'b' || q === 't') hits('cane', t, 0.72 * accent, level.dhak);
+      if (q === 'k') hits('soft', t, 0.7, level.dhak);
+      if (q === 'r') { hits('cane', t, 0.5, level.dhak); hits('soft', t + each / 2, 0.8, level.dhak); }
+      // The small gong goes its own even way.
+      if (name !== 'stop' ? drum.place % 4 === 2 || (fast < 1 && drum.place % 4 === 0) : drum.place === 10) hits('gong', t, 0.5, level.dhak);
+      drum.at += each;
+      if (++drum.place === 16) { drum.place = 0; drum.round++; }
+    }
+  };
+  const khols = (when: number): void => {
+    for (clay.at = Math.max(clay.at, when); clay.at < when + 0.6;) {
+      const q = KHOL[clay.round % KHOL.length]![clay.place]!, t = clay.at;
+      if (q === 'l' || q === 'o') hits('left', t, 0.9, level.khol);
+      if (q === 'h' || q === 'o') hits('right', t, clay.place % 4 ? 0.6 : 0.9, level.khol);
+      if (clay.place % 2 === 0) hits('cymbal', t, clay.place % 4 ? 0.42 : 0.8, level.khol);
+      clay.at += beat / 4;
+      if (++clay.place === 16) { clay.place = 0; clay.round++; }
+    }
+  };
+  /** The recordings: fetched when their place comes near, played once from where the visitor comes in, and gone with the picture. */
+  const takes = TAKES.map((take) => ({ take, buffer: null as AudioBuffer | null, asked: false, plays: null as { g: GainNode; source: AudioBufferSourceNode; over: number } | null }));
+  const recordings = (s: number, when: number): number => {
+    let over = 0;
+    for (const x of takes) {
+      const { from, to, file, loud, drum: drums } = x.take, here = s > from && s < to;
+      if (!x.asked && fetched && s > from - 40 && s < to) { x.asked = true; fetched(file).then((b) => { x.buffer = b; }, () => { x.asked = false; }); }
+      if (here && !x.plays && x.buffer) {
+        const g = gain(0), source = ctx.createBufferSource(), skip = Math.min(s - from, Math.max(0, x.buffer.duration - 1));
+        source.buffer = x.buffer;
+        source.connect(g).connect(out);
+        source.start(when, skip);
+        g.gain.setTargetAtTime(loud, when, 0.4);
+        x.plays = { g, source, over: when + x.buffer.duration - skip };
+      } else if (!here && x.plays) { x.plays.g.gain.setTargetAtTime(0, when, 0.35); x.plays.source.stop(when + 2.4); x.plays = null; }
+      if (drums && x.plays && when < x.plays.over - 0.6) over = 1;
+    }
+    return over;
+  };
   const LOUD: Record<Blow, number> = { earth: 0.5, hammer: 0.3, cloth: 0.42, oar: 0.34 };
-  let step = 3, note = 0, bird = 0, last = -1, tune: Tune | undefined, place = 0, before = 0;
+  let step = 3, since = 0, rest = 9, note = 0, bird = 0, last = -1, tune: Tune | undefined, place = 0, before = 0;
 
   return {
     out,
@@ -346,24 +406,36 @@ export function voices(ctx: BaseAudioContext, later: (make: () => void) => void 
       const mood = MOODS.find((x) => s < x.to)!;
       if (mood.key !== key) { key = mood.key; for (const [param, a] of ground) param.setTargetAtTime(a * 2 ** (key / 12), when, 0.5); }
       // The tune is made up as it goes, a little ahead of the ear: it walks up and down the notes of the place, rests now and then, and never comes round again.
-      if (mood.tune !== tune) { tune = mood.tune; place = 0; before = 0; }
+      const song = SONGS.find((x) => s >= x.from && s < x.to), melody = song?.tune ?? mood.tune, tone = song?.tone ?? mood.tone, loud = song?.loud ?? mood.loud, each = song?.each ?? mood.each, lead = aside(s), played = recordings(s, when), hushed = left(s);
+      music.gain.setTargetAtTime(hushed * (at(VOICES.khol, s) > 0.2 ? 0.8 : lead), when, 0.2);
+      if (melody !== tune) { tune = melody; place = 0; before = 0; note = Math.min(note, when + 0.3); }
       if (tune) for (note = Math.max(note, when); note < when + 0.6; place++) {
-        const [half, long] = tune[place % tune.length]!, f = half === null ? 0 : 220 * 2 ** ((mood.key + half) / 12), lasts = long * mood.each;
-        // A flute slides into its note from the one before.
-        if (f) play(mood.tone, f, note, mood.loud, music, lasts, before || f * 0.97);
+        const [half, long] = tune[place % tune.length]!, f = half === null ? 0 : 220 * 2 ** ((mood.key + half) / 12), lasts = long * each;
+        // A flute and a bow slide into their note from the one before.
+        if (f) play(tone, f, note, loud, music, lasts, before || f * 0.97);
         before = f; note += lasts;
       } else for (note = Math.max(note, when); note < when + 0.6; note += mood.each * (Math.random() < 0.2 ? 2.4 : 0.75 + 0.5 * Math.random())) {
+        // After a while it is silent, and one hears where one is.
+        if (++since > rest) { since = 0; rest = 6 + Math.floor(Math.random() * 6); note += 3.5 + 3 * Math.random(); continue; }
         step = Math.max(0, Math.min(mood.notes.length - 1, step + [-2, -1, -1, 1, 1, 2][Math.floor(Math.random() * 6)]!));
         if (mood.loud) play(mood.tone, 220 * 2 ** ((mood.key + mood.notes[step]!) / 12), note, mood.loud * (0.6 + 0.4 * Math.random()), music);
       }
+      if (at(VOICES.dhak, s) > 0.02 && !played) dhaks(when); else drum.at = 0;
+      if (at(VOICES.khol, s) > 0.02) khols(when); else clay.at = 0;
       if (s > last && s - last < 1) for (const [name, times] of Object.entries(BLOWS) as [Blow, readonly number[]][]) if (made[name] && times.some((t) => t > last && t <= s)) { const source = ctx.createBufferSource(); source.buffer = made[name]; source.connect(gain(LOUD[name])).connect(out); source.start(when); }
       last = s;
       for (bird = Math.max(bird, when); bird < when + 0.6; bird += 0.9 + 3 * Math.random()) if (at(VOICES.birds, s) > 0.02) chirp(bird);
       // Faster is brighter and a little louder, in either direction.
       const rush = Math.min(1, Math.max(0, Math.abs(speed) - 1) / 8);
-      for (const [name, g] of Object.entries(level) as [keyof typeof VOICES, GainNode][]) g.gain.setTargetAtTime(at(VOICES[name], s) * (1 + 0.35 * rush), when, 0.16);
+      for (const [name, g] of Object.entries(level) as [keyof typeof VOICES, GainNode][]) g.gain.setTargetAtTime((MUTE.has(name) ? 0 : at(VOICES[name], s)) * (1 + 0.35 * rush) * (GIVES_WAY.includes(name) ? lead : 1) * (name === 'note' || name === 'strings' ? hushed : 1) * (name === 'dhak' ? 1 - played : 1), when, 0.16);
       bright.frequency.setTargetAtTime(1900 + 1500 * rush + 700 * ease(33.5, 39.5, s), when, 0.2);
       body.frequency.setTargetAtTime(900 + 900 * rush, when, 0.2);
     },
   };
 }
+
+/** Where the recordings lie. They are fetched one by one, each when its place comes near, and only while the bell is on. */
+export const TAPES: Readonly<Record<Take['file'], string>> = {
+  'dhak-nights': new URL('./takes/dhak-nights.mp3', import.meta.url).href, 'dhak-morning': new URL('./takes/dhak-morning.mp3', import.meta.url).href, 'dhak-farewell': new URL('./takes/dhak-farewell.mp3', import.meta.url).href, 'dhak-naihati': new URL('./takes/dhak-naihati.mp3', import.meta.url).href,
+  kalighat: new URL('./takes/kalighat.mp3', import.meta.url).href, puja: new URL('./takes/puja.mp3', import.meta.url).href, oars: new URL('./takes/oars.mp3', import.meta.url).href, loom: new URL('./takes/loom.mp3', import.meta.url).href,
+};
