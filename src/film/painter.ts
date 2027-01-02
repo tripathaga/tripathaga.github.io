@@ -193,7 +193,7 @@ export class Painter {
     colours.forEach((c, i) => { all.set(c, i * 3); });
     this.p.sky.use(this.m.full).set('uStops', ...stops).setAll('uColour[0]', all).draw(this.m.full);
   }
-  plate(name: PlateName, at: At, o: { alpha?: number; add?: boolean; fog?: readonly [Rgb, number]; show?: readonly [number, number, number]; part?: readonly [number, number]; size?: number; slice?: readonly [number, number] } = {}): void {
+  plate(name: PlateName, at: At, o: { alpha?: number; add?: boolean; fog?: readonly [Rgb, number]; show?: readonly [number, number, number]; part?: readonly [number, number]; size?: number; slice?: readonly [number, number, number?] } = {}): void {
     const alpha = o.alpha ?? 1;
     if (alpha <= 0.003 || this.cast?.(name, at, o)) return;
     const t = this.plate_(name), { gl } = this, [fog, much] = o.fog ?? NOFOG;
@@ -201,7 +201,7 @@ export class Painter {
     const program = this.start(this.p.plate, this.m.box, at);
     // One figure of several on the same plate stands on its feet, in the middle of its own place.
     if (o.part) { const [i, n] = o.part, tall = o.size ?? 100; const broad = (tall * t.w) / n / t.h; program.set('uBox', -broad / 2, -tall * 0.975, broad, tall).set('uCut', i / n + 0.002, 0, 1 / n - 0.004, 1); }
-    else if (o.slice) { const [i, n] = o.slice; program.set('uBox', t.x + (i * t.w) / n, t.y, t.w / n + 0.6, t.h).set('uCut', i / n, 0, 1 / n + 0.6 / t.w, 1); }
+    else if (o.slice) { const [i, n, over = 0.6] = o.slice, more = i < n - 1 ? over : 0; program.set('uBox', t.x + (i * t.w) / n, t.y, t.w / n + more, t.h).set('uCut', i / n, 0, 1 / n + more / t.w, 1); }
     else program.set('uBox', t.x, t.y, t.w, t.h).set('uCut', 0, 0, 1, 1);
     program.set('uFog', ...fog, much).set('uAlpha', alpha, o.add ? 0 : 1).set('uShow', ...(o.show ?? [0.5, 0.5, 99])).draw(this.m.box);
   }

@@ -148,7 +148,7 @@ export function walk(p: Painter, m: Moving): void {
   row.draw();
   // Fireflies, and light between the trunks.
   for (let i = 0; i < 24; i++) { const u = time * 0.3 + i; p.glow(195 + Math.sin(u + i * 2.3) * p.wide, 420 + hash(i, 16) * 320 + Math.cos(u * 1.7) * 30, 4, '#ffe9a0', (0.3 + 0.7 * late) * Math.sin(time * 1.6 + i * 3) ** 2); }
-  edge(p, 'trunk', { side: -1, size: 1, time, aside: -look * 110 - 120 * ease(417, 423, s), lit: { x: 215, y: 430, colour: '#ff9c58' }, colour: '#1c0f18' });
+  edge(p, 'trunk', { side: -1, size: 1, time, aside: -look * 110 - 154 * ease(417, 423, s), lit: { x: 215, y: 430, colour: '#ff9c58' }, colour: '#1c0f18' });
 }
 
 const ALOFT = colours('#3f83bd', '#7fb8d8', '#cfe3e0', '#f6e6c2', '#f6e6c2');

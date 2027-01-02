@@ -41,7 +41,7 @@ export const SONGS: readonly Song[] = [
 ];
 
 /** At the height of a story nothing plays: only fire, water or wind. */
-export const HUSH: readonly (readonly [number, number])[] = [[271, 275], [589.6, 593.4], [843, 846.6], [1071, 1074.4], [1524.4, 1528], [1537, 1540], [1694.4, 1698], [1976.4, 1980.4], [2155.4, 2158.6], [2218, 2222], [2291.6, 2294.6]];
+export const HUSH: readonly (readonly [number, number])[] = [[271, 275], [589.6, 593.4], [837.4, 841.6], [894.4, 897.8], [1071, 1074.4], [1524.4, 1528], [1537, 1540], [1694.4, 1698], [1976.4, 1980.4], [2155.4, 2158.6], [2218, 2222], [2291.6, 2294.6]];
 /** How much of the music is left at a second: none in a hush. */
 export function music(s: number): number { const h = HUSH.find(([a, b]) => s > a - 0.8 && s < b + 1.2); return h ? Math.min(1, Math.max(0, (h[0] - s) / 0.8, (s - h[1]) / 1.2)) : 1; }
 

@@ -4,7 +4,7 @@ import { blend, rgb, type At, type Rgb } from './gl.ts';
 import type { Painter } from './painter.ts';
 import { TREES } from './plates2.ts';
 import { HOUSES } from './plates5.ts';
-import { actor, HEELS, inPicture, KNEEL, LAID, play, PRAY, STAND, towards, walks, type Lit, type Look, type Pose } from './act.ts';
+import { thing, actor, HEELS, inPicture, KNEEL, LAID, play, PRAY, STAND, towards, walks, type Lit, type Look, type Pose } from './act.ts';
 import { blades, logs, pot, slab, staff } from './fore.ts';
 import { bird } from './jahnu.ts';
 import { shadow } from './troupe.ts';
@@ -82,9 +82,13 @@ export function gift(p: Painter, m: Moving): void {
   const call = answer('harishchandra') * (1 - bare) + answer('vishvamitra') * 0.5; if (call > 0) for (let i = 0; i < 30; i++) { const u = (hash(i, 6) + time * (0.34 + hash(i, 7) * 0.2)) % 1; p.glow(mix(140, 262, u), 486 - Math.sin(u * 3.14) * (70 + hash(i, 9) * 60), 5 + hash(i, 10) * 5, '#ffe07a', call * Math.sin(u * 3.14)); }
   // A pillar of the hall, close to the eye.
   p.camera = { x: 0, y: 0, size: 1 };
-  const px = 195 + p.wide * 0.9 + 30 * close - look * 90; p.strip('pillar', [px, -20, ...rgb('#4a2030'), 1, px + 130, -20, ...rgb('#1a0a18'), 1, px, 900, ...rgb('#2a1020'), 1, px + 130, 900, ...rgb('#0e0610'), 1]); p.line([[px, -20], [px, 900]], 2.4, blendHex(gives), 0.8);
+  const px = 195 + p.wide * 0.83 + 50 * close - look * 90, stone = (c: string) => blend(rgb(c), rgb('#2a2440'), 0.4 * gives);
+  thing(p, { x: px, y: 0, sx: 1, sy: 1 }, sun, (b) => {
+    b.loft([[4, -30], [0, 300], [2, 640], [-2, 900]], [[130, -30], [126, 300], [128, 640], [130, 900]], stone('#54242e'));
+    for (let i = 0; i < 4; i++) b.line([[12 + i * 13, 96], [9 + i * 13, 300], [11 + i * 13, 700]], 1.6, stone('#8c4a44'), 0.6 - i * 0.1);
+    for (const y of [66, 716]) { b.loft([[-9, y], [-9, y + 18]], [[130, y], [130, y + 18]], stone('#6c3434')); for (let i = 0; i < 6; i++) b.line([[2 + i * 11, y + 9], [6 + i * 11, y + 9]], 4, stone('#e0a860'), 0.7); }
+  });
 }
-const blendHex = (gives: number): string => (gives > 0.5 ? '#a87a78' : '#ffc890');
 /** The king's crown by itself. */
 export function circlet(p: Painter, at: At, lit: Lit, alpha: number): void { p.oval(at.x, at.y, 12 * Math.abs(at.sx), 3 * at.sy, rgb('#6a3418'), alpha); for (let i = 0; i < 5; i++) { const x = (i - 2) * 5.4, h = 22 - Math.abs(i - 2) * 3.4; p.strip('circlet', [at.x + (x - 3) * at.sx, at.y, ...rgb('#b87830'), alpha, at.x + (x + 3) * at.sx, at.y, ...rgb('#b87830'), alpha, at.x + x * at.sx, at.y - h * at.sy, ...rgb(i > 2 && lit.x > at.x ? '#fff0b0' : '#f0c060'), alpha]); } p.line([[at.x - 13 * at.sx, at.y - 3 * at.sy], [at.x + 13 * at.sx, at.y - 3 * at.sy]], 5 * at.sy, '#e8b04c', alpha); }
 

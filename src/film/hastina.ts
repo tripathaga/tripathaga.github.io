@@ -35,7 +35,7 @@ export function hastina(p: Painter, m: Moving): void {
 /** The city in upright slices, each of which can move by itself. */
 function city(p: Painter, x: number, y: number, k: number, fog: Fog, alpha: number, moved?: (x: number, i: number) => readonly [number, number]): void {
   if (!moved) { p.plate('city', { x, y, sx: k, sy: k }, { fog, alpha }); return; }
-  for (let i = 0; i < CITY.slices; i++) { const [dx, dy] = moved(x + (((i + 0.5) / CITY.slices) - 0.5) * CITY.wide * k, i); if (dy < 420) p.plate('city', { x: x + dx, y: y + dy, sx: k, sy: k }, { slice: [i, CITY.slices], fog, alpha }); }
+  for (let i = 0; i < CITY.slices; i++) { const [dx, dy] = moved(x + (((i + 0.5) / CITY.slices) - 0.5) * CITY.wide * k, i); if (dy < 420) p.plate('city', { x: x + dx, y: y + dy, sx: k, sy: k }, { slice: [i, CITY.slices, 16], fog, alpha }); }
 }
 function bank(p: Painter, top: number, low: number, a: Rgb, b: Rgb, alpha: number): void {
   const w = p.wide + 30, out: number[] = [];
