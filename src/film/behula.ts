@@ -135,7 +135,7 @@ export function dancing(p: Painter, m: Moving): void {
 
 /** Home again, upstream past Tribeni, with fourteen ships. The old man at last throws his staff away. */
 export function homeward(p: Painter, m: Moving): void {
-  const { s, time, look, answer } = m, home = ease(1879, 1882.6, s), v: View = { x: 195 - look * 60, level: 390, high: 310, aside: Math.sin(s * 0.45) * 24 }, haze = rgb('#ffe8b8'), fog = (z: number): Fog => [haze, Math.min(0.66, z / 12)], bank = mix(0.2, 1.72, home), gone = ease(1889.4, 1892.4, s); p.near(195, mix(470, 510, home), mix(1.02, 1.12, home) - 0.08 * gone, 1);
+  const { s, time, look, answer } = m, home = ease(1879, 1882.6, s), v: View = { x: 195 - look * 60, level: 390, high: 310, aside: Math.sin(s * 0.45) * 24 }, haze = rgb('#ffe8b8'), fog = (z: number): Fog => [haze, Math.min(0.66, z / 12)], bank = mix(0.2, 1.72, home), gone = ease(1889.4, 1892.4, s); p.near(195, mix(470, 510, home), mix(1.02, 1.12, home) + 0.34 * (1 - ease(1869, 1882, s)) - 0.08 * gone, 1);
   p.sky(fade(DAWN, MORNING, ease(1869, 1880, s)), [0.18, 0.34, 0.47]); p.glow(v.x + 70, 300, 330, '#ffe0a0', 0.4, 1, undefined, 0); clouds(p, 90, time, look, ['#ffffff', '#ffe8c8'], 0.36); level(p, v, 'water', colours('#fff0c8', '#a0c0b0', '#2c6c74'), undefined, undefined, { near: 0.35 }); horizon(p, v, haze, rgb('#9cae88'), 10); waves(p, v, { gone: s * 0.26, time, n: 200, light: '#ffffff', dark: '#3c6c70', alpha: 0.5 }); road(p, v.x + 70, v.level + 4, 330, time, '#fff4c0', 0.7, 60);
   const row = new Row(p, v), glad = answer('ships');
   // Fourteen, one behind the other, far to near.

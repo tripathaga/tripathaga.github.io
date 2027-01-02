@@ -109,6 +109,8 @@ for (const address of ['/', '/bn/']) test(`fits the screen, with room for a thum
 });
 
 for (const address of ['/', '/bn/']) test(`no words lie over others, at the beginning and at the end: ${address}`, async ({ page }) => {
+  // It stops at every moment of the film, and a wide picture takes long where it is drawn in software.
+  test.setTimeout(240_000);
   await page.emulateMedia({ reducedMotion: 'reduce' });
   /** Pairs of texts that are seen and cover each other. */
   const over = () => page.evaluate(() => {
