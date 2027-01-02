@@ -127,7 +127,7 @@ export function quarrel(p: Painter, m: Moving): void {
 
 /** They must go down and be rivers: Sarasvati white, Ganga blue, Lakshmi gold. */
 export function threeFall(p: Painter, m: Moving): void {
-  const { s, time, look, answer } = m, down = ease(1218, 1228, s), land = ease(1224, 1229, s), on = ease(1229, 1240, s), v: View = { x: 195 - look * 60, level: mix(640, 300, land), high: 540, aside: mix(0, 300, on) + Math.sin(s * 0.4) * 20 }, haze = rgb('#fce4bc'), FLOATS: Pose = { hip: [0, -98], foot: [-16, -14], foot2: [-26, -20], knee: [10, -50], knee2: [6, -52], lean: -0.1, curl: -0.1, open: 1 }; p.lit = { x: 195, y: 200, colour: '#fff0c8', much: 1 };
+  const { s, time, look, answer } = m, down = ease(1218, 1228, s), land = ease(1224, 1229, s), on = ease(1229, 1240, s), v: View = { x: 195 - look * 60, level: mix(900, 300, land), high: 540, aside: mix(0, 300, on) + Math.sin(s * 0.4) * 20 }, haze = rgb('#fce4bc'), FLOATS: Pose = { hip: [0, -98], foot: [-16, -14], foot2: [-26, -20], knee: [10, -50], knee2: [6, -52], lean: -0.1, curl: -0.1, open: 1 }; p.lit = { x: 195, y: 200, colour: '#fff0c8', much: 1 };
   p.sky(fade(HEAVEN, CLEAR, land), [0.16, 0.3, 0.42]); starry(p, time, 300, 0.5 * (1 - land), look); for (let i = 0; i < 20; i++) p.glow(195 - p.wide - 90 + wrap(hash(i, 1) * 1400 + time * 9, p.wide * 2 + 180), wrap(hash(i, 2) * 1100 - (s - 1218) * 120, 1100) - 130, 190, '#ffffff', 0.34 * (1 - land), 0.34, undefined, 0);
   const RIVERS = [[-330, '#f4f4ff', '#b8b8dc', '#6c6c9c', 'sarasvati'], [0, '#dcfcff', '#64c4d4', '#14607c', 'gangaSmiles'], [300, '#fff4c8', '#ecc470', '#a06c34', 'lakshmi']] as const;
   if (land > 0) {

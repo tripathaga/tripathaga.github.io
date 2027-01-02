@@ -408,6 +408,20 @@ A critic looked at the whole film on the owner's word (2027-01-02), and the owne
 - A link to the site shows a picture and a description that is no longer out of date.
 - The film remembers, on the device alone, where the visitor stopped, and offers it at the title.
 
+**Step 2, figures that can bend.** People are now built from limbs (`src/film/act.ts`) and can bow, kneel, carry, fall and turn. They took the place of the older drawings that could only lean (`who()` and `sits()`): the work order asked not to build a second tool beside those, so they were replaced and not doubled. Harishchandra's story was made again from beginning to end as the bar for the others.
+
+**Step 3, memory.** Only the drawings near the visitor's place are painted, and the others are let go (`src/film/needs.ts`). 158 drawings that nobody is shown any more were deleted. All drawings together took 408 MB in our measurement before; afterwards it was at most 74 MB at a time, measured before the last stories were made again.
+
+**Steps 4 and 5, Bengal, Haridwar to Patna, the Padma.** Every old story was framed and acted anew: wide, close, and from an unusual side, with something near and dark at the lower edge. The clay Shiva under Kali is shaded the way the painters of Kalighat did it (see `docs/SOURCES.md`); the Mountain, the lion and the buffalo were drawn again. Kali's own form stayed. What people do in the pictures beyond their source is written on each card under what is ours, in both languages.
+
+**Step 6, the whole film once more.** It was watched in frames five seconds apart, and mended where it fell short: dark cracks in the falling city of Hastinapura, near trees and a pillar that were too thin to be read, Sarada Devi cut off by the edge, a ring that closed round Kali, and silences that no longer lay on their gestures.
+
+The share of the lower third with something in it, by our own measure, before this pass and after: opening 20% and 20%, from there to Bengal 8% and 11%, Bengal 4% and 13%. Pictures whose lower third is nearly empty: 67 of 214 before, 15 after.
+
+**Left as it was, on purpose:** the opening (but for her theme), every line, source, time and way between scenes, the boats with opium, the city of tents, the night of lamps, the fires of Manikarnika, the sea of light.
+
+**Not done:** the seconds inside the scenes still count from the beginning of the film, not from their own moment. Changing some thousands of numbers would bring the visitor nothing and could break much. Scroll paintings and temple terracottas of Bengal were not studied.
+
 ### F11 record
 
 Bengal's fourth stretch: Dakshineswar. It is 304 seconds long and stands before Durga Puja, in the order of the river; the film is now 2,247 seconds, a little over 37 minutes, with 99 moments. It starts today, goes back to three old times, and comes back to today. Times there: Rani Rashmoni (77 seconds), Ramakrishna (92 seconds), Sarada Devi and what came after him (90 seconds), and today. The scenes were chosen by us.
