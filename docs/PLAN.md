@@ -377,7 +377,7 @@ Bengal's fourth stretch: Dakshineswar. It is 304 seconds long and stands before 
 
 - The books, on page images; which pages, in `docs/SOURCES.md`. The crowd of 1 January 2027 from a news report of that day.
 - That the pictures move, that no words lie over others in both languages and three sizes, and that everything can be reached by keyboard: by browser tests.
-- That nothing pops in: by measuring the picture in small steps from second 1,686 to 2,018, and by frames at 390x844, 360x800 and 1100x405.
+- That nothing pops in: by measuring the picture in small steps from second 1,686 to 2,018, and by frames at 390x844, 360x800, 800x360, 1100x405 and 1440x900. Two scenes (the officer on the bank, Sarada's vision) moved too little at their start; the camera and the far bank move there now, and they were tested again.
 - Drawing calls: 35 to 381 in one picture on a phone at twelve chosen seconds, up to 680 on a laptop.
 
 **Not verified**
