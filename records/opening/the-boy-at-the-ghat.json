@@ -1,0 +1,180 @@
+{
+  "id": "the-boy-at-the-ghat",
+  "kind": "event",
+  "at": 1733,
+  "from": 1732,
+  "said": [
+    1733,
+    1737
+  ],
+  "name": {
+    "en": "The boy at the ghat",
+    "bn": "ঘাটের দস্যি ছেলে"
+  },
+  "line": {
+    "en": "They call him Nimai. At noon no one who bathes at the ghat is safe from him.",
+    "bn": "ডাকনাম নিমাই। দুপুরে ঘাটে তার হাত থেকে কারও রেহাই নেই।"
+  },
+  "lines": [
+    {
+      "said": [
+        1738,
+        1742
+      ],
+      "line": {
+        "en": "He dives and pulls people under by their feet. He runs off with their clothes.",
+        "bn": "ডুব দিয়ে লোকের পা ধরে টানে। কাপড় নিয়ে পালায়।"
+      }
+    },
+    {
+      "said": [
+        1743,
+        1747.2
+      ],
+      "line": {
+        "en": "He eats the sweets meant for Vishnu. “The one you brought them for has eaten!”",
+        "bn": "বিষ্ণুর নৈবেদ্য খেয়ে বলে, “যাঁর জন্য এনেছ, তিনিই তো খেলেন!”"
+      }
+    },
+    {
+      "said": [
+        1748,
+        1752.2
+      ],
+      "line": {
+        "en": "The girls complain to his mother. She laughs, and hugs them all.",
+        "bn": "মেয়েরা শচীর কাছে নালিশ করে। মা হেসে সবাইকে কোলে টেনে নেন।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "nimai",
+      "kind": "tradition",
+      "name": {
+        "en": "Nimai",
+        "bn": "নিমাই"
+      },
+      "says": {
+        "en": "His real name is Vishvambhar. At home he is Nimai.",
+        "bn": "ভাল নাম বিশ্বম্ভর। বাড়ির ডাক নিমাই।"
+      }
+    },
+    {
+      "id": "offerings",
+      "kind": "tradition",
+      "name": {
+        "en": "The sweets",
+        "bn": "নৈবেদ্য"
+      },
+      "says": {
+        "en": "Flowers, grass, sandal and food, set out for Vishnu. He sits on the god’s own seat and eats.",
+        "bn": "ফুল, দূর্বা, চন্দন, নৈবেদ্য সাজানো। সে বিষ্ণুর আসনে বসে খেয়ে নেয়।"
+      }
+    },
+    {
+      "id": "bathers",
+      "kind": "tradition",
+      "name": {
+        "en": "The bathers",
+        "bn": "যাঁরা নাইছেন"
+      },
+      "says": {
+        "en": "Freshly washed, they get sand thrown over them.",
+        "bn": "সবে নেয়ে উঠেছেন, অমনি গায়ে বালি।"
+      }
+    },
+    {
+      "id": "girls",
+      "kind": "tradition",
+      "name": {
+        "en": "The girls",
+        "bn": "মেয়েরা"
+      },
+      "says": {
+        "en": "He puts burrs in their hair. They say: “Is he a king’s son?”",
+        "bn": "চুলে ওকড়ার বিচি দিয়ে দেয়। তারা বলে, “নিমাই কি রাজার ছেলে?”"
+      }
+    },
+    {
+      "id": "shachi",
+      "kind": "tradition",
+      "name": {
+        "en": "Shachi, his mother",
+        "bn": "মা শচী"
+      },
+      "says": {
+        "en": "“When he comes home today, I shall tie him up,” she says. And laughs.",
+        "bn": "“আজ আসুক, বেঁধে রাখব,” বলেন শচী। আর হাসেন।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "The old life of Chaitanya gives the list of complaints. He splashes. He climbs on a man’s shoulders and jumps off. He steals one man’s book and another’s cloth, and swaps the clothes of men and women, so that nobody knows how to get home.",
+      "Just so Krishna once teased people by the Yamuna. Ganga had long wished for the Yamuna’s luck, the book says: when will it be my turn? Now it was."
+    ],
+    "bn": [
+      "চৈতন্যের পুরনো জীবনীতে নালিশের লম্বা ফর্দ আছে। জল ছেটায়। কাঁধে চড়ে ঝাঁপ দেয়। কারও গীতা চুরি, কারও ধুতি। মেয়েদের কাপড় আর ছেলেদের কাপড় অদলবদল করে দেয়, বাড়ি ফেরাই দায়।",
+      "কৃষ্ণ একদিন যমুনায় ঠিক এমনই দুষ্টুমি করতেন। বইয়ে আছে, গঙ্গা বরাবর ভাবতেন, যমুনার ভাগ্য আমার কবে হবে? এ বার হল।"
+    ]
+  },
+  "withoutHer": "He plays in her, as Krishna played in the Yamuna. She had wished for it.",
+  "place": {
+    "world": "earth",
+    "lat": 23.4,
+    "lon": 88.37
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1494",
+    "sure": "about"
+  },
+  "people": [
+    "chaitanya",
+    "shachi"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "verse": "কেহো বলে সন্ধ্যা করি জলেতে নামিয়া।\nডুব দিয়া লৈয়া যায় চরণে ধরিয়া॥",
+      "says": {
+        "en": "The complaints of the bathers, and of the girls to his mother. She laughs and takes them into her arms.",
+        "bn": "ঘাটের লোকের নালিশ, শচীর কাছে মেয়েদের নালিশ। শুনে মা হাসেন, সবাইকে কোলে নেন।"
+      },
+      "source": {
+        "id": "chaitanya-bhagavata-1931",
+        "ref": {
+          "en": "Vrindavan Das Thakur, Chaitanya Bhagavata, Adi 5, ed. Radhanath Kabasi, 1931, pages 33 and 34",
+          "bn": "বৃন্দাবনদাস ঠাকুর, চৈতন্য-ভাগবত, আদি ৫, রাধানাথ কাবাসী সম্পাদিত, ১৯৩১, পৃষ্ঠা ৩৩ ও ৩৪"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.357546/page/n54"
+      }
+    },
+    {
+      "kind": "tradition",
+      "verse": "কবে হইবেক মোর যমুনার ভাগ্য।\nনিরবধি গঙ্গা এই বলিতেন বাক্য॥",
+      "says": {
+        "en": "Ganga always said: when will the Yamuna’s luck be mine? He fulfils her wish by playing in her.",
+        "bn": "গঙ্গা সদাই বলতেন, কবে আমার যমুনার ভাগ্য হবে? জলে খেলে তিনি সে সাধ পূর্ণ করেন।"
+      },
+      "source": {
+        "id": "chaitanya-bhagavata-1931",
+        "ref": {
+          "en": "Vrindavan Das Thakur, Chaitanya Bhagavata, Adi 7, ed. Radhanath Kabasi, 1931, page 46",
+          "bn": "বৃন্দাবনদাস ঠাকুর, চৈতন্য-ভাগবত, আদি ৭, রাধানাথ কাবাসী সম্পাদিত, ১৯৩১, পৃষ্ঠা ৪৬"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.357546/page/n66"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Which ghat it was. She has moved her bed since then.",
+    "bn": "কোন ঘাট। তার পর গঙ্গা খাত বদলেছেন।"
+  },
+  "ours": {
+    "en": "The faces, the steps and his age, about eight.",
+    "bn": "মুখ, সিঁড়ি, আর বয়স, আট মতো।"
+  },
+  "media": []
+}

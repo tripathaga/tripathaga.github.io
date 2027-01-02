@@ -1,0 +1,176 @@
+{
+  "id": "he-leaves-at-night",
+  "kind": "event",
+  "at": 1830.4,
+  "from": 1823,
+  "said": [
+    1830.4,
+    1834.8
+  ],
+  "name": {
+    "en": "He leaves at night",
+    "bn": "রাতের অন্ধকারে"
+  },
+  "line": {
+    "en": "His mother sits at the door. He takes her hand: “I can never repay you.”",
+    "bn": "দোরগোড়ায় বসে আছেন মা। হাত ধরে বলেন, “তোমার ঋণ কোনও দিন শোধ হবে না।”"
+  },
+  "lines": [
+    {
+      "said": [
+        1825.6,
+        1829.4
+      ],
+      "line": {
+        "en": "Nimai is twenty-three. Tonight he leaves home, to live as a monk.",
+        "bn": "নিমাইয়ের বয়স তেইশ। আজ রাতে তিনি ঘর ছাড়বেন, সন্ন্যাসী হবেন।"
+      }
+    },
+    {
+      "said": [
+        1835.6,
+        1840
+      ],
+      "line": {
+        "en": "She cannot speak. He touches her feet, and crosses Ganga in the dark.",
+        "bn": "মা কথা বলতে পারেন না। পায়ের ধুলো নিয়ে অন্ধকারে গঙ্গা পার হন নিমাই।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "shachi",
+      "kind": "tradition",
+      "name": {
+        "en": "Shachi",
+        "bn": "মা শচী"
+      },
+      "says": {
+        "en": "She lost her husband, and her first son became a monk too. Now the second goes.",
+        "bn": "স্বামী নেই, বড় ছেলে আগেই সন্ন্যাসী। এ বার ছোটটিও যায়।"
+      }
+    },
+    {
+      "id": "nimai",
+      "kind": "tradition",
+      "name": {
+        "en": "Nimai",
+        "bn": "নিমাই"
+      },
+      "says": {
+        "en": "“All your burden is mine,” he tells her.",
+        "bn": "“তোমার সকল ভার আমার,” মাকে বলেন তিনি।"
+      }
+    },
+    {
+      "id": "river",
+      "kind": "tradition",
+      "name": {
+        "en": "Ganga before dawn",
+        "bn": "ভোরের আগের গঙ্গা"
+      },
+      "says": {
+        "en": "That evening he had come to look at her, bowed to her, and sat on her bank.",
+        "bn": "সে দিন সন্ধ্যায়ও এসে প্রণাম করে পাড়ে বসেছিলেন।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "He had told five people, and one of them was his mother. She was awake when he rose, some two hours before light, and sat at the door. “You raised me, you taught me. Not in ten million ages could I repay it.”",
+      "She could only weep. He took the dust of her feet, walked around her once, and went. His young wife Vishnupriya stayed behind as well. By morning the house was full of people who had come to greet him."
+    ],
+    "bn": [
+      "জানতেন শুধু পাঁচ জন, তাঁদের একজন মা। রাত থাকতে উঠে দেখেন, মা দোরে বসে। “তুমি মানুষ করলে, পড়ালে। কোটি কল্পেও তোমার ঋণ শোধ হবে না।”",
+      "মা শুধু কাঁদেন। পায়ের ধুলো মাথায় নিয়ে, মাকে প্রদক্ষিণ করে তিনি চলে গেলেন। ঘরে রইলেন তরুণী স্ত্রী বিষ্ণুপ্রিয়াও। সকালে লোকে এসে দেখল, তিনি নেই।"
+    ]
+  },
+  "withoutHer": "She lies between his old life and the new one. To leave, he crosses her.",
+  "place": {
+    "world": "earth",
+    "lat": 23.4,
+    "lon": 88.37
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1510",
+    "sure": "about"
+  },
+  "people": [
+    "chaitanya",
+    "shachi",
+    "vishnupriya"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "His mother at the door, his words, her silence, and how he took the dust of her feet and left.",
+        "bn": "দোরে বসা মা, তাঁর কথা, মায়ের নীরবতা, পায়ের ধুলো নিয়ে চলে যাওয়া।"
+      },
+      "source": {
+        "id": "chaitanya-bhagavata-1931",
+        "ref": {
+          "en": "Vrindavan Das Thakur, Chaitanya Bhagavata, Madhya 26, ed. Radhanath Kabasi, 1931, page 303",
+          "bn": "বৃন্দাবনদাস ঠাকুর, চৈতন্য-ভাগবত, মধ্য ২৬, রাধানাথ কাবাসী সম্পাদিত, ১৯৩১, পৃষ্ঠা ৩০৩"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.357546/page/n323"
+      }
+    },
+    {
+      "kind": "tradition",
+      "verse": "গঙ্গা নমস্করিয়া বসিলা গঙ্গা-তীরে।\nক্ষণেক থাকিয়া পুন আইলেন ঘরে॥",
+      "says": {
+        "en": "That evening he went to see Ganga, bowed to her and sat on her bank. Only five were to know.",
+        "bn": "সে দিন সন্ধ্যায় গঙ্গা দেখতে গেলেন, প্রণাম করে পাড়ে বসলেন। জানবেন শুধু পাঁচ জন।"
+      },
+      "source": {
+        "id": "chaitanya-bhagavata-1931",
+        "ref": {
+          "en": "Vrindavan Das Thakur, Chaitanya Bhagavata, Madhya 26, ed. Radhanath Kabasi, 1931, page 302",
+          "bn": "বৃন্দাবনদাস ঠাকুর, চৈতন্য-ভাগবত, মধ্য ২৬, রাধানাথ কাবাসী সম্পাদিত, ১৯৩১, পৃষ্ঠা ৩০২"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.357546/page/n322"
+      }
+    },
+    {
+      "kind": "tradition",
+      "verse": "চব্বিশ বৎসর শেষে যেই মাঘ মাস।\nতার শুক্লপক্ষে প্রভু করিলা সন্ন্যাস॥",
+      "says": {
+        "en": "He lived at home for twenty-four years. At the end of the twenty-fourth, in the bright half of the month of Magh, he became a monk.",
+        "bn": "চব্বিশ বছর ঘরে ছিলেন। চব্বিশ বছরের শেষে মাঘ মাসের শুক্লপক্ষে সন্ন্যাস নেন।"
+      },
+      "source": {
+        "id": "chaitanya-charitamrita-1941",
+        "ref": {
+          "en": "Krishnadas Kaviraj, Chaitanya Charitamrita, Madhya 1, ed. Subodhchandra Majumdar, Calcutta 1941, page 129",
+          "bn": "কৃষ্ণদাস কবিরাজ, চৈতন্যচরিতামৃত, মধ্য ১, সুবোধচন্দ্র মজুমদার সম্পাদিত, কলকাতা ১৯৪১, পৃষ্ঠা ১২৯"
+        },
+        "url": "https://archive.org/details/dli.bengal.10689.6695/page/n179"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "The book says only “at the end of the twenty-fourth year, in Magh”. That this was early in 1510 is our own sum from his birth in 1486.",
+    "bn": "বইয়ে শুধু আছে “চব্বিশ বৎসর শেষে যেই মাঘ মাস”। সেটা যে ১৫১০-এর গোড়ায়, তা ১৪৮৬-র জন্ম ধরে আমাদের হিসেব।"
+  },
+  "ours": {
+    "en": "The house, the lamp and the boat. The book says he crossed, not how.",
+    "bn": "বাড়ি, প্রদীপ, নৌকো। বইয়ে পার হওয়ার কথা আছে, কীসে তা নেই।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "in 1510",
+      "bn": "১৫১০ সালে"
+    },
+    "go": {
+      "en": "Only a few years later, on a winter night.",
+      "bn": "মাত্র ক’বছর পরে, এক শীতের রাতে।"
+    }
+  }
+}

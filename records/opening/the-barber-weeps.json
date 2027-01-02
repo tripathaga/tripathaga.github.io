@@ -1,0 +1,155 @@
+{
+  "id": "the-barber-weeps",
+  "kind": "event",
+  "at": 1842,
+  "from": 1841,
+  "said": [
+    1842,
+    1846.4
+  ],
+  "name": {
+    "en": "The barber weeps",
+    "bn": "নাপিত কাঁদে"
+  },
+  "line": {
+    "en": "Upstream, at Katwa, a barber is to cut off his long hair. He can only weep.",
+    "bn": "উজানে কাটোয়া। নাপিত তাঁর চুল কাটবে। কিন্তু সে শুধু কাঁদে।"
+  },
+  "lines": [
+    {
+      "said": [
+        1847.2,
+        1851.4
+      ],
+      "line": {
+        "en": "Not until evening is it done. He bathes in Ganga, and puts on a monk’s cloth.",
+        "bn": "দিন শেষে কাজ সারা হল। গঙ্গায় নেয়ে পরলেন গেরুয়া।"
+      }
+    },
+    {
+      "said": [
+        1852.2,
+        1857.4
+      ],
+      "line": {
+        "en": "His new name is Krishna Chaitanya: he who makes the world wake to Krishna.",
+        "bn": "নতুন নাম শ্রীকৃষ্ণচৈতন্য। জগৎকে যিনি কৃষ্ণনামে জাগালেন।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "barber",
+      "kind": "tradition",
+      "name": {
+        "en": "The barber",
+        "bn": "নাপিত"
+      },
+      "says": {
+        "en": "Each time he lifts the razor, his hand sinks again.",
+        "bn": "ক্ষুর তোলেন, আবার হাত নেমে যায়।"
+      }
+    },
+    {
+      "id": "chaitanya",
+      "kind": "tradition",
+      "name": {
+        "en": "Nimai, from now on Chaitanya",
+        "bn": "নিমাই, এ বার থেকে চৈতন্য"
+      },
+      "says": {
+        "en": "Around him everyone weeps. He sings and trembles.",
+        "bn": "চার দিকে সবাই কাঁদে। তিনি গান করেন, কাঁপেন।"
+      }
+    },
+    {
+      "id": "curls",
+      "name": {
+        "en": "His curls",
+        "bn": "চাঁচর চুল"
+      },
+      "says": {
+        "en": "We drew them floating on the river.",
+        "bn": "জলে ভেসে যাচ্ছে, আমাদের আঁকা।"
+      }
+    },
+    {
+      "id": "monk",
+      "kind": "tradition",
+      "name": {
+        "en": "Keshav Bharati",
+        "bn": "কেশব ভারতী"
+      },
+      "says": {
+        "en": "The monk who gives him the new name.",
+        "bn": "যে সন্ন্যাসী তাঁকে নতুন নাম দিলেন।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Who becomes a monk in this way dies to his old life. He gives up house, name and hair. Crowds had gathered at Katwa, and men and women wept aloud when they saw him, so young and so beautiful.",
+      "When it was done he bathed in Ganga and came out with an ochre cloth, a staff and a water pot. “You have made the world say Krishna, and woken it,” said his teacher. “So be called Krishna Chaitanya.” Chaitanya means awareness, being awake."
+    ],
+    "bn": [
+      "এমন সন্ন্যাস মানে আগের জীবনের শেষ। ঘর, নাম, চুল, সব যায়। কাটোয়ায় ভিড় জমে গেল। অমন রূপ, অত কম বয়স দেখে মেয়ে-পুরুষ সবাই কেঁদে আকুল।",
+      "কাজ শেষে গঙ্গায় নেয়ে নিলেন গেরুয়া, দণ্ড আর কমণ্ডলু। গুরু বললেন, “জগৎকে কৃষ্ণ বলিয়ে তুমি চৈতন্য জাগালে। তাই তোমার নাম শ্রীকৃষ্ণচৈতন্য।”"
+    ]
+  },
+  "withoutHer": "He goes into her as Nimai and comes out of her as a monk.",
+  "place": {
+    "world": "earth",
+    "lat": 23.65,
+    "lon": 88.13
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1510",
+    "sure": "about"
+  },
+  "people": [
+    "chaitanya",
+    "keshav-bharati"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "He crossed Ganga and came to Katwa the same day. The barber could not bring himself to cut and only wept. It was done at the end of the day, and he went to bathe in Ganga.",
+        "bn": "গঙ্গা পার হয়ে সে দিনই কাটোয়া। নাপিত ক্ষুর দিতে পারে না, কেবল কাঁদে। দিনের শেষে কাজ হল, তার পর গঙ্গাস্নান।"
+      },
+      "source": {
+        "id": "chaitanya-bhagavata-1931",
+        "ref": {
+          "en": "Vrindavan Das Thakur, Chaitanya Bhagavata, Madhya 26, ed. Radhanath Kabasi, 1931, pages 305 and 306",
+          "bn": "বৃন্দাবনদাস ঠাকুর, চৈতন্য-ভাগবত, মধ্য ২৬, রাধানাথ কাবাসী সম্পাদিত, ১৯৩১, পৃষ্ঠা ৩০৫ ও ৩০৬"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.357546/page/n326"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "The ochre robe, the staff, the water pot, and why he was given the name Sri Krishna Chaitanya.",
+        "bn": "গেরুয়া, দণ্ড, কমণ্ডলু, আর শ্রীকৃষ্ণচৈতন্য নামের কারণ।"
+      },
+      "source": {
+        "id": "chaitanya-bhagavata-1931",
+        "ref": {
+          "en": "Vrindavan Das Thakur, Chaitanya Bhagavata, Madhya 26, ed. Radhanath Kabasi, 1931, page 307",
+          "bn": "বৃন্দাবনদাস ঠাকুর, চৈতন্য-ভাগবত, মধ্য ২৬, রাধানাথ কাবাসী সম্পাদিত, ১৯৩১, পৃষ্ঠা ৩০৭"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.357546/page/n327"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "The barber’s name in the oldest book. Later tradition gives several.",
+    "bn": "সবচেয়ে পুরনো বইয়ে নাপিতের নাম নেই। পরে এক এক জায়গায় এক এক নাম।"
+  },
+  "ours": {
+    "en": "The tree, the crowd, the faces and the curls on the water.",
+    "bn": "গাছ, ভিড়, মুখ, জলে ভাসা চুল।"
+  },
+  "media": []
+}

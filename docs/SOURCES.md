@@ -1,6 +1,6 @@
 # Sources
 
-Last updated 2027-01-01. **Only what stands under [On the site](#on-the-site) is cleared.** The rest is the state of the planning stage.
+Last updated 2027-01-02. **Only what stands under [On the site](#on-the-site) is cleared.** The rest is the state of the planning stage.
 
 | Status | Meaning |
 |---|---|
@@ -110,6 +110,17 @@ A test reads this table. A record, picture or sound may use only an id that is m
 | `wikipedia-kalighat` | Wikipedia, [Kalighat Kali Temple](https://en.wikipedia.org/wiki/Kalighat_Temple), read on 2027-01-01 through a tool that summarises: finished in 1809 | Facts, in our words | Verified |
 | `hindublog-keoratala` | Hindu Blog, [Keoratala Mahashmashan Kali Puja](https://www.hindu-blog.com/2024/02/kolkata-keoratala-mahashmashan-kali-puja.html), read on 2027-01-01 through a tool that summarises: since 1870, two arms, no tongue seen, the Doms conduct it. The only source we have for this, and a weak one | Facts, in our words | Verified |
 | `wikipedia-keoratala` | Wikipedia, [Keoratola crematorium](https://en.wikipedia.org/wiki/Keoratola_crematorium), read on 2027-01-01 through a tool that summarises: 1862, Adi Ganga, who was burned there | Facts, in our words | Verified |
+| `chaitanya-bhagavata-1931` | Vrindavan Das Thakur, Sri Sri Chaitanya-Bhagavata, edited by Radhanath Kabasi, published by Bankabihari Mandal, Dhanyakuria, printed in Calcutta, Chaitanya era 445, which the Archive gives as 1931, [Internet Archive](https://archive.org/details/in.ernet.dli.2015.357546). Chapter numbers follow this edition; others differ. Read on 2027-01-01 and 2027-01-02: page images n33, n39 and n40 (Advaita’s call, the eclipse, the birth), n53, n54 and n66 (the boy at the ghat), n98 to n103 (the proud scholar), n133 (the earth of Kumarhatta), n233, n234, n238, n246 and n247 (Jagai and Madhai, and Madhai’s ghat), n322 to n327 (he leaves, Katwa) | The poem is of the 16th century. Our own words, a few lines of verse shown | Verified on the page image |
+| `chaitanya-charitamrita-1941` | Krishnadas Kaviraj, Chaitanya Charitamrita, edited by Subodhchandra Majumdar, P. C. Majumdar and Brothers, Calcutta 1941, [Internet Archive](https://archive.org/details/dli.bengal.10689.6695). Read on 2027-01-01 and 2027-01-02: page images n61 (Advaita gives water and tulsi), n140 (Shaka 1407), n156 (the verse on Ganga; the note that names Keshav of Kashmir), n179 (twenty-four years at home), n205 (he takes her for the Yamuna), n209 and n210 (his mother at Shantipur, and where she tells him to live). His eighteen years at Puri (n180): only in the scanned text | The poem is of the early 17th century. Our own words, a few lines of verse shown | Verified on the page image |
+| `nadia-gazetteer-1910` | J. H. E. Garrett, Bengal District Gazetteers: Nadia, Calcutta 1910, [Internet Archive](https://archive.org/details/dli.ministry.07416). Read on 2027-01-01 and 2027-01-02: page images n172 (page 165, Bamanpukur: part of old Nabadwip, the rest under the Bhagirathi) and n186 (page 179, Nabadwip) | Published 1910 by the government. Our words | Verified on the page image |
+| `nasa-lunar-eclipses` | NASA, Five Millennium Catalog of Lunar Eclipses, [1401 to 1500](https://eclipse.gsfc.nasa.gov/LEcat5/LE1401-1500.html), read on 2027-01-01: 18 February 1486, total for 58.2 minutes, in shadow for 209.0 minutes. That the shadow began towards nine in the evening at Nabadwip is our own sum | Public domain as a work of the US government. Facts | Verified |
+| `moes-eclipse-2026` | Ministry of Earth Sciences, Government of India, note on the lunar eclipse of 3 March 2026, read on 2027-01-01 through a tool that summarises; the address stands in the record: moonrise in Kolkata 17:39, end of the shadow 18:48 | Facts, in our words | Verified |
+| `wikipedia-nabadwip` | Wikipedia, [Nabadwip](https://en.wikipedia.org/wiki/Nabadwip), read on 2027-01-01 through a tool that summarises: the two rivers, 1,25,543 people in 2011, the river once west of the town | Facts, in our words | Verified |
+| `backpackers-mayapur` | Tale of 2 Backpackers, [the ferry to Mayapur](https://taleof2backpackers.com/?p=498), read on 2027-01-01 through a tool that summarises: the two colours of the water seen from the ferry. A travellers’ page, the only source we have for how it looks | Facts, in our words. Its photos are not used | Verified |
+| `mukherjee-birthplace` | K. N. Mukherjee, [on the birthplace of Chaitanya](https://gosai.com/cs/node/561), read on 2027-01-01 through a tool that summarises: the maps, 1887, 1894, Ramchandrapur. He himself is for Mayapur, and the record says so | Facts, in our words | Verified |
+| `gaudiya-doba` | The Gaudiya Treasures of Bengal, [Chaitanya Doba](https://thegaudiyatreasuresofbengal.com/2018/01/11/caitanya-doba-halisahar-birthplace-isvara-puri/), read on 2027-01-01 through a tool that summarises: how the pond came to be, as it is told | A story handed down, in our words | Verified |
+| `newsonair-dol-2026` | News On AIR, Dol in West Bengal, March 2026, read on 2027-01-01 through a tool that summarises; the address stands in the record | Facts, in our words | Verified |
+| `space-dol` | The Space Ink, [Dol at Nabadwip](https://thespace.ink/essays/dol-celebrations-in-nabadwip/), read on 2027-01-01 through a tool that summarises: processions with khol and cymbals, colours, about a fortnight | Facts, in our words | Verified |
 
 Letters: Anek and Tiro, SIL Open Font License 1.1. The licence texts came with the packages and stand in `public/licences.txt`.
 
@@ -155,7 +166,7 @@ For the last one, Vishnu Purana 4.21 is said to name Ganga in the same story. Th
 | Her main flow moved to the Padma in the 15th-16th century | Eaton puts it in the [sixteenth century](https://publishing.cdlib.org/ucpressebooks/public/book/the-rise-of-islam-and-the-bengal-frontier-1204-1760.html). A [modelling study](https://dspace.library.uu.nl/handle/1874/302495) says the shift took under three centuries and that its causes are unclear. So the slider shows a slow change, not a day | Read online |
 | Ramprasad Sen's dates differ | Banglapedia: [c. 1720 to 1781](https://en.banglapedia.org/index.php/Ramprasad_Sen), and says his death is told as a folk story. Others: Lead | Read online |
 | Krishna Raya temple, Kanchrapara | Rebuilt by Nimai Mullick in 1786, by [one devotional site](https://thegaudiyatreasuresofbengal.com/2018/01/12/krishna-raya-temple-residence-sivananda-sen-kumarhatta-halisahar/), which also says that the river probably took Shivananda Sena's house. No inscription read | Read online |
-| Ishvara Puri at Halisahar | Told in a commentary on [Chaitanya Bhagavata 1.9.170](https://www.wisdomlib.org/hinduism/book/chaitanya-bhagavata/d/doc1097033.html). The verse on Mahaprabhu taking the earth of the place is still to be found | Read online |
+| Ishvara Puri at Halisahar | Told in a commentary on [Chaitanya Bhagavata 1.9.170](https://www.wisdomlib.org/hinduism/book/chaitanya-bhagavata/d/doc1097033.html). The verse on Mahaprabhu taking the earth of the place was found and is on the site: `a-handful-of-earth` | Verified |
 | Chaitanya at Kumarahatta, then Kanchanapalli | Chaitanya Charitamrita, Madhya 16.205 names only [Kumarahatta](https://vedabase.io/en/library/cc/madhya/16/205/). Kanchanapalli is in the commentary | Read online |
 | Kanchrapara workshop, 1863 | The year agrees on a [railway enthusiasts' page](https://irfca.org/members/sites/mrinal/kanchrapara.html), which names a railway that came later as its founder. An official railway document is needed | Read online |
 | Plassey, 23 June 1757 | Lead | Lead |
@@ -357,11 +368,11 @@ Asked for by the owner on 2026-12-29: nearly all that is significant in scriptur
 | Event | Place | Reference | |
 |---|---|---|---|
 | The Buddha crosses to the far bank while others look for boats | Pataligama, now Patna | Digha Nikaya 16 ([essay](https://dharma-records.buddhasasana.net/culture/the-ganges-by-ven-s-dhammika)) | R |
-| Advaita worships with her water and tulasi and calls the Lord down | Shantipur | Chaitanya Charitamrita, Adi 3.107, 6.34 | R |
-| Chaitanya's birth during an eclipse, with the town bathing in her | Navadvipa | Adi 13.92-102 | R |
-| The champion scholar and the verse on Ganga | Navadvipa | Adi 16.28 on | R |
-| Sannyasa at Katwa | Katwa | Madhya 3; Chaitanya Bhagavata | L |
-| He takes her for the Yamuna | Near Shantipur | Madhya 3.26-36 | R |
+| Advaita worships with her water and tulasi and calls the Lord down | Shantipur | On the site: `advaita-calls` | Verified |
+| Chaitanya's birth during an eclipse, with the town bathing in her | Navadvipa | On the site: `born-in-an-eclipse` | Verified |
+| The champion scholar and the verse on Ganga | Navadvipa | On the site: `the-verse-about-ganga` | Verified |
+| Sannyasa at Katwa | Katwa | On the site: `the-barber-weeps` | Verified |
+| He takes her for the Yamuna | Near Shantipur | On the site: `he-takes-her-for-the-yamuna` | Verified |
 | Rupa meets him | Ramakeli, then Prayag | Madhya 1.166, 1.241, 19.60 | R |
 | He bathes at Manikarnika | Kashi | Madhya 17.82 | R |
 | Ishvara Puri, Shivananda Sena, Shrivasa | Halisahar, Kanchrapara | Above | R |

@@ -1,0 +1,157 @@
+{
+  "id": "a-handful-of-earth",
+  "kind": "event",
+  "at": 1900.4,
+  "from": 1893,
+  "said": [
+    1900.4,
+    1904.8
+  ],
+  "name": {
+    "en": "A handful of earth",
+    "bn": "এক মুঠো মাটি"
+  },
+  "line": {
+    "en": "His teacher was born here. He wept, and tied some of its earth into his cloth.",
+    "bn": "এখানে তাঁর গুরুর জন্ম। কেঁদে এখানকার মাটি বেঁধে নিলেন কাপড়ে।"
+  },
+  "lines": [
+    {
+      "said": [
+        1895.6,
+        1899.6
+      ],
+      "line": {
+        "en": "Halisahar today, close to Ganga. This pond began with a handful of earth.",
+        "bn": "আজকের হালিশহর, গঙ্গার কাছেই। এই পুকুরের শুরু এক মুঠো মাটি থেকে।"
+      }
+    },
+    {
+      "said": [
+        1905.6,
+        1909.8
+      ],
+      "line": {
+        "en": "All who came after him took a little too. So, they say, the pond was made.",
+        "bn": "পরে যে-ই আসে, একটু করে মাটি নেয়। এমনি করেই নাকি পুকুরটা হল।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "pond",
+      "kind": "tradition",
+      "name": {
+        "en": "Chaitanya Doba",
+        "bn": "চৈতন্য ডোবা"
+      },
+      "says": {
+        "en": "Doba means a small pond. Pilgrims still come to it.",
+        "bn": "ডোবা মানে ছোট পুকুর। আজও লোকে আসে।"
+      }
+    },
+    {
+      "id": "chaitanya",
+      "kind": "tradition",
+      "name": {
+        "en": "Chaitanya",
+        "bn": "চৈতন্য"
+      },
+      "says": {
+        "en": "“This earth is my life, my wealth, my breath,” he said.",
+        "bn": "“এ মৃত্তিকা আমার জীবন ধন প্রাণ,” বলেছিলেন তিনি।"
+      }
+    },
+    {
+      "id": "pilgrims",
+      "kind": "tradition",
+      "name": {
+        "en": "Those who come",
+        "bn": "যাঁরা আসেন"
+      },
+      "says": {
+        "en": "Each took a pinch of earth, tradition says.",
+        "bn": "জনশ্রুতি, প্রত্যেকে এক চিমটে করে মাটি নিয়েছেন।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Ishvara Puri, the holy man who gave Chaitanya his mantra, came from Kumarhatta, which is Halisahar today. When Chaitanya came to the place he wept. He dug up some earth himself and tied it into his cloth, as others keep gold.",
+      "You have been here before: Ramprasad sang to Kali at the same Halisahar, two hundred years after him."
+    ],
+    "bn": [
+      "ঈশ্বর পুরী চৈতন্যকে দীক্ষা দিয়েছিলেন। তাঁর জন্ম কুমারহট্টে, আজ যার নাম হালিশহর। সেখানে এসে চৈতন্য কাঁদলেন। নিজের হাতে মাটি তুলে বাঁধলেন বহির্বাসে, লোকে যেমন সোনা রাখে।",
+      "এখানে আপনি আগেও এসেছেন। দু’শো বছরেরও পরে এই হালিশহরেই রামপ্রসাদ কালীর গান গেয়েছেন।"
+    ]
+  },
+  "withoutHer": "Halisahar is a town on her bank. Who came to it came to bathe in her, and took home a little of what she had laid down.",
+  "place": {
+    "world": "earth",
+    "lat": 22.95,
+    "lon": 88.42
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "chaitanya",
+    "ishvara-puri"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "verse": "এ মৃত্তিকা আমার জীবন ধন প্রাণ॥",
+      "says": {
+        "en": "At Kumarhatta he wept, took earth from the place himself and tied it into his cloth: “This earth is my life, my wealth, my breath.”",
+        "bn": "কুমারহট্টে এসে তিনি কাঁদলেন, সেই জায়গার মাটি নিজে তুলে বহির্বাসে বাঁধলেন।"
+      },
+      "source": {
+        "id": "chaitanya-bhagavata-1931",
+        "ref": {
+          "en": "Vrindavan Das Thakur, Chaitanya Bhagavata, Adi 12, ed. Radhanath Kabasi, 1931, page 113",
+          "bn": "বৃন্দাবনদাস ঠাকুর, চৈতন্য-ভাগবত, আদি ১২, রাধানাথ কাবাসী সম্পাদিত, ১৯৩১, পৃষ্ঠা ১১৩"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.357546/page/n133"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "Pilgrims each took a little earth after him, until the pit became the pond Chaitanya Doba.",
+        "bn": "তার পর যে এসেছে একটু করে মাটি নিয়েছে, গর্ত হতে হতে হল চৈতন্য ডোবা।"
+      },
+      "source": {
+        "id": "gaudiya-doba",
+        "ref": {
+          "en": "The Gaudiya Treasures of Bengal, Chaitanya Doba, Halisahar",
+          "bn": "The Gaudiya Treasures of Bengal, হালিশহরের চৈতন্য ডোবা"
+        },
+        "url": "https://thegaudiyatreasuresofbengal.com/2018/01/11/caitanya-doba-halisahar-birthplace-isvara-puri/"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "When he came here. The book tells it in passing, without a date.",
+    "bn": "কবে এসেছিলেন। বইয়ে কথাটা আছে প্রসঙ্গক্রমে, তারিখ নেই।"
+  },
+  "ours": {
+    "en": "The pond, the small temple and the people are drawn freely, not from a photograph.",
+    "bn": "পুকুর, ছোট মন্দির, লোকজন মন থেকে আঁকা, ছবি দেখে নয়।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "today",
+      "bn": "আজ"
+    },
+    "go": {
+      "en": "And back to today. It is still Kali yuga.",
+      "bn": "আবার আজকের দিনে। এখনও কলি যুগ।"
+    }
+  }
+}

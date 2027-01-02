@@ -1,0 +1,119 @@
+{
+  "id": "madhais-ghat",
+  "kind": "event",
+  "at": 1812,
+  "from": 1811,
+  "said": [
+    1816.8,
+    1821
+  ],
+  "name": {
+    "en": "Madhai’s ghat",
+    "bn": "মাধাইয়ের ঘাট"
+  },
+  "line": {
+    "en": "So the robber takes up a spade. “Madhai’s Ghat”, the whole town calls it.",
+    "bn": "ডাকাত হাতে নিল কোদাল। লোকে নাম দিল “মাধাইয়ের ঘাট”।"
+  },
+  "lines": [
+    {
+      "said": [
+        1812,
+        1816.2
+      ],
+      "line": {
+        "en": "“How can I make it good?” asks Madhai. “Make a ghat, so that people can bathe.”",
+        "bn": "“পাপ যাবে কীসে?” মাধাইয়ের প্রশ্ন। “ঘাট বাঁধো, লোকে নাইবে।”"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "madhai",
+      "kind": "tradition",
+      "name": {
+        "en": "Madhai with the spade",
+        "bn": "কোদাল হাতে মাধাই"
+      },
+      "says": {
+        "en": "He works with his own hands and bows to everyone who comes to bathe.",
+        "bn": "নিজের হাতে খাটে, আর যে নাইতে আসে তাকেই প্রণাম করে।"
+      }
+    },
+    {
+      "id": "steps",
+      "kind": "tradition",
+      "name": {
+        "en": "The steps",
+        "bn": "ঘাট"
+      },
+      "says": {
+        "en": "When the book was written, traces of them could still be seen.",
+        "bn": "বই লেখার সময়েও সেই ঘাটের চিহ্ন ছিল।"
+      }
+    },
+    {
+      "id": "bathers",
+      "kind": "tradition",
+      "name": {
+        "en": "Those who bathe",
+        "bn": "যাঁরা নাইছেন"
+      },
+      "says": {
+        "en": "Whoever bathes here in comfort will bless him, says Nityananda.",
+        "bn": "এখানে যে সুখে নাইবে, সে-ই আশীর্বাদ করবে, বলেছিলেন নিত্যানন্দ।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Madhai wept every day. “I have hurt so many, and I do not even know who they were. How can I ask them to forgive me?”",
+      "“Look after the ghat of Ganga,” said Nityananda. “Everyone comes there. Who bathes in comfort will bless you.” So he cut steps, asked each one for pardon, and lived on by the river."
+    ],
+    "bn": [
+      "মাধাই রোজ কাঁদে। “কত মানুষকে কষ্ট দিয়েছি, তাদের চিনিও না। ক্ষমা চাইব কার কাছে?”",
+      "নিত্যানন্দ বললেন, “গঙ্গার ঘাট সাজিয়ে রাখো। সবাই সেখানে আসে। যে সুখে নাইবে, সে-ই আশীর্বাদ করবে।” মাধাই ঘাট বাঁধল, সবার কাছে ক্ষমা চাইল, গঙ্গার ধারেই থেকে গেল।"
+    ]
+  },
+  "withoutHer": "All the people he ever hurt come to her one day, so her ghat is where he can make it good.",
+  "place": {
+    "world": "earth",
+    "lat": 23.4,
+    "lon": 88.37
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1509",
+    "sure": "about"
+  },
+  "people": [
+    "madhai",
+    "nityananda"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "“Keep the ghat of Ganga ready always.” He worked with his own spade, and everybody called it Madhai’s Ghat.",
+        "bn": "“গঙ্গাঘাট তুমি সজ্জ করহ সদায়।” নিজের হাতে কোদাল ধরে খাটলেন, লোকে বলল মাধাইয়ের ঘাট।"
+      },
+      "source": {
+        "id": "chaitanya-bhagavata-1931",
+        "ref": {
+          "en": "Vrindavan Das Thakur, Chaitanya Bhagavata, Madhya 15, ed. Radhanath Kabasi, 1931, pages 226 and 227",
+          "bn": "বৃন্দাবনদাস ঠাকুর, চৈতন্য-ভাগবত, মধ্য ১৫, রাধানাথ কাবাসী সম্পাদিত, ১৯৩১, পৃষ্ঠা ২২৬ ও ২২৭"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.357546/page/n246"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Where it was. The river has moved, and no one can show the place for certain.",
+    "bn": "ঘাটটা ঠিক কোথায় ছিল। গঙ্গা সরে গেছেন, নিশ্চিত করে কেউ দেখাতে পারে না।"
+  },
+  "ours": {
+    "en": "The shape of the steps. The book says only that he made the ghat.",
+    "bn": "সিঁড়ির চেহারা। বইয়ে শুধু ঘাট বাঁধার কথা আছে।"
+  },
+  "media": []
+}

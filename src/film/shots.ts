@@ -49,7 +49,8 @@ export const NEEDS: readonly PlateName[] = ['foot', 'shell', 'crack', 'vimana', 
   'buddha', 'buddhaReach', 'monks', 'nun', 'cottage', 'stakes', 'tower', 'labour', 'ashoka', 'ashokaLifts', 'ashokaParts', 'bodhi', 'branch', 'vase', 'ship', 'rack', 'climber', 'store', 'patela', 'drum', 'keepers', 'cane', 'lifts', 'liftsRed', 'liftsGold', 'skyline', 'roofs',
   'rock', 'blocks', 'carving', 'bearers', 'palmTrees', 'nouka', 'bhagiLooks', 'bhagiPrays', 'padma', 'sluice', 'bangla',
   'kash', 'clay', 'puja', 'himavat', 'mena', 'gangaGirl', 'umaGirl', 'shiva', 'uma', 'menaAsks', 'children', 'lashed', 'suratha', 'samadhi', 'medhas', 'rides', 'buffalo', 'durga', 'eyes', 'earthen', 'surathaPrays', 'samadhiPrays', 'mansion', 'protima', 'strawed', 'clayed', 'potter', 'pandal', 'lampstand', 'boron', 'crane', 'frame',
-  'lamplit', 'kalika', 'golden', 'asuras', 'kaliWild', 'lies', 'kaliAlone', 'pot', 'scholar', 'scholarMakes', 'plasterer', 'kaliClay', 'liesClay', 'kali', 'clerk', 'page', 'bajra', 'singer', 'prasad', 'girl', 'prasadPrays', 'trolley', 'kalighat', 'hall', 'kaliQuiet'];
+  'lamplit', 'kalika', 'golden', 'asuras', 'kaliWild', 'lies', 'kaliAlone', 'pot', 'scholar', 'scholarMakes', 'plasterer', 'kaliClay', 'liesClay', 'kali', 'clerk', 'page', 'bajra', 'singer', 'prasad', 'girl', 'prasadPrays', 'trolley', 'kalighat', 'hall', 'kaliQuiet',
+  'launch', 'mandir', 'advaitaGives', 'advaita', 'singers', 'shachiGlad', 'boyUp', 'boyOpen', 'offerings', 'shachiLaughs', 'gaj', 'victorSits', 'teaches', 'pupils', 'nitai', 'madhai', 'madhaiPrays', 'jagai', 'gauraOpen', 'shachiHolds', 'shachiWeeps', 'gauraPrays', 'barber', 'monkPrays', 'monkStaff', 'bharati', 'monkUp', 'nitaiAsks', 'dola', 'digs'];
 
 /** Going to another time: from where, how far on, and whether it is back. The film itself already stands where it goes. */
 export interface Trip { from: number; t: number; back: boolean }
@@ -119,7 +120,12 @@ const WAY: readonly { to: number; over: number; draw: (p: Painter, m: Moving) =>
   { to: 1338.4, over: 1.3, draw: then('maker') }, { to: 1354, over: 1.3, draw: then('nine') }, { to: 1372, over: 1.3, draw: then('nights') }, { to: 1381.2, over: 1.3, draw: then('farewell') }, { to: 1391, over: 1.3, draw: then('into') }, { to: 1405, over: 1.3, draw: then('after') },
   { to: 1424, over: 1.3, draw: then('wanes') }, { to: 1443.6, over: 1.3, draw: then('bathes') }, { to: 1457, over: 1.3, draw: then('fury') }, { to: 1473, over: 1.3, draw: then('blood') }, { to: 1491, over: 1.3, draw: then('dances') }, { to: 1504, over: 1.3, draw: then('scholar') }, { to: 1521.4, over: 1.3, draw: then('wall') },
   { to: 1542, over: 1.3, draw: then('shapes') }, { to: 1557, over: 1.3, draw: then('ledger') }, { to: 1573.6, over: 1.3, draw: then('sings') }, { to: 1587.6, over: 1.3, draw: then('fence') }, { to: 1612, over: 1.3, draw: then('enters') }, { to: 1627, over: 1.3, draw: then('tall') }, { to: 1642.6, over: 1.3, draw: then('oldbed') },
-  { to: 1655.4, over: 1.3, draw: then('pyres') }, { to: Infinity, over: 0, draw: then('given') },
+  { to: 1655.4, over: 1.3, draw: then('pyres') }, { to: 1672, over: 1.3, draw: then('given') },
+  // Nabadwip: today, before his birth and as a boy, as a teacher, as a monk, and today again.
+  { to: 1691, over: 1.3, draw: then('waters') }, { to: 1709, over: 1.3, draw: then('shout') }, { to: 1732, over: 1.3, draw: then('eclipse') }, { to: 1754, over: 1.3, draw: then('mischief') },
+  { to: 1768, over: 1.3, draw: then('victory') }, { to: 1797, over: 1.3, draw: then('praise') }, { to: 1811, over: 1.3, draw: then('blow') }, { to: 1823, over: 1.3, draw: then('spade') },
+  { to: 1841, over: 1.3, draw: then('leaves') }, { to: 1859, over: 1.3, draw: then('shaven') }, { to: 1876, over: 1.3, draw: then('yamuna') }, { to: 1893, over: 1.3, draw: then('motherComes') },
+  { to: 1911, over: 1.3, draw: then('pond') }, { to: 1925, over: 1.3, draw: then('banks') }, { to: Infinity, over: 0, draw: then('dol') },
 ];
 
 /** One scene, with a camera of its own. What is seen from near is also touched there. */

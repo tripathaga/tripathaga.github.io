@@ -1,0 +1,148 @@
+{
+  "id": "the-proud-scholar",
+  "kind": "event",
+  "at": 1761.2,
+  "from": 1754,
+  "said": [
+    1761.2,
+    1766.4
+  ],
+  "name": {
+    "en": "The man nobody could beat",
+    "bn": "দিগ্বিজয়ী"
+  },
+  "line": {
+    "en": "“I have beaten every town. Argue with me, or put in writing that I have won!”",
+    "bn": "“সব জায়গায় জিতে এসেছি। হয় তর্ক করো, নয় জয়পত্র লিখে দাও!”"
+  },
+  "lines": [
+    {
+      "said": [
+        1756.6,
+        1760.4
+      ],
+      "line": {
+        "en": "Nimai is a young teacher now. Into town rides a scholar, with elephants.",
+        "bn": "নিমাই এখন তরুণ পণ্ডিত। হাতি-ঘোড়া নিয়ে শহরে এলেন এক দিগ্বিজয়ী।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "victor",
+      "kind": "tradition",
+      "name": {
+        "en": "The conqueror of all sides",
+        "bn": "দিগ্বিজয়ী"
+      },
+      "says": {
+        "en": "Later books give him a name, Keshav of Kashmir. The oldest does not.",
+        "bn": "পরের বইয়ে নাম আছে, কেশব কাশ্মীরী। সবচেয়ে পুরনোটায় নেই।"
+      }
+    },
+    {
+      "id": "elephants",
+      "kind": "tradition",
+      "name": {
+        "en": "Elephants",
+        "bn": "হাতি"
+      },
+      "says": {
+        "en": "He travels with elephants, horses, litters and many people.",
+        "bn": "সঙ্গে হাতি, ঘোড়া, দোলা আর অনেক লোক।"
+      }
+    },
+    {
+      "id": "town",
+      "kind": "tradition",
+      "name": {
+        "en": "The teachers of Nabadwip",
+        "bn": "নবদ্বীপের পণ্ডিতেরা"
+      },
+      "says": {
+        "en": "They are afraid: if he wins here, their town’s good name is gone.",
+        "bn": "সবাই ভয়ে কাঁটা। এখানে জিতলে শহরের মান যাবে।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "In those days scholars went from town to town to dispute, as wrestlers do to wrestle. Who lost had to write it down. This man had won everywhere, for Sarasvati herself, the goddess of learning, had blessed him.",
+      "Only Nabadwip was left. Its teachers were frightened. Nimai, who was young and only taught grammar to boys, said: whoever is proud is made small by God."
+    ],
+    "bn": [
+      "তখন পণ্ডিতেরা শহরে শহরে ঘুরে তর্ক করতেন, পালোয়ানেরা যেমন কুস্তি লড়ে। হারলে লিখে দিতে হত। ইনি সব জায়গায় জিতেছেন, কারণ স্বয়ং সরস্বতী তাঁকে বর দিয়েছেন।",
+      "বাকি ছিল শুধু নবদ্বীপ। পণ্ডিতেরা ভয় পেলেন। নিমাইয়ের বয়স কম, ছেলেদের ব্যাকরণ পড়ান। তিনি বললেন, যার অহঙ্কার হয়, ঈশ্বরই তার অহঙ্কার ভাঙেন।"
+    ]
+  },
+  "withoutHer": "He comes to her town of scholars, and it is on her bank that he will meet his master.",
+  "place": {
+    "world": "earth",
+    "lat": 23.4,
+    "lon": 88.37
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1505",
+    "sure": "about"
+  },
+  "people": [
+    "chaitanya",
+    "digvijayi"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "He came with elephants, horses and litters and demanded a dispute or a letter of victory. The town was afraid.",
+        "bn": "হাতি, ঘোড়া, দোলা নিয়ে এসে তিনি তর্ক বা জয়পত্র চাইলেন। শহর ভয় পেল।"
+      },
+      "source": {
+        "id": "chaitanya-bhagavata-1931",
+        "ref": {
+          "en": "Vrindavan Das Thakur, Chaitanya Bhagavata, Adi 11, ed. Radhanath Kabasi, 1931, pages 78 and 79",
+          "bn": "বৃন্দাবনদাস ঠাকুর, চৈতন্য-ভাগবত, আদি ১১, রাধানাথ কাবাসী সম্পাদিত, ১৯৩১, পৃষ্ঠা ৭৮ ও ৭৯"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.357546/page/n98"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "A note to the Charitamrita names him Keshav of Kashmir.",
+        "bn": "চরিতামৃতের টীকায় তাঁর নাম কেশব কাশ্মীরী।"
+      },
+      "source": {
+        "id": "chaitanya-charitamrita-1941",
+        "ref": {
+          "en": "Krishnadas Kaviraj, Chaitanya Charitamrita, Adi 16, ed. Subodhchandra Majumdar, Calcutta 1941, page 114",
+          "bn": "কৃষ্ণদাস কবিরাজ, চৈতন্যচরিতামৃত, আদি ১৬, সুবোধচন্দ্র মজুমদার সম্পাদিত, কলকাতা ১৯৪১, পৃষ্ঠা ১১৪"
+        },
+        "url": "https://archive.org/details/dli.bengal.10689.6695/page/n156"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "His name, and the year.",
+    "bn": "তাঁর নাম, আর সালটা।"
+  },
+  "ours": {
+    "en": "His train, his clothes and the street.",
+    "bn": "তাঁর দলবল, পোশাক আর রাস্তা।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "about 520 years ago",
+      "bn": "প্রায় ৫২০ বছর আগে"
+    },
+    "go": {
+      "en": "On by some twenty years. The boy from the ghat now has pupils of his own.",
+      "bn": "বিশ বছর পরে। ঘাটের সেই ছেলের এখন নিজেরই ছাত্র আছে।"
+    }
+  }
+}

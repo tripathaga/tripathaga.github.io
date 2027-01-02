@@ -1,0 +1,209 @@
+{
+  "id": "the-verse-about-ganga",
+  "kind": "event",
+  "at": 1779,
+  "from": 1768,
+  "said": [
+    1779,
+    1784.2
+  ],
+  "name": {
+    "en": "The verse about Ganga",
+    "bn": "গঙ্গার শ্লোক"
+  },
+  "line": {
+    "en": "One says: born of Vishnu’s foot, she shines on Shiva’s head. You have seen both.",
+    "bn": "একটায় আছে: বিষ্ণুর পায়ে তাঁর জন্ম, শিবের মাথায় তাঁর শোভা। আপনি দু’টোই দেখেছেন।"
+  },
+  "lines": [
+    {
+      "said": [
+        1769,
+        1773
+      ],
+      "line": {
+        "en": "A full Moon night on her bank. “Praise Ganga for us,” Nimai asks him.",
+        "bn": "পূর্ণিমার রাত, গঙ্গার পাড়। নিমাই বললেন, “গঙ্গার কথা কিছু বলুন।”"
+      }
+    },
+    {
+      "said": [
+        1774,
+        1778
+      ],
+      "line": {
+        "en": "And verses pour out of him, a hundred of them, like thunder.",
+        "bn": "অমনি মেঘের মতো গর্জে একশো শ্লোক বলে গেলেন।"
+      }
+    },
+    {
+      "said": [
+        1785.2,
+        1789.4
+      ],
+      "line": {
+        "en": "Nimai knows it by heart at once, and shows its faults. The great man falls silent.",
+        "bn": "নিমাই শুনেই মুখস্থ বললেন, দোষও দেখালেন। দিগ্বিজয়ী চুপ।"
+      }
+    },
+    {
+      "said": [
+        1790.2,
+        1795.6
+      ],
+      "line": {
+        "en": "Nimai lets nobody laugh. “You are tired. Rest. We shall talk tomorrow.”",
+        "bn": "নিমাই কাউকে হাসতে দিলেন না। “আপনি ক্লান্ত। আজ বিশ্রাম নিন। কাল কথা হবে।”"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "nimai",
+      "kind": "tradition",
+      "name": {
+        "en": "Nimai",
+        "bn": "নিমাই"
+      },
+      "says": {
+        "en": "He teaches boys grammar. He sits among them on her bank.",
+        "bn": "ছেলেদের ব্যাকরণ পড়ান। তাদের নিয়েই গঙ্গার পাড়ে বসে আছেন।"
+      }
+    },
+    {
+      "id": "victor",
+      "kind": "tradition",
+      "name": {
+        "en": "The scholar",
+        "bn": "দিগ্বিজয়ী"
+      },
+      "says": {
+        "en": "That night Sarasvati tells him in a dream who it was that beat him.",
+        "bn": "সে রাতে সরস্বতী স্বপ্নে বলে দেন, কার কাছে তিনি হেরেছেন।"
+      }
+    },
+    {
+      "id": "verse",
+      "kind": "tradition",
+      "name": {
+        "en": "The verse",
+        "bn": "শ্লোকটা"
+      },
+      "says": {
+        "en": "It tells how this film began: Vishnu’s foot, and Shiva’s hair.",
+        "bn": "এই ছবির শুরুটাই তাতে আছে: বিষ্ণুর পা, শিবের জটা।"
+      }
+    },
+    {
+      "id": "pupils",
+      "kind": "tradition",
+      "name": {
+        "en": "The pupils",
+        "bn": "ছাত্রেরা"
+      },
+      "says": {
+        "en": "They want to laugh. He stops them.",
+        "bn": "হাসি পেয়েছিল তাদের। তিনি থামিয়ে দিলেন।"
+      }
+    },
+    {
+      "id": "moon",
+      "kind": "tradition",
+      "name": {
+        "en": "The full Moon",
+        "bn": "পূর্ণিমার চাঁদ"
+      },
+      "says": {
+        "en": "The book says the night was clear and the Moon was full.",
+        "bn": "বইয়ে আছে, নির্মল রাত, পূর্ণ চাঁদ।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "He had come to crush the town. Nimai bowed to him and asked only for a few words on Ganga, who flowed by in the moonlight. The scholar spoke for hours without once stopping to think.",
+      "Then Nimai took one verse out of the hundred and showed what was wrong with it, at its beginning, its middle and its end. In the night the goddess came to the beaten man. At dawn he lay at Nimai’s feet, and Nimai lifted him up.",
+      "“To conquer the world is not what learning is for,” Nimai told him. “Let go of pride, and be kind to all that lives.” The scholar gave away his elephants and went on alone."
+    ],
+    "bn": [
+      "এসেছিলেন শহরকে হারাতে। নিমাই প্রণাম করে শুধু চাইলেন গঙ্গার দু’-চার কথা। জ্যোৎস্নায় তখন গঙ্গা বইছেন। দিগ্বিজয়ী একটানা বলে গেলেন, এক বারও না থেমে।",
+      "তার পর নিমাই একশোর মধ্যে একটা শ্লোক তুলে দেখালেন, গোড়ায়, মাঝে আর শেষে কোথায় দোষ। রাতে দেবী এলেন হেরে যাওয়া মানুষটির স্বপ্নে। ভোরে তিনি এসে নিমাইয়ের পায়ে পড়লেন। নিমাই তাঁকে তুলে ধরলেন।",
+      "নিমাই বললেন, “দিগ্বিজয় করা বিদ্যার কাজ নয়। দম্ভ ছাড়ো, সব প্রাণীকে দয়া করো।” দিগ্বিজয়ী হাতি-ঘোড়া সব বিলিয়ে একা চলে গেলেন।"
+    ]
+  },
+  "withoutHer": "She is what the verse is about, and she flows past while he speaks.",
+  "place": {
+    "world": "earth",
+    "lat": 23.4,
+    "lon": 88.37
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1505",
+    "sure": "about"
+  },
+  "people": [
+    "chaitanya",
+    "digvijayi",
+    "ganga",
+    "sarasvati"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "verse": "মহত্ত্বং গঙ্গায়াঃ সততমিদমাভাতি নিতরাং\nযদেষা শ্রীবিষ্ণোশ্চরণকমলোৎপত্তিসুভগা।\nদ্বিতীয়শ্রীলক্ষ্মীরিব সুরনরৈরর্চ্চ্যচরণা\nভবানীভর্ত্তুর্যা শিরসি বিভবত্যদ্ভুতগুণা॥",
+      "says": {
+        "en": "The verse: this greatness of Ganga shines for ever, that she was born of Vishnu’s lotus foot, that gods and men honour her feet like a second Lakshmi, and that she lives on the head of Bhavani’s lord.",
+        "bn": "শ্লোকটির মানে: গঙ্গার এই মহিমা চিরকাল উজ্জ্বল যে বিষ্ণুর চরণকমল থেকে তাঁর জন্ম, দেবতা আর মানুষ দ্বিতীয় লক্ষ্মীর মতো তাঁর চরণ পুজো করেন, আর ভবানীপতির মাথায় তাঁর বাস।"
+      },
+      "source": {
+        "id": "chaitanya-charitamrita-1941",
+        "ref": {
+          "en": "Krishnadas Kaviraj, Chaitanya Charitamrita, Adi 16, ed. Subodhchandra Majumdar, Calcutta 1941, page 114",
+          "bn": "কৃষ্ণদাস কবিরাজ, চৈতন্যচরিতামৃত, আদি ১৬, সুবোধচন্দ্র মজুমদার সম্পাদিত, কলকাতা ১৯৪১, পৃষ্ঠা ১১৪"
+        },
+        "url": "https://archive.org/details/dli.bengal.10689.6695/page/n156"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "The Moon night on the bank, the praise of Ganga, the faults, and how Nimai kept his pupils from laughing and sent the man to rest.",
+        "bn": "গঙ্গার পাড়ে চাঁদনি রাত, গঙ্গার স্তব, দোষ ধরা। নিমাই ছাত্রদের হাসতে দিলেন না, তাঁকে বিশ্রাম নিতে বললেন।"
+      },
+      "source": {
+        "id": "chaitanya-bhagavata-1931",
+        "ref": {
+          "en": "Vrindavan Das Thakur, Chaitanya Bhagavata, Adi 11, ed. Radhanath Kabasi, 1931, pages 79 to 81",
+          "bn": "বৃন্দাবনদাস ঠাকুর, চৈতন্য-ভাগবত, আদি ১১, রাধানাথ কাবাসী সম্পাদিত, ১৯৩১, পৃষ্ঠা ৭৯ থেকে ৮১"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.357546/page/n101"
+      }
+    },
+    {
+      "kind": "tradition",
+      "verse": "দিগ্বিজয় করিব বিদ্যার কার্য্য নহে।\nঈশ্বর ভজিলে সেই বিদ্যা সত্য কহে॥",
+      "says": {
+        "en": "Conquest is not the work of learning. Give up pride and be kind to all beings. He gave away his elephants, horses, litters and wealth.",
+        "bn": "দিগ্বিজয় করা বিদ্যার কাজ নয়। দম্ভ ছেড়ে সর্বভূতে দয়া করো। তিনি হাতি, ঘোড়া, দোলা, ধন সব দিয়ে দিলেন।"
+      },
+      "source": {
+        "id": "chaitanya-bhagavata-1931",
+        "ref": {
+          "en": "Vrindavan Das Thakur, Chaitanya Bhagavata, Adi 11, ed. Radhanath Kabasi, 1931, page 83",
+          "bn": "বৃন্দাবনদাস ঠাকুর, চৈতন্য-ভাগবত, আদি ১১, রাধানাথ কাবাসী সম্পাদিত, ১৯৩১, পৃষ্ঠা ৮৩"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.357546/page/n103"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "The oldest book does not give the verse itself; it stands in the later one. They also differ in how long he spoke.",
+    "bn": "সবচেয়ে পুরনো বইয়ে শ্লোকটা নেই, আছে পরেরটায়। কতক্ষণ বলেছিলেন, তা নিয়েও দুই বইয়ে মিল নেই।"
+  },
+  "ours": {
+    "en": "The light of the verse over the river: the foot, the crescent Moon and the stream are our drawing.",
+    "bn": "গঙ্গার উপর শ্লোকের আলো: পা, চাঁদের কলা আর ধারা, আমাদের আঁকা।"
+  },
+  "media": []
+}

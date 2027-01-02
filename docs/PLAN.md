@@ -1,6 +1,6 @@
 # Plan
 
-Last updated 2027-01-01. **Status: on 2026-12-29 the owner chose a film that the visitor moves, and on 2027-01-01 had its opening, F1, built, put live and approved it: "its good now bro", "this vibe only". The film is now the whole site. F2, from the chariot to Haridwar, was published and approved the same day: "Man I love thissss". F3, down the plain to Sita's crossing, with its corrections and the choice of yugas, was approved the same day: "Yes, this is the way", and with it the go for the rest of the journey, in more than one thread. F4, Prayag, and the new background sound of the whole film were approved the same day. F5, Kashi, was approved the same day: "The Kashi looks good now". F6, Patna, is published the same day, and the owner gave the word to go on with the short stretch after it. F7, that stretch, from Jahnu's rock to where she parts, was approved the same day: "Looks cool bro", with the word to start Bengal in a new thread. F8, Durga Puja, the first stretch of Bengal, was approved the same day: "Yes, looks cool". F9, Kali Puja, made on the owner's word ("Kalipuja bro now"), was approved the same day: "I like it". Next, in the order the owner agreed to, are Chaitanya at Nabadwip, then Dakshineswar with Rani Rashmoni and Ramakrishna, each on their word.** Where [The film](#the-film) and an older part of this page differ, the film holds.
+Last updated 2027-01-02. **Status: on 2026-12-29 the owner chose a film that the visitor moves, and on 2027-01-01 had its opening, F1, built, put live and approved it: "its good now bro", "this vibe only". The film is now the whole site. F2, from the chariot to Haridwar, was published and approved the same day: "Man I love thissss". F3, down the plain to Sita's crossing, with its corrections and the choice of yugas, was approved the same day: "Yes, this is the way", and with it the go for the rest of the journey, in more than one thread. F4, Prayag, and the new background sound of the whole film were approved the same day. F5, Kashi, was approved the same day: "The Kashi looks good now". F6, Patna, is published the same day, and the owner gave the word to go on with the short stretch after it. F7, that stretch, from Jahnu's rock to where she parts, was approved the same day: "Looks cool bro", with the word to start Bengal in a new thread. F8, Durga Puja, the first stretch of Bengal, was approved the same day: "Yes, looks cool". F9, Kali Puja, made on the owner's word ("Kalipuja bro now"), was approved the same day: "I like it". F10, Chaitanya at Nabadwip, is published on 2027-01-02 and waits for the owner's word. After it, in the order the owner agreed to, comes Dakshineswar with Rani Rashmoni and Ramakrishna, on their word.** Where [The film](#the-film) and an older part of this page differ, the film holds.
 
 | Milestone | What you can open on your phone | Status |
 |---|---|---|
@@ -15,7 +15,8 @@ Last updated 2027-01-01. **Status: on 2026-12-29 the owner chose a film that the
 | F7. The film: where she parts | Jahnu's rock at Sultanganj, the people who carry her water to Deoghar, the sage Padma whom she followed by mistake, how her great stream went to the east, Farakka, and the first evening of Bengal | Published and **approved 2027-01-01** ([record](#f7-record)) |
 | F8. The film: Durga Puja | Autumn and the clay, the two sisters Ganga and Uma, King Suratha and the merchant, 1803 as a missionary saw it, and today: the eyes, the nine plants, the nights, and the farewell in the river | Published and **approved 2027-01-01** ([record](#f8-record)) |
 | F9. The film: Kali Puja | The Moon that thins away and the fourteen lamps, how Kali stepped out of Parvati beside Ganga, her first image in Bengal, Ramprasad of Halisahar, and today: Boro Ma of Naihati, Kalighat on Ganga's old bed, the burning ground, and the farewell | Published and **approved 2027-01-01** ([record](#f9-record)) |
-| F10 and on. The rest of the film | From Kali Puja to the sea, in the same style, one stretch per thread. Bengal gets several ([what the owner wants there](#bengal-in-the-film)) | Go for the whole way given 2027-01-01. Each stretch starts on the owner's word |
+| F10. The film: Chaitanya at Nabadwip | The green Jalangi beside brown Ganga, Advaita who calls from the water, the birth in an eclipse, the boy at the ghat, the proud scholar and his verse on Ganga, Jagai and Madhai, how he leaves, and today: the pond of Halisahar, the two birthplaces, his birthday | Published 2027-01-02, **waiting for the owner's word** ([record](#f10-record)) |
+| F11 and on. The rest of the film | From Nabadwip to the sea, in the same style, one stretch per thread. Bengal gets several ([what the owner wants there](#bengal-in-the-film)) | Go for the whole way given 2027-01-01. Each stretch starts on the owner's word |
 | M2. The whole journey | From Vamana's toe to Gangasagar and below | Not started |
 | M3. The time slider | Three stretches of time, the changing land, Kali's sky | Not started |
 | M4. The scriptures along her | Ramayana, Mahabharata, Bhagavatam, the Puranas' tirthas, and the saints | Not started |
@@ -325,6 +326,36 @@ Approved by the owner the same day: "I like it".
 
 **Left out for now**, and to be told: Sati and the places where her body fell, Kalighat among them; the goats given at Kalighat; Kali and the robbers of Bengal; Bamakhepa at Tarapith, which is not on Ganga; Jagaddhatri Puja at Chandannagar.
 
+### F10 record
+
+Bengal's third stretch: Chaitanya at Nabadwip. It is 271 seconds long; the film is now 1,943 seconds, a little over 32 minutes, with 86 moments. It starts today, goes back to three old times, and comes back to today. Times there: Kali yuga about 540 years ago (Advaita, the birth, the boy; 63 seconds), about 520 years ago (the scholar, and the two brothers; 69 seconds), in 1510 (he leaves; 70 seconds), and today. The scenes were chosen by us.
+
+**What the checking changed**
+
+- The scholar's verse tells how this film began: her birth at the great foot, and Shiva's head. So the film shows its own beginning again there, small, over the river.
+- The oldest book does not name the scholar. The name Keshav of Kashmir is from a later note, and the record says so.
+- The eclipse of 18 February 1486 is in NASA's tables. Our own sum puts the start of the shadow towards nine in the evening at Nabadwip; the poems speak of evening. The record does not hide it.
+- Where he was born is in dispute between Mayapur and Nabadwip. Ganga moved, and took the place with her. The film shows both and chooses neither. The one long text we read about the old maps favours Mayapur, and the record says that too.
+
+**Verified, and how**
+
+- The two old lives of Chaitanya (Vrindavan Das and Krishnadas Kaviraj) and the gazetteer of 1910: on page images. The web pages: through a tool that summarises, as `docs/SOURCES.md` says for each.
+- That the pictures move, that no words lie over others in both languages and three sizes, and that everything can be reached by keyboard: by browser tests.
+- That no scene stands still like a slide: a browser test found six that moved too little, and they now glide, come closer and have light passing over them. At every second measured from 1,692 to 1,894, more than a tenth of the picture changes within a second.
+- That nothing pops in: by measuring the picture in small steps from second 1,671 to 1,943, and by frames at 390x844, 360x800, 800x360, 1100x405 and 1440x900.
+- Loudness, by recording seconds 1,668 to 1,943 without a loudspeaker: the highest peak is 0.45 of 1.
+- Drawing calls: 55 to 421 in one picture on a phone at fifteen chosen seconds.
+
+**Not verified**
+
+- How smooth it is on the Galaxy F16, and how it sounds. The heaviest picture is the river seen from above.
+- The new Bengali has been read by no one but its writer.
+- The colours of the two waters: from a page by travellers, not from a photograph we studied.
+- How the pond at Halisahar and the temples look: our drawings are not the real places.
+- That he lived eighteen years at Puri: read only in the scanned text of the book.
+
+**Left out for now**, and to be told: the Rash festival of Nabadwip; the Kazi and the night of the torches; his wives Lakshmi and Vishnupriya; Haridas; the feast at Panihati; Nabadwip as capital of the Sena kings and as a school of logic; Shantipur; Puri; Chaitanya at Prayag and Kashi.
+
 ### Bengal in the film
 
 On 2027-01-01 the owner wrote: "also Durga Puja, Kali Puja, Sri Ram Krishna, Bengal stories, man. If you know what I mean." Read as: Bengal as it is lived and loved beside her, not only what old texts say. These are examples of the core, not the list. Our proposal to them was several stretches, so that nothing is rushed:
@@ -332,7 +363,8 @@ On 2027-01-01 the owner wrote: "also Durga Puja, Kali Puja, Sri Ram Krishna, Ben
 - **Durga Puja:** made, see [F8](#f8-record). Clay from her bank becomes the face of the goddess, and on Dashami the image goes back into her.
 - **Kali Puja:** made, see [F9](#f9-record). Kali, her first image, Ramprasad, and the night of the new Moon today.
 - **Sri Ramakrishna** at Dakshineswar, with Rani Rashmoni and Sarada Devi.
-- **Bengal's own stories:** Chaitanya at Nabadwip and Halisahar, the boatmen's songs, Behula's raft.
+- **Chaitanya at Nabadwip, Katwa and Halisahar:** made, see [F10](#f10-record).
+- **Bengal's own stories:** the boatmen's songs, Behula's raft.
 
 An order proposed to the owner on 2027-01-01. They said yes to Chaitanya at Nabadwip next and Ramakrishna at Dakshineswar after him, and asked for Rani Rashmoni there; the rest is not yet answered: Kali Puja with Ramprasad; Nabadwip, Katwa and Halisahar with Chaitanya; Dakshineswar and Belur with Rashmoni, Ramakrishna and Sarada; the river's own people (Behula, boatmen, hilsa, lost land); the hard history of the Hooghly (Plassey, the European towns, widow burning, the ships of workers); Ganga Sagar.
 
@@ -348,7 +380,7 @@ An order proposed to the owner on 2027-01-01. They said yes to Chaitanya at Naba
 
 What was read, and what must still be checked before any of it is made, is in [SOURCES.md](SOURCES.md#five-stories-of-bengal-sorted-by-their-tie-to-her).
 
-Except for Durga Puja and Kali Puja, none of these has been checked against a source yet. Where a story does not belong to Ganga herself but to another water, as may be so with Behula, the film has to say so.
+Except for Durga Puja, Kali Puja and Chaitanya, none of these has been checked against a source yet. Where a story does not belong to Ganga herself but to another water, as may be so with Behula, the film has to say so.
 
 ### Corrections after F3
 

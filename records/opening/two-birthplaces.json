@@ -1,0 +1,146 @@
+{
+  "id": "two-birthplaces",
+  "kind": "event",
+  "at": 1912,
+  "from": 1911,
+  "said": [
+    1912,
+    1916.2
+  ],
+  "name": {
+    "en": "One child, two banks",
+    "bn": "এক ছেলে, দুই পাড়"
+  },
+  "line": {
+    "en": "Where exactly was he born? Since then Ganga has moved, and the town with her.",
+    "bn": "ঠিক কোথায় জন্মেছিলেন তিনি? তার পর গঙ্গা সরেছেন, শহরও সরেছে।"
+  },
+  "lines": [
+    {
+      "said": [
+        1917,
+        1922.8
+      ],
+      "line": {
+        "en": "So two places say: here! Mayapur on the east bank, and Nabadwip on the west.",
+        "bn": "তাই দু’জায়গাই বলে, এখানে! পূব পাড়ে মায়াপুর, পশ্চিমে নবদ্বীপ।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "mayapur",
+      "kind": "history",
+      "name": {
+        "en": "Mayapur",
+        "bn": "মায়াপুর"
+      },
+      "says": {
+        "en": "Kedarnath Datta named this place from 1887 on; a temple stood here by 1894.",
+        "bn": "১৮৮৭ থেকে কেদারনাথ দত্ত এই জায়গার কথা বলেন; ১৮৯৪-এ এখানে মন্দির হয়।"
+      }
+    },
+    {
+      "id": "nabadwip",
+      "kind": "history",
+      "name": {
+        "en": "Nabadwip",
+        "bn": "নবদ্বীপ"
+      },
+      "says": {
+        "en": "Here others showed a place now called Prachin Mayapur, old Mayapur.",
+        "bn": "এখানে অন্যেরা দেখালেন আর এক জায়গা, নাম প্রাচীন মায়াপুর।"
+      }
+    },
+    {
+      "id": "oldbed",
+      "kind": "history",
+      "name": {
+        "en": "The old bed",
+        "bn": "পুরনো খাত"
+      },
+      "says": {
+        "en": "Once the main stream ran west of the town, now it runs east of it.",
+        "bn": "এক কালে মূল স্রোত ছিল শহরের পশ্চিমে, এখন পূবে।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "In the soft earth of Bengal a river does not stay where she is. Old maps from 1660 and from the 1770s draw Nadia on different banks. Streets, ghats and houses went into the water, and new land rose.",
+      "So nobody can walk to the house. Both sides have reasons, both have temples, and people with full hearts go to both. We do not choose."
+    ],
+    "bn": [
+      "বাংলার নরম মাটিতে নদী এক জায়গায় থাকে না। ১৬৬০-এর মানচিত্রে নদিয়া এক পাড়ে, ১৭৭০-এর দশকের মানচিত্রে অন্য পাড়ে। পথ, ঘাট, বাড়ি জলে গেছে, নতুন চর উঠেছে।",
+      "তাই সেই বাড়িতে হেঁটে যাওয়ার উপায় নেই। দু’পক্ষেরই যুক্তি আছে, দু’জায়গাতেই মন্দির, দু’জায়গাতেই মানুষ যায় ভক্তি নিয়ে। আমরা কোনও দিক বাছছি না।"
+    ]
+  },
+  "withoutHer": "It is she who took the place away.",
+  "place": {
+    "world": "earth",
+    "lat": 23.4,
+    "lon": 88.37
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "chaitanya"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "The Bhagirathi has shifted; a map of 1660 shows Nadia east of Ganga, Rennell’s maps show it west of her. Mayapur was named from 1887, its temple dates from 1894; others point to Ramchandrapur near Nabadwip.",
+        "bn": "ভাগীরথী সরেছে; ১৬৬০-এর মানচিত্রে নদিয়া গঙ্গার পূবে, রেনেলের মানচিত্রে পশ্চিমে। মায়াপুরের কথা ওঠে ১৮৮৭ থেকে, মন্দির ১৮৯৪-এ; অন্যেরা দেখান নবদ্বীপের কাছে রামচন্দ্রপুর।"
+      },
+      "source": {
+        "id": "mukherjee-birthplace",
+        "ref": {
+          "en": "K. N. Mukherjee on the birthplace of Chaitanya, on gosai.com",
+          "bn": "চৈতন্যের জন্মস্থান নিয়ে কে এন মুখার্জির লেখা, gosai.com"
+        },
+        "url": "https://gosai.com/cs/node/561"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "In 1910 the gazetteer wrote that part of the old Nabadwip lies in a village on the east bank, and the rest under the Bhagirathi.",
+        "bn": "১৯১০-এর গেজেটিয়ার লিখেছে, পুরনো নবদ্বীপের খানিকটা পূব পাড়ের এক গ্রামে, বাকিটা ভাগীরথীর তলায়।"
+      },
+      "source": {
+        "id": "nadia-gazetteer-1910",
+        "ref": {
+          "en": "J. H. E. Garrett, Bengal District Gazetteers: Nadia, 1910, page 165",
+          "bn": "J. H. E. Garrett, Bengal District Gazetteers: Nadia, ১৯১০, ১৬৫ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/dli.ministry.07416/page/n172"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The river once flowed west of the town.",
+        "bn": "এক কালে নদী বইত শহরের পশ্চিমে।"
+      },
+      "source": {
+        "id": "wikipedia-nabadwip",
+        "ref": {
+          "en": "Wikipedia, Nabadwip",
+          "bn": "উইকিপিডিয়া, Nabadwip"
+        },
+        "url": "https://en.wikipedia.org/wiki/Nabadwip"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Where he was born. Our fullest source on the maps itself favours Mayapur.",
+    "bn": "কোথায় তিনি জন্মেছিলেন। মানচিত্র নিয়ে আমাদের সবচেয়ে বড় লেখাটা নিজেই মায়াপুরের পক্ষে।"
+  },
+  "ours": {
+    "en": "The moving river is a drawing of how such a river moves, not a map of its true beds.",
+    "bn": "নদী কেমন করে সরে, তার ছবি এঁকেছি। আসল খাতের মানচিত্র নয়।"
+  },
+  "media": []
+}

@@ -1,0 +1,170 @@
+{
+  "id": "gaur-purnima",
+  "kind": "event",
+  "at": 1926,
+  "from": 1925,
+  "said": [
+    1926,
+    1930.2
+  ],
+  "name": {
+    "en": "The golden full Moon",
+    "bn": "গৌর পূর্ণিমা"
+  },
+  "line": {
+    "en": "On his birthday the town sings in the streets, and colours fly. It is also Dol, the feast of spring.",
+    "bn": "তাঁর জন্মতিথিতে পথে পথে কীর্তন, বাতাসে আবির। সে দিন দোলও।"
+  },
+  "lines": [
+    {
+      "said": [
+        1931,
+        1935.6
+      ],
+      "line": {
+        "en": "In 2026 the Moon rose in shadow on this day, as in the night when he was born.",
+        "bn": "২০২৬-এ সে দিন চাঁদ উঠেছিল গ্রহণ নিয়ে, ঠিক তাঁর জন্মের রাতের মতো।"
+      }
+    },
+    {
+      "said": [
+        1936.6,
+        1941.8
+      ],
+      "line": {
+        "en": "Here the journey rests for now. Bengal has more to tell.",
+        "bn": "আপাতত যাত্রা এখানেই থামল। বাংলার গল্প এখনও বাকি।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "singers",
+      "kind": "history",
+      "name": {
+        "en": "The singers",
+        "bn": "কীর্তনীয়ারা"
+      },
+      "says": {
+        "en": "They go through the town with drum and cymbals and sing God’s names.",
+        "bn": "খোল-করতাল নিয়ে নাম গাইতে গাইতে শহর ঘোরেন।"
+      }
+    },
+    {
+      "id": "drum",
+      "kind": "history",
+      "name": {
+        "en": "The khol",
+        "bn": "খোল"
+      },
+      "says": {
+        "en": "A drum of clay with two heads.",
+        "bn": "মাটির খোলে চামড়া দেওয়া ঢোল, দু’দিকেই বাজে।"
+      }
+    },
+    {
+      "id": "colours",
+      "kind": "history",
+      "name": {
+        "en": "The colours",
+        "bn": "আবির"
+      },
+      "says": {
+        "en": "Powder, thrown at Dol all over Bengal.",
+        "bn": "দোলে গোটা বাংলা মাতে এই আবিরে।"
+      }
+    },
+    {
+      "id": "moon",
+      "kind": "history",
+      "name": {
+        "en": "The Moon of 3 March 2026",
+        "bn": "২০২৬-এর ৩ মার্চের চাঁদ"
+      },
+      "says": {
+        "en": "Seen from Kolkata it rose at 5.39 in the evening, still in the shadow, and was free of it at 6.48.",
+        "bn": "কলকাতায় উঠেছিল বিকেল ৫টা ৩৯-এ, তখনও ছায়ায়। ছায়া ছাড়ল ৬টা ৪৮-এ।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Gaur means the golden one; it is one of his names, for he was fair. His birthday is the full Moon of Phalgun. Nabadwip keeps the feast for about two weeks, and on the great day it goes singing through the streets.",
+      "What he left above all is this: people who sing together in the street, and anyone may join.",
+      "The film goes on here, when the next part is ready."
+    ],
+    "bn": [
+      "গৌর তাঁরই এক নাম, গায়ের রং ছিল সোনার মতো। জন্মতিথি ফাল্গুনী পূর্ণিমা। নবদ্বীপে উৎসব চলে দিন পনেরো। আসল দিনে গোটা শহর নাম গাইতে গাইতে পথে নামে।",
+      "সবচেয়ে বড় কথা, রেখে গেছেন এইটুকু: পথে নেমে সবাই মিলে গান, যে কেউ এসে গলা মেলাতে পারে।",
+      "পরের অংশ তৈরি হলে ছবি এখান থেকেই এগোবে।"
+    ]
+  },
+  "withoutHer": "It is the feast of a child whose birth was greeted by a town that stood in her.",
+  "place": {
+    "world": "earth",
+    "lat": 23.4,
+    "lon": 88.37
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "chaitanya"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "On 3 March 2026 Nabadwip kept Dol and his birthday with singing of the names and processions.",
+        "bn": "২০২৬-এর ৩ মার্চ নবদ্বীপে নামসংকীর্তন আর শোভাযাত্রায় দোল আর তাঁর জন্মতিথি।"
+      },
+      "source": {
+        "id": "newsonair-dol-2026",
+        "ref": {
+          "en": "News On AIR, Dol Jatra in West Bengal, March 2026",
+          "bn": "আকাশবাণী সংবাদ, পশ্চিমবঙ্গে দোলযাত্রা, মার্চ ২০২৬"
+        },
+        "url": "https://www.newsonair.gov.in/dol-jatra-brings-colors-music-and-faith-to-streets-of-west-bengal/"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "Processions with khol and cymbals, colours, and a feast of about a fortnight.",
+        "bn": "খোল-করতাল নিয়ে শোভাযাত্রা, আবির, দিন পনেরোর উৎসব।"
+      },
+      "source": {
+        "id": "space-dol",
+        "ref": {
+          "en": "The Space Ink, Dol celebrations in Nabadwip",
+          "bn": "The Space Ink, নবদ্বীপের দোল"
+        },
+        "url": "https://thespace.ink/essays/dol-celebrations-in-nabadwip/"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "3 March 2026: moonrise in Kolkata 17:39, end of the shadow 18:48.",
+        "bn": "৩ মার্চ ২০২৬: কলকাতায় চাঁদ ওঠা ১৭:৩৯, ছায়ার শেষ ১৮:৪৮।"
+      },
+      "source": {
+        "id": "moes-eclipse-2026",
+        "ref": {
+          "en": "Ministry of Earth Sciences, Government of India, press note on the lunar eclipse of 3 March 2026",
+          "bn": "ভারত সরকারের ভূবিজ্ঞান মন্ত্রক, ৩ মার্চ ২০২৬-এর চন্দ্রগ্রহণ নিয়ে বিজ্ঞপ্তি"
+        },
+        "url": "https://www.moes.gov.in/static/uploads/2026/03/fa0def672d10fc49b80245f0eb379040.pdf"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How many people come. We found no count we trust.",
+    "bn": "কত মানুষ আসেন। ভরসা করার মতো হিসেব পাইনি।"
+  },
+  "ours": {
+    "en": "The street by the river, the faces, and a few seconds for what the Moon took more than an hour to do.",
+    "bn": "নদীর ধারের রাস্তা, মুখ, আর চাঁদের এক ঘণ্টার কাজ কয়েক সেকেন্ডে।"
+  },
+  "media": []
+}

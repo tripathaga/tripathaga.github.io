@@ -1,0 +1,168 @@
+{
+  "id": "two-waters",
+  "kind": "event",
+  "at": 1673.4,
+  "from": 1672,
+  "said": [
+    1673.4,
+    1677.6
+  ],
+  "name": {
+    "en": "Where the Jalangi comes in",
+    "bn": "জলঙ্গি যেখানে মেশে"
+  },
+  "line": {
+    "en": "Nabadwip today. The green Jalangi flows into brown Ganga.",
+    "bn": "আজকের নবদ্বীপ। সবুজ জলঙ্গি এসে মিশছে ঘোলা গঙ্গায়।"
+  },
+  "lines": [
+    {
+      "said": [
+        1678.6,
+        1682.8
+      ],
+      "line": {
+        "en": "Five hundred years ago this was a town of teachers and their pupils.",
+        "bn": "পাঁচশো বছর আগে এ ছিল পণ্ডিত আর পড়ুয়াদের শহর।"
+      }
+    },
+    {
+      "said": [
+        1683.8,
+        1688.4
+      ],
+      "line": {
+        "en": "Here Chaitanya was born. Those who love him say: Krishna himself, come again.",
+        "bn": "এখানেই চৈতন্যের জন্ম। ভক্তেরা বলেন, স্বয়ং কৃষ্ণই আবার এসেছিলেন।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "jalangi",
+      "kind": "history",
+      "name": {
+        "en": "The Jalangi",
+        "bn": "জলঙ্গি"
+      },
+      "says": {
+        "en": "A branch of the Padma. Travellers see her green beside the brown of Ganga.",
+        "bn": "পদ্মার শাখা। গঙ্গার ঘোলা জলের পাশে তার জল সবুজ দেখায়।"
+      }
+    },
+    {
+      "id": "ferry",
+      "kind": "history",
+      "name": {
+        "en": "The ferry",
+        "bn": "খেয়া"
+      },
+      "says": {
+        "en": "It crosses between Nabadwip and Mayapur in about ten minutes.",
+        "bn": "নবদ্বীপ থেকে মায়াপুর, মিনিট দশেকের পথ।"
+      }
+    },
+    {
+      "id": "town",
+      "kind": "history",
+      "name": {
+        "en": "Nabadwip",
+        "bn": "নবদ্বীপ"
+      },
+      "says": {
+        "en": "A town of some 1.25 lakh people in 2011, on the west bank.",
+        "bn": "২০১১-য় লোক ছিল সওয়া লাখের মতো। শহরটা পশ্চিম পাড়ে।"
+      }
+    },
+    {
+      "id": "bathers",
+      "name": {
+        "en": "At the ghat",
+        "bn": "ঘাটে"
+      },
+      "says": {
+        "en": "We drew them, as on any morning.",
+        "bn": "রোজ সকালে যেমন দেখা যায়, তেমনই এঁকেছি আমরা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Nabadwip lies on the west bank of Ganga, here called the Bhagirathi. Just opposite, the Jalangi comes in. For a while the two waters go on side by side, one green, one brown.",
+      "In the 1400s boys came here from far away to learn Sanskrit, logic and law. Into this town of books Chaitanya was born. He taught that it is enough to love God and sing his name, and that this is open to everyone."
+    ],
+    "bn": [
+      "নবদ্বীপ গঙ্গার পশ্চিম পাড়ে। এখানে তাঁর নাম ভাগীরথী। ঠিক উল্টো দিকে এসে মেশে জলঙ্গি। খানিক দূর দুই জল পাশাপাশি চলে, একটা সবুজ, একটা ঘোলা।",
+      "পনেরো শতকে দূর দূর থেকে ছেলেরা এখানে আসত সংস্কৃত, ন্যায় আর স্মৃতি পড়তে। পুঁথির সেই শহরেই চৈতন্যের জন্ম। তিনি শেখালেন, ভগবানকে ভালবেসে তাঁর নাম গাইলেই হল। আর তাতে সবার অধিকার।"
+    ]
+  },
+  "withoutHer": "The town stands where two rivers meet in her, and he grew up on her ghats.",
+  "place": {
+    "world": "earth",
+    "lat": 23.4,
+    "lon": 88.37
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "chaitanya",
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "Nabadwip lies on the west bank of the Bhagirathi, opposite the meeting with the Jalangi.",
+        "bn": "ভাগীরথীর পশ্চিম পাড়ে, জলঙ্গির মোহনার উল্টো দিকে নবদ্বীপ।"
+      },
+      "source": {
+        "id": "nadia-gazetteer-1910",
+        "ref": {
+          "en": "J. H. E. Garrett, Bengal District Gazetteers: Nadia, 1910, page 179",
+          "bn": "J. H. E. Garrett, Bengal District Gazetteers: Nadia, ১৯১০, ১৭৯ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/dli.ministry.07416/page/n186"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "A centre of Sanskrit learning; 1,25,543 people in 2011.",
+        "bn": "সংস্কৃত চর্চার কেন্দ্র; ২০১১-য় ১,২৫,৫৪৩ জন মানুষ।"
+      },
+      "source": {
+        "id": "wikipedia-nabadwip",
+        "ref": {
+          "en": "Wikipedia, Nabadwip",
+          "bn": "উইকিপিডিয়া, Nabadwip"
+        },
+        "url": "https://en.wikipedia.org/wiki/Nabadwip"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The ferry takes about ten minutes. At the meeting the Jalangi looks green and Ganga brown.",
+        "bn": "খেয়ায় মিনিট দশেক লাগে। মোহনায় জলঙ্গিকে সবুজ আর গঙ্গাকে ঘোলা দেখায়।"
+      },
+      "source": {
+        "id": "backpackers-mayapur",
+        "ref": {
+          "en": "Tale of 2 Backpackers, on the ferry between Nabadwip and Mayapur",
+          "bn": "Tale of 2 Backpackers, নবদ্বীপ-মায়াপুর ফেরির কথা"
+        },
+        "url": "https://taleof2backpackers.com/?p=498"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How far the two waters stay apart; it changes with the season.",
+    "bn": "দুই জল কত দূর আলাদা থাকে। ঋতু বদলালে সেটাও বদলায়।"
+  },
+  "ours": {
+    "en": "The view, the houses, the boats and how sharp the line between the waters is.",
+    "bn": "দৃশ্য, বাড়িঘর, নৌকো, আর দুই জলের মাঝে অত স্পষ্ট দাগ।"
+  },
+  "media": []
+}

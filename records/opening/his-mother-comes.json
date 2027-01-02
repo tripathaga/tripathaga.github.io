@@ -1,0 +1,146 @@
+{
+  "id": "his-mother-comes",
+  "kind": "event",
+  "at": 1877,
+  "from": 1876,
+  "said": [
+    1882,
+    1885.8
+  ],
+  "name": {
+    "en": "His mother comes",
+    "bn": "মা এলেন"
+  },
+  "line": {
+    "en": "“I shall stay wherever you tell me to,” he says to her.",
+    "bn": "ছেলে বলেন, “তুমি যেখানে বলবে, সেখানেই থাকব।”"
+  },
+  "lines": [
+    {
+      "said": [
+        1877,
+        1881.2
+      ],
+      "line": {
+        "en": "To Advaita’s house his mother comes. She sees his shaven head, and weeps.",
+        "bn": "অদ্বৈতের বাড়িতে এলেন মা। ছেলের মাথায় চুল নেই দেখে কাঁদলেন।"
+      }
+    },
+    {
+      "said": [
+        1886.4,
+        1891.2
+      ],
+      "line": {
+        "en": "“Then Puri, by the sea. And sometimes you will come, to bathe in Ganga.”",
+        "bn": "“তবে নীলাচলে থাকো। গঙ্গাস্নানে কখনও তো আসবেই।”"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "shachi",
+      "kind": "tradition",
+      "name": {
+        "en": "Shachi",
+        "bn": "মা শচী"
+      },
+      "says": {
+        "en": "She strokes his face, kisses him, and cannot see him for tears.",
+        "bn": "মুখ মুছিয়ে দেন, চুমু খান, চোখের জলে দেখতে পান না।"
+      }
+    },
+    {
+      "id": "chaitanya",
+      "kind": "tradition",
+      "name": {
+        "en": "Chaitanya",
+        "bn": "চৈতন্য"
+      },
+      "says": {
+        "en": "A monk bows to nobody, they say. He falls at his mother’s feet.",
+        "bn": "সন্ন্যাসী নাকি কাউকে প্রণাম করেন না। তিনি মায়ের পায়ে পড়লেন।"
+      }
+    },
+    {
+      "id": "litter",
+      "kind": "tradition",
+      "name": {
+        "en": "The litter",
+        "bn": "দোলা"
+      },
+      "says": {
+        "en": "She was carried here from Nabadwip in it.",
+        "bn": "এতে চড়েই নবদ্বীপ থেকে এসেছেন।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "A monk may not live at home. But his friends asked Shachi, and she could have said: stay near me. She thought of what people would say of him, and not of herself.",
+      "“In Puri,” she said. “People go to and fro, so I shall have news. And now and then he will come to bathe in Ganga.” He lived in Puri for most of his life from then on."
+    ],
+    "bn": [
+      "সন্ন্যাসীর ঘরে থাকা চলে না। তবু সবাই শচীকেই জিজ্ঞেস করলেন। তিনি বলতে পারতেন, আমার কাছে থাক। ভাবলেন নিজের কথা নয়, ছেলের নিন্দে হবে কি না।",
+      "বললেন, “নীলাচলে। লোকে যাতায়াত করে, খবর পাব। আর গঙ্গাস্নানে সে কখনও কখনও আসবে।” সেই থেকে জীবনের বেশির ভাগ তাঁর পুরীতেই কাটল।"
+    ]
+  },
+  "withoutHer": "The mother’s hope is Ganga: for her water he will come back.",
+  "place": {
+    "world": "earth",
+    "lat": 23.25,
+    "lon": 88.43
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1510",
+    "sure": "about"
+  },
+  "people": [
+    "chaitanya",
+    "shachi",
+    "advaita"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "She comes in a litter; he falls at her feet; she weeps to see no hair on his head. “This body is yours. Where you tell me, I shall stay.”",
+        "bn": "দোলায় চড়ে এলেন মা; ছেলে পায়ে পড়লেন; মাথায় চুল নেই দেখে মা কাঁদলেন। “এ শরীর তোমার। যেখানে বলবে, সেখানেই থাকব।”"
+      },
+      "source": {
+        "id": "chaitanya-charitamrita-1941",
+        "ref": {
+          "en": "Krishnadas Kaviraj, Chaitanya Charitamrita, Madhya 3, ed. Subodhchandra Majumdar, Calcutta 1941, page 159",
+          "bn": "কৃষ্ণদাস কবিরাজ, চৈতন্যচরিতামৃত, মধ্য ৩, সুবোধচন্দ্র মজুমদার সম্পাদিত, কলকাতা ১৯৪১, পৃষ্ঠা ১৫৯"
+        },
+        "url": "https://archive.org/details/dli.bengal.10689.6695/page/n209"
+      }
+    },
+    {
+      "kind": "tradition",
+      "verse": "লোক গতাগতি-বার্ত্তা পাব নিরন্তর॥\nগঙ্গাস্নানে কভু তাঁর হবে আগমন॥",
+      "says": {
+        "en": "“If he stays at Nilachala, both are served. People come and go, and I shall always have news. And some day he will come to bathe in Ganga.”",
+        "bn": "“নীলাচলে রহে যদি দুই কার্য্য হয়।” লোকের মুখে খবর পাবেন, আর গঙ্গাস্নানে কখনও তিনি আসবেন।"
+      },
+      "source": {
+        "id": "chaitanya-charitamrita-1941",
+        "ref": {
+          "en": "Krishnadas Kaviraj, Chaitanya Charitamrita, Madhya 3, ed. Subodhchandra Majumdar, Calcutta 1941, page 160",
+          "bn": "কৃষ্ণদাস কবিরাজ, চৈতন্যচরিতামৃত, মধ্য ৩, সুবোধচন্দ্র মজুমদার সম্পাদিত, কলকাতা ১৯৪১, পৃষ্ঠা ১৬০"
+        },
+        "url": "https://archive.org/details/dli.bengal.10689.6695/page/n210"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "What Vishnupriya, his wife, said. These pages do not tell of her.",
+    "bn": "স্ত্রী বিষ্ণুপ্রিয়া কী বলেছিলেন। এই পাতাগুলোয় তাঁর কথা নেই।"
+  },
+  "ours": {
+    "en": "The yard by the river, the litter and the faces.",
+    "bn": "নদীর ধারের উঠোন, দোলা, মুখ।"
+  },
+  "media": []
+}

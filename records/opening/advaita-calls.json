@@ -1,0 +1,160 @@
+{
+  "id": "advaita-calls",
+  "kind": "event",
+  "at": 1698.2,
+  "from": 1691,
+  "said": [
+    1698.2,
+    1702.4
+  ],
+  "name": {
+    "en": "Advaita calls",
+    "bn": "অদ্বৈতের ডাক"
+  },
+  "line": {
+    "en": "Day after day he offers Ganga’s water and a sprig of tulsi, the holy herb.",
+    "bn": "দিনের পর দিন তিনি দেন গঙ্গাজল আর তুলসী মঞ্জরী।"
+  },
+  "lines": [
+    {
+      "said": [
+        1693.6,
+        1697.4
+      ],
+      "line": {
+        "en": "Before he was born: “People have forgotten God,” grieves a teacher, Advaita.",
+        "bn": "চৈতন্যের জন্মের আগের কথা। “মানুষ ভগবানকে ভুলেছে,” দুঃখ করেন অদ্বৈত আচার্য।"
+      }
+    },
+    {
+      "said": [
+        1703.2,
+        1707.8
+      ],
+      "line": {
+        "en": "And he calls so loudly that they hear it in heaven: “Come down to us!”",
+        "bn": "আর এমন হুঙ্কার দেন যে বৈকুণ্ঠেও পৌঁছয়: “নেমে এসো!”"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "advaita",
+      "kind": "tradition",
+      "name": {
+        "en": "Advaita Acharya",
+        "bn": "অদ্বৈত আচার্য"
+      },
+      "says": {
+        "en": "A teacher who lived at Shantipur and here in Nadia.",
+        "bn": "শান্তিপুরের মানুষ, নদিয়াতেও থাকতেন।"
+      }
+    },
+    {
+      "id": "tulsi",
+      "kind": "tradition",
+      "name": {
+        "en": "Tulsi",
+        "bn": "তুলসী"
+      },
+      "says": {
+        "en": "“For one leaf of tulsi and a palm of water he gives himself to those who love him.”",
+        "bn": "“একটি তুলসীপাতা আর এক গণ্ডূষ জলে তিনি নিজেকে বিকিয়ে দেন ভক্তের কাছে।”"
+      }
+    },
+    {
+      "id": "heaven",
+      "name": {
+        "en": "Where the call arrives",
+        "bn": "ডাক যেখানে পৌঁছয়"
+      },
+      "says": {
+        "en": "We drew his voice as rings of light. In the book it breaks through to Vaikuntha, Vishnu’s heaven.",
+        "bn": "তাঁর ডাককে আমরা আলোর ঢেউ এঁকেছি। বইয়ে আছে, সে ডাক বৈকুণ্ঠে পৌঁছেছিল।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Nabadwip was full of clever people, the old book says, and busy with money, weddings and quarrels over grammar. Hardly anyone thought of Krishna. Advaita could not bear it.",
+      "He knew a verse: whoever gives the Lord a single leaf of tulsi and a palm of water, to him the Lord gives himself. So he gave Ganga’s water and tulsi, and called, until he was heard. Chaitanya came because Advaita called, say the books."
+    ],
+    "bn": [
+      "পুরনো বইয়ে আছে, নবদ্বীপ তখন বিদ্বানে ভরা। সবাই মেতে আছে টাকাপয়সা, বিয়ে আর তর্ক নিয়ে। কৃষ্ণের কথা কেউ ভাবে না। অদ্বৈতের তা সহ্য হল না।",
+      "তিনি একটি শ্লোক জানতেন: একটি তুলসীপাতা আর এক গণ্ডূষ জল পেলেই ভগবান ভক্তের কাছে নিজেকে বিকিয়ে দেন। তাই তিনি গঙ্গাজল আর তুলসী দিয়ে ডাকতে লাগলেন, যত দিন না সাড়া মেলে। বইয়ে আছে, অদ্বৈতের ডাকেই চৈতন্য এলেন।"
+    ]
+  },
+  "withoutHer": "It is her water he offers, and with it he calls.",
+  "place": {
+    "world": "earth",
+    "lat": 23.4,
+    "lon": 88.37
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1485",
+    "sure": "about"
+  },
+  "people": [
+    "advaita",
+    "chaitanya",
+    "krishna"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "verse": "তুলসীর মঞ্জরী সহিত গঙ্গা-জলে।\nনিরবধি সেবে কৃষ্ণ মহা কুতূহলে॥",
+      "says": {
+        "en": "He worshipped Krishna without rest with Ganga’s water and sprigs of tulsi, and his cry reached Vaikuntha. For his sake Chaitanya came down.",
+        "bn": "গঙ্গাজল আর তুলসী মঞ্জরী দিয়ে তিনি নিরবধি কৃষ্ণের সেবা করতেন। তাঁর হুঙ্কার বৈকুণ্ঠে পৌঁছল। তাঁরই জন্য চৈতন্যের অবতার।"
+      },
+      "source": {
+        "id": "chaitanya-bhagavata-1931",
+        "ref": {
+          "en": "Vrindavan Das Thakur, Chaitanya Bhagavata, Adi 2, ed. Radhanath Kabasi, 1931, page 13",
+          "bn": "বৃন্দাবনদাস ঠাকুর, চৈতন্য-ভাগবত, আদি ২, রাধানাথ কাবাসী সম্পাদিত, ১৯৩১, পৃষ্ঠা ১৩"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.357546/page/n33"
+      }
+    },
+    {
+      "kind": "tradition",
+      "verse": "তুলসীদলমাত্রেণ জলস্য চুলুকেন বা।\nবিক্রীণীতে স্বমাত্মানং ভক্তেভ্যো ভক্তবৎসলঃ॥",
+      "says": {
+        "en": "The verse of the leaf and the palm of water, and how Advaita took it at its word.",
+        "bn": "তুলসীপাতা আর এক গণ্ডূষ জলের শ্লোক, আর অদ্বৈত কেমন করে সেটাকেই ধরলেন।"
+      },
+      "source": {
+        "id": "chaitanya-charitamrita-1941",
+        "ref": {
+          "en": "Krishnadas Kaviraj, Chaitanya Charitamrita, Adi 3, ed. Subodhchandra Majumdar, Calcutta 1941, page 29",
+          "bn": "কৃষ্ণদাস কবিরাজ, চৈতন্যচরিতামৃত, আদি ৩, সুবোধচন্দ্র মজুমদার সম্পাদিত, কলকাতা ১৯৪১, পৃষ্ঠা ২৯"
+        },
+        "url": "https://archive.org/details/dli.bengal.10689.6695/page/n61"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How long he called, and on which bank. Both books were written by people who loved Chaitanya, one some decades after him, one later still.",
+    "bn": "কত দিন ডেকেছিলেন, কোন ঘাটে। দু’টি বই-ই ভক্তের লেখা, একটা চৈতন্যের কয়েক দশক পরে, অন্যটা আরও পরে।"
+  },
+  "ours": {
+    "en": "That he stands in the river while he calls. The books say only that he offered her water.",
+    "bn": "জলে দাঁড়িয়ে ডাকা। বইয়ে শুধু আছে, তিনি গঙ্গাজল দিতেন।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "about 540 years ago",
+      "bn": "প্রায় ৫৪০ বছর আগে"
+    },
+    "go": {
+      "en": "To Kali yuga, some 540 years ago, to a man who would not stop calling.",
+      "bn": "চলুন কলি যুগে, প্রায় ৫৪০ বছর আগে। একজন ডেকেই চলেছেন।"
+    }
+  }
+}

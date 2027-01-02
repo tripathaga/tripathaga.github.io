@@ -4,6 +4,7 @@ import { PRAYAG, PRAYAG_EVEN, PRAYAG_LARGER } from './plates4.ts';
 import { PATNA, PATNA_EVEN, PATNA_LARGER } from './plates7.ts';
 import { DURGA, DURGA_EVEN, DURGA_LARGER } from './plates9.ts';
 import { SHYAMA, SHYAMA_EVEN, SHYAMA_LARGER } from './plates10.ts';
+import { NADIA, NADIA_EVEN, NADIA_LARGER } from './plates11.ts';
 import { PARTING, PARTING_EVEN, PARTING_LARGER } from './plates8.ts';
 
 /**
@@ -23,4 +24,6 @@ export { after, autumn, farewell, into, maker, nights, nine } from './puja.ts';
 export { asks, comesHome, kailasa, light, regatta, sandbank, sisters, slays, taken, wood } from './puja-then.ts';
 export { given, oldbed, pyres, tall, wanes } from './kali.ts';
 export { bathes, blood, dances, enters, fence, fury, ledger, scholar, shapes, sings, wall } from './kali-then.ts';
-export const plates = { ...PRAYAG, ...KASHI, ...STORIES, ...PATNA, ...PARTING, ...DURGA, ...SHYAMA }, even = { ...PRAYAG_EVEN, ...KASHI_EVEN, ...STORIES_EVEN, ...PATNA_EVEN, ...PARTING_EVEN, ...DURGA_EVEN, ...SHYAMA_EVEN }, larger = { ...PRAYAG_LARGER, ...KASHI_LARGER, ...STORIES_LARGER, ...PATNA_LARGER, ...PARTING_LARGER, ...DURGA_LARGER, ...SHYAMA_LARGER };
+export { banks, dol, pond, waters } from './nadia.ts';
+export { blow, eclipse, leaves, mischief, motherComes, praise, shaven, shout, spade, victory, yamuna } from './nadia-then.ts';
+export const plates = { ...PRAYAG, ...KASHI, ...STORIES, ...PATNA, ...PARTING, ...DURGA, ...SHYAMA, ...NADIA }, even = { ...PRAYAG_EVEN, ...KASHI_EVEN, ...STORIES_EVEN, ...PATNA_EVEN, ...PARTING_EVEN, ...DURGA_EVEN, ...SHYAMA_EVEN, ...NADIA_EVEN }, larger = { ...PRAYAG_LARGER, ...KASHI_LARGER, ...STORIES_LARGER, ...PATNA_LARGER, ...PARTING_LARGER, ...DURGA_LARGER, ...SHYAMA_LARGER, ...NADIA_LARGER };

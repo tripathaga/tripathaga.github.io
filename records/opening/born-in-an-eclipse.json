@@ -1,0 +1,172 @@
+{
+  "id": "born-in-an-eclipse",
+  "kind": "event",
+  "at": 1710,
+  "from": 1709,
+  "said": [
+    1715,
+    1719.4
+  ],
+  "name": {
+    "en": "Born in an eclipse",
+    "bn": "গ্রহণের রাতে জন্ম"
+  },
+  "line": {
+    "en": "At such a time people bathe. The whole town runs to Ganga, calling God’s name.",
+    "bn": "গ্রহণে স্নান করতে হয়। গোটা শহর হরি হরি বলে ছুটল গঙ্গায়।"
+  },
+  "lines": [
+    {
+      "said": [
+        1710,
+        1714.2
+      ],
+      "line": {
+        "en": "Spring, 1486. A shadow eats into the full Moon: an eclipse.",
+        "bn": "১৪৮৬ সাল, বসন্ত। পূর্ণিমার চাঁদে ছায়া পড়ল। গ্রহণ লেগেছে।"
+      }
+    },
+    {
+      "said": [
+        1720.2,
+        1724.2
+      ],
+      "line": {
+        "en": "Even those run and call who never said that name in their lives.",
+        "bn": "জন্মে যার মুখে হরিনাম নেই, সেও বলতে বলতে ছুটছে।"
+      }
+    },
+    {
+      "said": [
+        1725.2,
+        1730.4
+      ],
+      "line": {
+        "en": "And while everyone calls, a boy is born. Later he will be named Chaitanya.",
+        "bn": "সেই ডাকের মধ্যেই জন্মাল এক ছেলে। পরে তাঁর নাম হবে চৈতন্য।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "eclipse",
+      "kind": "history",
+      "name": {
+        "en": "The eclipse",
+        "bn": "গ্রহণ"
+      },
+      "says": {
+        "en": "18 February 1486 in the calendar of that time. NASA’s tables have it: the Moon was wholly dark for almost an hour.",
+        "bn": "সে কালের হিসেবে ১৪৮৬-র ১৮ ফেব্রুয়ারি। NASA-র তালিকায় আছে: প্রায় এক ঘণ্টা চাঁদ পুরো ঢাকা ছিল।"
+      }
+    },
+    {
+      "id": "bathers",
+      "kind": "tradition",
+      "name": {
+        "en": "The whole town",
+        "bn": "গোটা শহর"
+      },
+      "says": {
+        "en": "On all sides people ran to bathe in Ganga, calling Hari, a name of Krishna.",
+        "bn": "চার দিক থেকে লোক হরি বলে গঙ্গাস্নানে ছুটল।"
+      }
+    },
+    {
+      "id": "house",
+      "kind": "tradition",
+      "name": {
+        "en": "The house",
+        "bn": "বাড়িটা"
+      },
+      "says": {
+        "en": "Here Shachi has her child. Her husband is Jagannath Mishra, a poor and learned man.",
+        "bn": "এখানেই শচীর ছেলে হল। স্বামী জগন্নাথ মিশ্র, গরিব পণ্ডিত।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "It was the full Moon of Phalgun, the last of spring’s cold. The Moon went dark, and Nabadwip ran to the river. Many joined in who never prayed. Others, who did not believe, teased them by calling along. So the whole town had one word in its mouth.",
+      "In that hour Shachi’s son was born. The poet writes: now that the Moon without a stain has come, who needs the one with stains? So Rahu, the demon of eclipses, was allowed to have it."
+    ],
+    "bn": [
+      "ফাল্গুনের পূর্ণিমা। চাঁদে গ্রহণ লাগল, নবদ্বীপ ছুটল গঙ্গায়। যারা কখনও নাম নেয় না তারাও ছুটল। কেউ কেউ আবার ঠাট্টা করেও হরি হরি বলছিল। গোটা শহরের মুখে তখন একটাই শব্দ।",
+      "সেই লগ্নে শচীর ছেলের জন্ম। কবি লিখেছেন, অকলঙ্ক চাঁদ যখন এসে গেছে, কলঙ্কী চাঁদে আর কী কাজ? তাই রাহু এসে তাকে গিলল।"
+    ]
+  },
+  "withoutHer": "For the eclipse all go to her, and so his birth is greeted with one cry from her banks.",
+  "place": {
+    "world": "earth",
+    "lat": 23.4,
+    "lon": 88.37
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1486",
+    "sure": "year"
+  },
+  "people": [
+    "chaitanya",
+    "shachi",
+    "jagannath-mishra"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "verse": "চতুর্দিগে ধায় লোক গ্রহণ দেখিয়া।\nগঙ্গাস্নানে হরি বলি যায়েন ধাইয়া॥",
+      "says": {
+        "en": "Everyone ran to bathe in Ganga, calling Hari, even those who had never said that name.",
+        "bn": "সবাই হরি বলে গঙ্গাস্নানে ছুটল, জন্মে যার মুখে হরিনাম নেই সে-ও।"
+      },
+      "source": {
+        "id": "chaitanya-bhagavata-1931",
+        "ref": {
+          "en": "Vrindavan Das Thakur, Chaitanya Bhagavata, Adi 3, ed. Radhanath Kabasi, 1931, page 19",
+          "bn": "বৃন্দাবনদাস ঠাকুর, চৈতন্য-ভাগবত, আদি ৩, রাধানাথ কাবাসী সম্পাদিত, ১৯৩১, পৃষ্ঠা ১৯"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.357546/page/n39"
+      }
+    },
+    {
+      "kind": "tradition",
+      "verse": "অকলঙ্ক গৌরচন্দ্র দিলা দরশন।\nসকলঙ্ক চন্দ্রে আর কিবা প্রয়োজন॥",
+      "says": {
+        "en": "Shaka 1407, the full Moon of Phalgun, towards evening. The Moon without a stain appears, so the stained one is swallowed.",
+        "bn": "১৪০৭ শকাব্দ, ফাল্গুনী পূর্ণিমা, সন্ধ্যাবেলা। অকলঙ্ক গৌরচন্দ্র দেখা দিলেন, তাই সকলঙ্ক চাঁদকে রাহু গিলল।"
+      },
+      "source": {
+        "id": "chaitanya-charitamrita-1941",
+        "ref": {
+          "en": "Krishnadas Kaviraj, Chaitanya Charitamrita, Adi 13, ed. Subodhchandra Majumdar, Calcutta 1941, page 104",
+          "bn": "কৃষ্ণদাস কবিরাজ, চৈতন্যচরিতামৃত, আদি ১৩, সুবোধচন্দ্র মজুমদার সম্পাদিত, কলকাতা ১৯৪১, পৃষ্ঠা ১০৪"
+        },
+        "url": "https://archive.org/details/dli.bengal.10689.6695/page/n140"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "On 18 February 1486 the Moon was in the Earth’s full shadow for 58 minutes, and in some part of it for three and a half hours.",
+        "bn": "১৪৮৬-র ১৮ ফেব্রুয়ারি চাঁদ ৫৮ মিনিট পৃথিবীর পুরো ছায়ায় ছিল, সব মিলিয়ে ছায়া ছিল সাড়ে তিন ঘণ্টা।"
+      },
+      "source": {
+        "id": "nasa-lunar-eclipses",
+        "ref": {
+          "en": "NASA, Five Millennium Catalog of Lunar Eclipses, 1401 to 1500, 18 February 1486",
+          "bn": "NASA, Five Millennium Catalog of Lunar Eclipses, ১৪০১ থেকে ১৫০০, ১৮ ফেব্রুয়ারি ১৪৮৬"
+        },
+        "url": "https://eclipse.gsfc.nasa.gov/LEcat5/LE1401-1500.html"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "The exact hour. The book says towards evening. By NASA’s figures, turned into the local time of Nabadwip by us, the shadow began only about nine at night.",
+    "bn": "ঠিক সময়টা। বইয়ে আছে সন্ধ্যা। NASA-র হিসেব নবদ্বীপের সময়ে বদলে আমরা পেয়েছি, ছায়া পড়া শুরু রাত ন’টা নাগাদ।"
+  },
+  "ours": {
+    "en": "The house, the faces, and that the Moon goes dark in a few seconds.",
+    "bn": "বাড়ি, মুখ, আর কয়েক সেকেন্ডেই চাঁদ ঢেকে যাওয়া।"
+  },
+  "media": []
+}

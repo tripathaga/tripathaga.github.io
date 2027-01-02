@@ -1,0 +1,146 @@
+{
+  "id": "the-blow-at-the-ghat",
+  "kind": "event",
+  "at": 1803,
+  "from": 1797,
+  "said": [
+    1803,
+    1806.8
+  ],
+  "name": {
+    "en": "Jagai and Madhai",
+    "bn": "জগাই মাধাই"
+  },
+  "line": {
+    "en": "One of them hits Nimai’s friend Nityananda over the head with a pot. Blood runs down.",
+    "bn": "একজন নিত্যানন্দের মাথায় মারল কলসির কানা। রক্ত ঝরে।"
+  },
+  "lines": [
+    {
+      "said": [
+        1798,
+        1802.2
+      ],
+      "line": {
+        "en": "Nimai sings of God now, and many sing with him. But two drunken brothers rule the ghat by night.",
+        "bn": "নিমাই এখন হরিনাম গান, সঙ্গে আরও অনেকে। কিন্তু রাতে ঘাট দুই মাতালের দখলে।"
+      }
+    },
+    {
+      "said": [
+        1807.4,
+        1810.6
+      ],
+      "line": {
+        "en": "And Nityananda begs: “Spare them both.” They are forgiven.",
+        "bn": "নিত্যানন্দ বলেন, “ওদের ছেড়ে দাও।” ক্ষমা পায় দু’জনেই।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "nityananda",
+      "kind": "tradition",
+      "name": {
+        "en": "Nityananda",
+        "bn": "নিত্যানন্দ"
+      },
+      "says": {
+        "en": "A wandering holy man, and Nimai’s closest friend.",
+        "bn": "ঘুরে বেড়ানো সাধু, নিমাইয়ের সবচেয়ে আপন।"
+      }
+    },
+    {
+      "id": "madhai",
+      "kind": "tradition",
+      "name": {
+        "en": "Madhai",
+        "bn": "মাধাই"
+      },
+      "says": {
+        "en": "He strikes.",
+        "bn": "সে মারে।"
+      }
+    },
+    {
+      "id": "jagai",
+      "kind": "tradition",
+      "name": {
+        "en": "Jagai",
+        "bn": "জগাই"
+      },
+      "says": {
+        "en": "He holds his brother’s hand back.",
+        "bn": "সে ভাইয়ের হাত চেপে ধরে।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Jagai and Madhai were brothers from a good house who had turned to drink and robbery. They camped by the very ghat where Nimai bathed. At night nobody dared to go to the river unless ten or twenty went together.",
+      "Nityananda went to them. Madhai struck him on the head with a pot. Jagai caught his arm: why hit a stranger who wanders the land? Nimai came in anger. But the one who bled asked for mercy for both."
+    ],
+    "bn": [
+      "জগাই আর মাধাই দুই ভাই, ভাল ঘরের ছেলে। মদ আর ডাকাতি ধরেছিল। নিমাই যে ঘাটে নাইতেন, তার কাছেই ডেরা বাঁধল। রাতে দশ-বিশ জন না হলে কেউ গঙ্গায় যেত না।",
+      "নিত্যানন্দ গেলেন তাদের কাছে। মাধাই মাথায় কলসির কানা মারল। জগাই হাত ধরে ফেলল, পরদেশি সাধুকে মারছিস কেন? রেগে ছুটে এলেন নিমাই। কিন্তু যাঁর রক্ত ঝরছে, তিনিই দু’জনের হয়ে ক্ষমা চাইলেন।"
+    ]
+  },
+  "withoutHer": "It happens at her ghat, which nobody dared to use at night, and it ends with all of them bathing in her.",
+  "place": {
+    "world": "earth",
+    "lat": 23.4,
+    "lon": 88.37
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1509",
+    "sure": "about"
+  },
+  "people": [
+    "nityananda",
+    "jagai",
+    "madhai",
+    "chaitanya"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "The two camped at the ghat where he bathed; by night people went to Ganga only ten or twenty together. Madhai struck Nityananda on the head with a pot and blood flowed. Jagai held him back. Nityananda asked for mercy.",
+        "bn": "নিমাইয়ের স্নানের ঘাটেই দুই ভাইয়ের ডেরা; রাতে দশ-বিশ জন না হলে কেউ গঙ্গায় যেত না। মাধাই নিত্যানন্দের মাথায় মুটকি মারল, রক্ত পড়ল। জগাই ধরে ফেলল। নিত্যানন্দ ক্ষমা চাইলেন।"
+      },
+      "source": {
+        "id": "chaitanya-bhagavata-1931",
+        "ref": {
+          "en": "Vrindavan Das Thakur, Chaitanya Bhagavata, Madhya 13, ed. Radhanath Kabasi, 1931, pages 213 and 214",
+          "bn": "বৃন্দাবনদাস ঠাকুর, চৈতন্য-ভাগবত, মধ্য ১৩, রাধানাথ কাবাসী সম্পাদিত, ১৯৩১, পৃষ্ঠা ২১৩ ও ২১৪"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.357546/page/n233"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "Afterwards they all went into the Bhagirathi and splashed each other.",
+        "bn": "পরে সবাই মিলে ভাগীরথীতে নেমে জল ছিটিয়ে খেলা।"
+      },
+      "source": {
+        "id": "chaitanya-bhagavata-1931",
+        "ref": {
+          "en": "Vrindavan Das Thakur, Chaitanya Bhagavata, Madhya 13, ed. Radhanath Kabasi, 1931, page 218",
+          "bn": "বৃন্দাবনদাস ঠাকুর, চৈতন্য-ভাগবত, মধ্য ১৩, রাধানাথ কাবাসী সম্পাদিত, ১৯৩১, পৃষ্ঠা ২১৮"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.357546/page/n238"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "The year. The book tells it between his return from Gaya and his leaving home.",
+    "bn": "সালটা। বইয়ে আছে, গয়া থেকে ফেরার পরে আর ঘর ছাড়ার আগে।"
+  },
+  "ours": {
+    "en": "The night, the torches and the faces. That it was the ghat itself: the book only says they camped close by.",
+    "bn": "রাত, মশাল, মুখ। ঘটনাটা ঘাটেই ঘটল, এটাও আমাদের। বইয়ে শুধু আছে, ডেরাটা কাছে ছিল।"
+  },
+  "media": []
+}

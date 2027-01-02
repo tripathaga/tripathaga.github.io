@@ -1,0 +1,143 @@
+{
+  "id": "he-takes-her-for-the-yamuna",
+  "kind": "event",
+  "at": 1865,
+  "from": 1859,
+  "said": [
+    1865,
+    1869.2
+  ],
+  "name": {
+    "en": "Ganga or Yamuna?",
+    "bn": "গঙ্গা, না যমুনা?"
+  },
+  "line": {
+    "en": "“Here it is!” says Nityananda, and brings him to Ganga. Full of joy he bathes.",
+    "bn": "“এই তো যমুনা!” বলে নিত্যানন্দ নিয়ে এলেন গঙ্গায়। আনন্দে তিনি নামলেন জলে।"
+  },
+  "lines": [
+    {
+      "said": [
+        1860,
+        1864.2
+      ],
+      "line": {
+        "en": "For three days he runs and eats nothing. He is looking for the Yamuna, Krishna’s river.",
+        "bn": "তিন দিন না খেয়ে ছুটছেন। খুঁজছেন যমুনা, কৃষ্ণের নদী।"
+      }
+    },
+    {
+      "said": [
+        1870,
+        1874.6
+      ],
+      "line": {
+        "en": "Advaita comes by boat. “It is no lie. In her the Yamuna flows too.”",
+        "bn": "নৌকোয় এলেন অদ্বৈত। “মিথ্যে তো নয়। গঙ্গার মধ্যেই যমুনা বইছে।”"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "chaitanya",
+      "kind": "tradition",
+      "name": {
+        "en": "Chaitanya",
+        "bn": "চৈতন্য"
+      },
+      "says": {
+        "en": "He praises the Yamuna, and bathes in Ganga with his one and only cloth.",
+        "bn": "যমুনার স্তব করে গঙ্গায় নামলেন। পরনে একখানাই কাপড়।"
+      }
+    },
+    {
+      "id": "nityananda",
+      "kind": "tradition",
+      "name": {
+        "en": "Nityananda",
+        "bn": "নিত্যানন্দ"
+      },
+      "says": {
+        "en": "He told the cowherd boys beforehand which way to point.",
+        "bn": "রাখাল ছেলেদের আগেই শিখিয়ে রেখেছেন, কোন পথ দেখাতে হবে।"
+      }
+    },
+    {
+      "id": "advaita",
+      "kind": "tradition",
+      "name": {
+        "en": "Advaita",
+        "bn": "অদ্বৈত"
+      },
+      "says": {
+        "en": "He brings a dry cloth, and an invitation to eat.",
+        "bn": "এনেছেন শুকনো কাপড়, আর খাওয়ার নেমন্তন্ন।"
+      }
+    },
+    {
+      "id": "boys",
+      "kind": "tradition",
+      "name": {
+        "en": "The cowherds",
+        "bn": "রাখালেরা"
+      },
+      "says": {
+        "en": "“Which way to Vrindavan?” he asks them. They point to Ganga.",
+        "bn": "“বৃন্দাবন কোন পথে?” তারা দেখিয়ে দেয় গঙ্গার পথ।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "He wanted to go to Vrindavan, where Krishna lived, hundreds of miles away. He saw nothing and heard nothing. His friends were afraid that he would die on the road.",
+      "So Nityananda led him in a circle, back to Ganga, close to Shantipur. When Chaitanya saw Advaita, he understood: “You tricked me!” But Advaita said: “Ganga and Yamuna flow here as one. The western side is Yamuna, the eastern is Ganga. You bathed in the west.”"
+    ],
+    "bn": [
+      "যেতে চান বৃন্দাবন, কৃষ্ণের দেশ, সে বহু দূর। কিছু দেখেন না, শোনেন না। সঙ্গীদের ভয়, পথেই না প্রাণ যায়।",
+      "নিত্যানন্দ তাঁকে ঘুরিয়ে আনলেন গঙ্গায়, শান্তিপুরের কাছে। অদ্বৈতকে দেখে চৈতন্য বুঝলেন, “আমায় ঠকিয়েছ!” অদ্বৈত বললেন, “গঙ্গা-যমুনা তো এক হয়েই বইছে। পশ্চিমে যমুনা, পূর্বে গঙ্গা। তুমি পশ্চিমেই নেয়েছ।”"
+    ]
+  },
+  "withoutHer": "He takes her for the Yamuna, and is not wrong: since Prayag she carries that river too.",
+  "place": {
+    "world": "earth",
+    "lat": 23.25,
+    "lon": 88.43
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1510",
+    "sure": "about"
+  },
+  "people": [
+    "chaitanya",
+    "nityananda",
+    "advaita"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "verse": "পশ্চিমে যমুনা বহে পূর্ব্বে গঙ্গাধার।",
+      "says": {
+        "en": "The three days, the boys, “here is the Yamuna”, the bath, Advaita’s boat, and his answer: Yamuna flows in the west, Ganga in the east.",
+        "bn": "তিন দিনের ছোটা, রাখাল ছেলেরা, “এই যমুনা”, স্নান, অদ্বৈতের নৌকো, আর তাঁর জবাব: পশ্চিমে যমুনা, পূর্বে গঙ্গা।"
+      },
+      "source": {
+        "id": "chaitanya-charitamrita-1941",
+        "ref": {
+          "en": "Krishnadas Kaviraj, Chaitanya Charitamrita, Madhya 3, ed. Subodhchandra Majumdar, Calcutta 1941, page 155",
+          "bn": "কৃষ্ণদাস কবিরাজ, চৈতন্যচরিতামৃত, মধ্য ৩, সুবোধচন্দ্র মজুমদার সম্পাদিত, কলকাতা ১৯৪১, পৃষ্ঠা ১৫৫"
+        },
+        "url": "https://archive.org/details/dli.bengal.10689.6695/page/n205"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "The older book tells these days differently and has no such trick.",
+    "bn": "পুরনো বইটায় এই ক’দিনের কথা অন্য রকম, এই চালাকির কথা নেই।"
+  },
+  "ours": {
+    "en": "The two colours in the water. We drew what Advaita says.",
+    "bn": "জলের দুই রং। অদ্বৈতের কথাটাই এঁকেছি।"
+  },
+  "media": []
+}

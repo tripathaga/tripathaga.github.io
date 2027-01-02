@@ -62,9 +62,9 @@ const demon = (skin: string, cloth: string, light: string, chief = false) => (b:
 export const ASURAS = 4;
 function asuras(b: Brush): void { const all = [demon('#6c8c54', '#8c3428', '#ffb060'), demon('#a85c3c', '#3c3458', '#ffd070'), demon('#6a5c84', '#8c5c24', '#ffc080'), demon('#c83c34', '#e0a040', '#fff0b0', true)]; all.forEach((f, i) => { b.g.save(); b.g.translate(i * 256 + 120, 250); b.g.scale(0.94, 0.94); f(b); b.g.restore(); }); }
 
-interface Seat { skin: string; cloth: string; light: string; shawl: string; hair: string; arms: Arms; beard?: string; mark?: string; beads?: string }
+export interface Seat { skin: string; cloth: string; light: string; shawl: string; hair: string; arms: Arms; beard?: string; mark?: string; beads?: string }
 /** Somebody who sits with crossed legs, about 180 tall. */
-const sits = (o: Seat) => (b: Brush): void => {
+export const sits = (o: Seat) => (b: Brush): void => {
   const { g } = b, all = (q: string, legs: string) => { soft(b, legs, [-74, -6], [-90, -30, -40, -46, -24, -48], [-8, -52, 8, -52, 24, -48], [40, -46, 90, -30, 74, -6], [30, 6, -30, 6, -74, -6]); soft(b, q, [-25, -44], [-28, -80, -42, -96, -43, -118], [-32, -130, -16, -130, -9, -138], [-4, -140, 4, -140, 9, -138], [16, -130, 32, -130, 43, -118], [42, -96, 28, -80, 25, -44]); for (const a of o.arms) { b.taper(a, [15, 12, 8], q); oval(b, a[2]![0], a[2]![1], 5.4, 5.4, q); } oval(b, 0, -156, 16, 20, q); };
   for (const s of [1, -0.6]) { g.save(); g.translate(1.9 * s, -1.4 * Math.abs(s)); all('#ffe0a8', '#ffe0a8'); g.restore(); } all(o.skin, o.cloth); for (let i = -4; i <= 4; i++) curve(b, i % 2 ? o.light : '#00000044', 1.5, 0.6, [i * 5, -46], [i * 12, -28], [i * 17, -6]); oval(b, -24, -4, 15, 6, o.skin); oval(b, 24, -4, 15, 6, o.skin);
   b.taper([[-36, -124], [-12, -96], [24, -58]], [13, 22, 15], o.shawl); curve(b, o.light, 1.8, 0.9, [-42, -116], [-16, -86], [18, -50]); for (const a of o.arms) { b.taper(a, [14, 11, 7], o.skin); oval(b, a[2]![0], a[2]![1], 5.4, 5.4, o.skin); } curve(b, '#fff4dc', 1.3, 0.9, [22, -128], [6, -92], [-16, -56]);
