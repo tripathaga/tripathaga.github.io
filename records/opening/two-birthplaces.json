@@ -1,11 +1,11 @@
 {
   "id": "two-birthplaces",
   "kind": "event",
-  "at": 1373,
-  "from": 1372,
+  "at": 1587,
+  "from": 1586,
   "said": [
-    1373,
-    1377.2
+    1587,
+    1591.2
   ],
   "name": {
     "en": "One child, two banks",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        1378,
-        1383.8
+        1592,
+        1597.8
       ],
       "line": {
         "en": "Two places say: here! Mayapur in the east, Nabadwip in the west.",

@@ -1,0 +1,187 @@
+{
+  "id": "the-postmans-tune",
+  "kind": "event",
+  "at": 1278,
+  "from": 1266,
+  "said": [
+    1274,
+    1279.4
+  ],
+  "name": {
+    "en": "The postman’s tune",
+    "bn": "ডাকহরকরার সুর"
+  },
+  "line": {
+    "en": "The postman, Gagan, sings: “Where shall I find the one of my heart?”",
+    "bn": "ডাকহরকরা গগন গান ধরেন: “আমি কোথায় পাব তারে।”"
+  },
+  "lines": [
+    {
+      "said": [
+        1268,
+        1272.2
+      ],
+      "line": {
+        "en": "Twenty years on, Rabindranath lives here on a houseboat, and writes.",
+        "bn": "কুড়ি বছর পরে রবীন্দ্রনাথ এখানেই বজরায় থাকেন, লেখেন।"
+      }
+    },
+    {
+      "said": [
+        1280.8,
+        1286
+      ],
+      "line": {
+        "en": "To that tune he later wrote what is Bangladesh’s anthem today.",
+        "bn": "সেই সুরেই পরে লিখলেন যে গান, আজ তা বাংলাদেশের জাতীয় সঙ্গীত।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "rabindranath",
+      "kind": "history",
+      "name": {
+        "en": "Rabindranath",
+        "bn": "রবীন্দ্রনাথ"
+      },
+      "says": {
+        "en": "He came to look after his family’s land, and stayed for the river.",
+        "bn": "এসেছিলেন জমিদারি দেখতে। নদী তাঁকে টেনে রাখল।"
+      }
+    },
+    {
+      "id": "gagan",
+      "kind": "history",
+      "name": {
+        "en": "Gagan Harkara",
+        "bn": "গগন হরকরা"
+      },
+      "says": {
+        "en": "Gagan Chandra Das carried the letters of Shelidah. He was a Baul, a singer who looks for God within.",
+        "bn": "গগনচন্দ্র দাস শিলাইদহের চিঠি বিলি করতেন। বাউল, মনের মানুষ খোঁজার গান গাইতেন।"
+      }
+    },
+    {
+      "id": "houseboat",
+      "name": {
+        "en": "The houseboat",
+        "bn": "বজরা"
+      },
+      "says": {
+        "en": "A drawing. He lived and worked on such a boat for long stretches.",
+        "bn": "আমাদের আঁকা। এমন বজরাতেই অনেক দিন ধরে থাকতেন, লিখতেন।"
+      }
+    },
+    {
+      "id": "tune",
+      "name": {
+        "en": "The tune",
+        "bn": "সুর"
+      },
+      "says": {
+        "en": "We drew it as light on the water, and do not play it here.",
+        "bn": "সুরটা আমরা এঁকেছি জলের উপর আলো করে, এখানে বাজাইনি।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "His family owned land along the Padma, and from about 1890 he looked after it, mostly from a boat. He saw her banks fall. Once a dead bird floated by, and he wrote how she must have taken its mango tree in the night.",
+      "Gagan brought the post, and stayed to sing, sometimes on the roof of the boat. His song asks: where shall I find him, the one of my heart? I have lost him, and I go looking from land to land.",
+      "In 1905 the British cut Bengal in two. Rabindranath wrote “Amar Sonar Bangla”, my golden Bengal, and set it to the postman’s tune. In 1971 it became the anthem of Bangladesh."
+    ],
+    "bn": [
+      "পদ্মার পাড়ে তাঁদের জমিদারি ছিল। ১৮৯০ নাগাদ থেকে তিনি তা দেখতেন, বেশির ভাগ সময় নৌকোয় থেকে। পদ্মার ভাঙন দেখেছেন। এক দিন একটা মরা পাখি ভেসে যেতে দেখে লিখলেন, রাতে নদী বুঝি তার আমগাছটাই নিয়ে গেছে।",
+      "গগন আসতেন চিঠি নিয়ে, থেকে যেতেন গান গাইতে, কখনও বজরার ছাদে। তাঁর গান বলে: আমি কোথায় পাব তারে, আমার মনের মানুষ যে রে। হারায়ে সেই মানুষে, তার উদ্দেশে দেশ বিদেশে বেড়াই ঘুরে।",
+      "১৯০৫ সালে ব্রিটিশ সরকার বাংলা ভাগ করে। রবীন্দ্রনাথ লেখেন “আমার সোনার বাংলা”, আর সুর নেন সেই ডাকহরকরার গান থেকে। ১৯৭১-এ তা হয় বাংলাদেশের জাতীয় সঙ্গীত।"
+    ]
+  },
+  "withoutHer": "He heard the song on a boat on her, in the years she was his home.",
+  "place": {
+    "world": "earth",
+    "lat": 23.92,
+    "lon": 89.22
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1891",
+    "to": "1901",
+    "sure": "about"
+  },
+  "people": [
+    "rabindranath",
+    "gagan-harkara"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "Gagan Chandra Das was the postman at Shelidah and a follower of the Bauls. He made the song “Ami kothay pabo tare” and sang it to Rabindranath, who used to listen to him on the roof of a boat.",
+        "bn": "গগনচন্দ্র দাস শিলাইদহ ডাকঘরের হরকরা, বাউল সাধনার মানুষ। “আমি কোথায় পাব তারে” তাঁর গান। রবীন্দ্রনাথ নৌকোর ছাদে তাঁর গান শুনতেন।"
+      },
+      "source": {
+        "id": "banglapedia-gagan",
+        "ref": {
+          "en": "Banglapedia, Harkara, Gagan",
+          "bn": "বাংলাপিডিয়া, Harkara, Gagan"
+        },
+        "url": "https://en.banglapedia.org/index.php/Harkara,_Gagan"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "Rabindranath set “Amar Sonar Bangla”, written in 1905 against the partition of Bengal, to the tune of Gagan’s song.",
+        "bn": "১৯০৫-এ বঙ্গভঙ্গের বিরুদ্ধে লেখা “আমার সোনার বাংলা”-র সুর রবীন্দ্রনাথ নেন গগনের গান থেকে।"
+      },
+      "source": {
+        "id": "daily-star-sonar-bangla",
+        "ref": {
+          "en": "The Daily Star Bangla, on the tune of “Amar Sonar Bangla”",
+          "bn": "দ্য ডেইলি স্টার বাংলা, “আমার সোনার বাংলা”-র সুর নিয়ে"
+        },
+        "url": "https://bangla.thedailystar.net/node/171661"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The song was taken as the anthem of Bangladesh in the war of 1971.",
+        "bn": "১৯৭১-এর মুক্তিযুদ্ধে গানটা বাংলাদেশের জাতীয় সঙ্গীত হয়।"
+      },
+      "source": {
+        "id": "banglapedia-anthem",
+        "ref": {
+          "en": "Banglapedia, National Anthem",
+          "bn": "বাংলাপিডিয়া, National Anthem"
+        },
+        "url": "https://en.banglapedia.org/index.php/National_Anthem"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "On 9 August 1894 he writes of a dead bird floating by, and imagines how in the night the Padma swept the earth from under its mango tree.",
+        "bn": "৯ আগস্ট ১৮৯৪-এ লেখেন একটা মরা পাখি ভেসে যাওয়ার কথা। ভাবেন, রাতে পদ্মা নিশ্চয়ই তার আমগাছের গোড়ার মাটি নিয়ে গেছে।"
+      },
+      "source": {
+        "id": "tagore-glimpses-1921",
+        "ref": {
+          "en": "Rabindranath Tagore, Glimpses of Bengal, London 1921, page 132",
+          "bn": "রবীন্দ্রনাথ ঠাকুর, Glimpses of Bengal, লন্ডন ১৯২১, পৃষ্ঠা ১৩২"
+        },
+        "url": "https://archive.org/details/glimpsesofbengal00tagoiala/page/n143"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "On which day he first heard the song. And whether he wrote his own in 1905 or 1906: our sources differ.",
+    "bn": "গানটা প্রথম কবে শুনেছিলেন। নিজের গানটা ১৯০৫-এ লেখা না ১৯০৬-এ, তা নিয়েও সূত্রে অমিল আছে।"
+  },
+  "ours": {
+    "en": "That he sings beside the boat, on the sand, and both faces, are drawn by us.",
+    "bn": "বজরার পাশে চরে দাঁড়িয়ে গাওয়া, আর দু’জনের মুখ, আমাদের আঁকা।"
+  },
+  "media": []
+}

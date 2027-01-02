@@ -52,7 +52,8 @@ export const NEEDS: readonly PlateName[] = ['foot', 'shell', 'crack', 'vimana', 
   'lamplit', 'kalika', 'golden', 'asuras', 'kaliWild', 'lies', 'kaliAlone', 'pot', 'scholar', 'scholarMakes', 'plasterer', 'kaliClay', 'liesClay', 'kali', 'clerk', 'page', 'bajra', 'singer', 'prasad', 'girl', 'prasadPrays', 'trolley', 'kalighat', 'templeHall', 'kaliQuiet',
   'launch', 'mandir', 'advaitaGives', 'advaita', 'singers', 'shachiGlad', 'boyUp', 'boyOpen', 'offerings', 'shachiLaughs', 'gaj', 'victorSits', 'teaches', 'pupils', 'nitai', 'madhai', 'madhaiPrays', 'jagai', 'gauraOpen', 'shachiHolds', 'shachiWeeps', 'gauraPrays', 'barber', 'monkPrays', 'monkStaff', 'bharati', 'monkUp', 'nitaiAsks', 'dola', 'digs',
   'navaratna', 'shivaTemple', 'officer', 'jele', 'barque', 'rani', 'raniSpeaks', 'jeleSad', 'raniSleeps', 'raniPrays', 'ramkumar', 'gadai', 'gadaiSits', 'weeps', 'gadaiOpen', 'gadaiHolds', 'gadaiThrows', 'majhi', 'majhiHits', 'gadaiHurt', 'gadaiBack', 'tota', 'totaSits', 'totaOpen', 'totaPrays',
-  'chandni', 'mugger', 'sarada', 'saradaPrays', 'steamer', 'keshab', 'thakurSits', 'doll', 'thakurUp', 'swamiThrows', 'swamiUrn', 'train', 'belur'];
+  'chandni', 'mugger', 'sarada', 'saradaPrays', 'steamer', 'keshab', 'thakurSits', 'doll', 'thakurUp', 'swamiThrows', 'swamiUrn', 'train', 'belur',
+  'tinHouse', 'bareHouse', 'going', 'hari', 'sarasvati', 'sarasvatiPulls', 'lakshmi', 'lakshmiBars', 'gangaSmiles', 'gangaCurses', 'khoka', 'dinghi', 'houseboat', 'rabi', 'gagan', 'ilish', 'manasa', 'manasaPleads', 'chand', 'chandThrows', 'smith', 'behula', 'behulaAsks', 'behulaDances', 'behulaHolds', 'lakhaiSleeps', 'lakhai', 'bhela', 'bhelaAlone', 'netaUp', 'netaDown', 'khuku', 'dinga'];
 
 /** Going to another time: from where, how far on, and whether it is back. The film itself already stands where it goes. */
 export interface Trip { from: number; t: number; back: boolean }
@@ -123,36 +124,43 @@ const WAY: readonly Shot[] = [
   { to: 940.1, draw: then('fleet'), how: 'along' }, { to: 965, draw: then('evening'), how: 'sun' }, { to: 985.8, draw: then('dawn'), how: 'along' },
   { to: 1000, draw: then('rock'), how: [215, 540, 200, 540] }, { to: 1010, draw: then('stone'), how: 'along' }, { to: 1030, draw: then('carry'), how: 'up' }, { to: 1043.5, draw: then('fork'), how: 'down' },
   { to: 1056, draw: then('led'), how: 'ripples' }, { to: 1068, draw: then('mistakes'), how: [70, 530, 195, 480] }, { to: 1081, draw: then('calls') },
-  { to: 1096, draw: then('turns'), how: 'up' }, { to: 1118, draw: then('bed'), how: 'along' }, { to: 1134, draw: then('gates'), how: 'along' }, { to: 1150.6, draw: then('bengal'), how: [262, 520, 130, 420] },
+  { to: 1096, draw: then('turns'), how: 'up' }, { to: 1118, draw: then('bed'), how: 'along' }, { to: 1134, draw: then('gates'), how: 'along' },
+  // What she takes and gives, and most of her water, which goes east: the Padma today, heaven, the Padma by night, the postman, and the hilsa who bring the visitor back.
+  { to: 1158, draw: then('eats'), how: 'along' }, { to: 1174, draw: then('laysDown') }, { to: 1190, draw: then('padmaWide'), how: 'up' }, { to: 1220, draw: then('quarrel'), how: 'down' }, { to: 1242, draw: then('threeFall'), how: 'sun' },
+  { to: 1266, draw: then('window'), how: 'along' }, { to: 1290, draw: then('postman'), how: 'down' }, { to: 1308, draw: then('shoal'), how: 'up' }, { to: 1328, draw: then('spared'), how: 'along' }, { to: 1348, draw: then('upstream'), how: 'along' },
+  { to: 1364.6, draw: then('bengal'), how: [262, 520, 130, 420] },
   // Nabadwip: today, before his birth and as a boy, as a teacher, as a monk, and today again.
-  { to: 1170, draw: then('waters'), how: 'along' }, { to: 1188, draw: then('shout'), how: [195, 230, 150, 230] }, { to: 1211, draw: then('eclipse'), how: [260, 600, 45, 590] }, { to: 1233, draw: then('mischief'), how: 'pass' },
-  { to: 1247, draw: then('victory'), how: 'sun' },
-  { to: 1276, draw: then('praise'), how: [290, 215, 260, 420] }, { to: 1290, draw: then('blow'), how: 'ripples' }, { to: 1302, draw: then('spade'), how: 'pass' }, { to: 1320, draw: then('leaves'), how: 'sun' },
-  { to: 1338, draw: then('shaven'), how: 'along' },
-  { to: 1355, draw: then('yamuna'), how: 'pass' }, { to: 1372, draw: then('motherComes'), how: 'up' },
-  { to: 1386, draw: then('banks'), how: [330, 400, 195, 520] }, { to: 1404, draw: then('dol'), how: [277, 229, 133, 229] },
+  { to: 1384, draw: then('waters'), how: 'along' }, { to: 1402, draw: then('shout'), how: [195, 230, 150, 230] }, { to: 1425, draw: then('eclipse'), how: [260, 600, 45, 590] }, { to: 1447, draw: then('mischief'), how: 'pass' },
+  { to: 1461, draw: then('victory'), how: 'sun' },
+  { to: 1490, draw: then('praise'), how: [290, 215, 260, 420] }, { to: 1504, draw: then('blow'), how: 'ripples' }, { to: 1516, draw: then('spade'), how: 'pass' }, { to: 1534, draw: then('leaves'), how: 'sun' },
+  { to: 1552, draw: then('shaven'), how: 'along' },
+  { to: 1569, draw: then('yamuna'), how: 'pass' }, { to: 1586, draw: then('motherComes'), how: 'up' },
+  { to: 1600, draw: then('banks'), how: [330, 400, 195, 520] }, { to: 1618, draw: then('dol'), how: [277, 229, 133, 229] },
   // The nights without a Moon, still at Nabadwip: how Kali comes, and her first image there.
-  { to: 1423, draw: then('wanes') }, { to: 1442.6, draw: then('bathes'), how: [275, 560, 195, 520] }, { to: 1456, draw: then('fury'), how: 'along' }, { to: 1472, draw: then('blood'), how: 'down' },
-  { to: 1490, draw: then('dances'), via: [then('given'), 1683, [90, 400], [310, 400]] },
-  { to: 1503, draw: then('scholar'), how: [195, 470, 200, 600] }, { to: 1520.4, draw: then('wall'), how: [230, 540, 210, 540] }, { to: 1541, draw: then('shapes'), via: [then('bengal'), 1137, [70, 410], [330, 420]] },
+  { to: 1637, draw: then('wanes') }, { to: 1656.6, draw: then('bathes'), how: [275, 560, 195, 520] }, { to: 1670, draw: then('fury'), how: 'along' }, { to: 1686, draw: then('blood'), how: 'down' },
+  { to: 1704, draw: then('dances'), via: [then('given'), 2035, [90, 400], [310, 400]] },
+  { to: 1717, draw: then('scholar'), how: [195, 470, 200, 600] }, { to: 1734.4, draw: then('wall'), how: [230, 540, 210, 540] }, { to: 1755, draw: then('shapes'), via: [then('bengal'), 1351, [70, 410], [330, 420]] },
+  // Tribeni, and how Behula came there with her husband.
+  { to: 1771, draw: then('tribeni'), how: 'along' }, { to: 1781, draw: then('iron'), how: [276, 440, 326, 330] }, { to: 1793, draw: then('bridal'), how: 'along' }, { to: 1811, draw: then('floats'), how: 'pass' }, { to: 1831, draw: then('joins'), how: 'along' },
+  { to: 1855, draw: then('wash'), how: 'up' }, { to: 1871, draw: then('dancing'), how: 'down' }, { to: 1893, draw: then('homeward'), how: 'along' },
   // Down to Halisahar: the pond, Ramprasad, and Kali Puja today as far as Kolkata.
-  { to: 1559, draw: then('pond'), via: [then('bengal'), 1143.5, [330, 420], [70, 420]] },
-  { to: 1574, draw: then('ledger'), how: [130, 565, 165, 460] }, { to: 1590.6, draw: then('sings'), how: 'along' }, { to: 1604.6, draw: then('fence'), how: 'pass' }, { to: 1629, draw: then('enters'), how: 'along' },
-  { to: 1644, draw: then('tall'), how: 'down' },
-  { to: 1659.6, draw: then('oldbed'), how: [150, 470, 215, 540] }, { to: 1672.4, draw: then('pyres'), how: 'along' }, { to: 1689, draw: then('given'), how: 'sun' },
+  { to: 1911, draw: then('pond'), via: [then('bengal'), 1357.5, [330, 420], [70, 420]] },
+  { to: 1926, draw: then('ledger'), how: [130, 565, 165, 460] }, { to: 1942.6, draw: then('sings'), how: 'along' }, { to: 1956.6, draw: then('fence'), how: 'pass' }, { to: 1981, draw: then('enters'), how: 'along' },
+  { to: 1996, draw: then('tall'), how: 'down' },
+  { to: 2011.6, draw: then('oldbed'), how: [150, 470, 215, 540] }, { to: 2024.4, draw: then('pyres'), how: 'along' }, { to: 2041, draw: then('given'), how: 'sun' },
   // Dakshineswar: today, Rani Rashmoni, Ramakrishna, Sarada Devi, and today again as far as Belur.
-  { to: 1709, draw: then('arrives'), how: [95, 560, 195, 440] }, { to: 1742, draw: then('chains'), how: 'sun' }, { to: 1762, draw: then('dreams'), how: 'along' }, { to: 1788, draw: then('raises'), via: [then('arrives'), 1703, [195, 400], [60, 480]] },
-  { to: 1824, draw: then('longs'), how: 'ripples' }, { to: 1838, draw: then('rupee'), how: 'along' }, { to: 1850, draw: then('struck'), how: 'pass' }, { to: 1862, draw: then('formless'), how: 'down' }, { to: 1880, draw: then('wadesIn'), how: 'sun' },
-  { to: 1902, draw: then('lantern'), how: [290, 282, 195, 420] }, { to: 1913, draw: then('steams'), how: [168, 480, 195, 430] }, { to: 1930, draw: then('salt') }, { to: 1952, draw: then('melts'), how: 'along' },
-  { to: 1970, draw: then('carries'), how: 'sun' }, { to: 1982, draw: then('vesper'), how: 'along' }, { to: 1993, draw: then('across'), how: 'sun' },
+  { to: 2061, draw: then('arrives'), how: [95, 560, 195, 440] }, { to: 2094, draw: then('chains'), how: 'sun' }, { to: 2114, draw: then('dreams'), how: 'along' }, { to: 2140, draw: then('raises'), via: [then('arrives'), 2055, [195, 400], [60, 480]] },
+  { to: 2176, draw: then('longs'), how: 'ripples' }, { to: 2190, draw: then('rupee'), how: 'along' }, { to: 2202, draw: then('struck'), how: 'pass' }, { to: 2214, draw: then('formless'), how: 'down' }, { to: 2232, draw: then('wadesIn'), how: 'sun' },
+  { to: 2254, draw: then('lantern'), how: [290, 282, 195, 420] }, { to: 2265, draw: then('steams'), how: [168, 480, 195, 430] }, { to: 2282, draw: then('salt') }, { to: 2304, draw: then('melts'), how: 'along' },
+  { to: 2322, draw: then('carries'), how: 'sun' }, { to: 2334, draw: then('vesper'), how: 'along' }, { to: 2345, draw: then('across'), how: 'sun' },
   // Kolkata, and the next autumn: Durga.
-  { to: 2013, draw: then('autumn'), how: 'up' }, { to: 2027.4, draw: then('sisters'), how: [100, 620, 110, 560] }, { to: 2039.2, draw: then('taken'), how: 'up' }, { to: 2052, draw: then('kailasa'), how: 'down' },
-  { to: 2062, draw: then('asks'), how: 'along' },
-  { to: 2075, draw: then('comesHome'), how: 'pass' }, { to: 2095.6, draw: then('wood'), how: [195, 590, 280, 560] }, { to: 2104, draw: then('light'), how: [300, 590, 200, 480] }, { to: 2117.2, draw: then('slays'), how: 'down' },
-  { to: 2141, draw: then('sandbank'), how: 'along' },
-  { to: 2162, draw: then('regatta'), how: [215, 420, 195, 400] }, { to: 2180.4, draw: then('maker'), how: 'along' }, { to: 2196, draw: then('nine'), how: 'sun' }, { to: 2214, draw: then('nights'), how: [190, 620, 195, 560] },
-  { to: 2223.2, draw: then('farewell'), how: 'along' },
-  { to: 2233, draw: then('into') }, { to: Infinity, draw: then('after') },
+  { to: 2365, draw: then('autumn'), how: 'up' }, { to: 2379.4, draw: then('sisters'), how: [100, 620, 110, 560] }, { to: 2391.2, draw: then('taken'), how: 'up' }, { to: 2404, draw: then('kailasa'), how: 'down' },
+  { to: 2414, draw: then('asks'), how: 'along' },
+  { to: 2427, draw: then('comesHome'), how: 'pass' }, { to: 2447.6, draw: then('wood'), how: [195, 590, 280, 560] }, { to: 2456, draw: then('light'), how: [300, 590, 200, 480] }, { to: 2469.2, draw: then('slays'), how: 'down' },
+  { to: 2493, draw: then('sandbank'), how: 'along' },
+  { to: 2514, draw: then('regatta'), how: [215, 420, 195, 400] }, { to: 2532.4, draw: then('maker'), how: 'along' }, { to: 2548, draw: then('nine'), how: 'sun' }, { to: 2566, draw: then('nights'), how: [190, 620, 195, 560] },
+  { to: 2575.2, draw: then('farewell'), how: 'along' },
+  { to: 2585, draw: then('into') }, { to: Infinity, draw: then('after') },
 ];
 
 const TAKES: Partial<Record<string, number>> = { along: 1.6, pass: 1.3, sun: 1.7 };

@@ -1,0 +1,159 @@
+{
+  "id": "a-song-at-two",
+  "kind": "event",
+  "at": 1253,
+  "from": 1242,
+  "said": [
+    1250.4,
+    1255
+  ],
+  "name": {
+    "en": "A song at two",
+    "bn": "রাত দুটোর গান"
+  },
+  "line": {
+    "en": "At two in the night he wakes. Not a ripple on her.",
+    "bn": "রাত দুটোয় ঘুম ভাঙে। জলে একটা ঢেউও নেই।"
+  },
+  "lines": [
+    {
+      "said": [
+        1244.8,
+        1249.2
+      ],
+      "line": {
+        "en": "A boy sleeps on a boat here: Rabindranath, later Bengal’s great poet.",
+        "bn": "নৌকোয় ঘুমিয়ে এক ছেলে: রবীন্দ্রনাথ, পরে বাংলার বড় কবি।"
+      }
+    },
+    {
+      "said": [
+        1256.6,
+        1262.4
+      ],
+      "line": {
+        "en": "A young man rows by, alone, singing. He never forgot it.",
+        "bn": "একা এক যুবক ডিঙি বেয়ে যায়, গান গেয়ে। তিনি কোনও দিন ভোলেননি।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "moon",
+      "kind": "history",
+      "name": {
+        "en": "The Moon",
+        "bn": "চাঁদ"
+      },
+      "says": {
+        "en": "He writes that the quiet water lay in moonlight.",
+        "bn": "তিনি লিখেছেন, শান্ত জলের উপর জ্যোৎস্না।"
+      }
+    },
+    {
+      "id": "singer",
+      "kind": "history",
+      "name": {
+        "en": "The boatman",
+        "bn": "মাঝি"
+      },
+      "says": {
+        "en": "Nobody knows his name, or what he sang.",
+        "bn": "তাঁর নাম কেউ জানে না, কী গাইছিলেন তাও না।"
+      }
+    },
+    {
+      "id": "child",
+      "kind": "history",
+      "name": {
+        "en": "Rabindranath as a child",
+        "bn": "ছোট্ট রবি"
+      },
+      "says": {
+        "en": "He looked out of the window of the boat.",
+        "bn": "নৌকোর জানলা দিয়ে মুখ বাড়িয়েছিলেন।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "In October 1891 Rabindranath Tagore, thirty years old, writes a letter from Shelidah on the Padma. He tells of a night when he was a child here, travelling by boat with others. About two o’clock he woke, pushed up the window and put out his head.",
+      "The water lay without a ripple, bright with the Moon. A youth in a small dinghy came rowing past, all alone, and sang. He had never heard so sweet a tune before. Now, grown up, he wishes he could go back to the night of that song and begin his life again.",
+      "The long songs of the boatmen of Bengal are called bhatiyali. Who goes down with the stream has his hands free and time for a long note."
+    ],
+    "bn": [
+      "১৮৯১-এর অক্টোবরে তিরিশ বছরের রবীন্দ্রনাথ পদ্মার পাড়ে শিলাইদহ থেকে একটা চিঠি লেখেন। ছেলেবেলার এক রাতের কথা। নৌকোয় চলেছেন, রাত দুটো নাগাদ ঘুম ভাঙল, জানলা তুলে মুখ বাড়ালেন।",
+      "জলে ঢেউ নেই, জ্যোৎস্নায় ঝলমল। ছোট একটা ডিঙি বেয়ে এক যুবক চলেছে, একেবারে একা, গান গাইতে গাইতে। অমন মিষ্টি সুর তিনি আগে শোনেননি। বড় হয়ে তাঁর ইচ্ছে করে সেই গানের রাতে ফিরে যেতে, জীবনটা আবার শুরু করতে।",
+      "বাংলার মাঝিদের লম্বা টানের গানকে বলে ভাটিয়ালি। ভাটিতে চললে হাত খালি, লম্বা সুর টানার সময় মেলে।"
+    ]
+  },
+  "withoutHer": "The song came over her water, at night, from a boat on her.",
+  "place": {
+    "world": "earth",
+    "lat": 23.92,
+    "lon": 89.22
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1870",
+    "sure": "about"
+  },
+  "people": [
+    "rabindranath"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "As a child, in a boat on the Padma, he woke about two o’clock and saw the water without a ripple in the moonlight. A youth in a small dinghy was rowing alone and singing, sweeter than anything he had heard.",
+        "bn": "ছেলেবেলায় পদ্মায় নৌকোয় রাত দুটো নাগাদ ঘুম ভেঙে দেখেন জ্যোৎস্নায় নিথর জল। ছোট ডিঙিতে একা এক যুবক গান গেয়ে চলেছে, এমন মধুর সুর আগে শোনেননি।"
+      },
+      "source": {
+        "id": "tagore-glimpses-1921",
+        "ref": {
+          "en": "Rabindranath Tagore, Glimpses of Bengal, London 1921, letter from Shelidah, October 1891, page 48",
+          "bn": "রবীন্দ্রনাথ ঠাকুর, Glimpses of Bengal, লন্ডন ১৯২১, শিলাইদহের চিঠি, অক্টোবর ১৮৯১, পৃষ্ঠা ৪৮"
+        },
+        "url": "https://archive.org/details/glimpsesofbengal00tagoiala/page/n59"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "Bhatiyali is the traditional song of the boatmen of eastern Bengal, known for its long-drawn notes. Sailing downstream they had time to sing at leisure.",
+        "bn": "ভাটিয়ালি পূর্ববঙ্গের মাঝিদের পুরনো গান, লম্বা টানের জন্য চেনা। ভাটিতে চলার সময় গাইবার অবসর মেলে।"
+      },
+      "source": {
+        "id": "banglapedia-bhatiyali",
+        "ref": {
+          "en": "Banglapedia, Bhatiyali",
+          "bn": "বাংলাপিডিয়া, Bhatiyali"
+        },
+        "url": "https://en.banglapedia.org/index.php/Bhatiyali"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "In which year this was, and what the song was. He only says that he was a child. We write “about 1870”, because he was born in 1861.",
+    "bn": "কোন সালের কথা, আর গানটা কী। তিনি শুধু বলেছেন, ছেলেবেলায়। আমরা লিখেছি “১৮৭০ নাগাদ”, কারণ তাঁর জন্ম ১৮৬১ সালে।"
+  },
+  "ours": {
+    "en": "The boat, its window and both faces are drawn, not portraits. The tune you hear here is ours, not the one he heard.",
+    "bn": "নৌকো, জানলা, দু’জনের মুখ আমাদের আঁকা, কারও প্রতিকৃতি নয়। এখানে যে সুর শুনছেন তা আমাদের, তাঁর শোনা সুর নয়।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "Rabi’s song",
+      "bn": "রবির গান"
+    },
+    "go": {
+      "en": "To a night about 1870, on a boat.",
+      "bn": "চলুন ১৮৭০ নাগাদ এক রাতে, এক নৌকোয়।"
+    }
+  }
+}

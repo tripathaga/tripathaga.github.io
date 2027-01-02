@@ -1,6 +1,6 @@
 # Plan
 
-Last updated 2027-01-02. **Status: on 2026-12-29 the owner chose a film that the visitor moves, and on 2027-01-01 had its opening, F1, built, put live and approved it: "its good now bro", "this vibe only". The film is now the whole site. F2, from the chariot to Haridwar, was published and approved the same day: "Man I love thissss". F3, down the plain to Sita's crossing, with its corrections and the choice of yugas, was approved the same day: "Yes, this is the way", and with it the go for the rest of the journey, in more than one thread. F4, Prayag, and the new background sound of the whole film were approved the same day. F5, Kashi, was approved the same day: "The Kashi looks good now". F6, Patna, is published the same day, and the owner gave the word to go on with the short stretch after it. F7, that stretch, from Jahnu's rock to where she parts, was approved the same day: "Looks cool bro", with the word to start Bengal in a new thread. F8, Durga Puja, the first stretch of Bengal, was approved the same day: "Yes, looks cool". F9, Kali Puja, made on the owner's word ("Kalipuja bro now"), was approved the same day: "I like it". F10, Chaitanya at Nabadwip, is published on 2027-01-02. The same day the owner had the whole film up to there corrected before anything new ([what changed](#corrections-up-to-nabadwip)): Bengal in the order of the river, the visitor in her water again, and real changes between scenes instead of fades. They accepted it the same day and gave the word for the next: "Cool Lets do that". F11, Dakshineswar with Rani Rashmoni, Ramakrishna and Sarada Devi, is published the same day and waits for their word.** Where [The film](#the-film) and an older part of this page differ, the film holds.
+Last updated 2027-01-02. **Status: on 2026-12-29 the owner chose a film that the visitor moves, and on 2027-01-01 had its opening, F1, built, put live and approved it: "its good now bro", "this vibe only". The film is now the whole site. F2, from the chariot to Haridwar, was published and approved the same day: "Man I love thissss". F3, down the plain to Sita's crossing, with its corrections and the choice of yugas, was approved the same day: "Yes, this is the way", and with it the go for the rest of the journey, in more than one thread. F4, Prayag, and the new background sound of the whole film were approved the same day. F5, Kashi, was approved the same day: "The Kashi looks good now". F6, Patna, is published the same day, and the owner gave the word to go on with the short stretch after it. F7, that stretch, from Jahnu's rock to where she parts, was approved the same day: "Looks cool bro", with the word to start Bengal in a new thread. F8, Durga Puja, the first stretch of Bengal, was approved the same day: "Yes, looks cool". F9, Kali Puja, made on the owner's word ("Kalipuja bro now"), was approved the same day: "I like it". F10, Chaitanya at Nabadwip, is published on 2027-01-02. The same day the owner had the whole film up to there corrected before anything new ([what changed](#corrections-up-to-nabadwip)): Bengal in the order of the river, the visitor in her water again, and real changes between scenes instead of fades. They accepted it the same day and gave the word for the next: "Cool Lets do that". F11, Dakshineswar with Rani Rashmoni, Ramakrishna and Sarada Devi, was approved the same day: "Go broski", which was also the word for the next. F12, the river's own people (the villages she eats, the Padma in Bangladesh, the hilsa, Behula), is published the same day and waits for their word.** Where [The film](#the-film) and an older part of this page differ, the film holds.
 
 | Milestone | What you can open on your phone | Status |
 |---|---|---|
@@ -17,8 +17,9 @@ Last updated 2027-01-02. **Status: on 2026-12-29 the owner chose a film that the
 | F9. The film: Kali Puja | The Moon that thins away and the fourteen lamps, how Kali stepped out of Parvati beside Ganga, her first image in Bengal, Ramprasad of Halisahar, and today: Boro Ma of Naihati, Kalighat on Ganga's old bed, the burning ground, and the farewell | Published and **approved 2027-01-01** ([record](#f9-record)) |
 | F10. The film: Chaitanya at Nabadwip | The green Jalangi beside brown Ganga, Advaita who calls from the water, the birth in an eclipse, the boy at the ghat, the proud scholar and his verse on Ganga, Jagai and Madhai, how he leaves, and today: the pond of Halisahar, the two birthplaces, his birthday | Published 2027-01-02, accepted the same day ([record](#f10-record)) |
 | C2. Corrections up to Nabadwip | Bengal in river order (Nabadwip, Halisahar, Kolkata), the river as the thread between the stories, a way of its own for each change, hands at Advaita's offering and inside a pilgrim's pot, all long lines shortened | Published 2027-01-02, accepted the same day ([record](#corrections-up-to-nabadwip)) |
-| F11. The film: Dakshineswar | Rashmoni's chain across the river, her dream in the boat, the temple nobody would serve, Ramakrishna's longing and the sea of light, rupee and earth, the boatman's back, Tota Puri who finds no deep water, Sarada's lantern, the steamer and the salt doll, the urn carried to Belur, and the first of January 2027 | Published 2027-01-02, **waiting for the owner's word** ([record](#f11-record)) |
-| F12 and on. The rest of the film | From Kolkata to the sea, in the same style, one stretch per thread. Bengal gets several ([what the owner wants there](#bengal-in-the-film)) | Go for the whole way given 2027-01-01. Each stretch starts on the owner's word |
+| F11. The film: Dakshineswar | Rashmoni's chain across the river, her dream in the boat, the temple nobody would serve, Ramakrishna's longing and the sea of light, rupee and earth, the boatman's back, Tota Puri who finds no deep water, Sarada's lantern, the steamer and the salt doll, the urn carried to Belur, and the first of January 2027 | Published 2027-01-02. **Approved the same day**: "Go broski" ([record](#f11-record)) |
+| F12. The film: the river's own people | The village she eats and the char that rises, the Padma in Bangladesh, the quarrel of Ganga, Sarasvati and Lakshmi, a boatman's song at two in the night, the postman's tune, the hilsa, the twenty-two nights, the gates of Farakka; then Tribeni, and Behula with her dead husband | Published 2027-01-02, **waiting for the owner's word** ([record](#f12-record)) |
+| F13 and on. The rest of the film | From Kolkata to the sea, in the same style, one stretch per thread. Bengal gets several ([what the owner wants there](#bengal-in-the-film)) | Go for the whole way given 2027-01-01. Each stretch starts on the owner's word |
 | M2. The whole journey | From Vamana's toe to Gangasagar and below | Not started |
 | M3. The time slider | Three stretches of time, the changing land, Kali's sky | Not started |
 | M4. The scriptures along her | Ramayana, Mahabharata, Bhagavatam, the Puranas' tirthas, and the saints | Not started |
@@ -359,6 +360,40 @@ Bengal's third stretch: Chaitanya at Nabadwip. It is 271 seconds long; the film 
 
 **Left out for now**, and to be told: the Rash festival of Nabadwip; the Kazi and the night of the torches; his wives Lakshmi and Vishnupriya; Haridas; the feast at Panihati; Nabadwip as capital of the Sena kings and as a school of logic; Shantipur; Puri; Chaitanya at Prayag and Kashi.
 
+### F12 record
+
+Bengal's fifth stretch: the river's own people. It is 352 seconds long in two parts, each where its place lies on her, and the film is now 2,599 seconds, a little over 43 minutes, with 117 moments. The scenes were chosen by us.
+
+| Seconds | What | Where |
+|---|---|---|
+| 1134 to 1190 | Today: a village falls into her, new land rises, the Padma goes east | Malda, Murshidabad, Bangladesh |
+| 1190 to 1242 | The quarrel of Ganga, Sarasvati and Lakshmi, and Lakshmi as a river | heaven, the Padma |
+| 1242 to 1290 | Rabindranath as a child hears a boatman at two in the night; Gagan the postman | Shelidah |
+| 1290 to 1348 | Today: the hilsa, the twenty-two nights, the barrage | Chandpur to Farakka |
+| 1755 to 1771 | Today: Tribeni | Tribeni |
+| 1771 to 1893 | Behula: the iron room, the wedding night, the raft, Ganga's water, Neta, the dance, home | the Gangur, Ganga, Tribeni |
+
+What stood after second 1134 moved on by 214 seconds, and what stood after 1541 by 352. Nabadwip and Halisahar follow as before.
+
+**What the checking changed**
+
+- Behula does not begin on Ganga. She floats down the small Gangur, and comes to Ganga. The film says so. At Ganga the poem stops: she knows the water is holy and lays it on him. That is why hands stand there, and nowhere else in this stretch.
+- The lamp of six months stays at home with his mother, it does not travel on the raft. The book catches three snakes, and the fourth bites against her own will. Both were read on the page images and changed our words.
+- No yuga is named in the book, so none is given to her story.
+- That Lakshmi's river Padmavati is today's Padma is our own link, and the scene says so.
+- The anthem of Bangladesh goes to the postman's tune. We do not play that tune. What sounds there is ours.
+- The numbers of the lost villages differ from paper to paper, so the film gives few.
+
+**After the critic.** While this stretch was made, the owner answered a critique of the whole film and agreed that it is too cartoonish from Bengal on, and asked where the dhak and the soundscapes are. For these scenes only: people lean, bow their heads, turn to each other and lower their eyes (`lean`, `bow`, `turn`, `down` in `who`, `plates9.ts`). Melodies that we made take the place of the random walk in four parts (`tune` in `MOODS`): the boatman's, and Behula's, sad on the raft and consoled when Ganga bears her and at the end. And what happens in the picture is heard when it happens (`BLOWS` in `voices.ts`): the bank falls, hammer on iron, wet cloth on stone, oars. The dhak plays for the dance and for Manasa's puja. The older stretches are untouched.
+
+**In the code.** The start was near its limit. All that sounds except the switch went from `sound.ts` to `voices.ts`, which loads at the first tap of the bell. The start is now 108 KB of the 120.
+
+**Verified, and how:** TESTED. The sources as `docs/SOURCES.md` says, the old books on page images. Each new scene looked at in 360x800, 800x360 and 1440x900. The joins measured at every tenth of a second, nothing jumps. The sound recorded without a loudspeaker: loudness, the blows at their seconds, the notes of Behula's melody.
+
+**Not verified:** how any of it sounds to an ear; how smooth it is on the Galaxy F16; the Bengali, which nobody but its writer has read. Pages 103 and 104 of the Behula book were read in the scanned text only. We found no source for what Tribeni looks like today, so the ghat is drawn freely.
+
+**Left out for now**, and to be told: the boat race and the bhatiyali of today, the Padma bridge, the weavers and jute, the Sundarbans; Gaur; Saptagram as a port; other tellings of Behula.
+
 ### F11 record
 
 Bengal's fourth stretch: Dakshineswar. It is 304 seconds long and stands before Durga Puja, in the order of the river; the film is now 2,247 seconds, a little over 37 minutes, with 99 moments. It starts today, goes back to three old times, and comes back to today. Times there: Rani Rashmoni (77 seconds), Ramakrishna (92 seconds), Sarada Devi and what came after him (90 seconds), and today. The scenes were chosen by us.
@@ -406,7 +441,7 @@ An order proposed to the owner on 2027-01-01. They said yes to Chaitanya at Naba
 
 | | Story | Her tie to it | Where it goes |
 |---|---|---|---|
-| 1 | The Padma's life in Bangladesh | She is Ganga, her main stream. The film shows the parting, not her life after it | A full story, in the stretch of the river's own people |
+| 1 | The Padma's life in Bangladesh (made, see [F12](#f12-record)) | She is Ganga, her main stream. The film shows the parting, not her life after it | A full story, in the stretch of the river's own people |
 | 2 | The goddess Sati, and how Kalighat became holy | The Brihaddharma Purana has Sati born again as both Ganga and Uma, and Shiva finds her again in Ganga. Kalighat stands on Ganga's old bed | A full story, just before Ganga Sagar |
 | 3 | Gaur | The old capital lived off her, and she moved away. That is one cause of its fall; politics was the main one, and plague emptied it in 1575 | One scene, near where she parts |
 | 4 | Lakshmi Puja | None found in the puja itself. In the Devi Bhagavata one quarrel sends Ganga, Sarasvati and Lakshmi to earth as rivers, Lakshmi as Padmavati | The quarrel, told inside the Padma's story. No scene of the puja |
@@ -449,7 +484,7 @@ Asked for by the owner on 2027-01-02, after a comparison of the first part of th
 | 1559 to 1689 | Ramprasad, and Kali Puja today | Halisahar, Naihati, Kolkata |
 | 1689 to 1943 | Autumn and Durga Puja | Kolkata |
 
-Since F11 the last row stands at 1993 to 2247, and Dakshineswar at 1689 to 1993.
+Since F12: Nabadwip's Chaitanya stands at 1365 to 1618, the new Moon and Kali at 1618 to 1755, Tribeni and Behula at 1755 to 1893, Halisahar at 1893 to 2041, Dakshineswar at 2041 to 2345 and Durga Puja at 2345 to 2599.
 
 - **The river is the thread between the stories.** The first version of this correction led every scene through her and laid her surface before the scenes on the bank. The owner, the same day: the water transitions are "getting repetitive", "you are forcibly putting water there", the city of tents is "looking like you're flooding it", and "We are following the river, and then suddenly we are not." The mistake was one means for every scene. Now no scene has water laid into it. At seven breaks between stories the old one draws back to a spot on the bank, the visitor is on her again for some seconds (the ghats of Kashi, the bridge before Patna, the boats of Bengal, the lamps at night), and the next one opens from the bank. Within a story each change was chosen for that story: carried along the bank, the sun going round over the same ground, trees that pass, up, down, a ring from a thing to a thing. Through her goes the way only where her water is the story: in and out of Jahnu, into the hands, to Shantanu, after Sita's prayer, where she climbs to the poet, where Bhagiratha calls her back, where Parvati bathes, and where Durga sinks into her.
 - **Hands only with a reason.** They lift you where Advaita offers Ganga water and tulsi, as his record's source says, and at Sultanganj you are inside the pot of a pilgrim who carries her to Deoghar. Nowhere else was a hand added.
@@ -469,12 +504,12 @@ On 2027-01-01 the owner said that the background sound itself should change, and
 
 - The recording is gone. No sound on the site is a recording now, and nothing is fetched for sound.
 - Her water is made by our code: quick over stones in the mountains, wide and slow in the plain.
-- Each part of the film has its own music (`MOODS` in `sound.ts`): its own instrument (plucked string, hammered strings, flute, bowl), its own notes, pace and pitch. The tune is made up as it goes, so it does not loop. It is silent where bells, the plough or the flood are to be heard. The choice of music is ours, and it is not a named raga.
+- Each part of the film has its own music (`MOODS` in `voices.ts`): its own instrument (plucked string, hammered strings, flute, bowl), its own notes, pace and pitch. The tune is made up as it goes, so it does not loop. It is silent where bells, the plough or the flood are to be heard. The choice of music is ours, and it is not a named raga.
 - Birds call at irregular times instead of in a loop.
 
 **Verified:** by recording all 507 seconds without a loudspeaker, that the voices stay below the limit and that the spectrum changes from scene to scene. By unit tests, that no voice goes on for a minute without a rest, that no two neighbouring parts have the same music, and that it is never silent. By a browser test, that the bell fetches nothing. Approved by the owner on 2027-01-01, after listening: "Yep, the sound looks good."
 
-**For the next stretch:** in `src/film/sound.ts`, add its parts to `MOODS` (up to which second, key, instrument, notes, seconds between notes, loudness), and carry the curves in `VOICES` on to the new end: `stream` for quick water, `laps` for the wide slow river. No voice may run for a minute without a rest. A unit test holds all this.
+**For the next stretch:** in `src/film/voices.ts`, add its parts to `MOODS` (up to which second, key, instrument, notes, seconds between notes, loudness, and better a `tune` of its own), give what happens in the picture its sound at that second (`BLOWS`), and carry the curves in `VOICES` on to the new end: `stream` for quick water, `laps` for the wide slow river. No voice may run for a minute without a rest. A unit test holds all this.
 
 ## What it tells
 

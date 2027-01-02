@@ -1,0 +1,171 @@
+{
+  "id": "she-dances",
+  "kind": "event",
+  "at": 1865,
+  "from": 1855,
+  "said": [
+    1862.6,
+    1868.6
+  ],
+  "name": {
+    "en": "She dances",
+    "bn": "তিনি নাচেন"
+  },
+  "line": {
+    "en": "Manasa gives him back, if Chand will give her puja.",
+    "bn": "মনসা তাঁকে ফিরিয়ে দেন, যদি চাঁদ তাঁর পুজো করেন।"
+  },
+  "lines": [
+    {
+      "said": [
+        1857,
+        1861.2
+      ],
+      "line": {
+        "en": "So she is called to heaven, and dances before Shiva.",
+        "bn": "তাই স্বর্গে ডাক পড়ে। শিবের সামনে তিনি নাচেন।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "gods",
+      "kind": "tradition",
+      "name": {
+        "en": "The gods",
+        "bn": "দেবতারা"
+      },
+      "says": {
+        "en": "They tell Manasa to give up her anger.",
+        "bn": "মনসাকে তাঁরা বলেন, রাগ ছাড়ো।"
+      }
+    },
+    {
+      "id": "shiva",
+      "kind": "tradition",
+      "name": {
+        "en": "Shiva",
+        "bn": "শিব"
+      },
+      "says": {
+        "en": "Manasa is his daughter. He asks her to come.",
+        "bn": "মনসা তাঁরই মেয়ে। তাঁকে ডেকে পাঠান।"
+      }
+    },
+    {
+      "id": "behula",
+      "kind": "tradition",
+      "name": {
+        "en": "Behula",
+        "bn": "বেহুলা"
+      },
+      "says": {
+        "en": "She dances for a life. Then she asks for it.",
+        "bn": "একটা প্রাণের জন্য নাচেন। তার পর তা চেয়ে নেন।"
+      }
+    },
+    {
+      "id": "manasa",
+      "kind": "tradition",
+      "name": {
+        "en": "Manasa",
+        "bn": "মনসা"
+      },
+      "says": {
+        "en": "She too has only ever asked for one thing, to be honoured.",
+        "bn": "তিনিও শুধু একটা জিনিসই চেয়েছেন, একটু মান।"
+      }
+    },
+    {
+      "id": "lakhindar",
+      "kind": "tradition",
+      "name": {
+        "en": "Lakhindar",
+        "bn": "লখিন্দর"
+      },
+      "says": {
+        "en": "Manasa joins the bones, draws out the poison, and he sits up.",
+        "bn": "মনসা হাড় জোড়েন, বিষ তুলে নেন, তিনি উঠে বসেন।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Shiva asks who washed the clothes so bright, and Neta brings Behula up. She has carried her husband’s bones with her. She dances before the gods, and they ask what she wants.",
+      "Manasa is called and has to answer. Chand has insulted her for years, she says. Behula promises that he will worship her. Then Manasa lays the bones together and draws the poison out, and Lakhindar opens his eyes as if he had slept."
+    ],
+    "bn": [
+      "কাপড় এমন ঝলমলে কে কাচল, শিব জানতে চান। নেতা বেহুলাকে নিয়ে আসে। স্বামীর হাড় ক’খানা তাঁর সঙ্গেই। তিনি নাচেন দেবসভায়। দেবতারা বলেন, কী চাও।",
+      "মনসাকে ডেকে জবাব চাওয়া হয়। তিনি বলেন, চাঁদ বছরের পর বছর তাঁকে অপমান করেছে। বেহুলা কথা দেন, শ্বশুর তাঁর পুজো করবেন। মনসা তখন হাড়ে হাড় জোড়েন, বিষ তোলেন, আর লখিন্দর চোখ মেলেন, যেন ঘুমিয়ে ছিলেন।"
+    ]
+  },
+  "withoutHer": "She stands here because of what Ganga’s water did at the ghat.",
+  "place": {
+    "world": "above"
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "behula",
+    "lakhindar",
+    "manasa",
+    "shiva"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "Shiva asks about the clothes. Behula is brought to heaven and dances.",
+        "bn": "শিব কাপড়ের কথা জিজ্ঞাসা করেন। বেহুলাকে স্বর্গে আনা হয়, তিনি নাচেন।"
+      },
+      "source": {
+        "id": "ketakadas-1885",
+        "ref": {
+          "en": "Ketakadas Kshemananda, Manasar Bhasan, Calcutta 1885, page 98",
+          "bn": "কেতকাদাস ক্ষেমানন্দ, মনসার ভাসান, কলকাতা ১৮৮৫, পৃষ্ঠা ৯৮"
+        },
+        "url": "https://archive.org/details/dli.bengal.10689.8042/page/n97"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "Manasa joins the bones and draws out the poison, and he wakes.",
+        "bn": "মনসা হাড় জোড়েন, বিষ তোলেন, তিনি জেগে ওঠেন।"
+      },
+      "source": {
+        "id": "ketakadas-1885",
+        "ref": {
+          "en": "Ketakadas Kshemananda, Manasar Bhasan, Calcutta 1885, pages 106 and 107",
+          "bn": "কেতকাদাস ক্ষেমানন্দ, মনসার ভাসান, কলকাতা ১৮৮৫, পৃষ্ঠা ১০৬ ও ১০৭"
+        },
+        "url": "https://archive.org/details/dli.bengal.10689.8042/page/n105"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "Shiva asks his daughter Manasa to give the young man back. Behula promises that her father-in-law will worship her.",
+        "bn": "শিব মেয়ে মনসাকে বলেন ছেলেটিকে ফিরিয়ে দিতে। বেহুলা কথা দেন, শ্বশুর তাঁর পুজো করবেন।"
+      },
+      "source": {
+        "id": "ketakadas-1885",
+        "ref": {
+          "en": "Ketakadas Kshemananda, Manasar Bhasan, Calcutta 1885, pages 102 to 105",
+          "bn": "কেতকাদাস ক্ষেমানন্দ, মনসার ভাসান, কলকাতা ১৮৮৫, পৃষ্ঠা ১০২ থেকে ১০৫"
+        },
+        "url": "https://archive.org/details/dli.bengal.10689.8042/page/n101"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How her dance looked. The poem praises it and does not describe the steps.",
+    "bn": "কেমন ছিল সেই নাচ। কাব্য তার প্রশংসা করে, পা ফেলার কথা বলে না।"
+  },
+  "ours": {
+    "en": "The hall, the gods and every step of the dance are drawn by us. So is the husband lying there whole. In the poem only bones are left.",
+    "bn": "সভা, দেবতারা, নাচের প্রতিটা পা আমাদের আঁকা। স্বামীর গোটা দেহও। কাব্যে তখন শুধু হাড় ক’খানা।"
+  },
+  "media": []
+}

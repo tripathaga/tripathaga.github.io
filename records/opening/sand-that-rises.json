@@ -1,0 +1,161 @@
+{
+  "id": "sand-that-rises",
+  "kind": "place",
+  "at": 1168,
+  "from": 1158,
+  "said": [
+    1166.4,
+    1171.6
+  ],
+  "name": {
+    "en": "The sand that rises",
+    "bn": "যে চর জাগে"
+  },
+  "line": {
+    "en": "On the new sand people build again, until she wants it back.",
+    "bn": "নতুন চরে আবার ঘর বাঁধে লোকে, যত দিন না তিনি ফেরত চান।"
+  },
+  "lines": [
+    {
+      "said": [
+        1160.2,
+        1164.8
+      ],
+      "line": {
+        "en": "What she takes from one side, she lays down on another.",
+        "bn": "এক পাড় থেকে যা নেন, আরেক পাড়ে তা বিছিয়ে দেন।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "sand",
+      "kind": "history",
+      "name": {
+        "en": "The char",
+        "bn": "চর"
+      },
+      "says": {
+        "en": "A char is new land that rises out of a river. Tall grass comes first.",
+        "bn": "নদী থেকে জেগে ওঠা নতুন জমির নাম চর। প্রথমে গজায় লম্বা ঘাস।"
+      }
+    },
+    {
+      "id": "newhouse",
+      "kind": "history",
+      "name": {
+        "en": "A new house",
+        "bn": "নতুন ঘর"
+      },
+      "says": {
+        "en": "Sand that stays for about four years can be ploughed or lived on.",
+        "bn": "বছর চারেক টিকে গেলে চরে চাষ করা যায়, থাকা যায়।"
+      }
+    },
+    {
+      "id": "family",
+      "kind": "history",
+      "name": {
+        "en": "Those who begin again",
+        "bn": "যাঁরা আবার শুরু করেন"
+      },
+      "says": {
+        "en": "At Daulatdia on the Padma one family had lost its home six times by 2025.",
+        "bn": "পদ্মার পাড়ে দৌলতদিয়ায় ২০২৫-এর মধ্যে এক পরিবারের ঘর গেছে ছ’বার।"
+      }
+    },
+    {
+      "id": "boats",
+      "name": {
+        "en": "Boats",
+        "bn": "নৌকো"
+      },
+      "says": {
+        "en": "We drew them. On a char a boat is the road.",
+        "bn": "আমাদের আঁকা। চরে নৌকোই রাস্তা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "She carries the mountains down with her as silt. Where she slows, she lets it sink, and one dry season there is land where there was water. People call it a char. Grass grows on it, then come cattle, then the first field.",
+      "Those who lost their land on the bank often go to live there. The soil is good, the floods are near, and nobody knows how long it will stay. The same river makes them landless, gives them land, and may take it again.",
+      "In Bangladesh, the research centre CEGIS counts, the Ganges and the Padma together have eaten about 64,000 hectares in five decades."
+    ],
+    "bn": [
+      "তিনি পাহাড় বয়ে আনেন পলি করে। যেখানে স্রোত কমে, সেখানে তা থিতিয়ে পড়ে, আর এক শুখা মরসুমে দেখা যায় জলের জায়গায় জমি। লোকে বলে চর। তাতে ঘাস গজায়, গরু চরে, তার পর প্রথম চাষ।",
+      "পাড়ে যাঁদের জমি গেছে, তাঁরা অনেকেই চলে যান চরে। মাটি ভাল, বান কাছেই, আর কত দিন টিকবে কেউ জানে না। একই নদী ভিটে কাড়ে, জমি দেয়, আবার হয়তো কেড়ে নেয়।",
+      "বাংলাদেশে CEGIS নামে এক গবেষণা কেন্দ্রের হিসেব, পাঁচ দশকে গঙ্গা আর পদ্মা মিলে খেয়েছে প্রায় ৬৪,০০০ হেক্টর জমি।"
+    ]
+  },
+  "withoutHer": "The new land is made of what she carried here.",
+  "place": {
+    "world": "earth",
+    "lat": 24.4,
+    "lon": 88.5
+  },
+  "time": {
+    "stretch": "years",
+    "from": "2025",
+    "sure": "year"
+  },
+  "people": [
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "Sand bars that rise in the river become chars. If one is not washed away in its first four years, it can be farmed or lived on by the end of them. Catkin grass grows on them early.",
+        "bn": "নদীতে জেগে ওঠা বালির চড়াই চর হয়। প্রথম চার বছরে ভেসে না গেলে তাতে চাষ বা বাস করা যায়। গোড়ার দিকে কাশ গজায়।"
+      },
+      "source": {
+        "id": "banglapedia-char",
+        "ref": {
+          "en": "Banglapedia, Char",
+          "bn": "বাংলাপিডিয়া, Char"
+        },
+        "url": "https://en.banglapedia.org/index.php/Char"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "At Daulatdia on the Padma a family had lost its home to the river six times, and was taking its house apart again.",
+        "bn": "পদ্মার পাড়ে দৌলতদিয়ায় এক পরিবারের ঘর ছ’বার নদীতে গেছে, আবারও ঘর খুলছিলেন তাঁরা।"
+      },
+      "source": {
+        "id": "daily-star-padma-2025",
+        "ref": {
+          "en": "The Daily Star, Dhaka, August 2025: Padma devours land, displaces families",
+          "bn": "The Daily Star, ঢাকা, আগস্ট ২০২৫: Padma devours land, displaces families"
+        },
+        "url": "https://www.thedailystar.net/news/bangladesh/news/padma-devours-land-displaces-families-3954756"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "In five decades the Ganges in Bangladesh has eroded 30,290 hectares and the Padma 33,843.",
+        "bn": "পাঁচ দশকে বাংলাদেশে গঙ্গায় গেছে ৩০,২৯০ হেক্টর, পদ্মায় ৩৩,৮৪৩ হেক্টর।"
+      },
+      "source": {
+        "id": "odishabytes-cegis-2026",
+        "ref": {
+          "en": "OdishaBytes, 2026, reporting the research centre CEGIS in Dhaka",
+          "bn": "OdishaBytes, ২০২৬, ঢাকার গবেষণা কেন্দ্র CEGIS-এর হিসেব নিয়ে"
+        },
+        "url": "https://odishabytes.com/rivers-swallow-land-five-times-the-size-of-dhaka-in-five-decades/"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Who owns land that has come back out of the water. It is argued over in courts and with sticks, and we have not told that here.",
+    "bn": "জল থেকে ফিরে আসা জমির মালিক কে। তা নিয়ে মামলা চলে, লাঠালাঠিও চলে। সে কথা এখানে বলিনি।"
+  },
+  "ours": {
+    "en": "A char rises here in a few seconds. In life it takes a season or years.",
+    "bn": "এখানে চর জাগে কয়েক সেকেন্ডে। আসলে লাগে এক মরসুম, কিংবা কয়েক বছর।"
+  },
+  "media": []
+}

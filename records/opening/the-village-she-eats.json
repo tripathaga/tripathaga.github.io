@@ -1,0 +1,160 @@
+{
+  "id": "the-village-she-eats",
+  "kind": "event",
+  "at": 1146,
+  "from": 1134,
+  "said": [
+    1143.2,
+    1148
+  ],
+  "name": {
+    "en": "The village she eats",
+    "bn": "যে গ্রাম নদী খায়"
+  },
+  "line": {
+    "en": "A family takes its roof down and carries it away.",
+    "bn": "ঘরের চাল খুলে নিয়ে চলে যাচ্ছে এক পরিবার।"
+  },
+  "lines": [
+    {
+      "said": [
+        1136.8,
+        1141.6
+      ],
+      "line": {
+        "en": "Above the barrage and below it, she eats her own banks.",
+        "bn": "ব্যারেজের উজানে, ভাটিতে, নিজেরই পাড় ভেঙে নেন তিনি।"
+      }
+    },
+    {
+      "said": [
+        1149.6,
+        1154.8
+      ],
+      "line": {
+        "en": "Some here have built their house again six times.",
+        "bn": "এখানে কেউ কেউ ছ’বার নতুন করে ঘর বেঁধেছেন।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "house",
+      "kind": "history",
+      "name": {
+        "en": "The house",
+        "bn": "ঘরটা"
+      },
+      "says": {
+        "en": "Tin and poles can be taken apart and saved. The ground cannot.",
+        "bn": "টিন আর খুঁটি খুলে নেওয়া যায়। ভিটে নেওয়া যায় না।"
+      }
+    },
+    {
+      "id": "family",
+      "kind": "history",
+      "name": {
+        "en": "The family",
+        "bn": "পরিবার"
+      },
+      "says": {
+        "en": "In March 2026 nearly 500 families at Ratua in Malda lived on an embankment, under plastic sheets.",
+        "bn": "২০২৬-এর মার্চে মালদার রতুয়ায় প্রায় ৫০০ পরিবার বাঁধের উপর, ত্রিপলের নীচে।"
+      }
+    },
+    {
+      "id": "bank",
+      "kind": "history",
+      "name": {
+        "en": "The bank",
+        "bn": "পাড়"
+      },
+      "says": {
+        "en": "The current digs below, and the land above drops in whole pieces.",
+        "bn": "স্রোত তলা খুঁড়ে নেয়, উপরের জমি চাঙড় ধরে নেমে যায়।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "She has always moved in her bed here, and nobody can hold her still. But the people of Malda and Murshidabad say that it has become far worse since the barrage was closed across her in 1975. Above it she drops her silt and pushes sideways, below it she cuts.",
+      "When the cracks come, a family saves what can be carried: the tin of the roof, the poles, the pots, the animals. Then they rent, or stay with relatives, or live on the embankment. Some have lost house after house and built again three, four, even six times.",
+      "Temples go too. In the night of 6 October 2025 she took the Kali temple of Uttar Chachand at Samserganj. One whole gram panchayat of Kaliachak in Malda is no longer on the land."
+    ],
+    "bn": [
+      "এখানে তিনি চিরকালই খাত বদলান, তাঁকে কেউ বেঁধে রাখতে পারেনি। তবে মালদা-মুর্শিদাবাদের মানুষ বলেন, ১৯৭৫-এ ব্যারেজ হওয়ার পর ভাঙন অনেক বেড়েছে। ব্যারেজের উজানে পলি জমে জল পাশে ঠেলে, ভাটিতে পাড় কাটে।",
+      "ফাটল দেখা দিলে যা বওয়া যায় তাই বাঁচায় লোকে: চালের টিন, খুঁটি, বাসনকোসন, গরু-ছাগল। তার পর ভাড়াবাড়ি, আত্মীয়ের বাড়ি, নয়তো বাঁধ। একের পর এক ঘর গেছে, আবার বেঁধেছেন, তিন বার, চার বার, এমনকি ছ’বার।",
+      "মন্দিরও যায়। ৬ অক্টোবর ২০২৫ রাতে শমসেরগঞ্জের উত্তর চাচণ্ডের কালীমন্দির তলিয়ে গেল। মালদার কালিয়াচকের গোটা একটা গ্রাম পঞ্চায়েতই আর মাটির উপর নেই।"
+    ]
+  },
+  "withoutHer": "It is she who takes the land under these houses.",
+  "place": {
+    "world": "earth",
+    "lat": 24.9,
+    "lon": 87.95
+  },
+  "time": {
+    "stretch": "years",
+    "from": "2025",
+    "sure": "year"
+  },
+  "people": [
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "On the night of 6 October 2025 the river swept away the Kali temple at Uttar Chachand, Samserganj, in Murshidabad. In Kaliachak II, Malda, a whole gram panchayat has gone into the river.",
+        "bn": "৬ অক্টোবর ২০২৫ রাতে মুর্শিদাবাদের শমসেরগঞ্জে উত্তর চাচণ্ডের কালীমন্দির নদীতে তলিয়ে যায়। মালদার কালিয়াচক ২-এ গোটা একটা গ্রাম পঞ্চায়েত নদীতে গেছে।"
+      },
+      "source": {
+        "id": "etv-erosion-2025",
+        "ref": {
+          "en": "ETV Bharat, 9 October 2025",
+          "bn": "ETV Bharat, ৯ অক্টোবর ২০২৫"
+        },
+        "url": "https://www.etvbharat.com/en/!state/west-bengal-severe-river-erosion-hits-malda-and-murshidabad-enn25100903005"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "Nearly 500 families who lost their homes live on the Balarampur embankment at Ratua, Malda, under tarpaulins.",
+        "bn": "ঘর হারানো প্রায় ৫০০ পরিবার মালদার রতুয়ায় বলরামপুর বাঁধে ত্রিপলের নীচে থাকে।"
+      },
+      "source": {
+        "id": "millennium-erosion-2026",
+        "ref": {
+          "en": "Millennium Post, 12 March 2026",
+          "bn": "Millennium Post, ১২ মার্চ ২০২৬"
+        },
+        "url": "https://www.millenniumpost.in/bengal/erosion-hit-families-in-malda-threaten-to-boycott-2026-polls-651446"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "Families have rebuilt their homes three, four, even six times. The river has always shifted, but erosion has grown worse since the barrage of 1975.",
+        "bn": "লোকে তিন, চার, এমনকি ছ’বার ঘর বেঁধেছেন। নদী চিরকালই সরে, তবে ১৯৭৫-এর ব্যারেজের পর ভাঙন বেড়েছে।"
+      },
+      "source": {
+        "id": "federal-erosion-2026",
+        "ref": {
+          "en": "The Federal, 2026, on erosion by the Ganga in West Bengal",
+          "bn": "The Federal, ২০২৬, পশ্চিমবঙ্গে গঙ্গার ভাঙন নিয়ে"
+        },
+        "url": "https://thefederal.com/category/the-eighth-column/west-bengal-bjp-govt-budget-ganga-riverbank-erosion-farakka-barrage-displacement-loss-livelhood-india-bangladesh-ganga-water-treaty-248424"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How many people have lost their land to her in all. The numbers we found differ widely, so we give none. How large the share of the barrage is, is disputed.",
+    "bn": "মোট কত মানুষ জমি হারিয়েছেন। যত হিসেব পেয়েছি, একটার সঙ্গে আরেকটা মেলে না, তাই কোনওটাই দিইনি। ব্যারেজের দায় কতটা, তা নিয়ে তর্ক আছে।"
+  },
+  "ours": {
+    "en": "This family, its house and this piece of bank stand for many. They are drawn, not copied from a photograph, and it goes faster here than in life.",
+    "bn": "এই পরিবার, এই ঘর, এই পাড় অনেকের হয়ে আঁকা, কোনও ছবি দেখে নয়। এখানে সব ঘটছে আসলের চেয়ে তাড়াতাড়ি।"
+  },
+  "media": []
+}

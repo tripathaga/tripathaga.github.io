@@ -1,11 +1,11 @@
 {
   "id": "the-blow-at-the-ghat",
   "kind": "event",
-  "at": 1282,
-  "from": 1276,
+  "at": 1496,
+  "from": 1490,
   "said": [
-    1282,
-    1285.8
+    1496,
+    1499.8
   ],
   "name": {
     "en": "Jagai and Madhai",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        1277,
-        1281.2
+        1491,
+        1495.2
       ],
       "line": {
         "en": "Nimai sings of God now. Two drunken brothers rule the ghat by night.",
@@ -28,8 +28,8 @@
     },
     {
       "said": [
-        1286.4,
-        1289.6
+        1500.4,
+        1503.6
       ],
       "line": {
         "en": "And Nityananda begs: “Spare them both.” They are forgiven.",

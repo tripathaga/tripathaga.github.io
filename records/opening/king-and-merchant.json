@@ -1,11 +1,11 @@
 {
   "id": "king-and-merchant",
   "kind": "event",
-  "at": 2122,
-  "from": 2075,
+  "at": 2474,
+  "from": 2427,
   "said": [
-    2118.2,
-    2123
+    2470.2,
+    2475
   ],
   "name": {
     "en": "The king and the merchant",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        2077.8,
-        2082
+        2429.8,
+        2434
       ],
       "line": {
         "en": "King Suratha has lost his kingdom. He goes into the forest, alone.",
@@ -28,8 +28,8 @@
     },
     {
       "said": [
-        2083,
-        2088.4
+        2435,
+        2440.4
       ],
       "line": {
         "en": "There he meets Samadhi, a merchant, thrown out by his own family.",
@@ -38,8 +38,8 @@
     },
     {
       "said": [
-        2089.6,
-        2095
+        2441.6,
+        2447
       ],
       "line": {
         "en": "“Why do we love those who hurt us?” A sage tells them.",
@@ -48,8 +48,8 @@
     },
     {
       "said": [
-        2096.2,
-        2101.8
+        2448.2,
+        2453.8
       ],
       "line": {
         "en": "A buffalo demon beat the gods. Their anger became light, and a woman.",
@@ -58,8 +58,8 @@
     },
     {
       "said": [
-        2103.2,
-        2108
+        2455.2,
+        2460
       ],
       "line": {
         "en": "Each god gave her a weapon, and the Mountain a lion.",
@@ -68,8 +68,8 @@
     },
     {
       "said": [
-        2109,
-        2115.8
+        2461,
+        2467.8
       ],
       "line": {
         "en": "He changed his shape again and again. She struck him down.",
@@ -78,8 +78,8 @@
     },
     {
       "said": [
-        2124,
-        2129
+        2476,
+        2481
       ],
       "line": {
         "en": "For three years they pray there, with flowers and fire.",
@@ -88,8 +88,8 @@
     },
     {
       "said": [
-        2130,
-        2134
+        2482,
+        2486
       ],
       "line": {
         "en": "She comes. The king asks for his kingdom back.",
@@ -98,8 +98,8 @@
     },
     {
       "said": [
-        2134.8,
-        2138.4
+        2486.8,
+        2490.4
       ],
       "line": {
         "en": "The merchant asks only to be free of “I” and “mine”.",

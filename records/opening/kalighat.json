@@ -1,11 +1,11 @@
 {
   "id": "kalighat",
   "kind": "event",
-  "at": 1651,
-  "from": 1644,
+  "at": 2003,
+  "from": 1996,
   "said": [
-    1651,
-    1654.6
+    2003,
+    2006.6
   ],
   "name": {
     "en": "Kalighat",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        1645.6,
-        1649.8
+        1997.6,
+        2001.8
       ],
       "line": {
         "en": "Kolkata. Ganga once flowed here, past Kali’s old temple, Kalighat.",
@@ -28,8 +28,8 @@
     },
     {
       "said": [
-        1655.2,
-        1659.2
+        2007.2,
+        2011.2
       ],
       "line": {
         "en": "A black drain under the metro. Still its name is Adi Ganga.",

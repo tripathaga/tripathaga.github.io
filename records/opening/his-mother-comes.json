@@ -1,11 +1,11 @@
 {
   "id": "his-mother-comes",
   "kind": "event",
-  "at": 1356,
-  "from": 1355,
+  "at": 1570,
+  "from": 1569,
   "said": [
-    1361,
-    1364.8
+    1575,
+    1578.8
   ],
   "name": {
     "en": "His mother comes",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        1356,
-        1360.2
+        1570,
+        1574.2
       ],
       "line": {
         "en": "His mother comes to Advaita’s house, sees his shaven head, and weeps.",
@@ -28,8 +28,8 @@
     },
     {
       "said": [
-        1365.4,
-        1370.2
+        1579.4,
+        1584.2
       ],
       "line": {
         "en": "“Then Puri, by the sea. You will come, to bathe in Ganga.”",

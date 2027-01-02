@@ -1,0 +1,127 @@
+{
+  "id": "padma-in-bangladesh",
+  "kind": "place",
+  "at": 1184,
+  "from": 1174,
+  "said": [
+    1182.4,
+    1187.2
+  ],
+  "name": {
+    "en": "The Padma",
+    "bn": "পদ্মা"
+  },
+  "line": {
+    "en": "In places the other bank is four to eight kilometres away.",
+    "bn": "কোথাও কোথাও ও পাড় চার থেকে আট কিলোমিটার দূরে।"
+  },
+  "lines": [
+    {
+      "said": [
+        1176.4,
+        1181
+      ],
+      "line": {
+        "en": "Her main stream goes on east, into Bangladesh, as the Padma.",
+        "bn": "তাঁর মূল স্রোত চলে পুবে, বাংলাদেশে। সেখানে নাম পদ্মা।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "padma",
+      "kind": "history",
+      "name": {
+        "en": "The Padma",
+        "bn": "পদ্মা"
+      },
+      "says": {
+        "en": "Ganga and Padma are one river. The name changes about where she enters Bangladesh.",
+        "bn": "গঙ্গা আর পদ্মা একই নদী। বাংলাদেশে ঢোকার মুখে নামটা বদলায়।"
+      }
+    },
+    {
+      "id": "boats",
+      "name": {
+        "en": "Country boats",
+        "bn": "দেশি নৌকো"
+      },
+      "says": {
+        "en": "We drew their sails. Today most boats have engines.",
+        "bn": "পাল আমাদের আঁকা। আজ বেশির ভাগ নৌকো চলে ইঞ্জিনে।"
+      }
+    },
+    {
+      "id": "ferry",
+      "name": {
+        "en": "The ferry",
+        "bn": "ফেরি"
+      },
+      "says": {
+        "en": "A drawing, after the ferries that carry buses and lorries over.",
+        "bn": "বাস-লরি পার করা ফেরির আদলে আমাদের আঁকা।"
+      }
+    },
+    {
+      "id": "dolphin",
+      "name": {
+        "en": "The river dolphin",
+        "bn": "শুশুক"
+      },
+      "says": {
+        "en": "You have met him before, far upstream. We drew him here too.",
+        "bn": "অনেক উজানে দেখা হয়েছে। এখানেও তাকে এঁকেছি।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Below Farakka she parts. A smaller stream goes south, and that one the visitor will follow soon. The great one goes on into Bangladesh, and there people call her Padma.",
+      "At Goalanda she meets the Jamuna, which is the Brahmaputra, and near Chandpur the Meghna. So the water of Ganga reaches the sea in the east with two other great rivers.",
+      "An older belief says that the holiness stayed with the small stream, and did not go east. The people who live by the Padma sing to her, fear her and eat from her all the same."
+    ],
+    "bn": [
+      "ফরাক্কার ভাটিতে তিনি ভাগ হয়ে যান। ছোট স্রোতটা যায় দক্ষিণে, একটু পরে আমরা তার সঙ্গেই যাব। বড়টা চলে যায় বাংলাদেশে। সেখানে লোকে বলে পদ্মা।",
+      "গোয়ালন্দে তিনি মেশেন যমুনার সঙ্গে, যে আসলে ব্রহ্মপুত্র, আর চাঁদপুরের কাছে মেঘনার সঙ্গে। তাই পুবে গঙ্গার জল সাগরে পৌঁছয় আরও দুই বড় নদীর সঙ্গে মিশে।",
+      "পুরনো বিশ্বাস, পুণ্য রয়ে গেছে ছোট ধারাটাতেই, পুবে যায়নি। তবু পদ্মার পাড়ের মানুষ তাঁকে নিয়ে গান গায়, তাঁকে ভয় পায়, তাঁর দৌলতেই খায়।"
+    ]
+  },
+  "withoutHer": "The Padma is her own main stream under another name.",
+  "place": {
+    "world": "earth",
+    "lat": 23.75,
+    "lon": 89.8
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "In Bangladesh the Ganges is popularly known as the Padma from where it enters the country. It meets the Jamuna at Goalanda. Below that, the Padma is 4 to 8 km wide, and it joins the Meghna.",
+        "bn": "বাংলাদেশে ঢোকার পর থেকেই গঙ্গাকে লোকে পদ্মা বলে। গোয়ালন্দে মেশে যমুনার সঙ্গে। তার ভাটিতে পদ্মা ৪ থেকে ৮ কিমি চওড়া, শেষে মেশে মেঘনায়।"
+      },
+      "source": {
+        "id": "banglapedia-padma",
+        "ref": {
+          "en": "Banglapedia, Padma River",
+          "bn": "বাংলাপিডিয়া, Padma River"
+        },
+        "url": "https://en.banglapedia.org/index.php/Padma_River"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "From which point the name Padma is right. In people’s mouths it begins at the border, on maps often only below Goalanda.",
+    "bn": "পদ্মা নামটা ঠিক কোথা থেকে। লোকের মুখে সীমান্ত থেকেই, মানচিত্রে অনেক সময় গোয়ালন্দের পর থেকে।"
+  },
+  "ours": {
+    "en": "The boats, the ferry and the far line of land are drawn.",
+    "bn": "নৌকো, ফেরি আর দূরের ডাঙার রেখা আমাদের আঁকা।"
+  },
+  "media": []
+}

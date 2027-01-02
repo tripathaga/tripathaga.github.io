@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { Reel } from '../src/film/reel.ts';
 import { LENGTH } from '../src/film/length.ts';
-import { at, MOODS, VOICES } from '../src/film/sound.ts';
+import { at, MOODS, VOICES } from '../src/film/voices.ts';
 import { backAt, HARIDWAR, HASTINAPURA, PLACES, RUNS, timeAt } from '../src/film/times.ts';
 
 describe('the film', () => {
@@ -45,12 +45,14 @@ describe('the film', () => {
     expect([400, 415, 440, 460, 480, 500].map(timeAt)).toEqual([2, 0, 0, 1, 2, 2]);
     expect([515, 560, 625, 690, 715, 740].map(timeAt)).toEqual([3, 0, 1, 2, 3, 3]);
     expect([750, 790, 870, 920, 960, 985].map(timeAt)).toEqual([3, 0, 1, 2, 3, 3]);
-    expect([1035, 1060, 1105, 1125, 1149].map(timeAt)).toEqual([2, 0, 1, 2, 2]);
-    expect([1155, 1180, 1250, 1310, 1380, 1400].map(timeAt)).toEqual([3, 0, 1, 2, 3, 3]);
-    expect([1410, 1450, 1510, 1550].map(timeAt)).toEqual([2, 0, 1, 2]);
-    expect([1557, 1600, 1640, 1680].map(timeAt)).toEqual([1, 0, 1, 1]);
-    expect([1695, 1720, 1800, 1900, 1980].map(timeAt)).toEqual([3, 0, 1, 2, 3]);
-    expect([1999, 2024, 2094, 2149, 2174, 2244].map(timeAt)).toEqual([3, 0, 1, 2, 3, 3]);
+    expect([1035, 1060, 1105, 1125, 1180].map(timeAt)).toEqual([2, 0, 1, 2, 2]);
+    expect([1188, 1200, 1230, 1250, 1280, 1300, 1355].map(timeAt)).toEqual([2, 0, 0, 1, 1, 2, 2]);
+    expect([1369, 1394, 1464, 1524, 1594, 1614].map(timeAt)).toEqual([3, 0, 1, 2, 3, 3]);
+    expect([1624, 1664, 1724, 1764].map(timeAt)).toEqual([2, 0, 1, 2]);
+    expect([1770, 1800, 1850, 1900].map(timeAt)).toEqual([2, 0, 1, 2]);
+    expect([1909, 1952, 1992, 2032].map(timeAt)).toEqual([1, 0, 1, 1]);
+    expect([2047, 2072, 2152, 2252, 2332].map(timeAt)).toEqual([3, 0, 1, 2, 3]);
+    expect([2351, 2376, 2446, 2501, 2526, 2596].map(timeAt)).toEqual([3, 0, 1, 2, 3, 3]);
     expect(timeAt(100)).toBe(-1); expect(timeAt(215)).toBe(-1);
     for (const place of PLACES) place.ages.forEach((x, i) => {
       expect(timeAt(x.start)).toBe(i); expect(x.start).toBeLessThan(x.to);

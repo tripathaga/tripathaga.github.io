@@ -1,0 +1,140 @@
+{
+  "id": "she-meets-ganga",
+  "kind": "event",
+  "at": 1821,
+  "from": 1811,
+  "said": [
+    1819.2,
+    1824.2
+  ],
+  "name": {
+    "en": "She comes to Ganga",
+    "bn": "গঙ্গায় এসে"
+  },
+  "line": {
+    "en": "This water is holy, she knows. She lays it on him.",
+    "bn": "এ জল পবিত্র, তিনি জানেন। তুলে দেন স্বামীর গায়ে।"
+  },
+  "lines": [
+    {
+      "said": [
+        1813.2,
+        1817.8
+      ],
+      "line": {
+        "en": "For months she floats. Then the small river runs into Ganga.",
+        "bn": "মাসের পর মাস ভাসেন। তার পর ছোট নদী মেশে গঙ্গায়।"
+      }
+    },
+    {
+      "said": [
+        1825.6,
+        1830
+      ],
+      "line": {
+        "en": "Three days more she floats with her, to Tribeni.",
+        "bn": "আরও তিন দিন ভাসেন তাঁর সঙ্গে, ত্রিবেণী অবধি।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "behula",
+      "kind": "tradition",
+      "name": {
+        "en": "Behula",
+        "bn": "বেহুলা"
+      },
+      "says": {
+        "en": "She has not left him for one hour.",
+        "bn": "এক দণ্ডও তাঁকে ছাড়েননি।"
+      }
+    },
+    {
+      "id": "lakhindar",
+      "kind": "tradition",
+      "name": {
+        "en": "Lakhindar",
+        "bn": "লখিন্দর"
+      },
+      "says": {
+        "en": "She gives him Ganga’s water, as is done for the dead.",
+        "bn": "মৃতকে যেমন দেওয়া হয়, তেমনি গঙ্গাজল দেন তাঁকে।"
+      }
+    },
+    {
+      "id": "raft",
+      "kind": "tradition",
+      "name": {
+        "en": "The raft",
+        "bn": "ভেলা"
+      },
+      "says": {
+        "en": "Out of a small river onto a wide one.",
+        "bn": "ছোট নদী থেকে বড় নদীতে।"
+      }
+    },
+    {
+      "id": "water",
+      "kind": "tradition",
+      "name": {
+        "en": "Ganga’s water",
+        "bn": "গঙ্গার জল"
+      },
+      "says": {
+        "en": "“Pure is the water of Ganga,” says the poem here.",
+        "bn": "কাব্যে এখানে আছে: “পবিত্র গঙ্গার জল পুণ্য হেন জানি।”"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "At Gaharpur, says the poem, the small river flows into Ganga. Here it stops for a moment. Behula knows what this water is. She takes it up in her hands and lays it on the body of her husband.",
+      "Then the big river carries them. After three days she comes to the place where there are three streams, Tribeni. There she hears that somebody washes clothes for the gods."
+    ],
+    "bn": [
+      "কাব্য বলে, গহরপুর পেরিয়ে ছোট নদী মেশে গঙ্গায়। এখানে গল্পটা একটু থামে। এ জল কী, বেহুলা জানেন। হাতে তুলে দেন স্বামীর গায়ে।",
+      "তার পর বড় নদীই বয়ে নেয় তাঁদের। তিন দিন পরে আসে সেই জায়গা, যেখানে তিন ধারা, ত্রিবেণী। সেখানে কে যেন দেবতাদের কাপড় কাচে।"
+    ]
+  },
+  "withoutHer": "Her water is the first hope in the story, and it carries them on.",
+  "place": {
+    "world": "earth",
+    "lat": 23.3,
+    "lon": 88.35
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "behula",
+    "lakhindar",
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "Passing Gaharpur she joined the water of Ganga. “The water of Ganga is pure”: knowing it holy, Behula put it on the body of the dead. After three days she came to Tribeni.",
+        "bn": "গহরপুর ভাসিয়া গঙ্গার জলে মিলি। পবিত্র গঙ্গার জল পুণ্য জেনে বেহুলা তা মৃতের অঙ্গে তুলে দিলেন। তিন দিন পরে এলেন ত্রিবেণী।"
+      },
+      "source": {
+        "id": "ketakadas-1885",
+        "ref": {
+          "en": "Ketakadas Kshemananda, Manasar Bhasan, Calcutta 1885, page 93",
+          "bn": "কেতকাদাস ক্ষেমানন্দ, মনসার ভাসান, কলকাতা ১৮৮৫, পৃষ্ঠা ৯৩"
+        },
+        "url": "https://archive.org/details/dli.bengal.10689.8042/page/n92"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Where Gaharpur lay. We have not found the place where the small river joins her, so the spot on our map is a guess.",
+    "bn": "গহরপুর কোথায় ছিল। ছোট নদী কোথায় গঙ্গায় মিশত, খুঁজে পাইনি। মানচিত্রের জায়গাটা আন্দাজ।"
+  },
+  "ours": {
+    "en": "The meeting of the two waters and her hands are drawn by us.",
+    "bn": "দুই জলের মেলা আর তাঁর হাত আমাদের আঁকা।"
+  },
+  "media": []
+}

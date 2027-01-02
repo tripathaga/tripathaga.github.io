@@ -11,7 +11,7 @@ const ARMS = {
   down: both([30, -160], [41, -128], [35, -98]), pray: both([30, -160], [42, -130], [3, -138]), open: both([30, -160], [58, -138], [86, -158]), up: both([28, -162], [50, -194], [38, -236]), hold: both([30, -160], [44, -126], [12, -114]),
   ask: [[[-30, -160], [-42, -128], [-10, -138]], [[30, -160], [58, -144], [90, -166]]], wave: [[[-30, -160], [-41, -128], [-35, -98]], [[30, -162], [56, -186], [66, -226]]], cheek: [[[-30, -160], [-46, -140], [-16, -174]], [[30, -160], [41, -126], [0, -116]]],
 } as const satisfies Record<string, Arms>;
-export interface Look { skin: string; cloth: string; dark: string; light: string; rim?: string; sari?: boolean; arms: keyof typeof ARMS | Arms; hair?: 'bun' | 'long' | 'knot' | 'crown' | 'short' | 'turban' | 'veil' | 'locks'; hairy?: string; beard?: string; shawl?: string; gold?: boolean; low?: boolean; bare?: boolean }
+export interface Look { skin: string; cloth: string; dark: string; light: string; rim?: string; sari?: boolean; arms: keyof typeof ARMS | Arms; hair?: 'bun' | 'long' | 'knot' | 'crown' | 'short' | 'turban' | 'veil' | 'locks'; hairy?: string; beard?: string; shawl?: string; gold?: boolean; low?: boolean; bare?: boolean; /** How the body leans, the head bows, and the face turns away from the visitor; all about -0.3 to 0.3, the last -1 to 1. */ lean?: number; bow?: number; turn?: number; /** The eyes look down. */ down?: boolean }
 
 /** Somebody who stands and looks at the visitor, feet at 0,0, about 210 units tall. */
 export const who = (o: Look) => (b: Brush): void => {
@@ -21,6 +21,7 @@ export const who = (o: Look) => (b: Brush): void => {
   const trunk = (c: string) => { const w = o.sari ? 30 : 35; soft(b, c, [-w, -160], [-26, -172, -12, -172, -6, -177], [-2, -179, 2, -179, 6, -177], [12, -172, 26, -172, w, -160], [w - 5, -140, 22, -130, 20, -112], [6, -108, -6, -108, -20, -112], [-22, -130, 5 - w, -140, -w, -160]); };
   const back = (c: string) => { if (o.hair === 'long' || o.hair === 'locks') soft(b, c, [-13, -200], [-30, -180, -28, -140, -24, -118], [-8, -124, 8, -124, 24, -118], [28, -140, 30, -180, 13, -200]); if (o.hair === 'bun') oval(b, 0, -210, 9, 8, c); if (o.hair === 'knot' || o.hair === 'locks') { oval(b, 0, -213, 9, 10, c); } if (o.hair === 'veil') soft(b, c, [-16, -196], [-20, -224, 20, -224, 16, -196], [26, -176, 30, -160, 31, -140], [10, -150, -10, -150, -31, -140], [-30, -160, -26, -176, -16, -196]); };
   const all = (c: string) => { back(c); if (!o.sari) { oval(b, -15, -3, 12, 4, c); oval(b, 15, -3, 12, 4, c); b.taper([[-14, -40], [-15, -6]], [13, 9], c); b.taper([[14, -40], [15, -6]], [13, 9], c); } skirt(c); trunk(c); limbs(c); oval(b, 0, -191, 12.5, 16, c); };
+  if (o.lean) { g.save(); g.transform(1, 0, -o.lean, 1, 0, 0); }
   for (const s of [1, -0.6]) { g.save(); g.translate(1.7 * s, -1.2 * Math.abs(s)); g.globalAlpha = s > 0 ? 1 : 0.55; all(rim); g.restore(); }
   back(hair); if (o.hair === 'veil') back(o.cloth);
   if (!o.sari) for (const s of [-1, 1]) { oval(b, s * 15, -3, 12, 4, o.skin); b.taper([[s * 14, -40], [s * 15, -6]], [13, 9], o.skin); }
@@ -30,6 +31,7 @@ export const who = (o: Look) => (b: Brush): void => {
   curve(b, o.light, 3, 1, [-20, -114], [0, -108], [20, -114]);
   if (o.shawl) { b.taper([[-30, -164], [0, -138], [22, -114]], [8, 12, 8], o.shawl); b.taper([[22, -116], [32, -92], [28, -56]], [8, 13, 6], o.shawl); }
   limbs(o.skin); for (const s of [-1, 1]) { const a = arms[s < 0 ? 0 : 1]; if (o.gold) { b.line([[a[2]![0] - 4, a[2]![1] + 6], [a[2]![0] + 5, a[2]![1] + 8]], GOLD, 2.4); b.line([[a[1]![0] - 6, a[1]![1] - 7], [a[1]![0] + 5, a[1]![1] - 9]], GOLD, 2); } }
+  if (o.bow) { g.save(); g.translate(0, -176); g.rotate(o.bow); g.translate(0, 176); }
   oval(b, 0, -191, 12.5, 16, o.skin); b.glow(-4, -196, 15, '#ffc890', 0.2);
   // Hair, parted over the brow.
   if (o.hair !== 'crown' && o.hair !== 'turban') soft(b, o.hair === 'veil' ? hair : hair, [-13, -190], [-15, -214, 15, -214, 13, -190], [9, -201, 4, -202, 0, -204], [-4, -202, -9, -201, -13, -190]);
@@ -37,9 +39,11 @@ export const who = (o: Look) => (b: Brush): void => {
   if (o.hair === 'crown') crown(b, 0, -197, 13, 30, '#e8b04e', '#8a4a20'); if (o.hair === 'turban') { soft(b, o.light, [-15, -198], [-20, -222, 20, -222, 15, -198], [6, -204, -6, -204, -15, -198]); for (const k of [-1, 0, 1]) curve(b, o.dark, 1.3, 0.7, [-14 + k * 2, -200], [k * 7, -212], [13 + k * 2, -204]); }
   if (o.beard) { soft(b, o.beard, [-12, -188], [-12, -168, -6, -150, 0, -138], [6, -150, 12, -168, 12, -188], [7, -178, -7, -178, -12, -188]); }
   const ink = o.beard ? '#f6e6d0' : INK;
-  for (const s of [-1, 1]) { soft(b, '#fff6e6', [s * 2, -189.5], [s * 4, -193, s * 8, -193, s * 10, -190.5], [s * 7, o.low ? -189 : -187.4, s * 4, o.low ? -188.6 : -187.4, s * 2, -189.5]); oval(b, s * 5.8, o.low ? -189.4 : -190.2, 1.6, 1.7, '#1a0a10'); curve(b, '#1a0a10', 1.2, 0.95, [s * 1.6, -189.6], [s * 5.6, -192.9], [s * 11, -190.8]); curve(b, '#1a0a10', 1.1, 0.9, [s * 2.4, -195], [s * 6.4, -197], [s * 10.6, -195.4]); if (o.gold) oval(b, s * 13, -183, 2, 3, GOLD); }
+  if (o.turn) { g.save(); g.translate(o.turn * 3.6, 0); g.scale(1 - Math.abs(o.turn) * 0.16, 1); }
+  for (const s of [-1, 1]) { if (o.down) { curve(b, '#1a0a10', 1.5, 0.95, [s * 1.8, -189.6], [s * 5.8, -187.4], [s * 10.6, -190]); curve(b, '#1a0a10', 0.7, 0.5, [s * 2, -191.4], [s * 6, -191.6], [s * 10, -191.6]); } else { soft(b, '#fff6e6', [s * 2, -189.5], [s * 4, -193, s * 8, -193, s * 10, -190.5], [s * 7, o.low ? -189 : -187.4, s * 4, o.low ? -188.6 : -187.4, s * 2, -189.5]); oval(b, s * 5.8, o.low ? -189.4 : -190.2, 1.6, 1.7, '#1a0a10'); curve(b, '#1a0a10', 1.2, 0.95, [s * 1.6, -189.6], [s * 5.6, -192.9], [s * 11, -190.8]); } curve(b, '#1a0a10', 1.1, 0.9, [s * 2.4, -195], [s * 6.4, -197], [s * 10.6, -195.4]); if (o.gold) oval(b, s * 13, -183, 2, 3, GOLD); }
   curve(b, ink, 0.9, 0.6, [0.6, -190], [1.6, -185], [-0.8, -183.8]); curve(b, o.sari ? '#c8283c' : '#5a1a1c', 1.6, 0.95, [-3.6, -179.6], [0, -178.6], [3.6, -179.6]);
-  if (o.sari) { oval(b, 0, -197, 1.7, 1.8, '#e02a2a'); } if (o.gold) for (const k of [9, 14]) curve(b, GOLD, 1.5, 0.95, [-k, -169], [0, -168 + k], [k, -169]);
+  if (o.sari) { oval(b, 0, -197, 1.7, 1.8, '#e02a2a'); } if (o.turn) g.restore(); if (o.bow) g.restore(); if (o.gold) for (const k of [9, 14]) curve(b, GOLD, 1.5, 0.95, [-k, -169], [0, -168 + k], [k, -169]);
+  if (o.lean) g.restore();
 };
 
 /** What the image is made of at each step: the same shapes in straw, in clay, in paint. */

@@ -1,0 +1,144 @@
+{
+  "id": "the-wedding-night",
+  "kind": "event",
+  "at": 1786,
+  "from": 1781,
+  "said": [
+    1783,
+    1787.4
+  ],
+  "name": {
+    "en": "The wedding night",
+    "bn": "বাসররাত"
+  },
+  "line": {
+    "en": "But one hole is left, thin as a thread. A snake comes.",
+    "bn": "কিন্তু সুতোর মতো সরু এক ছিদ্র রয়ে গেছে। সাপ আসে।"
+  },
+  "lines": [
+    {
+      "said": [
+        1788.8,
+        1792.6
+      ],
+      "line": {
+        "en": "It bites him on his wedding night. He dies beside Behula.",
+        "bn": "বিয়ের রাতেই তার কামড়। বেহুলার পাশে তিনি মারা যান।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "lakhindar",
+      "kind": "tradition",
+      "name": {
+        "en": "Lakhindar",
+        "bn": "লখিন্দর"
+      },
+      "says": {
+        "en": "Chand’s seventh son, one day married.",
+        "bn": "চাঁদের সপ্তম ছেলে, বিয়ে হয়েছে সে দিনই।"
+      }
+    },
+    {
+      "id": "behula",
+      "kind": "tradition",
+      "name": {
+        "en": "Behula",
+        "bn": "বেহুলা"
+      },
+      "says": {
+        "en": "She stayed awake to watch, until sleep took her.",
+        "bn": "তিনি জেগে পাহারা দিচ্ছিলেন, তার পর চোখ লেগে এল।"
+      }
+    },
+    {
+      "id": "caught",
+      "kind": "tradition",
+      "name": {
+        "en": "The snakes she caught",
+        "bn": "ধরা-পড়া সাপ"
+      },
+      "says": {
+        "en": "To each that came she gave milk, and caught it with golden tongs.",
+        "bn": "যে এসেছে তাকে দুধ দিয়ে সোনার সাঁড়াশিতে ধরেছেন।"
+      }
+    },
+    {
+      "id": "kalini",
+      "kind": "tradition",
+      "name": {
+        "en": "Kalini",
+        "bn": "কালিনী"
+      },
+      "says": {
+        "en": "The last snake. Manasa sends her when Behula sleeps.",
+        "bn": "শেষ সাপ। বেহুলা ঘুমোলে মনসা তাকে পাঠান।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Behula knows what has been foretold, and she watches. When a snake comes she sets raw milk before it, speaks to it kindly and catches it with golden tongs. So she catches three, one in each watch of the night.",
+      "Before morning sleep comes over her. Then Kalini slips through the hole. She weeps, because she does not want to do it. In his sleep he kicks her, and she bites. He cries out for Behula, and when she opens her eyes he is dying. She takes him in her lap."
+    ],
+    "bn": [
+      "কী লেখা আছে বেহুলা জানেন, তাই জেগে থাকেন। সাপ এলে সামনে কাঁচা দুধ রাখেন, মিষ্টি কথা বলেন, আর সোনার সাঁড়াশিতে ধরে ফেলেন। এমনি করে রাতের তিন প্রহরে তিনটে।",
+      "ভোরের আগে ঘুম তাঁকে পেয়ে বসে। তখনই ছিদ্র গলে আসে কালিনী। কাজটা সে চায় না, কাঁদে। ঘুমের ঘোরে লখিন্দরের পা লাগে তার মাথায়, আর সে কামড়ায়। তিনি চেঁচিয়ে বেহুলাকে ডাকেন। বেহুলা যখন জাগেন, স্বামী তখন শেষ হয়ে আসছেন। কোলে তুলে নেন তাঁকে।"
+    ]
+  },
+  "withoutHer": "This death is why she sets out, and the way leads to Ganga.",
+  "place": {
+    "world": "earth",
+    "lat": 23.35,
+    "lon": 87.55
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "behula",
+    "lakhindar"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "Behula sets raw milk before the snakes and catches them with golden tongs.",
+        "bn": "বেহুলা সাপদের কাঁচা দুধ দিয়ে সোনার সাঁড়াশিতে ধরেন।"
+      },
+      "source": {
+        "id": "ketakadas-1885",
+        "ref": {
+          "en": "Ketakadas Kshemananda, Manasar Bhasan, Calcutta 1885, page 62",
+          "bn": "কেতকাদাস ক্ষেমানন্দ, মনসার ভাসান, কলকাতা ১৮৮৫, পৃষ্ঠা ৬২"
+        },
+        "url": "https://archive.org/details/dli.bengal.10689.8042/page/n61"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "Kalini bites Lakhindar on the night of the wedding. Behula weeps with him in her lap.",
+        "bn": "বাসররাতে কালিনী লখিন্দরকে কামড়ায়। তাঁকে কোলে নিয়ে বেহুলা কাঁদেন।"
+      },
+      "source": {
+        "id": "ketakadas-1885",
+        "ref": {
+          "en": "Ketakadas Kshemananda, Manasar Bhasan, Calcutta 1885, pages 65 and 66",
+          "bn": "কেতকাদাস ক্ষেমানন্দ, মনসার ভাসান, কলকাতা ১৮৮৫, পৃষ্ঠা ৬৫ ও ৬৬"
+        },
+        "url": "https://archive.org/details/dli.bengal.10689.8042/page/n64"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Whether Lakhindar was warned. The book lets Behula tell him of the three snakes only after she has caught them.",
+    "bn": "লখিন্দর আগে থেকে জানতেন কি না। বইয়ে বেহুলা তাঁকে তিন সাপের কথা বলেন ধরার পরে।"
+  },
+  "ours": {
+    "en": "The bed, the lamp and the faces are drawn by us.",
+    "bn": "খাট, প্রদীপ আর মুখ আমাদের আঁকা।"
+  },
+  "media": []
+}

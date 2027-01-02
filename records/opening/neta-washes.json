@@ -1,0 +1,222 @@
+{
+  "id": "neta-washes",
+  "kind": "event",
+  "at": 1847,
+  "from": 1831,
+  "said": [
+    1845.6,
+    1851
+  ],
+  "name": {
+    "en": "Neta washes",
+    "bn": "নেতা কাপড় কাচে"
+  },
+  "line": {
+    "en": "Behula washes too, with Ganga’s water alone. Hers shine like the sun.",
+    "bn": "বেহুলাও কাচেন, শুধু গঙ্গাজলে। তাঁর কাপড় ঝলমল করে সূর্যের মতো।"
+  },
+  "lines": [
+    {
+      "said": [
+        1833.6,
+        1838.4
+      ],
+      "line": {
+        "en": "Tribeni. Neta washes for the gods, and strikes her noisy child dead.",
+        "bn": "ত্রিবেণী। নেতা দেবতাদের কাপড় কাচে, দুষ্টু ছেলেকে মেরেই ফেলে।"
+      }
+    },
+    {
+      "said": [
+        1839.6,
+        1844.2
+      ],
+      "line": {
+        "en": "In the evening she gives him life again. Behula has seen it.",
+        "bn": "সন্ধেয় আবার বাঁচিয়ে তোলে তাকে। বেহুলা সব দেখেছেন।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "ghat",
+      "kind": "tradition",
+      "name": {
+        "en": "The ghat",
+        "bn": "ঘাট"
+      },
+      "says": {
+        "en": "The editor of 1885 knew a pond named after Neta, a little north of Tribeni.",
+        "bn": "১৮৮৫-র সম্পাদক ত্রিবেণীর একটু উত্তরে নেতা ধোপানির নামে এক পুকুরের কথা লেখেন।"
+      }
+    },
+    {
+      "id": "neta",
+      "kind": "tradition",
+      "name": {
+        "en": "Neta",
+        "bn": "নেতা"
+      },
+      "says": {
+        "en": "A washerwoman who goes up to heaven every evening with the clothes.",
+        "bn": "ধোপানি। রোজ সন্ধেয় কাপড় নিয়ে স্বর্গে ফেরে।"
+      }
+    },
+    {
+      "id": "child",
+      "kind": "tradition",
+      "name": {
+        "en": "Her child",
+        "bn": "তার ছেলে"
+      },
+      "says": {
+        "en": "He would not let her work. In the evening he goes home with her.",
+        "bn": "কাজ করতে দিচ্ছিল না। সন্ধেয় মায়ের সঙ্গেই ঘরে ফেরে।"
+      }
+    },
+    {
+      "id": "behula",
+      "kind": "tradition",
+      "name": {
+        "en": "Behula",
+        "bn": "বেহুলা"
+      },
+      "says": {
+        "en": "Who can do that, she thinks, can help me.",
+        "bn": "যে এ পারে, সে আমাকেও পথ দেখাতে পারে, ভাবেন তিনি।"
+      }
+    },
+    {
+      "id": "lakhindar",
+      "kind": "tradition",
+      "name": {
+        "en": "Lakhindar",
+        "bn": "লখিন্দর"
+      },
+      "says": {
+        "en": "He still lies on the raft.",
+        "bn": "এখনও শুয়ে ভেলায়।"
+      }
+    },
+    {
+      "id": "raft",
+      "kind": "tradition",
+      "name": {
+        "en": "The raft",
+        "bn": "ভেলা"
+      },
+      "says": {
+        "en": "Here its journey ends.",
+        "bn": "তার যাত্রা এখানেই শেষ।"
+      }
+    },
+    {
+      "id": "clothes",
+      "kind": "tradition",
+      "name": {
+        "en": "The clothes",
+        "bn": "কাপড়"
+      },
+      "says": {
+        "en": "Neta uses lye. Behula uses nothing but this river.",
+        "bn": "নেতা কাচে ক্ষারে। বেহুলা শুধু এই নদীর জলে।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "At the ghat of Tribeni a woman is washing clothes. Her little boy will not leave her in peace, and she strikes him, and he lies dead. She goes on washing. In the evening she wakes him with a tap, takes him by the hand and goes up to heaven.",
+      "Behula has watched. Here is somebody who has power over death. She falls at her feet, calls her aunt and asks to help with the washing. Neta works with lye. Behula takes only the water of Ganga, and her clothes shine like the sun.",
+      "In heaven the gods notice it at once, and ask who washed these."
+    ],
+    "bn": [
+      "ত্রিবেণীর ঘাটে এক মেয়ে কাপড় কাচছে। ছোট ছেলে বড় জ্বালাচ্ছে। সে মারে এক চড়, ছেলে মরে পড়ে থাকে। সে কেচেই চলে। সন্ধেয় আরেক চাপড়ে ছেলেকে জাগায়, হাত ধরে চলে যায় স্বর্গে।",
+      "বেহুলা সব দেখেন। এ তো মরণের উপরেও হাত রাখে। পায়ে পড়ে মাসি বলে ডাকেন, কাপড় কাচায় হাত লাগাতে চান। নেতা কাচে ক্ষার দিয়ে। বেহুলা নেন শুধু গঙ্গাজল, আর তাঁর কাপড় ঝলমল করে সূর্যের মতো।",
+      "স্বর্গে দেবতাদের তক্ষুনি চোখে পড়ে। তাঁরা জানতে চান, এগুলো কে কেচেছে।"
+    ]
+  },
+  "withoutHer": "Her water alone makes the clothes shine, and that opens heaven to Behula.",
+  "place": {
+    "world": "earth",
+    "lat": 22.99,
+    "lon": 88.4
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "behula",
+    "neta",
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "At the ghat of Tribeni Neta washes the clothes of the gods. She strikes her naughty child dead, and in the evening slaps him back to life and goes to heaven.",
+        "bn": "ত্রিবেণীর ঘাটে নেতা দেবতাদের কাপড় কাচে। দুরন্ত ছেলেকে মেরে ফেলে, সন্ধেয় চাপড় মেরে বাঁচিয়ে স্বর্গে যায়।"
+      },
+      "source": {
+        "id": "ketakadas-1885",
+        "ref": {
+          "en": "Ketakadas Kshemananda, Manasar Bhasan, Calcutta 1885, pages 94 and 95",
+          "bn": "কেতকাদাস ক্ষেমানন্দ, মনসার ভাসান, কলকাতা ১৮৮৫, পৃষ্ঠা ৯৪ ও ৯৫"
+        },
+        "url": "https://archive.org/details/dli.bengal.10689.8042/page/n93"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "Neta washes with lye, Behula with Ganga’s water alone, and hers shine like the sun.",
+        "bn": "নেতা কাচে ক্ষারে, বেহুলা শুধু গঙ্গাজলে, আর তাঁর কাপড় সূর্যের মতো ঝলমল করে।"
+      },
+      "source": {
+        "id": "ketakadas-1885",
+        "ref": {
+          "en": "Ketakadas Kshemananda, Manasar Bhasan, Calcutta 1885, page 97",
+          "bn": "কেতকাদাস ক্ষেমানন্দ, মনসার ভাসান, কলকাতা ১৮৮৫, পৃষ্ঠা ৯৭"
+        },
+        "url": "https://archive.org/details/dli.bengal.10689.8042/page/n96"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "A pond called after Neta the washerwoman lies a little north of the ghat of Tribeni, writes the editor.",
+        "bn": "সম্পাদক লেখেন, ত্রিবেণীর ঘাটের একটু উত্তরে নেতা ধোপানির পুকুর।"
+      },
+      "source": {
+        "id": "ketakadas-1885",
+        "ref": {
+          "en": "Ketakadas Kshemananda, Manasar Bhasan, Calcutta 1885, the editor’s remarks, page 14",
+          "bn": "কেতকাদাস ক্ষেমানন্দ, মনসার ভাসান, কলকাতা ১৮৮৫, সম্পাদকের কথা, পৃষ্ঠা ১৪"
+        },
+        "url": "https://archive.org/details/dli.bengal.10689.8042/page/n172"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Whether the pond is still there. We know it only from the remarks of 1885.",
+    "bn": "পুকুরটা এখনও আছে কি না। ১৮৮৫-র লেখা থেকেই শুধু জানি।"
+  },
+  "ours": {
+    "en": "The ghat, the child and the light on the cloth are drawn. In the poem the ghat is of gold, ours is of stone.",
+    "bn": "ঘাট, ছেলে, কাপড়ের আলো আমাদের আঁকা। কাব্যে ঘাট সোনার, আমাদেরটা পাথরের।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Behula",
+      "bn": "বেহুলা"
+    },
+    "when": {
+      "en": "Tribeni",
+      "bn": "ত্রিবেণী"
+    },
+    "go": {
+      "en": "To Tribeni, as the old song has it.",
+      "bn": "চলুন ত্রিবেণী, পুরনো গানে যেমন আছে।"
+    }
+  }
+}

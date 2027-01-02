@@ -1,11 +1,11 @@
 {
   "id": "rupee-and-earth",
   "kind": "event",
-  "at": 1825.4,
-  "from": 1824,
+  "at": 2177.4,
+  "from": 2176,
   "said": [
-    1825.4,
-    1829.6
+    2177.4,
+    2181.6
   ],
   "name": {
     "en": "Rupee and earth",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        1830.8,
-        1836
+        2182.8,
+        2188
       ],
       "line": {
         "en": "“Rupee is earth, earth is rupee.” Both go into Ganga.",

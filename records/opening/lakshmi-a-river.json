@@ -1,0 +1,189 @@
+{
+  "id": "lakshmi-a-river",
+  "kind": "event",
+  "at": 1231,
+  "from": 1220,
+  "said": [
+    1227.8,
+    1233
+  ],
+  "name": {
+    "en": "Lakshmi, a river",
+    "bn": "লক্ষ্মীও নদী"
+  },
+  "line": {
+    "en": "Lakshmi’s river is named Padmavati. We hear the Padma in it.",
+    "bn": "লক্ষ্মীর নদীর নাম পদ্মাবতী। আমরা তাতে পদ্মার নাম শুনি।"
+  },
+  "lines": [
+    {
+      "said": [
+        1221.8,
+        1226
+      ],
+      "line": {
+        "en": "So all three come down to earth, and are rivers.",
+        "bn": "তাই তিন জনেই নেমে আসেন পৃথিবীতে, নদী হয়ে।"
+      }
+    },
+    {
+      "said": [
+        1234.4,
+        1239.2
+      ],
+      "line": {
+        "en": "After five thousand years of Kali yuga, they may come home.",
+        "bn": "কলির পাঁচ হাজার বছর পেরোলে তাঁরা ফিরতে পারবেন।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "lakshmi",
+      "kind": "shastra",
+      "name": {
+        "en": "Lakshmi",
+        "bn": "লক্ষ্মী"
+      },
+      "says": {
+        "en": "Part of her becomes the plant tulsi, part of her a river, and she herself stays with Vishnu.",
+        "bn": "তাঁর এক অংশ হল তুলসী, এক অংশ নদী, আর নিজে রইলেন বিষ্ণুর কাছে।"
+      }
+    },
+    {
+      "id": "ganga",
+      "kind": "shastra",
+      "name": {
+        "en": "Ganga",
+        "bn": "গঙ্গা"
+      },
+      "says": {
+        "en": "Vishnu tells her: Bhagiratha will lead you down.",
+        "bn": "বিষ্ণু বলেন: ভগীরথ তোমায় নামিয়ে নিয়ে যাবেন।"
+      }
+    },
+    {
+      "id": "sarasvati",
+      "kind": "shastra",
+      "name": {
+        "en": "Sarasvati",
+        "bn": "সরস্বতী"
+      },
+      "says": {
+        "en": "She too becomes a river, and partly stays above.",
+        "bn": "তিনিও নদী হন, এক অংশ থেকে যান উপরে।"
+      }
+    },
+    {
+      "id": "padma",
+      "kind": "tradition",
+      "name": {
+        "en": "The Padma",
+        "bn": "পদ্মা"
+      },
+      "says": {
+        "en": "An old Bengali Ramayana uses the name Padmavati for her eastern stream.",
+        "bn": "পুরনো এক বাংলা রামায়ণে তাঁর পুবের ধারার নাম পদ্মাবতী।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Vishnu comes back and is sorry. He cannot undo the curses, but he softens them. Each goes down with only a part of herself. Lakshmi will be the plant tulsi, and the river Padmavati. Ganga will be led down by Bhagiratha, and Shiva will bear her.",
+      "The text gives no map. In Bengal Padmavati is an old name of the Padma, so we show Lakshmi’s river there. In this telling the water in front of you would be Lakshmi beside Ganga, and not Ganga alone.",
+      "They may come home when five thousand years of Kali yuga are over. By the count most panjikas use, that was around the year 1899. She is still here."
+    ],
+    "bn": [
+      "বিষ্ণু ফিরে এসে দুঃখ পান। শাপ ফেরানো যায় না, তিনি নরম করেন। প্রত্যেকে নামবেন নিজের এক অংশ নিয়ে। লক্ষ্মী হবেন তুলসী গাছ, আর পদ্মাবতী নদী। গঙ্গাকে নামাবেন ভগীরথ, ধারণ করবেন শিব।",
+      "শাস্ত্রে কোনও মানচিত্র নেই। বাংলায় পদ্মাবতী পদ্মারই পুরনো নাম, তাই লক্ষ্মীর নদী এখানে দেখালাম। সে কথা ধরলে সামনের এই জলে শুধু গঙ্গা নন, তাঁর পাশে লক্ষ্মীও।",
+      "কলির পাঁচ হাজার বছর পেরোলে তাঁরা ফিরবেন। পাঁজির চলতি হিসেবে তা পেরিয়েছে ১৮৯৯ সাল নাগাদ। তিনি এখনও আছেন।"
+    ]
+  },
+  "withoutHer": "It tells why she left heaven, and gives her a sister in the water next to her.",
+  "place": {
+    "world": "earth",
+    "lat": 23.75,
+    "lon": 89.8
+  },
+  "time": {
+    "stretch": "before-kali",
+    "after": "three-in-one-house"
+  },
+  "people": [
+    "ganga",
+    "sarasvati",
+    "lakshmi",
+    "vishnu"
+  ],
+  "claims": [
+    {
+      "kind": "shastra",
+      "says": {
+        "en": "Vishnu says that Lakshmi shall be in part the tulsi and in part the river Padmavati, and that Ganga will go to earth through the penance of Bhagiratha.",
+        "bn": "বিষ্ণু বলেন, লক্ষ্মী এক অংশে হবেন তুলসী, এক অংশে পদ্মাবতী নদী, আর গঙ্গা পৃথিবীতে যাবেন ভগীরথের তপস্যায়।"
+      },
+      "source": {
+        "id": "devi-bhagavata-nilakantha",
+        "ref": {
+          "en": "Devi Bhagavata 9.6.43 to 56, in Sanskrit with the commentary of Nilakantha",
+          "bn": "দেবীভাগবত ৯.৬.৪৩ থেকে ৫৬, সংস্কৃত, নীলকণ্ঠের টীকা-সহ"
+        },
+        "url": "https://archive.org/details/SrimadDeviBhagavatamWithTheTikaOfNilankantha/page/n718"
+      }
+    },
+    {
+      "kind": "shastra",
+      "says": {
+        "en": "Their stay on earth ends after five thousand years of Kali.",
+        "bn": "কলির পাঁচ হাজার বছর পরে তাঁদের পৃথিবীতে থাকা শেষ।"
+      },
+      "source": {
+        "id": "devi-bhagavata-nilakantha",
+        "ref": {
+          "en": "Devi Bhagavata 9.7.16 to 21, in Sanskrit with the commentary of Nilakantha",
+          "bn": "দেবীভাগবত ৯.৭.১৬ থেকে ২১, সংস্কৃত, নীলকণ্ঠের টীকা-সহ"
+        },
+        "url": "https://archive.org/details/SrimadDeviBhagavatamWithTheTikaOfNilankantha/page/n720"
+      }
+    },
+    {
+      "kind": "shastra",
+      "says": {
+        "en": "Lakshmi went with a part of herself, and she is the river Padmavati.",
+        "bn": "পদ্মা (লক্ষ্মী) এক অংশে গেলেন, তিনিই পদ্মাবতী নদী।"
+      },
+      "source": {
+        "id": "devi-bhagavata-nilakantha",
+        "ref": {
+          "en": "Devi Bhagavata 9.8.2 to 10, in Sanskrit with the commentary of Nilakantha",
+          "bn": "দেবীভাগবত ৯.৮.২ থেকে ১০, সংস্কৃত, নীলকণ্ঠের টীকা-সহ"
+        },
+        "url": "https://archive.org/details/SrimadDeviBhagavatamWithTheTikaOfNilankantha/page/n722"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "In the Bengali Ramayana of Krittibas, Padmavati is the name of the stream of Ganga that went east.",
+        "bn": "কৃত্তিবাসের রামায়ণে গঙ্গার যে ধারা পুবে গেল, তার নাম পদ্মাবতী।"
+      },
+      "source": {
+        "id": "krittibas-1959",
+        "ref": {
+          "en": "Ramayana of Krittibas, Adikanda, “Sagarbangsha-uddhar”, page 21",
+          "bn": "কৃত্তিবাসের রামায়ণ, আদিকাণ্ড, “সগরবংশ-উদ্ধার”, পৃষ্ঠা ২১"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.302457/page/n33"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Whether the text means the Padma of Bengal. It only gives the name. That link is ours.",
+    "bn": "শাস্ত্র বাংলার পদ্মাকেই বোঝাচ্ছে কি না। সেখানে শুধু নামটা আছে। যোগটা আমরা করেছি।"
+  },
+  "ours": {
+    "en": "The three lights that fall, and the lotus gold of Lakshmi’s river, are drawn by us.",
+    "bn": "তিনটে আলোর নেমে আসা আর লক্ষ্মীর নদীর সোনালি রং আমাদের আঁকা।"
+  },
+  "media": []
+}

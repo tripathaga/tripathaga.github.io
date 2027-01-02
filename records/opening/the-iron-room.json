@@ -1,0 +1,187 @@
+{
+  "id": "the-iron-room",
+  "kind": "event",
+  "at": 1778,
+  "from": 1771,
+  "said": [
+    1777.7,
+    1780.9
+  ],
+  "name": {
+    "en": "The iron room",
+    "bn": "লোহার ঘর"
+  },
+  "line": {
+    "en": "For his last son he builds a room of iron.",
+    "bn": "শেষ ছেলেটির জন্য তিনি গড়েন লোহার ঘর।"
+  },
+  "lines": [
+    {
+      "said": [
+        1773.7,
+        1777.3
+      ],
+      "line": {
+        "en": "The merchant Chand refuses to worship Manasa, goddess of snakes.",
+        "bn": "চাঁদ সদাগর সাপের দেবী মনসার পুজো করবেন না।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "room",
+      "kind": "tradition",
+      "name": {
+        "en": "The room",
+        "bn": "বাসরঘর"
+      },
+      "says": {
+        "en": "Iron roof, iron walls, iron door, on a hill. No snake should get in.",
+        "bn": "লোহার চাল, লোহার দেওয়াল, লোহার দরজা, পাহাড়ের মাথায়। সাপ যেন না ঢোকে।"
+      }
+    },
+    {
+      "id": "hole",
+      "kind": "tradition",
+      "name": {
+        "en": "The hole",
+        "bn": "ছিদ্র"
+      },
+      "says": {
+        "en": "Thin as a thread, and stopped with charcoal dust so that nobody sees it.",
+        "bn": "সুতোর মতো সরু, কয়লার গুঁড়ো দিয়ে বন্ধ, যাতে কেউ টের না পায়।"
+      }
+    },
+    {
+      "id": "smith",
+      "kind": "tradition",
+      "name": {
+        "en": "The smith",
+        "bn": "কামার"
+      },
+      "says": {
+        "en": "Manasa frightened him, and he left the hole for her.",
+        "bn": "মনসার ভয়ে তিনি ছিদ্রটা রেখে দেন।"
+      }
+    },
+    {
+      "id": "chand",
+      "kind": "tradition",
+      "name": {
+        "en": "Chand",
+        "bn": "চাঁদ সদাগর"
+      },
+      "says": {
+        "en": "He worships Shiva, and nobody else.",
+        "bn": "শিব ছাড়া আর কাউকে মানেন না।"
+      }
+    },
+    {
+      "id": "manasa",
+      "kind": "tradition",
+      "name": {
+        "en": "Manasa",
+        "bn": "মনসা"
+      },
+      "says": {
+        "en": "She wants puja on earth. If Chand gives it, all will follow.",
+        "bn": "পৃথিবীতে পুজো চান। চাঁদ দিলে সবাই দেবে।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "This is one of the best loved stories of Bengal. For centuries it has been sung in the rains, when the snakes come out. We follow the book of Ketakadas Kshemananda.",
+      "Chand is a rich merchant and a worshipper of Shiva. Manasa, goddess of snakes, wants him to worship her too. He calls her names. She drowns his ships and kills six of his sons. He still says no.",
+      "One son is left, Lakhindar. He is to marry Behula, and it has been foretold that a snake will kill him on that night. So Chand has a room made, all of iron. But Manasa comes to the smith in secret."
+    ],
+    "bn": [
+      "বাংলার সবচেয়ে আপন গল্পগুলোর একটা। শত শত বছর ধরে বর্ষায় গাওয়া হয়, যখন সাপ বেরোয়। আমরা চলেছি কেতকাদাস ক্ষেমানন্দের বই ধরে।",
+      "চাঁদ ধনী সদাগর, শিবের ভক্ত। সাপের দেবী মনসা চান তিনিও তাঁর পুজো করুন। চাঁদ গাল দেন। মনসা তাঁর জাহাজ ডোবান, ছয় ছেলেকে মারেন। চাঁদ তবু বলেন, না।",
+      "বাকি এক ছেলে, লখিন্দর। বিয়ে হবে বেহুলার সঙ্গে, আর সেই রাতেই নাকি সাপের কামড়ে তাঁর মৃত্যু। চাঁদ তাই পুরো লোহার এক ঘর গড়ান। কিন্তু মনসা চুপিচুপি যান কামারের কাছে।"
+    ]
+  },
+  "withoutHer": "It begins away from her. It comes to her, and is solved at her ghat.",
+  "place": {
+    "world": "earth",
+    "lat": 23.35,
+    "lon": 87.55
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "chand",
+    "manasa"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "Chand has the smith Vishvakarma build a room on the Satali hill, with roof, walls, door and lock of iron. Manasa makes the smith leave a hole as thin as a thread, and he fills it with charcoal powder.",
+        "bn": "সাতালি পর্বতে চাঁদ বিশ্বকর্মা কামারকে দিয়ে ঘর গড়ান, লোহার চাল, দেওয়াল, দরজা, তালা। মনসা তাঁকে দিয়ে সুতোর মতো সরু এক ছিদ্র রাখান, তা ভরা থাকে কয়লার গুঁড়োয়।"
+      },
+      "source": {
+        "id": "ketakadas-1885",
+        "ref": {
+          "en": "Ketakadas Kshemananda, Manasar Bhasan, Calcutta 1885, pages 47 and 48",
+          "bn": "কেতকাদাস ক্ষেমানন্দ, মনসার ভাসান, কলকাতা ১৮৮৫, পৃষ্ঠা ৪৭ ও ৪৮"
+        },
+        "url": "https://archive.org/details/dli.bengal.10689.8042/page/n46"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "Chand will worship only Shiva and calls Manasa names. She has killed six of his sons and sunk his ships.",
+        "bn": "চাঁদ শিব ছাড়া কাউকে পুজো করেন না, মনসাকে গাল দেন। মনসা তাঁর ছয় ছেলেকে মেরেছেন, জাহাজ ডুবিয়েছেন।"
+      },
+      "source": {
+        "id": "ketakadas-1885",
+        "ref": {
+          "en": "Ketakadas Kshemananda, Manasar Bhasan, Calcutta 1885, pages 103 to 105",
+          "bn": "কেতকাদাস ক্ষেমানন্দ, মনসার ভাসান, কলকাতা ১৮৮৫, পৃষ্ঠা ১০৩ থেকে ১০৫"
+        },
+        "url": "https://archive.org/details/dli.bengal.10689.8042/page/n102"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The story of Manasa and Chand was sung and written in Bengal in the Middle Ages by many poets, and she is worshipped in the rainy months.",
+        "bn": "মনসা আর চাঁদের কাহিনি মধ্যযুগে বাংলার বহু কবি লিখেছেন, গেয়েছেন। বর্ষার মাসগুলোয় মনসার পুজো হয়।"
+      },
+      "source": {
+        "id": "banglapedia-manasa",
+        "ref": {
+          "en": "Banglapedia, Manasa",
+          "bn": "বাংলাপিডিয়া, Manasa"
+        },
+        "url": "https://en.banglapedia.org/index.php/Manasa"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "In which yuga this happened. The book we read names none, so we give none. Where Champak, the town of Chand, lay: the editor of 1885 puts it west of Bardhaman, other places claim it too.",
+    "bn": "কোন যুগের কথা। যে বই পড়েছি তাতে নেই, তাই আমরাও বলিনি। চাঁদের শহর চম্পক কোথায়: ১৮৮৫-র সম্পাদক বলেন বর্ধমানের পশ্চিমে, দাবি আছে আরও জায়গার।"
+  },
+  "ours": {
+    "en": "The room, the forge and the faces are drawn. In the book the smith is the gods’ own craftsman by name. We drew a man.",
+    "bn": "ঘর, হাপর, মুখ সব আমাদের আঁকা। বইয়ে কামারের নাম বিশ্বকর্মা, দেবতাদের কারিগরের নামে। আমরা এঁকেছি এক মানুষ।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Behula",
+      "bn": "বেহুলা"
+    },
+    "when": {
+      "en": "the raft",
+      "bn": "ভেলায়"
+    },
+    "go": {
+      "en": "To a story that Bengal has sung for centuries.",
+      "bn": "চলুন সেই গল্পে, যা বাংলা শত শত বছর গেয়েছে।"
+    }
+  }
+}

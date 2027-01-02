@@ -1,11 +1,11 @@
 {
   "id": "the-verse-about-ganga",
   "kind": "event",
-  "at": 1258,
-  "from": 1247,
+  "at": 1472,
+  "from": 1461,
   "said": [
-    1258,
-    1263.2
+    1472,
+    1477.2
   ],
   "name": {
     "en": "The verse about Ganga",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        1248,
-        1252
+        1462,
+        1466
       ],
       "line": {
         "en": "Full Moon on her bank. “Praise Ganga for us,” Nimai asks.",
@@ -28,8 +28,8 @@
     },
     {
       "said": [
-        1253,
-        1257
+        1467,
+        1471
       ],
       "line": {
         "en": "A hundred verses pour out of him, like thunder.",
@@ -38,8 +38,8 @@
     },
     {
       "said": [
-        1264.2,
-        1268.4
+        1478.2,
+        1482.4
       ],
       "line": {
         "en": "Nimai repeats one by heart, and shows its faults. Silence.",
@@ -48,8 +48,8 @@
     },
     {
       "said": [
-        1269.2,
-        1274.6
+        1483.2,
+        1488.6
       ],
       "line": {
         "en": "Nimai lets nobody laugh. “You are tired. Tomorrow we talk.”",

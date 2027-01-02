@@ -1,11 +1,11 @@
 {
   "id": "the-new-moon",
   "kind": "event",
-  "at": 1673.6,
-  "from": 1672.4,
+  "at": 2025.6,
+  "from": 2024.4,
   "said": [
-    1673.6,
-    1677.6
+    2025.6,
+    2029.6
   ],
   "name": {
     "en": "The new Moon",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        1678.8,
-        1682.6
+        2030.8,
+        2034.6
       ],
       "line": {
         "en": "In the evening sky stands a thin new Moon.",
@@ -28,8 +28,8 @@
     },
     {
       "said": [
-        1683.8,
-        1688.4
+        2035.8,
+        2040.4
       ],
       "line": {
         "en": "The year turns. At the next autumn a daughter comes home.",

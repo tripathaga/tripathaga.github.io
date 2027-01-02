@@ -1,0 +1,173 @@
+{
+  "id": "home-with-fourteen-ships",
+  "kind": "event",
+  "at": 1876,
+  "from": 1871,
+  "said": [
+    1873.2,
+    1878
+  ],
+  "name": {
+    "en": "Home with fourteen ships",
+    "bn": "চোদ্দো ডিঙা নিয়ে ঘরে"
+  },
+  "line": {
+    "en": "Home they sail, with his six brothers alive again and fourteen ships.",
+    "bn": "তাঁরা ফেরেন চোদ্দো ডিঙায়, সঙ্গে প্রাণ ফিরে পাওয়া ছয় ভাই।"
+  },
+  "lines": [
+    {
+      "said": [
+        1879.6,
+        1884.4
+      ],
+      "line": {
+        "en": "Chand sees his sons. For Behula he throws his stick away.",
+        "bn": "চাঁদ ছেলেদের দেখেন। বেহুলার কথায় লাঠি ফেলে দেন।"
+      }
+    },
+    {
+      "said": [
+        1885.8,
+        1890.4
+      ],
+      "line": {
+        "en": "And Manasa has her flowers, in Bengal to this day.",
+        "bn": "আর মনসা পান তাঁর ফুল, বাংলায় আজও পান।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "ships",
+      "kind": "tradition",
+      "name": {
+        "en": "The ships",
+        "bn": "ডিঙা"
+      },
+      "says": {
+        "en": "Manasa had sunk them. She gives them back with all on board.",
+        "bn": "মনসা ডুবিয়েছিলেন। সব সুদ্ধ ফিরিয়ে দেন।"
+      }
+    },
+    {
+      "id": "behula",
+      "kind": "tradition",
+      "name": {
+        "en": "Behula",
+        "bn": "বেহুলা"
+      },
+      "says": {
+        "en": "She had gone down this river with one dead man. She comes back with seven living.",
+        "bn": "গিয়েছিলেন এক মৃতকে নিয়ে। ফিরছেন সাত জীবিতকে নিয়ে।"
+      }
+    },
+    {
+      "id": "chand",
+      "kind": "tradition",
+      "name": {
+        "en": "Chand",
+        "bn": "চাঁদ সদাগর"
+      },
+      "says": {
+        "en": "With this stick he used to drive Manasa away.",
+        "bn": "এই হেঁতালের লাঠি দিয়েই মনসাকে তাড়াতেন।"
+      }
+    },
+    {
+      "id": "manasa",
+      "kind": "tradition",
+      "name": {
+        "en": "Manasa",
+        "bn": "মনসা"
+      },
+      "says": {
+        "en": "She comes only when the stick is gone.",
+        "bn": "লাঠি সরলে তবেই আসেন।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "They sail up past Tribeni again, and Behula shows her husband each ghat: what happened here, and what happened there.",
+      "Chand has seven sons again. But will he keep the promise she gave? He has never bowed to Manasa. Behula asks him, and he throws the stick of hintal wood far away. Then the goddess comes, and he worships her.",
+      "In the rainy months Manasa is worshipped all over Bengal, and Behula’s raft is still sung."
+    ],
+    "bn": [
+      "ত্রিবেণী পেরিয়ে তাঁরা উজানে ফেরেন। বেহুলা স্বামীকে একে একে ঘাট দেখান, কোথায় কী হয়েছিল বলেন।",
+      "চাঁদের আবার সাত ছেলে। কিন্তু বেহুলার দেওয়া কথা তিনি রাখবেন কি? মনসার কাছে কোনও দিন মাথা নোয়াননি। বেহুলা চাইলেন, তিনি হেঁতালের লাঠি ছুড়ে ফেললেন দূরে। তখন দেবী এলেন, চাঁদ পুজো দিলেন।",
+      "বর্ষার মাসগুলোয় আজও বাংলা জুড়ে মনসার পুজো হয়, গাওয়া হয় বেহুলার ভাসান।"
+    ]
+  },
+  "withoutHer": "They go home up her stream, and every ghat on it is now a part of the story.",
+  "place": {
+    "world": "earth",
+    "lat": 23.2,
+    "lon": 87.9
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "behula",
+    "lakhindar",
+    "chand",
+    "manasa"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "She returns upstream past Tribeni with fourteen ships and her six brothers-in-law alive, and tells her husband about each ghat.",
+        "bn": "চোদ্দো ডিঙা আর ছয় জীবিত ভাশুরকে নিয়ে ত্রিবেণী হয়ে উজানে ফেরেন, স্বামীকে প্রতি ঘাটের কথা বলেন।"
+      },
+      "source": {
+        "id": "ketakadas-1885",
+        "ref": {
+          "en": "Ketakadas Kshemananda, Manasar Bhasan, Calcutta 1885, page 114",
+          "bn": "কেতকাদাস ক্ষেমানন্দ, মনসার ভাসান, কলকাতা ১৮৮৫, পৃষ্ঠা ১১৪"
+        },
+        "url": "https://archive.org/details/dli.bengal.10689.8042/page/n113"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "At Behula’s wish Chand throws his hintal stick far away. Then Manasa comes and takes his worship.",
+        "bn": "বেহুলার কথায় চাঁদ হেঁতালের লাঠি দূরে ফেলে দেন। তখন মনসা এসে তাঁর পুজো নেন।"
+      },
+      "source": {
+        "id": "ketakadas-1885",
+        "ref": {
+          "en": "Ketakadas Kshemananda, Manasar Bhasan, Calcutta 1885, page 140",
+          "bn": "কেতকাদাস ক্ষেমানন্দ, মনসার ভাসান, কলকাতা ১৮৮৫, পৃষ্ঠা ১৪০"
+        },
+        "url": "https://archive.org/details/dli.bengal.10689.8042/page/n139"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "Manasa is worshipped in Bengal in the months of Ashadh and Shravan.",
+        "bn": "আষাঢ়-শ্রাবণ মাসে বাংলায় মনসার পুজো হয়।"
+      },
+      "source": {
+        "id": "banglapedia-manasa",
+        "ref": {
+          "en": "Banglapedia, Manasa",
+          "bn": "বাংলাপিডিয়া, Manasa"
+        },
+        "url": "https://en.banglapedia.org/index.php/Manasa"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Whether Chand turned in his heart, or did it for Behula alone.",
+    "bn": "চাঁদ মন থেকে মেনেছিলেন, না কি শুধু বেহুলার জন্য।"
+  },
+  "ours": {
+    "en": "The ships, their sails and the bank where Chand waits are drawn by us.",
+    "bn": "ডিঙা, তাদের পাল আর যে পাড়ে চাঁদ দাঁড়িয়ে, সব আমাদের আঁকা।"
+  },
+  "media": []
+}

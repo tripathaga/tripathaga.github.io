@@ -1,0 +1,168 @@
+{
+  "id": "tribeni",
+  "kind": "place",
+  "at": 1764,
+  "from": 1755,
+  "said": [
+    1763.6,
+    1768.6
+  ],
+  "name": {
+    "en": "Tribeni",
+    "bn": "ত্রিবেণী"
+  },
+  "line": {
+    "en": "The Sarasvati has silted up since. People still come to bathe.",
+    "bn": "সরস্বতী পরে মজে গেছে। লোকে আজও আসে স্নানে।"
+  },
+  "lines": [
+    {
+      "said": [
+        1757.8,
+        1762.4
+      ],
+      "line": {
+        "en": "Downstream to Tribeni, today. Three rivers used to part here.",
+        "bn": "ভাটিতে আজকের ত্রিবেণী। এখানে তিন নদী আলাদা হত।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "saraswati",
+      "kind": "history",
+      "name": {
+        "en": "The Sarasvati",
+        "bn": "সরস্বতী"
+      },
+      "says": {
+        "en": "Ships once sailed down this one to the port of Saptagram. Little water is left in it.",
+        "bn": "এ পথে এক দিন জাহাজ যেত সপ্তগ্রাম বন্দরে। আজ জল সামান্যই।"
+      }
+    },
+    {
+      "id": "jamuna",
+      "kind": "history",
+      "name": {
+        "en": "The Jamuna",
+        "bn": "যমুনা"
+      },
+      "says": {
+        "en": "The third river, on the other side. It is not the one of Mathura and Delhi.",
+        "bn": "তৃতীয় নদী, ও পাড়ে। মথুরা-দিল্লির যমুনা নয়।"
+      }
+    },
+    {
+      "id": "ghat",
+      "name": {
+        "en": "The ghat",
+        "bn": "ঘাট"
+      },
+      "says": {
+        "en": "We drew its steps freely, not from a photograph.",
+        "bn": "সিঁড়ি মন থেকে আঁকা, ছবি দেখে নয়।"
+      }
+    },
+    {
+      "id": "bathers",
+      "name": {
+        "en": "Those who bathe",
+        "bn": "যাঁরা স্নান করছেন"
+      },
+      "says": {
+        "en": "A drawing. At Prayag you saw the rivers meet, and here they go apart.",
+        "bn": "আমাদের আঁকা। প্রয়াগে নদীরা মেলে, এখানে ছাড়াছাড়ি হয়।"
+      }
+    },
+    {
+      "id": "boats",
+      "name": {
+        "en": "Boats",
+        "bn": "নৌকো"
+      },
+      "says": {
+        "en": "We drew them.",
+        "bn": "আমাদের আঁকা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "At Prayag, far upstream, three rivers are said to come together. Here three go apart: Ganga straight on, the Sarasvati to the west, the Jamuna to the east. So this place too is called Tribeni, the three braids.",
+      "On the Sarasvati, close by, lay Saptagram, a great port. From the fifteenth century on the river slowly filled with silt. War and a new port at Hooghly did the rest.",
+      "An old Bengali song sends its heroine to this ghat, floating on her water with her dead husband. Her story comes now."
+    ],
+    "bn": [
+      "অনেক উজানে প্রয়াগে তিন নদী মেলে। এখানে তিন নদী আলাদা হয়: গঙ্গা সোজা, সরস্বতী পশ্চিমে, যমুনা পুবে। তাই এ জায়গারও নাম ত্রিবেণী, তিন বেণী।",
+      "কাছেই সরস্বতীর ধারে ছিল বড় বন্দর সপ্তগ্রাম। পনেরো শতক থেকে নদী একটু একটু করে পলিতে ভরে। বাকিটা করে যুদ্ধ আর হুগলির নতুন বন্দর।",
+      "বাংলার এক পুরনো গানের নায়িকা মৃত স্বামীকে নিয়ে তাঁর জলে ভেসে এসে পৌঁছন এই ঘাটে। এ বার সেই গল্প।"
+    ]
+  },
+  "withoutHer": "It is the place where her own water divides.",
+  "place": {
+    "world": "earth",
+    "lat": 22.99,
+    "lon": 88.4
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "At Triveni the Ganges, the Sarasvati and the Jamuna met. Saptagram was a port on the Sarasvati near its junction with the Hooghly. The Sarasvati is now silted up, which took several centuries from the second half of the fifteenth.",
+        "bn": "ত্রিবেণীতে গঙ্গা, সরস্বতী আর যমুনার মিলন। সরস্বতীর ধারে, হুগলির সঙ্গে তার যোগের কাছে, ছিল বন্দর সপ্তগ্রাম। সরস্বতী আজ মজা। পনেরো শতকের দ্বিতীয় ভাগ থেকে কয়েক শতক ধরে তা মজেছে।"
+      },
+      "source": {
+        "id": "banglapedia-satgaon",
+        "ref": {
+          "en": "Banglapedia, Satgaon",
+          "bn": "বাংলাপিডিয়া, Satgaon"
+        },
+        "url": "https://en.banglapedia.org/index.php/Satgaon"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "A poem of Bengal brings Behula to the ghat of Tribeni, “where three streams are”.",
+        "bn": "বাংলার এক কাব্যে বেহুলা আসেন ত্রিবেণীর ঘাটে, যেখানে তিন ধারা।"
+      },
+      "source": {
+        "id": "ketakadas-1885",
+        "ref": {
+          "en": "Ketakadas Kshemananda, Manasar Bhasan, Calcutta 1885, page 93",
+          "bn": "কেতকাদাস ক্ষেমানন্দ, মনসার ভাসান, কলকাতা ১৮৮৫, পৃষ্ঠা ৯৩"
+        },
+        "url": "https://archive.org/details/dli.bengal.10689.8042/page/n92"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "When the three rivers last ran full side by side.",
+    "bn": "তিন নদী শেষ কবে পাশাপাশি ভরা ছিল।"
+  },
+  "ours": {
+    "en": "The three rivers are drawn as if seen from above, all with water, the old ones thin.",
+    "bn": "তিন নদী উপর থেকে দেখার মতো করে আঁকা, পুরনো দুটো সরু।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "today",
+      "bn": "আজ"
+    },
+    "go": {
+      "en": "And back to today. It is still Kali yuga.",
+      "bn": "আবার আজকের দিনে। এখনও কলি যুগ।"
+    }
+  }
+}

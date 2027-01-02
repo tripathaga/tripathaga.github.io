@@ -6,6 +6,7 @@ import { DURGA, DURGA_EVEN, DURGA_LARGER } from './plates9.ts';
 import { SHYAMA, SHYAMA_EVEN, SHYAMA_LARGER } from './plates10.ts';
 import { NADIA, NADIA_EVEN, NADIA_LARGER } from './plates11.ts';
 import { RASHMONI, RASHMONI_EVEN, RASHMONI_LARGER } from './plates12.ts';
+import { PEOPLE, PEOPLE_EVEN, PEOPLE_LARGER } from './plates13.ts';
 import { PARTING, PARTING_EVEN, PARTING_LARGER } from './plates8.ts';
 
 /**
@@ -29,4 +30,6 @@ export { banks, dol, pond, waters } from './nadia.ts';
 export { blow, eclipse, leaves, mischief, motherComes, praise, shaven, shout, spade, victory, yamuna } from './nadia-then.ts';
 export { across, arrives, vesper } from './dakshineswar.ts';
 export { carries, chains, dreams, formless, lantern, longs, melts, raises, rupee, salt, steams, struck, wadesIn } from './dakshineswar-then.ts';
-export const plates = { ...PRAYAG, ...KASHI, ...STORIES, ...PATNA, ...PARTING, ...DURGA, ...SHYAMA, ...NADIA, ...RASHMONI }, even = { ...PRAYAG_EVEN, ...KASHI_EVEN, ...STORIES_EVEN, ...PATNA_EVEN, ...PARTING_EVEN, ...DURGA_EVEN, ...SHYAMA_EVEN, ...NADIA_EVEN, ...RASHMONI_EVEN }, larger = { ...PRAYAG_LARGER, ...KASHI_LARGER, ...STORIES_LARGER, ...PATNA_LARGER, ...PARTING_LARGER, ...DURGA_LARGER, ...SHYAMA_LARGER, ...NADIA_LARGER, ...RASHMONI_LARGER };
+export { eats, laysDown, padmaWide, postman, quarrel, shoal, spared, threeFall, upstream, window } from './padma.ts';
+export { bridal, dancing, floats, homeward, iron, joins, tribeni, wash } from './behula.ts';
+export const plates = { ...PRAYAG, ...KASHI, ...STORIES, ...PATNA, ...PARTING, ...DURGA, ...SHYAMA, ...NADIA, ...RASHMONI, ...PEOPLE }, even = { ...PRAYAG_EVEN, ...KASHI_EVEN, ...STORIES_EVEN, ...PATNA_EVEN, ...PARTING_EVEN, ...DURGA_EVEN, ...SHYAMA_EVEN, ...NADIA_EVEN, ...RASHMONI_EVEN, ...PEOPLE_EVEN }, larger = { ...PRAYAG_LARGER, ...KASHI_LARGER, ...STORIES_LARGER, ...PATNA_LARGER, ...PARTING_LARGER, ...DURGA_LARGER, ...SHYAMA_LARGER, ...NADIA_LARGER, ...RASHMONI_LARGER, ...PEOPLE_LARGER };

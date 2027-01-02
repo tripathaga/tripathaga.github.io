@@ -1,0 +1,119 @@
+{
+  "id": "the-silver-crowd",
+  "kind": "event",
+  "at": 1300,
+  "from": 1290,
+  "said": [
+    1298.6,
+    1304
+  ],
+  "name": {
+    "en": "The silver crowd",
+    "bn": "রুপোলি ঝাঁক"
+  },
+  "line": {
+    "en": "They come to lay eggs, one fish up to twenty lakh.",
+    "bn": "ওরা আসে ডিম পাড়তে, একেকটা মাছ কুড়ি লক্ষ পর্যন্ত।"
+  },
+  "lines": [
+    {
+      "said": [
+        1292.8,
+        1297.2
+      ],
+      "line": {
+        "en": "Today. Every year the hilsa leave the sea and swim up her.",
+        "bn": "আজ। প্রতি বছর ইলিশ সাগর ছেড়ে উজানে আসে তাঁর বুক বেয়ে।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "hilsa",
+      "kind": "history",
+      "name": {
+        "en": "Hilsa",
+        "bn": "ইলিশ"
+      },
+      "says": {
+        "en": "It grows in the sea and breeds in the river. It is the national fish of Bangladesh.",
+        "bn": "বড় হয় সাগরে, ডিম পাড়ে নদীতে। বাংলাদেশের জাতীয় মাছ।"
+      }
+    },
+    {
+      "id": "sea",
+      "name": {
+        "en": "The way from the sea",
+        "bn": "সাগরের দিক"
+      },
+      "says": {
+        "en": "We drew the salt water greener and the river browner.",
+        "bn": "নোনা জল এঁকেছি একটু সবুজ, নদীর জল একটু ঘোলা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "The hilsa is a silver fish of the sea that cannot breed there. When the rivers swell, the fish turn towards fresh water and swim against the stream, up the Padma and the Hooghly.",
+      "One mother can carry up to twenty lakh eggs. The young ones feed in the river for some months and then go down to the sea, until their turn comes.",
+      "Low water, nets that take the young ones, dirt, and the barrage have all made the hilsa fewer."
+    ],
+    "bn": [
+      "ইলিশ সাগরের রুপোলি মাছ, কিন্তু সাগরে ডিম পাড়তে পারে না। নদী যখন ভরে ওঠে, ওরা মিষ্টি জলের দিকে ফেরে, স্রোত ঠেলে ওঠে পদ্মায়, হুগলিতে।",
+      "এক মায়ের পেটে কুড়ি লক্ষ পর্যন্ত ডিম। ছানারা কয়েক মাস নদীতে খেয়ে বড় হয়, তার পর সাগরে নামে, নিজের পালা আসা অবধি।",
+      "কম জল, ছানা-ধরা জাল, নোংরা আর ব্যারেজ, সব মিলিয়ে ইলিশ কমেছে।"
+    ]
+  },
+  "withoutHer": "They come for her fresh water. Without it there would be no hilsa.",
+  "place": {
+    "world": "earth",
+    "lat": 23.3,
+    "lon": 90.6
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "The hilsa lives mostly in the sea and swims up the rivers to breed. One fish can lay up to two million eggs. It is the national fish of Bangladesh.",
+        "bn": "ইলিশ বেশির ভাগ সময় থাকে সাগরে, ডিম পাড়তে আসে নদীতে। একেকটা মাছ কুড়ি লক্ষ পর্যন্ত ডিম দিতে পারে। বাংলাদেশের জাতীয় মাছ।"
+      },
+      "source": {
+        "id": "banglapedia-hilsa",
+        "ref": {
+          "en": "Banglapedia, Hilsa",
+          "bn": "বাংলাপিডিয়া, Hilsa"
+        },
+        "url": "https://en.banglapedia.org/index.php/Hilsa"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How many still come. Counts of the catch exist, counts of the fish do not.",
+    "bn": "এখনও কত ইলিশ আসে। ধরা পড়ার হিসেব আছে, মাছের হিসেব নেই।"
+  },
+  "ours": {
+    "en": "The crowd under water is drawn. In her muddy water nobody would see it so clearly.",
+    "bn": "জলের তলার ঝাঁক আমাদের আঁকা। ঘোলা জলে এত পরিষ্কার দেখা যায় না।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "today",
+      "bn": "আজ"
+    },
+    "go": {
+      "en": "And back to today. It is still Kali yuga.",
+      "bn": "আবার আজকের দিনে। এখনও কলি যুগ।"
+    }
+  }
+}

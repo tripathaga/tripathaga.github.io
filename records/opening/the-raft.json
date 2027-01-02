@@ -1,0 +1,143 @@
+{
+  "id": "the-raft",
+  "kind": "event",
+  "at": 1803,
+  "from": 1793,
+  "said": [
+    1801.6,
+    1807
+  ],
+  "name": {
+    "en": "The raft",
+    "bn": "ভেলা"
+  },
+  "line": {
+    "en": "On a raft of banana stems, down a small river, the Gangur.",
+    "bn": "কলাগাছের ভেলায়, ছোট এক নদী বেয়ে। নাম তার গাঙ্গুর।"
+  },
+  "lines": [
+    {
+      "said": [
+        1795.4,
+        1800
+      ],
+      "line": {
+        "en": "“I will bring him back to life,” says Behula, and goes with him.",
+        "bn": "“স্বামীকে বাঁচিয়ে আনব,” বলেন বেহুলা, আর চলেন তাঁর সঙ্গে।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "behula",
+      "kind": "tradition",
+      "name": {
+        "en": "Behula",
+        "bn": "বেহুলা"
+      },
+      "says": {
+        "en": "She means to go to the gods and ask for him back.",
+        "bn": "দেবতাদের কাছে গিয়ে স্বামীকে ফিরিয়ে আনবেন, এই তাঁর পণ।"
+      }
+    },
+    {
+      "id": "lakhindar",
+      "kind": "tradition",
+      "name": {
+        "en": "Lakhindar",
+        "bn": "লখিন্দর"
+      },
+      "says": {
+        "en": "She floats with him for six months, says the poem.",
+        "bn": "কাব্য বলে, ছ’মাস ভেসেছেন তাঁকে নিয়ে।"
+      }
+    },
+    {
+      "id": "raft",
+      "kind": "tradition",
+      "name": {
+        "en": "The raft",
+        "bn": "ভেলা"
+      },
+      "says": {
+        "en": "Stems of the banana plant, held together with pegs of bamboo.",
+        "bn": "কলাগাছের কাণ্ড, বাঁশের গজাল দিয়ে গাঁথা।"
+      }
+    },
+    {
+      "id": "town",
+      "name": {
+        "en": "The town",
+        "bn": "শহর"
+      },
+      "says": {
+        "en": "We drew people on the bank. They beg her to stay.",
+        "bn": "পাড়ের মানুষ আমাদের আঁকা। তাঁরা তাঁকে থাকতে বলছেন।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Everyone tells her to stay. Who ever came back from the dead? She has a raft made of banana stems and takes her husband in her lap. With his mother she leaves a lamp with a little oil. As long as it burns, six months, there is hope.",
+      "This river is not Ganga. It is the Gangur, a small river west of her. The poem calls village after village by name as the raft goes by. Dogs, jackals and bad men wait on the banks, and the body begins to decay. She stays."
+    ],
+    "bn": [
+      "সবাই বলে, যেয়ো না, মরা মানুষ কবে বেঁচেছে? তিনি কলাগাছের ভেলা বানিয়ে স্বামীকে কোলে তুলে নেন। শাশুড়ির কাছে রেখে যান একটা প্রদীপ, একটুখানি তেলে। ছ’মাস জ্বলবে। যত দিন জ্বলে, আশা আছে।",
+      "এ নদী গঙ্গা নয়। গাঙ্গুর, তাঁর পশ্চিমের এক ছোট নদী। ভেলা চলে, আর কাব্য একে একে গ্রামের নাম বলে যায়। পাড়ে ওত পেতে থাকে শেয়াল, কুকুর, খারাপ মানুষ। দেহে পচন ধরে। তিনি ছেড়ে যান না।"
+    ]
+  },
+  "withoutHer": "The small river is only the way to her.",
+  "place": {
+    "world": "earth",
+    "lat": 23.2,
+    "lon": 87.9
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "behula",
+    "lakhindar"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "On a raft of banana stems she floats on the Gangur with her husband in her lap. She has lit a lamp for his mother: if it burns for six months, Lakhindar will live.",
+        "bn": "কলার ভেলায় গাঙ্গুরের জলে স্বামীকে কোলে নিয়ে ভাসেন। শাশুড়ির জন্য প্রদীপ জ্বেলে যান: ছ’মাস জ্বললে লখিন্দর বাঁচবেন।"
+      },
+      "source": {
+        "id": "ketakadas-1885",
+        "ref": {
+          "en": "Ketakadas Kshemananda, Manasar Bhasan, Calcutta 1885, page 73",
+          "bn": "কেতকাদাস ক্ষেমানন্দ, মনসার ভাসান, কলকাতা ১৮৮৫, পৃষ্ঠা ৭৩"
+        },
+        "url": "https://archive.org/details/dli.bengal.10689.8042/page/n72"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "She placed the body on a banana raft and set out for the home of the gods, through dangers and temptations.",
+        "bn": "স্বামীর দেহ কলার ভেলায় তুলে তিনি চলেন দেবতাদের দেশে, পথে বিপদ আর প্রলোভন।"
+      },
+      "source": {
+        "id": "banglapedia-behula",
+        "ref": {
+          "en": "Banglapedia, Behula",
+          "bn": "বাংলাপিডিয়া, Behula"
+        },
+        "url": "https://en.banglapedia.org/index.php/Behula"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Which river of today was the Gangur. There is a small one near Bardhaman that some call Behula.",
+    "bn": "আজকের কোন নদী সেই গাঙ্গুর। বর্ধমানের কাছে এক ছোট নদীকে কেউ কেউ বেহুলা বলে।"
+  },
+  "ours": {
+    "en": "The banks, the night and the town are drawn. We do not show the decay that the poem tells of.",
+    "bn": "পাড়, রাত, শহর আমাদের আঁকা। কাব্যে যে পচনের কথা আছে, তা দেখাইনি।"
+  },
+  "media": []
+}

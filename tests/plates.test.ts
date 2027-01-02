@@ -13,8 +13,9 @@ import { DURGA } from '../src/film/plates9.ts';
 import { SHYAMA } from '../src/film/plates10.ts';
 import { NADIA } from '../src/film/plates11.ts';
 import { RASHMONI } from '../src/film/plates12.ts';
+import { PEOPLE } from '../src/film/plates13.ts';
 
-const SETS = { MORE, LATER, PRAYAG, KASHI, STORIES, PATNA, PARTING, DURGA, SHYAMA, NADIA, RASHMONI };
+const SETS = { MORE, LATER, PRAYAG, KASHI, STORIES, PATNA, PARTING, DURGA, SHYAMA, NADIA, RASHMONI, PEOPLE };
 
 /** All sets become one list of drawings, and the later one wins without a word: a temple "shiva" once took the place of Shiva himself. */
 it('no two drawings share a name', () => {

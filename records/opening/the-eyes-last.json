@@ -1,11 +1,11 @@
 {
   "id": "the-eyes-last",
   "kind": "event",
-  "at": 2177,
-  "from": 2162,
+  "at": 2529,
+  "from": 2514,
   "said": [
-    2175.2,
-    2179.8
+    2527.2,
+    2531.8
   ],
   "name": {
     "en": "The eyes",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        2164.8,
-        2169
+        2516.8,
+        2521
       ],
       "line": {
         "en": "Today. The image makers bind straw on a frame of bamboo.",
@@ -28,8 +28,8 @@
     },
     {
       "said": [
-        2170,
-        2174.2
+        2522,
+        2526.2
       ],
       "line": {
         "en": "Over the straw goes the river’s clay, and over that colour.",

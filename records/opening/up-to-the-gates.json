@@ -1,0 +1,145 @@
+{
+  "id": "up-to-the-gates",
+  "kind": "event",
+  "at": 1339,
+  "from": 1328,
+  "said": [
+    1336.2,
+    1340.8
+  ],
+  "name": {
+    "en": "Up to the gates",
+    "bn": "গেট পর্যন্ত"
+  },
+  "line": {
+    "en": "So people lift some over the gates, and let them go.",
+    "bn": "তাই কিছু মাছ গেট পার করে উজানে ছেড়ে দেয় মানুষ।"
+  },
+  "lines": [
+    {
+      "said": [
+        1330,
+        1334.6
+      ],
+      "line": {
+        "en": "Once they swam past Kashi. Since 1975 the barrage stops them.",
+        "bn": "আগে ওরা কাশী ছাড়িয়েও যেত। ১৯৭৫ থেকে ব্যারেজে আটকায়।"
+      }
+    },
+    {
+      "said": [
+        1342,
+        1346.8
+      ],
+      "line": {
+        "en": "In 2026 two hilsa were found near Kashi again.",
+        "bn": "২০২৬-এ কাশীর কাছে আবার মিলেছে দুটো ইলিশ।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "barrage",
+      "kind": "history",
+      "name": {
+        "en": "The barrage",
+        "bn": "ব্যারেজ"
+      },
+      "says": {
+        "en": "You have seen it from above. This is what it is for a fish.",
+        "bn": "উপর থেকে দেখেছেন। মাছের চোখে সে এই।"
+      }
+    },
+    {
+      "id": "hilsa",
+      "kind": "history",
+      "name": {
+        "en": "Hilsa",
+        "bn": "ইলিশ"
+      },
+      "says": {
+        "en": "They came up to Varanasi, Prayagraj and beyond.",
+        "bn": "ওরা যেত বারাণসী, প্রয়াগরাজ, তারও উজানে।"
+      }
+    },
+    {
+      "id": "lifted",
+      "kind": "history",
+      "name": {
+        "en": "The ones let go",
+        "bn": "যাদের ছাড়া হল"
+      },
+      "says": {
+        "en": "From 2019 to June 2026 more than 3.85 lakh hilsa were released above the barrage.",
+        "bn": "২০১৯ থেকে জুন ২০২৬, ব্যারেজের উজানে ছাড়া হয়েছে ৩.৮৫ লক্ষের বেশি ইলিশ।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Fishermen at Kashi and Prayag used to catch hilsa that had swum up from the sea. After the barrage of 1975 they saw fewer and fewer, and then almost none.",
+      "Indian scientists now carry fish across. They have let go more than 3.85 lakh hilsa above the gates, some with small tags, and many lakh eggs and young.",
+      "Then two hilsa, 740 grams together, were found at Tanda Khurd in Chandauli, not far below Kashi, after nearly thirty years. Two fish are not a return. But they know the way."
+    ],
+    "bn": [
+      "কাশী আর প্রয়াগের জেলেরা সাগর থেকে উঠে আসা ইলিশ ধরতেন। ১৯৭৫-এর ব্যারেজের পর তা কমতে কমতে প্রায় শেষ।",
+      "ভারতের বিজ্ঞানীরা এখন মাছ পার করে দেন। গেটের উজানে ছেড়েছেন ৩.৮৫ লক্ষের বেশি ইলিশ, কয়েকটার গায়ে ছোট চিহ্ন, সঙ্গে বহু লক্ষ ডিম আর ছানা।",
+      "তার পর কাশীর কাছেই, চান্দৌলির টান্ডা খুর্দে, পাওয়া গেল দুটো ইলিশ, দুটো মিলে ৭৪০ গ্রাম, প্রায় তিরিশ বছর পরে। দুটো মাছে ফেরা হয় না। তবে পথটা তারা চেনে।"
+    ]
+  },
+  "withoutHer": "It is the closing of her stream that cut them off.",
+  "place": {
+    "world": "earth",
+    "lat": 24.8,
+    "lon": 87.92
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1975",
+    "sure": "year"
+  },
+  "people": [
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "Hilsa once swam up to Varanasi, Prayagraj and beyond. The Farakka Barrage of 1975 disrupted this. Between 2019 and June 2026 more than 3.85 lakh hilsa were released above it. After nearly three decades two, together 740 grams, were found at Tanda Khurd in Chandauli.",
+        "bn": "ইলিশ আগে বারাণসী, প্রয়াগরাজ ছাড়িয়েও যেত। ১৯৭৫-এর ফরাক্কা ব্যারেজে তা ব্যাহত হয়। ২০১৯ থেকে জুন ২০২৬-এর মধ্যে উজানে ছাড়া হয় ৩.৮৫ লক্ষের বেশি। প্রায় তিন দশক পরে চান্দৌলির টান্ডা খুর্দে মেলে দুটো, মিলে ৭৪০ গ্রাম।"
+      },
+      "source": {
+        "id": "icar-hilsa-2026",
+        "ref": {
+          "en": "Indian Council of Agricultural Research, 2026: After decades, hilsa returns to the upper Ganga",
+          "bn": "ভারতীয় কৃষি গবেষণা পরিষদ (ICAR), ২০২৬: উজানের গঙ্গায় ইলিশ ফেরার কথা"
+        },
+        "url": "https://icar.org.in/en/after-decades-hilsa-returns-upper-ganga-remarkable-story-river-restoration-and-ecological"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The catch in the upper river fell after the barrage at Farakka was built.",
+        "bn": "ফরাক্কার ব্যারেজ হওয়ার পর উজানে ইলিশ ধরা পড়া কমে যায়।"
+      },
+      "source": {
+        "id": "banglapedia-hilsa",
+        "ref": {
+          "en": "Banglapedia, Hilsa",
+          "bn": "বাংলাপিডিয়া, Hilsa"
+        },
+        "url": "https://en.banglapedia.org/index.php/Hilsa"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Whether the two fish swam up all the way from the sea, or had been released above the barrage.",
+    "bn": "মাছ দুটো সাগর থেকেই এসেছিল, না কি ব্যারেজের উজানে ছাড়া মাছেরই কেউ।"
+  },
+  "ours": {
+    "en": "The gates from below, and the hands that carry the fish over, are drawn. We have not read how they are carried.",
+    "bn": "জলের তলা থেকে গেট, আর মাছ পার করা হাত, আমাদের আঁকা। ঠিক কী ভাবে পার করা হয়, পড়িনি।"
+  },
+  "media": []
+}

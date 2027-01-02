@@ -1,11 +1,11 @@
 {
   "id": "madhais-ghat",
   "kind": "event",
-  "at": 1291,
-  "from": 1290,
+  "at": 1505,
+  "from": 1504,
   "said": [
-    1295.8,
-    1300
+    1509.8,
+    1514
   ],
   "name": {
     "en": "Madhai’s ghat",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        1291,
-        1295.2
+        1505,
+        1509.2
       ],
       "line": {
         "en": "“How can I make it good?” “Build a ghat, where people bathe.”",

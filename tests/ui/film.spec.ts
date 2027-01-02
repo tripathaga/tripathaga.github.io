@@ -71,7 +71,7 @@ test('everything works by keyboard', async ({ page }) => {
   await expect(page.locator('#view')).toBeFocused();
   await page.locator('#whole').focus();
   await page.keyboard.press('Enter');
-  await expect(page.locator('#menu .moments li')).toHaveCount(99);
+  await expect(page.locator('#menu .moments li')).toHaveCount(117);
   await page.getByRole('button', { name: 'Gomukh' }).click();
   await expect.poll(() => second(page)).toBeCloseTo(57.3, 0);
 });
@@ -136,7 +136,7 @@ for (const address of ['/', '/bn/']) test(`no words lie over others, at the begi
   await page.locator('#view').focus();
   await page.keyboard.press('ArrowRight');
   await expect.poll(() => second(page), { timeout: 20_000 }).toBe(384);
-  for (let i = 0; i < 74; i++) { await page.keyboard.press('ArrowRight'); await page.waitForTimeout(500); expect(await over(), `moment ${i} after the crossing`).toEqual([]); }
+  for (let i = 0; i < 92; i++) { await page.keyboard.press('ArrowRight'); await page.waitForTimeout(500); expect(await over(), `moment ${i} after the crossing`).toEqual([]); }
   await expect(page.locator('#end')).toBeVisible();
   await page.waitForTimeout(600);
   expect(await over(), 'at the end').toEqual([]);
@@ -266,7 +266,7 @@ test.describe('once', () => {
       HTMLCanvasElement.prototype.getContext = function (this: HTMLCanvasElement, kind: string) { return kind === '2d' ? get.call(this, kind) : null; } as typeof get;
     });
     await page.goto('/');
-    await expect(page.locator('#menu .moments li')).toHaveCount(99);
+    await expect(page.locator('#menu .moments li')).toHaveCount(117);
     await page.locator('#menu .moments button').nth(4).click();
     await expect(reading(page)).toContainText('as vast as the Himalaya');
   });
@@ -302,6 +302,10 @@ test.describe('once', () => {
     'in the stories of Kali': ['fourteen-lamps', 'kali-steps-out', 'every-drop-a-demon', 'shiva-lies-down'],
     'of her first image and Ramprasad': ['the-first-image', 'songs-in-the-ledger', 'neck-deep-in-ganga', 'his-last-kali-puja'],
     'at Kali Puja today': ['boro-ma', 'kalighat', 'kali-of-the-burning-ground', 'the-new-moon'],
+    'where she takes land and gives it': ['the-village-she-eats', 'sand-that-rises', 'padma-in-bangladesh', 'three-in-one-house', 'lakshmi-a-river'],
+    'on the Padma': ['a-song-at-two', 'the-postmans-tune', 'the-silver-crowd', 'twenty-two-nights', 'up-to-the-gates'],
+    'where Behula sets out': ['tribeni', 'the-iron-room', 'the-wedding-night', 'the-raft'],
+    'where Behula meets Ganga': ['she-meets-ganga', 'neta-washes', 'she-dances', 'home-with-fourteen-ships'],
     'where Chaitanya is born': ['two-waters', 'advaita-calls', 'born-in-an-eclipse', 'the-boy-at-the-ghat'],
     'in the stories of Nabadwip': ['the-proud-scholar', 'the-verse-about-ganga', 'the-blow-at-the-ghat', 'madhais-ghat'],
     'where Chaitanya leaves': ['he-leaves-at-night', 'the-barber-weeps', 'he-takes-her-for-the-yamuna', 'his-mother-comes'],

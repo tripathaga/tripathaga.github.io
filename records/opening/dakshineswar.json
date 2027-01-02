@@ -1,11 +1,11 @@
 {
   "id": "dakshineswar",
   "kind": "event",
-  "at": 1690.6,
-  "from": 1689,
+  "at": 2042.6,
+  "from": 2041,
   "said": [
-    1690.6,
-    1694.8
+    2042.6,
+    2046.8
   ],
   "name": {
     "en": "Dakshineswar",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        1696,
-        1700
+        2048,
+        2052
       ],
       "line": {
         "en": "Twelve small temples of Shiva stand beside the water.",
@@ -28,8 +28,8 @@
     },
     {
       "said": [
-        1701.4,
-        1705.8
+        2053.4,
+        2057.8
       ],
       "line": {
         "en": "A widow built all this. Her story begins with fishermen.",

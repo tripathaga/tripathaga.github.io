@@ -1,11 +1,11 @@
 {
   "id": "kali-steps-out",
   "kind": "event",
-  "at": 1430.6,
-  "from": 1423,
+  "at": 1644.6,
+  "from": 1637,
   "said": [
-    1430.6,
-    1434.4
+    1644.6,
+    1648.4
   ],
   "name": {
     "en": "Kali comes",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        1425.4,
-        1429.8
+        1639.4,
+        1643.8
       ],
       "line": {
         "en": "Another age. Demons have taken heaven. The gods pray beside Ganga.",
@@ -28,8 +28,8 @@
     },
     {
       "said": [
-        1435.2,
-        1438.6
+        1649.2,
+        1652.6
       ],
       "line": {
         "en": "Out of her body steps a goddess, all light.",
@@ -38,8 +38,8 @@
     },
     {
       "said": [
-        1439,
-        1442.4
+        1653,
+        1656.4
       ],
       "line": {
         "en": "She herself is left dark. So they call her Kalika.",

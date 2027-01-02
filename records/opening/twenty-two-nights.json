@@ -1,0 +1,130 @@
+{
+  "id": "twenty-two-nights",
+  "kind": "event",
+  "at": 1320,
+  "from": 1308,
+  "said": [
+    1316.4,
+    1322.4
+  ],
+  "name": {
+    "en": "Twenty-two nights",
+    "bn": "বাইশ রাত"
+  },
+  "line": {
+    "en": "Then the boats go out at night. Many fishermen are in debt.",
+    "bn": "তার পর রাতেই নৌকো নামে। অনেক জেলের মাথায় তখন ধার।"
+  },
+  "lines": [
+    {
+      "said": [
+        1310,
+        1314.6
+      ],
+      "line": {
+        "en": "For twenty-two days nobody may fish, so that they can breed.",
+        "bn": "বাইশ দিন মাছ ধরা বারণ, ওরা যাতে ডিম পাড়তে পারে।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "boats",
+      "kind": "history",
+      "name": {
+        "en": "The boats",
+        "bn": "নৌকো"
+      },
+      "says": {
+        "en": "About 42,000 fishermen of Chandpur waited for this night in 2026.",
+        "bn": "২০২৬-এ চাঁদপুরের প্রায় ৪২,০০০ জেলে এই রাতের অপেক্ষায় ছিলেন।"
+      }
+    },
+    {
+      "id": "fishers",
+      "kind": "history",
+      "name": {
+        "en": "The fishermen",
+        "bn": "জেলেরা"
+      },
+      "says": {
+        "en": "Each got 25 kg of rice for the time without work. Many said that it was not enough.",
+        "bn": "কাজ বন্ধের দিনগুলোর জন্য ২৫ কেজি করে চাল। অনেকেই বলেছেন, তাতে চলে না।"
+      }
+    },
+    {
+      "id": "net",
+      "name": {
+        "en": "The net",
+        "bn": "জাল"
+      },
+      "says": {
+        "en": "We drew it hanging up to dry through the days of waiting.",
+        "bn": "অপেক্ষার দিনগুলোয় শুকোতে দেওয়া জাল আমাদের আঁকা।"
+      }
+    },
+    {
+      "id": "lamps",
+      "name": {
+        "en": "The lamps",
+        "bn": "আলো"
+      },
+      "says": {
+        "en": "We drew one on every boat. So many go out at once.",
+        "bn": "প্রতি নৌকোয় একটা করে এঁকেছি। একসঙ্গে এত নৌকো নামে।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "September and October are the main months in which the hilsa lay their eggs. So Bangladesh stops all hilsa fishing for twenty-two days. In 2026 the nets stayed dry from 8 October until the night of the 29th.",
+      "The fish get time, and the families pay for it. At Chandpur, where the Padma meets the Meghna, each fisherman got 25 kilograms of rice. Many said that a family does not live on rice alone, and that they had borrowed.",
+      "When the last night ends, the boats do not wait for morning."
+    ],
+    "bn": [
+      "সেপ্টেম্বর-অক্টোবরেই ইলিশ সবচেয়ে বেশি ডিম পাড়ে। তাই বাংলাদেশে বাইশ দিন ইলিশ ধরা বারণ। ২০২৬-এ জাল শুকনো ছিল ৮ অক্টোবর থেকে ২৯ তারিখ রাত অবধি।",
+      "মাছ সময় পায়, দাম দেয় জেলেদের ঘর। পদ্মা-মেঘনার মিলনের কাছে চাঁদপুরে প্রত্যেক জেলে পেয়েছেন ২৫ কেজি চাল। অনেকে বলেছেন, শুধু চালে সংসার চলে না, ধার করতে হয়েছে।",
+      "শেষ রাতটা ফুরোলে নৌকো আর সকালের জন্য বসে থাকে না।"
+    ]
+  },
+  "withoutHer": "The whole season of these families hangs on what comes up her.",
+  "place": {
+    "world": "earth",
+    "lat": 23.23,
+    "lon": 90.65
+  },
+  "time": {
+    "stretch": "years",
+    "from": "2026",
+    "sure": "year"
+  },
+  "people": [
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "In 2026 the ban on hilsa fishing ran for 22 days from 8 October and ended in the night of 29 October. About 42,000 fishermen of Chandpur returned to the rivers. Each had been given 25 kg of rice. Many said that this was not enough and that they had run into debt.",
+        "bn": "২০২৬-এ ইলিশ ধরায় ২২ দিনের নিষেধ ছিল ৮ অক্টোবর থেকে, শেষ হয় ২৯ অক্টোবর রাতে। চাঁদপুরের প্রায় ৪২,০০০ জেলে নদীতে ফেরেন। প্রত্যেকে পেয়েছিলেন ২৫ কেজি চাল। অনেকের কথা, তাতে কুলোয়নি, ধার হয়েছে।"
+      },
+      "source": {
+        "id": "financial-express-hilsa-2026",
+        "ref": {
+          "en": "The Financial Express, Dhaka, 30 October 2026",
+          "bn": "The Financial Express, ঢাকা, ৩০ অক্টোবর ২০২৬"
+        },
+        "url": "https://thefinancialexpress.com.bd/trade/fishermen-in-chandpur-return-to-rivers-as-hilsa-fishing-ban-ends"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How much the ban has helped the fish. We have read no count that settles it.",
+    "bn": "নিষেধে মাছের কতটা লাভ হয়েছে। এমন কোনও গুনতি পড়িনি যাতে কথাটা মেটে।"
+  },
+  "ours": {
+    "en": "The bank, the net and the boats are drawn, and twenty-two nights pass here in seconds.",
+    "bn": "পাড়, জাল, নৌকো আমাদের আঁকা। বাইশ রাত এখানে কাটে কয়েক সেকেন্ডে।"
+  },
+  "media": []
+}

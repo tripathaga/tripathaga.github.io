@@ -1,0 +1,190 @@
+{
+  "id": "three-in-one-house",
+  "kind": "event",
+  "at": 1204,
+  "from": 1190,
+  "said": [
+    1203.6,
+    1208
+  ],
+  "name": {
+    "en": "Three in one house",
+    "bn": "এক ঘরে তিন জন"
+  },
+  "line": {
+    "en": "Sarasvati flies into a rage. Lakshmi steps quietly between them.",
+    "bn": "সরস্বতী রেগে আগুন। লক্ষ্মী শান্ত মনে দু’জনের মাঝে দাঁড়ান।"
+  },
+  "lines": [
+    {
+      "said": [
+        1192.8,
+        1196.6
+      ],
+      "line": {
+        "en": "An old text: Vishnu has three wives. One of them is Ganga.",
+        "bn": "এক পুরাণের কথা: বিষ্ণুর তিন স্ত্রী। তাঁদের এক জন গঙ্গা।"
+      }
+    },
+    {
+      "said": [
+        1197.8,
+        1202.4
+      ],
+      "line": {
+        "en": "Ganga looks at him and smiles, again and again. He laughs back.",
+        "bn": "গঙ্গা তাঁর দিকে চেয়ে হাসেন, বার বার। তিনিও হাসেন।"
+      }
+    },
+    {
+      "said": [
+        1209,
+        1212.6
+      ],
+      "line": {
+        "en": "Sarasvati curses Lakshmi for it: become a tree, and a river.",
+        "bn": "তাতেই সরস্বতী লক্ষ্মীকে শাপ দেন: গাছ হও, নদী হও।"
+      }
+    },
+    {
+      "said": [
+        1213.6,
+        1218.8
+      ],
+      "line": {
+        "en": "Then Ganga and Sarasvati curse each other: go down, be a river.",
+        "bn": "তার পর গঙ্গা আর সরস্বতী শাপ দেন একে অন্যকে: নামো, নদী হও।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "vishnu",
+      "kind": "shastra",
+      "name": {
+        "en": "Vishnu",
+        "bn": "বিষ্ণু"
+      },
+      "says": {
+        "en": "He sees the quarrel begin, and walks out.",
+        "bn": "ঝগড়া শুরু হতে দেখে তিনি বাইরে চলে যান।"
+      }
+    },
+    {
+      "id": "ganga",
+      "kind": "shastra",
+      "name": {
+        "en": "Ganga",
+        "bn": "গঙ্গা"
+      },
+      "says": {
+        "en": "She too answers a curse with a curse.",
+        "bn": "শাপের জবাবে তিনিও শাপ দেন।"
+      }
+    },
+    {
+      "id": "lakshmi",
+      "kind": "shastra",
+      "name": {
+        "en": "Lakshmi",
+        "bn": "লক্ষ্মী"
+      },
+      "says": {
+        "en": "She forgave the smile, and she is cursed all the same. She does not curse back.",
+        "bn": "হাসিটা তিনি ক্ষমা করেছিলেন, তবু শাপ পেলেন। ফিরে শাপ দেননি।"
+      }
+    },
+    {
+      "id": "sarasvati",
+      "kind": "shastra",
+      "name": {
+        "en": "Sarasvati",
+        "bn": "সরস্বতী"
+      },
+      "says": {
+        "en": "Goddess of speech. She reaches for Ganga’s hair.",
+        "bn": "বাক্যের দেবী। গঙ্গার চুল ধরতে হাত বাড়ান।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "You have seen her come down because King Bhagiratha asked. The Devi Bhagavata tells of something that came before: a quarrel at home in heaven.",
+      "Lakshmi, Sarasvati and Ganga are all wives of Vishnu. Ganga keeps looking at his face with a smile, and he laughs. Lakshmi lets it pass. Sarasvati does not. She scolds him for loving one more than the others. He goes out, and she turns on Ganga to seize her by the hair. Lakshmi steps in between.",
+      "For that, Sarasvati curses Lakshmi to become a tree and a river. Ganga, angry for Lakshmi’s sake, curses Sarasvati to be a river on earth. And Sarasvati curses Ganga: you too shall go down, and take the sins of sinners on yourself. Nobody in the story is ranked by it, and in other texts they are not wives of one husband at all."
+    ],
+    "bn": [
+      "রাজা ভগীরথ চেয়েছিলেন বলে তিনি নেমেছেন, সে তো দেখেছেন। দেবীভাগবত তারও আগের এক কথা বলে: স্বর্গে, নিজের ঘরে, এক ঝগড়া।",
+      "লক্ষ্মী, সরস্বতী, গঙ্গা, তিন জনই বিষ্ণুর স্ত্রী। গঙ্গা হেসে হেসে বার বার তাঁর মুখের দিকে চান, তিনিও হাসেন। লক্ষ্মী ক্ষমা করেন। সরস্বতী পারেন না। স্বামীকে বলেন, এক জনকেই বেশি ভালবাসেন আপনি। তিনি বেরিয়ে যান। সরস্বতী তখন গঙ্গার চুল ধরতে যান। মাঝে এসে দাঁড়ান লক্ষ্মী।",
+      "সেই দোষে সরস্বতী লক্ষ্মীকে শাপ দেন, গাছ হও, নদী হও। লক্ষ্মীর হয়ে রেগে গঙ্গা সরস্বতীকে শাপ দেন, পৃথিবীতে নদী হও। সরস্বতী গঙ্গাকে বলেন, তুমিও নামবে, পাপীদের পাপ নেবে। এতে কেউ ছোট-বড় হন না। অন্য শাস্ত্রে তাঁরা এক স্বামীর স্ত্রীও নন।"
+    ]
+  },
+  "withoutHer": "Her smile begins it, and the curse is that she must go down to earth.",
+  "place": {
+    "world": "above"
+  },
+  "time": {
+    "stretch": "before-kali"
+  },
+  "people": [
+    "ganga",
+    "sarasvati",
+    "lakshmi",
+    "vishnu"
+  ],
+  "claims": [
+    {
+      "kind": "shastra",
+      "says": {
+        "en": "Lakshmi, Sarasvati and Ganga are the wives of Hari. Ganga looks at his face again and again, smiling, and he laughs. Lakshmi forgives it, Sarasvati does not. He goes out. Sarasvati moves to seize Ganga by the hair, Lakshmi stands between them, and Sarasvati curses her to become a tree and a river.",
+        "bn": "লক্ষ্মী, সরস্বতী আর গঙ্গা হরির স্ত্রী। গঙ্গা হেসে বার বার তাঁর মুখ দেখেন, তিনি হাসেন। লক্ষ্মী ক্ষমা করেন, সরস্বতী করেন না। হরি বেরিয়ে যান। সরস্বতী গঙ্গার চুল ধরতে যান, লক্ষ্মী মাঝে দাঁড়ান, আর সরস্বতী তাঁকে গাছ আর নদী হওয়ার শাপ দেন।"
+      },
+      "source": {
+        "id": "devi-bhagavata-nilakantha",
+        "ref": {
+          "en": "Devi Bhagavata 9.6.14 to 34, in Sanskrit with the commentary of Nilakantha",
+          "bn": "দেবীভাগবত ৯.৬.১৪ থেকে ৩৪, সংস্কৃত, নীলকণ্ঠের টীকা-সহ"
+        },
+        "url": "https://archive.org/details/SrimadDeviBhagavatamWithTheTikaOfNilankantha/page/n717"
+      }
+    },
+    {
+      "kind": "shastra",
+      "says": {
+        "en": "Ganga curses Sarasvati to become a river. Sarasvati curses Ganga to go to the earth and take on the sins of sinners.",
+        "bn": "গঙ্গা সরস্বতীকে নদী হওয়ার শাপ দেন। সরস্বতী গঙ্গাকে শাপ দেন পৃথিবীতে গিয়ে পাপীদের পাপ নিতে।"
+      },
+      "source": {
+        "id": "devi-bhagavata-nilakantha",
+        "ref": {
+          "en": "Devi Bhagavata 9.6.35 to 42, in Sanskrit with the commentary of Nilakantha",
+          "bn": "দেবীভাগবত ৯.৬.৩৫ থেকে ৪২, সংস্কৃত, নীলকণ্ঠের টীকা-সহ"
+        },
+        "url": "https://archive.org/details/SrimadDeviBhagavatamWithTheTikaOfNilankantha/page/n718"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How this fits with the other tellings of her coming down. The Ramayana and the Bhagavata, which this film followed before, know nothing of a quarrel. They stand side by side here.",
+    "bn": "তাঁর নামার অন্য কাহিনিগুলোর সঙ্গে এটা কেমন করে মেলে। রামায়ণ আর ভাগবত, যা ধরে এ ছবি চলেছে, তাতে এ ঝগড়ার কথা নেই। এখানে দুটোই পাশাপাশি রইল।"
+  },
+  "ours": {
+    "en": "The house, the lamps, their dress and every gesture are drawn by us. The text gives the words and the curses.",
+    "bn": "ঘর, প্রদীপ, সাজ, সব ভঙ্গি আমাদের আঁকা। কথা আর শাপ শাস্ত্রের।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Before Rama",
+      "bn": "রামের আগে"
+    },
+    "when": {
+      "en": "in heaven",
+      "bn": "স্বর্গে"
+    },
+    "go": {
+      "en": "To a house in heaven, before she ever came down.",
+      "bn": "চলুন স্বর্গের এক ঘরে, তাঁর নামারও আগে।"
+    }
+  }
+}
