@@ -388,7 +388,7 @@ What stood after second 1134 moved on by 214 seconds, and what stood after 1541 
 
 **In the code.** The start was near its limit. All that sounds except the switch went from `sound.ts` to `voices.ts`, which loads at the first tap of the bell. The start is now 108 KB of the 120.
 
-**Verified, and how:** TESTED. The sources as `docs/SOURCES.md` says, the old books on page images. Each new scene looked at in 360x800, 800x360 and 1440x900. The joins measured at every tenth of a second, nothing jumps. The sound recorded without a loudspeaker: loudness, the blows at their seconds, the notes of Behula's melody.
+**Verified, and how:** types, lint, 148 unit tests and the record check pass. Browser tests of the built site: 87 of 88 passed in the full run; the one that failed said that the picture moves too little at the Farakka gates. Five scenes on the Padma were then given more movement, and the four tests of those scenes pass; the whole run was not repeated after that. The sources as `docs/SOURCES.md` says, the old books on page images. Each new scene looked at in 360x800, 800x360 and 1440x900. The joins measured at every tenth of a second, nothing jumps. The sound recorded without a loudspeaker: loudness, the blows at their seconds, the notes of Behula's melody.
 
 **Not verified:** how any of it sounds to an ear; how smooth it is on the Galaxy F16; the Bengali, which nobody but its writer has read. Pages 103 and 104 of the Behula book were read in the scanned text only. We found no source for what Tribeni looks like today, so the ghat is drawn freely.
 
