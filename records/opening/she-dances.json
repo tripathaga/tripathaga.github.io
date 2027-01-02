@@ -1,11 +1,11 @@
 {
   "id": "she-dances",
   "kind": "event",
-  "at": 1865,
-  "from": 1855,
+  "at": 1964,
+  "from": 1954,
   "said": [
-    1862.6,
-    1868.6
+    1961.6,
+    1967.6
   ],
   "name": {
     "en": "She dances",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        1857,
-        1861.2
+        1956,
+        1960.2
       ],
       "line": {
         "en": "So she is called to heaven, and dances before Shiva.",

@@ -1,11 +1,11 @@
 {
   "id": "another-day-gone",
   "kind": "event",
-  "at": 2141.6,
-  "from": 2140,
+  "at": 2328.6,
+  "from": 2327,
   "said": [
-    2141.6,
-    2146.2
+    2328.6,
+    2333.2
   ],
   "name": {
     "en": "Another day gone",
@@ -32,8 +32,8 @@
   "lines": [
     {
       "said": [
-        2147.4,
-        2151.4
+        2334.4,
+        2338.4
       ],
       "line": {
         "en": "He cooks on Ganga’s sand. Her water, he says, is God.",
@@ -42,8 +42,8 @@
     },
     {
       "said": [
-        2152.8,
-        2157.4
+        2339.8,
+        2344.4
       ],
       "line": {
         "en": "Evening bells. He weeps: “Mother, another day without you!”",
@@ -52,8 +52,8 @@
     },
     {
       "said": [
-        2158.8,
-        2163
+        2345.8,
+        2350
       ],
       "line": {
         "en": "He can bear no more. Then house, doors, temple are gone.",
@@ -62,8 +62,8 @@
     },
     {
       "said": [
-        2164.4,
-        2169.4
+        2351.4,
+        2356.4
       ],
       "line": {
         "en": "A sea of light, wave upon wave. In it he feels the Mother.",

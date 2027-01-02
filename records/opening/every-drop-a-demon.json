@@ -1,11 +1,11 @@
 {
   "id": "every-drop-a-demon",
   "kind": "event",
-  "at": 1663.6,
-  "from": 1656.6,
+  "at": 1762.6,
+  "from": 1755.6,
   "said": [
-    1663.6,
-    1668
+    1762.6,
+    1767
   ],
   "name": {
     "en": "Every drop a demon",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        1658.2,
-        1662.2
+        1757.2,
+        1761.2
       ],
       "line": {
         "en": "Demons march on the golden goddess. Her face turns black with anger.",
@@ -28,8 +28,8 @@
     },
     {
       "said": [
-        1671.2,
-        1676.2
+        1770.2,
+        1775.2
       ],
       "line": {
         "en": "Raktabija: from each drop of his blood another like him stands up.",
@@ -38,8 +38,8 @@
     },
     {
       "said": [
-        1679.4,
-        1684.6
+        1778.4,
+        1783.6
       ],
       "line": {
         "en": "Kali drinks it before a drop can touch the ground. He falls.",

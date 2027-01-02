@@ -1,0 +1,151 @@
+{
+  "id": "guru-ma-has-come",
+  "kind": "event",
+  "at": 2192.4,
+  "from": 2186,
+  "said": [
+    2187,
+    2191
+  ],
+  "name": {
+    "en": "Guru Ma has come",
+    "bn": "গুরু মা এসেছেন"
+  },
+  "line": {
+    "en": "Back at Bandel. A night of storm, and a strange light on her.",
+    "bn": "আবার ব্যান্ডেল। ঝড়ের রাত, আর নদীর উপর অদ্ভুত আলো।"
+  },
+  "lines": [
+    {
+      "said": [
+        2191.8,
+        2195
+      ],
+      "line": {
+        "en": "The priest thinks he hears his lost friend.",
+        "bn": "পাদরির মনে হয়, হারানো বন্ধুর গলা।"
+      }
+    },
+    {
+      "said": [
+        2195.7,
+        2199.6
+      ],
+      "line": {
+        "en": "Early next day people shout: “Guru Ma has come!”",
+        "bn": "ভোরে লোকে চেঁচায়: “গুরু মা এসেছেন!”"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "light",
+      "kind": "tradition",
+      "name": {
+        "en": "The light",
+        "bn": "আলো"
+      },
+      "says": {
+        "en": "The river was lit up, and somebody seemed to come towards the church.",
+        "bn": "নদী আলোয় ভরে গেল, কে যেন আসছে গির্জার দিকে।"
+      }
+    },
+    {
+      "id": "image",
+      "kind": "tradition",
+      "name": {
+        "en": "The image of Mary",
+        "bn": "মেরির মূর্তি"
+      },
+      "says": {
+        "en": "It lay a few steps from the gate, the legend says.",
+        "bn": "কাহিনি বলে, ফটকের কয়েক পা দূরে পড়ে ছিল।"
+      }
+    },
+    {
+      "id": "boatmen",
+      "kind": "tradition",
+      "name": {
+        "en": "Those who call",
+        "bn": "যারা ডাকে"
+      },
+      "says": {
+        "en": "Guru Ma was the people’s own name for Mary.",
+        "bn": "এখানকার লোক মেরিকে ডাকত গুরু মা বলে।"
+      }
+    },
+    {
+      "id": "priest",
+      "kind": "tradition",
+      "name": {
+        "en": "Father da Cruz",
+        "bn": "ফাদার দা ক্রুজ"
+      },
+      "says": {
+        "en": "He placed the image on the altar.",
+        "bn": "তিনি মূর্তিটা বেদিতে বসান।"
+      }
+    },
+    {
+      "id": "gate",
+      "name": {
+        "en": "The gate",
+        "bn": "ফটক"
+      },
+      "says": {
+        "en": "We drew it.",
+        "bn": "এটা আমাদের আঁকা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "After the Portuguese had come back, a great storm broke one night. Father da Cruz woke and heard a voice like his lost friend’s, and saw the river lit by a strange light. Then all was still.",
+      "Early next morning people near the church shouted that Guru Ma had come. The image was lying a few steps from the gate. It is still honoured at Bandel as Our Lady of Happy Voyage."
+    ],
+    "bn": [
+      "পর্তুগিজরা ফেরার পরে এক রাতে ভীষণ ঝড়। ফাদার দা ক্রুজ জেগে শোনেন হারানো বন্ধুর মতো গলা, দেখেন অদ্ভুত আলোয় নদী ভরা। তারপর সব চুপ।",
+      "পরদিন ভোরে গির্জার কাছে লোকে চেঁচায়, গুরু মা এসেছেন। মূর্তি পড়ে ফটকের কয়েক পা দূরে। ব্যান্ডেলে আজও তিনি শুভযাত্রার মাতা।"
+    ]
+  },
+  "withoutHer": "She gives back what was given to her.",
+  "place": {
+    "world": "earth",
+    "lat": 22.91,
+    "lon": 88.4
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1633",
+    "sure": "about"
+  },
+  "people": [
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "The storm, the voice, the river lit by a strange light, natives shouting in the early morning that Guru Ma had come, and the image a few yards from the gate.",
+        "bn": "ঝড়, গলার স্বর, অদ্ভুত আলোয় ভরা নদী, ভোরে লোকের চিৎকার যে গুরু মা এসেছেন, আর ফটকের কয়েক গজ দূরে মূর্তি।"
+      },
+      "source": {
+        "id": "hooghly-gazetteer-1912",
+        "ref": {
+          "en": "L. S. S. O’Malley and M. Chakravarti, Bengal District Gazetteers: Hooghly, 1912, page 242",
+          "bn": "L. S. S. O’Malley and M. Chakravarti, Bengal District Gazetteers: Hooghly, ১৯১২, ২৪২ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.206870"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "The year. The legend only says: after they had come back.",
+    "bn": "সাল। কাহিনি শুধু বলে, তারা ফেরার পরে।"
+  },
+  "ours": {
+    "en": "In the legend people shout in the morning, and the priest finds the image then. We drew night and morning into one. That those who shout are in boats is ours.",
+    "bn": "কাহিনিতে লোকে চেঁচায় সকালে, তখনই পাদরি মূর্তি পান। রাত আর সকাল আমরা এক করে এঁকেছি। যারা চেঁচায় তারা নৌকোয়, এটাও আমাদের।"
+  },
+  "media": []
+}

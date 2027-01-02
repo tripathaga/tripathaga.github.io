@@ -1,11 +1,11 @@
 {
   "id": "he-is-in-the-water",
   "kind": "event",
-  "at": 2283.8,
-  "from": 2282,
+  "at": 2470.8,
+  "from": 2469,
   "said": [
-    2283.8,
-    2288.4
+    2470.8,
+    2475.4
   ],
   "name": {
     "en": "He is in the water",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        2289.6,
-        2293.6
+        2476.6,
+        2480.6
       ],
       "line": {
         "en": "There she sees him walk into the river, and melt.",
@@ -28,8 +28,8 @@
     },
     {
       "said": [
-        2294.8,
-        2299
+        2481.8,
+        2486
       ],
       "line": {
         "en": "His pupil Vivekananda throws that water over countless people.",
@@ -38,8 +38,8 @@
     },
     {
       "said": [
-        2300,
-        2303.4
+        2487,
+        2490.4
       ],
       "line": {
         "en": "For days she cannot set foot in Ganga.",

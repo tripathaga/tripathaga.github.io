@@ -1,0 +1,153 @@
+{
+  "id": "four-nations",
+  "kind": "event",
+  "at": 2147,
+  "from": 2140,
+  "said": [
+    2141.6,
+    2145.4
+  ],
+  "name": {
+    "en": "Four towns",
+    "bn": "চার শহর"
+  },
+  "line": {
+    "en": "Further down, people from Europe built towns on her west bank.",
+    "bn": "আরও নীচে পশ্চিম পাড়ে শহর গড়েছিল ইউরোপের লোক।"
+  },
+  "lines": [
+    {
+      "said": [
+        2146,
+        2149.4
+      ],
+      "line": {
+        "en": "The Portuguese at Bandel. The Dutch at Chinsurah.",
+        "bn": "ব্যান্ডেলে পর্তুগিজ। চুঁচুড়ায় ওলন্দাজ।"
+      }
+    },
+    {
+      "said": [
+        2150,
+        2153.5
+      ],
+      "line": {
+        "en": "The French at Chandannagar. The Danes at Serampore.",
+        "bn": "চন্দননগরে ফরাসি। শ্রীরামপুরে দিনেমার।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "bandel",
+      "kind": "history",
+      "name": {
+        "en": "Bandel",
+        "bn": "ব্যান্ডেল"
+      },
+      "says": {
+        "en": "The Portuguese church here was rebuilt in 1660.",
+        "bn": "এখানকার পর্তুগিজ গির্জা আবার গড়া হয় ১৬৬০ সালে।"
+      }
+    },
+    {
+      "id": "chinsurah",
+      "kind": "history",
+      "name": {
+        "en": "Chinsurah",
+        "bn": "চুঁচুড়া"
+      },
+      "says": {
+        "en": "The Dutch traded from here.",
+        "bn": "ওলন্দাজদের ব্যবসা চলত এখান থেকে।"
+      }
+    },
+    {
+      "id": "chandannagar",
+      "kind": "history",
+      "name": {
+        "en": "Chandannagar",
+        "bn": "চন্দননগর"
+      },
+      "says": {
+        "en": "The French town. Around 1730 it flourished under Dupleix.",
+        "bn": "ফরাসিদের শহর। ১৭৩০-এর দশকে দ্যুপ্লের আমলে তার রমরমা।"
+      }
+    },
+    {
+      "id": "serampore",
+      "kind": "history",
+      "name": {
+        "en": "Serampore",
+        "bn": "শ্রীরামপুর"
+      },
+      "says": {
+        "en": "The Danish town, with its pointed church tower.",
+        "bn": "দিনেমারদের শহর, চুড়ো-তোলা গির্জা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Ships from the sea could come up the Hooghly, as Ganga is called here. So merchants from Europe settled on her west bank, one nation beside the other: Portuguese, Dutch, English, French, Danes.",
+      "They came to trade. In the end only one of them, the English, ruled."
+    ],
+    "bn": [
+      "সমুদ্রের জাহাজ উঠে আসতে পারত হুগলি বেয়ে; এখানে গঙ্গার ওই নাম। তাই পশ্চিম পাড়ে পাশাপাশি এসে বসল ইউরোপের বণিকেরা: পর্তুগিজ, ওলন্দাজ, ইংরেজ, ফরাসি, দিনেমার।",
+      "তারা এসেছিল ব্যবসা করতে। শেষে রাজত্ব করল এক দল, ইংরেজ।"
+    ]
+  },
+  "withoutHer": "She was their road to the sea and home.",
+  "place": {
+    "world": "earth",
+    "lat": 22.87,
+    "lon": 88.38
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "The Portuguese came back in 1633 and rebuilt their church in 1660.",
+        "bn": "পর্তুগিজরা ফিরে আসে ১৬৩৩ সালে, গির্জা আবার গড়ে ১৬৬০-এ।"
+      },
+      "source": {
+        "id": "hooghly-gazetteer-1912",
+        "ref": {
+          "en": "L. S. S. O’Malley and M. Chakravarti, Bengal District Gazetteers: Hooghly, 1912, pages 51 and 52",
+          "bn": "L. S. S. O’Malley and M. Chakravarti, Bengal District Gazetteers: Hooghly, ১৯১২, ৫১, ৫২ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.206870"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The Danes at Serampore, the French at Chandernagore and the Dutch at Chinsura, and Chandernagore under Dupleix.",
+        "bn": "শ্রীরামপুরে দিনেমার, চন্দননগরে ফরাসি, চুঁচুড়ায় ওলন্দাজ; দ্যুপ্লের আমলের চন্দননগর।"
+      },
+      "source": {
+        "id": "hooghly-gazetteer-1912",
+        "ref": {
+          "en": "L. S. S. O’Malley and M. Chakravarti, Bengal District Gazetteers: Hooghly, 1912, pages 80 and 81",
+          "bn": "L. S. S. O’Malley and M. Chakravarti, Bengal District Gazetteers: Hooghly, ১৯১২, ৮০, ৮১ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.206870"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "When exactly the French settled at Chandannagar. The gazetteer itself calls it uncertain.",
+    "bn": "ফরাসিরা চন্দননগরে ঠিক কবে বসে। গেজেটিয়ারই বলে, নিশ্চিত নয়।"
+  },
+  "ours": {
+    "en": "The towns lie further apart than in our picture, and the houses are drawn in our way.",
+    "bn": "শহরগুলো আসলে আরও দূরে দূরে। বাড়িঘর আমাদের মতো করে আঁকা।"
+  },
+  "media": []
+}

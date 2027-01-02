@@ -1,0 +1,117 @@
+{
+  "id": "palashi-today",
+  "kind": "event",
+  "at": 1371.6,
+  "from": 1364.6,
+  "said": [
+    1367,
+    1371.6
+  ],
+  "name": {
+    "en": "Palashi",
+    "bn": "পলাশি"
+  },
+  "line": {
+    "en": "On this bank one summer day decided who would rule Bengal.",
+    "bn": "বাংলা কার হাতে যাবে, গ্রীষ্মের একটা দিনে ঠিক হয়েছিল এই পাড়ে।"
+  },
+  "lines": [
+    {
+      "said": [
+        1372.6,
+        1376.8
+      ],
+      "line": {
+        "en": "The English built this stone. They wrote the name Plassey.",
+        "bn": "এই স্তম্ভ ইংরেজদের গড়া। তারা নামটা লিখত প্লাসি।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "stone",
+      "kind": "history",
+      "name": {
+        "en": "The monument",
+        "bn": "স্মৃতিস্তম্ভ"
+      },
+      "says": {
+        "en": "An obelisk on a base of black marble, put up long after the battle.",
+        "bn": "কালো মার্বেলের ভিতের উপর স্তম্ভ। যুদ্ধের বহু বছর পরে বসানো।"
+      }
+    },
+    {
+      "id": "grove",
+      "kind": "history",
+      "name": {
+        "en": "Mango trees",
+        "bn": "আমগাছ"
+      },
+      "says": {
+        "en": "Once there was a grove of mango trees here, in rows. The river took most of it.",
+        "bn": "এককালে এখানে ছিল সারি সারি আমগাছের বাগান। বেশিটাই নদী নিয়েছে।"
+      }
+    },
+    {
+      "id": "farmers",
+      "name": {
+        "en": "People in the fields",
+        "bn": "মাঠের মানুষ"
+      },
+      "says": {
+        "en": "We drew them. The battlefield is farmland.",
+        "bn": "এঁরা আমাদের আঁকা। যুদ্ধের মাঠ এখন চাষের জমি।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Palashi lies on the east bank of the Bhagirathi, the stream of Ganga that goes on through Bengal. On 23 June 1757 the soldiers of a trading company from England beat the much larger army of the Nawab of Bengal here. An English gazetteer of 1910 says it plainly: this victory made the British masters of Bengal.",
+      "The English set up a first monument in 1883, with the single word Plassey. Later came an obelisk on black marble."
+    ],
+    "bn": [
+      "বাংলার ভিতর দিয়ে গঙ্গার যে ধারা বয়ে যায়, সেই ভাগীরথীর পুব পাড়ে পলাশি। ১৭৫৭ সালের ২৩ জুন ইংল্যান্ডের এক ব্যবসায়ী কোম্পানির সেনা এখানে বাংলার নবাবের অনেক বড় সেনাদলকে হারায়। ১৯১০ সালের এক ইংরেজ গেজেটিয়ার সোজাসুজি লিখেছে: এই জয়েই ব্রিটিশরা বাংলার মালিক হল।",
+      "ইংরেজরা প্রথম স্মৃতিফলক বসায় ১৮৮৩ সালে, তাতে শুধু একটা শব্দ: প্লাসি। পরে বসে কালো মার্বেলের উপর স্তম্ভ।"
+    ]
+  },
+  "withoutHer": "The Company came here on her, in boats.",
+  "place": {
+    "world": "earth",
+    "lat": 23.78,
+    "lon": 88.27
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "clive",
+    "siraj",
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "Plassey lies on the east bank. The battle of 23 June 1757 made the British masters of Bengal. A monument of 1883 bore the word Plassey; later an obelisk on black marble took its place.",
+        "bn": "পলাশি পুব পাড়ে। ১৭৫৭-র ২৩ জুনের যুদ্ধ ব্রিটিশদের বাংলার মালিক করে। ১৮৮৩-র ফলকে লেখা ছিল প্লাসি; পরে তার জায়গায় কালো মার্বেলের উপর স্তম্ভ।"
+      },
+      "source": {
+        "id": "nadia-gazetteer-1910",
+        "ref": {
+          "en": "J. H. E. Garrett, Bengal District Gazetteers: Nadia, 1910, pages 185 and 186",
+          "bn": "J. H. E. Garrett, Bengal District Gazetteers: Nadia, ১৯১০, ১৮৫, ১৮৬ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/dli.ministry.07416"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "What the place looked like this year. We have seen no picture of it from now.",
+    "bn": "এ বছর জায়গাটা কেমন দেখতে। এখনকার কোনও ছবি আমরা দেখিনি।"
+  },
+  "ours": {
+    "en": "The trees, the boats and the size of the stone are drawn by us.",
+    "bn": "গাছ, নৌকো আর স্তম্ভের মাপ আমাদের আঁকা।"
+  },
+  "media": []
+}

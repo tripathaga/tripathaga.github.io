@@ -1,0 +1,178 @@
+{
+  "id": "boats-against-the-stream",
+  "kind": "event",
+  "at": 1384.6,
+  "from": 1377.6,
+  "said": [
+    1383.5,
+    1387.8
+  ],
+  "name": {
+    "en": "Boats against the stream",
+    "bn": "উজানের নৌকো"
+  },
+  "line": {
+    "en": "An English trading company comes against him, towing its boats upstream.",
+    "bn": "তাঁর বিরুদ্ধে আসছে ইংরেজ কোম্পানি, উজানে গুণ টেনে।"
+  },
+  "lines": [
+    {
+      "said": [
+        1379,
+        1382.8
+      ],
+      "line": {
+        "en": "June 1757. Nawab Siraj ud-Daulah rules Bengal.",
+        "bn": "জুন ১৭৫৭। বাংলার নবাব সিরাজউদ্দৌলা।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "haulers",
+      "kind": "history",
+      "name": {
+        "en": "Those who tow",
+        "bn": "যারা গুণ টানে"
+      },
+      "says": {
+        "en": "The boats of the Company were pulled by hand against the stream.",
+        "bn": "স্রোতের উল্টো দিকে কোম্পানির নৌকো টানা হত হাতে।"
+      }
+    },
+    {
+      "id": "boats",
+      "kind": "history",
+      "name": {
+        "en": "The boats",
+        "bn": "নৌকো"
+      },
+      "says": {
+        "en": "They carried what the army needed. The soldiers walked beside them on the bank.",
+        "bn": "সেনাদলের জিনিসপত্র যেত এতে। সৈন্যরা হাঁটত পাড় ধরে।"
+      }
+    },
+    {
+      "id": "soldiers",
+      "kind": "history",
+      "name": {
+        "en": "The Company’s soldiers",
+        "bn": "কোম্পানির সৈন্য"
+      },
+      "says": {
+        "en": "About 3,000 men. Two of every three were Indians.",
+        "bn": "প্রায় ৩,০০০ লোক। তিনজনের দু’জনই ভারতীয়।"
+      }
+    },
+    {
+      "id": "camp",
+      "kind": "history",
+      "name": {
+        "en": "The Nawab’s camp",
+        "bn": "নবাবের ছাউনি"
+      },
+      "says": {
+        "en": "From the grove the English heard drums, clarions and cymbals all night.",
+        "bn": "আমবাগান থেকে ইংরেজরা সারারাত শুনল ঢোল, তূরী আর করতাল।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "The East India Company had come to trade. It had quarrelled with the Nawab of Bengal, Siraj ud-Daulah. He had taken Calcutta from it, and it had won the town back. Now its commander, Robert Clive, marched up the river against him.",
+      "He did not trust to weapons alone. He had a secret promise with Mir Jafar, one of the Nawab’s own commanders: help us, and you shall be Nawab.",
+      "The troops reached the mango grove at Plassey at one in the night."
+    ],
+    "bn": [
+      "ইস্ট ইন্ডিয়া কোম্পানি এসেছিল ব্যবসা করতে। বাংলার নবাব সিরাজউদ্দৌলার সঙ্গে তার বিবাদ বাধে। নবাব কলকাতা কেড়ে নেন, কোম্পানি আবার ফিরে পায়। এবার তার সেনাপতি রবার্ট ক্লাইভ নদী ধরে চললেন নবাবের বিরুদ্ধে।",
+      "শুধু অস্ত্রের উপর ভরসা ছিল না। নবাবেরই এক সেনাপতি মির জাফরের সঙ্গে গোপন চুক্তি ছিল: সাহায্য করো, নবাব হবে তুমি।",
+      "রাত একটায় সৈন্যরা পৌঁছল পলাশির আমবাগানে।"
+    ]
+  },
+  "withoutHer": "The Company’s stores came up on her, pulled against her stream.",
+  "place": {
+    "world": "earth",
+    "lat": 23.78,
+    "lon": 88.27
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1757-06-22",
+    "sure": "day"
+  },
+  "people": [
+    "clive",
+    "siraj",
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "The troops marched with their boats, which were towed against the stream, came to the grove at one in the night, and heard the drums, clarions and cymbals of the Nawab’s camp.",
+        "bn": "সৈন্যরা এল উজানে গুণ-টানা নৌকোর সঙ্গে, রাত একটায় পৌঁছল বাগানে, আর শুনল নবাবের ছাউনির ঢোল, তূরী, করতাল।"
+      },
+      "source": {
+        "id": "orme-1861",
+        "ref": {
+          "en": "Robert Orme, Military Transactions of the British Nation in Indostan, vol. 2, reprint of 1861, pages 172 and 173",
+          "bn": "Robert Orme, Military Transactions of the British Nation in Indostan, vol. ২, reprint of ১৮৬১, ১৭২, ১৭৩ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/historyofmilitar02ormeuoft"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "On the English side 900 Europeans, 100 Topasses, 2,100 sepoys and ten guns.",
+        "bn": "ইংরেজের দলে ৯০০ ইউরোপীয়, ১০০ টোপাজ, ২,১০০ সিপাই আর দশটা কামান।"
+      },
+      "source": {
+        "id": "orme-1861",
+        "ref": {
+          "en": "Robert Orme, Military Transactions of the British Nation in Indostan, vol. 2, reprint of 1861, page 174",
+          "bn": "Robert Orme, Military Transactions of the British Nation in Indostan, vol. ২, reprint of ১৮৬১, ১৭৪ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/historyofmilitar02ormeuoft"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "A promise had been made to Mir Jafar that he would be Nawab.",
+        "bn": "মির জাফরকে কথা দেওয়া হয়েছিল, নবাব হবেন তিনি।"
+      },
+      "source": {
+        "id": "nadia-gazetteer-1910",
+        "ref": {
+          "en": "J. H. E. Garrett, Bengal District Gazetteers: Nadia, 1910, page 185",
+          "bn": "J. H. E. Garrett, Bengal District Gazetteers: Nadia, ১৯১০, ১৮৫ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/dli.ministry.07416"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "The names of those who pulled the boats.",
+    "bn": "যাঁরা নৌকো টেনেছিলেন, তাঁদের নাম।"
+  },
+  "ours": {
+    "en": "The faces, the clothes and the number of boats are ours. Orme wrote for the English side.",
+    "bn": "মুখ, পোশাক আর নৌকোর সংখ্যা আমাদের। অর্ম লিখেছেন ইংরেজদের পক্ষ থেকে।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "about 270 years ago",
+      "bn": "প্রায় ২৭০ বছর আগে"
+    },
+    "go": {
+      "en": "To Kali yuga, about 270 years ago, the night before a battle.",
+      "bn": "চলুন কলি যুগে, প্রায় ২৭০ বছর আগে, এক যুদ্ধের আগের রাতে।"
+    }
+  }
+}

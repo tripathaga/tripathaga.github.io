@@ -1,0 +1,184 @@
+{
+  "id": "drums-for-a-widow",
+  "kind": "event",
+  "at": 2549.8,
+  "from": 2542,
+  "said": [
+    2543,
+    2546.8
+  ],
+  "name": {
+    "en": "Drums",
+    "bn": "ঢাক"
+  },
+  "line": {
+    "en": "About 1818. Her husband has died. They lead her to his pyre.",
+    "bn": "আনুমানিক ১৮১৮। স্বামী মারা গেছেন। ওঁকে নিয়ে যাচ্ছে তাঁর চিতায়।"
+  },
+  "lines": [
+    {
+      "said": [
+        2547.5,
+        2551.4
+      ],
+      "line": {
+        "en": "Some went of their own will. Many were pressed, even tied down.",
+        "bn": "কেউ কেউ যেতেন নিজের ইচ্ছেয়। অনেককে চাপ দেওয়া হত, বাঁধাও হত।"
+      }
+    },
+    {
+      "said": [
+        2552,
+        2555.4
+      ],
+      "line": {
+        "en": "The drums are loud, so that nobody hears her.",
+        "bn": "ঢাক বাজে জোরে, যাতে ওঁর গলা কেউ না শোনে।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "woman",
+      "name": {
+        "en": "The widow",
+        "bn": "বিধবা"
+      },
+      "says": {
+        "en": "We drew her. Hundreds like her were counted, hardly one by name.",
+        "bn": "এঁকে আমরা এঁকেছি। এঁর মতো শত শত মেয়েকে গোনা হয়েছে, নাম প্রায় লেখা হয়নি।"
+      }
+    },
+    {
+      "id": "drums",
+      "kind": "history",
+      "name": {
+        "en": "The drums",
+        "bn": "ঢাক"
+      },
+      "says": {
+        "en": "At one burning, it is told, they were beaten to drown the cries.",
+        "bn": "এক সতীদাহের কথায় আছে, চিৎকার চাপা দিতে বাজানো হয়েছিল।"
+      }
+    },
+    {
+      "id": "kin",
+      "kind": "history",
+      "name": {
+        "en": "The family",
+        "bn": "বাড়ির লোক"
+      },
+      "says": {
+        "en": "Heirs gained when a widow died. A petition of 1818 says so.",
+        "bn": "বিধবা মরলে লাভ উত্তরাধিকারীর। ১৮১৮-র এক আবেদনে তা লেখা আছে।"
+      }
+    },
+    {
+      "id": "smoke",
+      "name": {
+        "en": "In the water",
+        "bn": "জলে"
+      },
+      "says": {
+        "en": "We drew only this.",
+        "bn": "আমরা শুধু এটুকুই এঁকেছি।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "In August 1818 people of Calcutta wrote a petition against the burning of widows. Widows, they wrote, were persuaded by heirs who wanted what they owned. Some were forced on the pile, bound with ropes and pressed down with green bamboos. Some who fled were carried back.",
+      "Others did go of their own will. In 1818 one of them asked the people not to stop women from burning. That too is in the accounts.",
+      "Rammohun Roy’s own sister-in-law was burned. It is told that drums were beaten so that nobody should hear her."
+    ],
+    "bn": [
+      "১৮১৮ সালের আগস্টে কলকাতার কিছু মানুষ সতীদাহের বিরুদ্ধে আবেদন লেখেন। তাতে আছে, সম্পত্তির লোভে উত্তরাধিকারীরা বিধবাকে রাজি করায়। কাউকে জোর করে চিতায় তোলা হয়, দড়ি দিয়ে বাঁধা হয়, কাঁচা বাঁশে চেপে ধরা হয়। পালালে ধরে আনা হয়।",
+      "কেউ কেউ সত্যিই নিজের ইচ্ছেয় যেতেন। ১৮১৮-য় তাঁদের এক জন বলে গিয়েছিলেন, মেয়েদের যেন বাধা দেওয়া না হয়। সে কথাও বিবরণে আছে।",
+      "রামমোহন রায়ের নিজের বউদিকে পোড়ানো হয়েছিল। বলা হয়, কেউ যাতে শুনতে না পায়, তাই বাজানো হয় ঢাক-কাঁসি।"
+    ]
+  },
+  "withoutHer": "The pyres were built at the edge of her water.",
+  "place": {
+    "world": "earth",
+    "lat": 22.59,
+    "lon": 88.35
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1818",
+    "sure": "about"
+  },
+  "people": [
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "The petition of August 1818: persuaded by heirs, forced upon the pile, bound with ropes, pressed down with green bamboos, carried back after they had fled. And a widow who went of her own will and asked that no one be prevented.",
+        "bn": "১৮১৮-র আগস্টের আবেদন: উত্তরাধিকারীর চাপে রাজি, জোর করে চিতায়, দড়ি দিয়ে বাঁধা, কাঁচা বাঁশে চাপা, পালালে ফিরিয়ে আনা। আর এক বিধবা, যিনি স্বেচ্ছায় যান ও বাধা দিতে বারণ করেন।"
+      },
+      "source": {
+        "id": "collet-1914",
+        "ref": {
+          "en": "S. D. Collet, Life and Letters of Raja Rammohun Roy, 2nd edition, 1914, pages 49 and 50",
+          "bn": "S. D. Collet, Life and Letters of Raja Rammohun Roy, ২nd edition, ১৯১৪, ৪৯, ৫০ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/lifelettersofraj00collrich"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "Of the death of Rammohun’s sister-in-law it is told that drums and brazen instruments were sounded to drown her cries.",
+        "bn": "রামমোহনের বউদির মৃত্যুর কথায় বলা হয়, চিৎকার চাপা দিতে বাজানো হয় ঢাক আর কাঁসি।"
+      },
+      "source": {
+        "id": "collet-1914",
+        "ref": {
+          "en": "S. D. Collet, Life and Letters of Raja Rammohun Roy, 2nd edition, 1914, page 22",
+          "bn": "S. D. Collet, Life and Letters of Raja Rammohun Roy, ২nd edition, ১৯১৪, ২২ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/lifelettersofraj00collrich"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "Rammohun Roy: tying widows down is a new custom, found only in Bengal, and a most sinful act.",
+        "bn": "রামমোহন রায়: বিধবাকে বেঁধে ফেলা নতুন প্রথা, শুধু বাংলায় আছে, আর মহাপাপ।"
+      },
+      "source": {
+        "id": "rammohun-works-2",
+        "ref": {
+          "en": "The English Works of Raja Rammohun Roy, vol. 2, page 136",
+          "bn": "The English Works of Raja Rammohun Roy, vol. ২, ১৩৬ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/theenglishworks02rammuoft"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Her name, her age, and what she wanted to say.",
+    "bn": "ওঁর নাম, বয়স, আর কী বলতে চেয়েছিলেন।"
+  },
+  "ours": {
+    "en": "The procession is drawn from several accounts, not from one. That she stops and lifts her head is ours.",
+    "bn": "মিছিলটা আঁকা কয়েকটা বিবরণ মিলিয়ে, কোনও একটা থেকে নয়। ওঁর থেমে মাথা তোলা আমাদের কল্পনা।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "about 200 years ago",
+      "bn": "প্রায় ২০০ বছর আগে"
+    },
+    "go": {
+      "en": "To Kali yuga, about 200 years ago. This part is sad. We show no burning.",
+      "bn": "চলুন কলি যুগে, প্রায় ২০০ বছর আগে। এ অংশটা কষ্টের। পোড়ানো দেখাইনি।"
+    }
+  }
+}

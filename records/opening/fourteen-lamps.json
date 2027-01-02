@@ -1,11 +1,11 @@
 {
   "id": "fourteen-lamps",
   "kind": "event",
-  "at": 1626,
-  "from": 1618,
+  "at": 1725,
+  "from": 1717,
   "said": [
-    1626,
-    1630.6
+    1725,
+    1729.6
   ],
   "name": {
     "en": "Fourteen lamps",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        1619.2,
-        1623.8
+        1718.2,
+        1722.8
       ],
       "line": {
         "en": "Every night the Moon grows thinner, until there is none.",
@@ -28,8 +28,8 @@
     },
     {
       "said": [
-        1631.4,
-        1635.8
+        1730.4,
+        1734.8
       ],
       "line": {
         "en": "They are for the family’s dead, fourteen generations of them.",

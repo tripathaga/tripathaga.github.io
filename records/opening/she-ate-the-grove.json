@@ -1,0 +1,129 @@
+{
+  "id": "she-ate-the-grove",
+  "kind": "event",
+  "at": 1458.2,
+  "from": 1452,
+  "said": [
+    1453.4,
+    1457
+  ],
+  "name": {
+    "en": "What she left",
+    "bn": "যা তিনি রেখে গেছেন"
+  },
+  "line": {
+    "en": "Most of the mango grove is gone. The river has eaten it.",
+    "bn": "আমবাগানের বেশিটাই নেই। নদী খেয়ে নিয়েছে।"
+  },
+  "lines": [
+    {
+      "said": [
+        1457.8,
+        1462.2
+      ],
+      "line": {
+        "en": "For a long time farmers’ tools struck cannon balls here.",
+        "bn": "বহুদিন ধরে চাষির কোদালে এখানে উঠত কামানের গোলা।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "grove",
+      "kind": "history",
+      "name": {
+        "en": "The last trees",
+        "bn": "শেষ গাছগুলো"
+      },
+      "says": {
+        "en": "By 1910 the greater part of the grove was believed to be cut away by the river.",
+        "bn": "১৯১০ সালেই মনে করা হত, বাগানের বেশিটা নদী কেটে নিয়েছে।"
+      }
+    },
+    {
+      "id": "farmer",
+      "name": {
+        "en": "A farmer",
+        "bn": "এক চাষি"
+      },
+      "says": {
+        "en": "We drew him. It was people like him who found the iron.",
+        "bn": "এঁকে আমরা এঁকেছি। এঁদের মতো লোকই লোহা খুঁজে পেতেন।"
+      }
+    },
+    {
+      "id": "ball",
+      "kind": "history",
+      "name": {
+        "en": "A cannon ball",
+        "bn": "কামানের গোলা"
+      },
+      "says": {
+        "en": "One who visited the village in 1897 was given two of them.",
+        "bn": "১৮৯৭ সালে গ্রামে আসা একজনকে দেওয়া হয়েছিল দু’টো।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "The river has moved since then. The gazetteer of 1910 says that most of the famous grove is believed to have been cut away by the Bhagirathi.",
+      "And it says that people who till the soil constantly find cannon balls."
+    ],
+    "bn": [
+      "তারপর নদী সরেছে। ১৯১০-এর গেজেটিয়ার লেখে, বিখ্যাত বাগানের বেশিটাই ভাগীরথী কেটে নিয়েছে বলে মনে করা হয়।",
+      "আর লেখে, জমি চষতে গিয়ে চাষিরা প্রায়ই পান কামানের গোলা।"
+    ]
+  },
+  "withoutHer": "She took the battlefield back.",
+  "place": {
+    "world": "earth",
+    "lat": 23.78,
+    "lon": 88.27
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "The greater part of the grove is believed to have been cut away by the Bhagirathi. Cannon-balls have constantly been found by the cultivators while tilling the soil.",
+        "bn": "মনে করা হয় বাগানের বেশিটাই ভাগীরথী কেটে নিয়েছে। জমি চষতে গিয়ে চাষিরা প্রায়ই কামানের গোলা পেয়েছেন।"
+      },
+      "source": {
+        "id": "nadia-gazetteer-1910",
+        "ref": {
+          "en": "J. H. E. Garrett, Bengal District Gazetteers: Nadia, 1910, pages 185 and 186",
+          "bn": "J. H. E. Garrett, Bengal District Gazetteers: Nadia, ১৯১০, ১৮৫, ১৮৬ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/dli.ministry.07416"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Whether cannon balls still come up today.",
+    "bn": "আজও গোলা ওঠে কি না।"
+  },
+  "ours": {
+    "en": "The farmer, the falling tree and the ball in his hands are drawn.",
+    "bn": "চাষি, হেলে-পড়া গাছ আর হাতের গোলা আমাদের আঁকা।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "today",
+      "bn": "আজ"
+    },
+    "go": {
+      "en": "And back to today. It is still Kali yuga.",
+      "bn": "আবার আজকের দিনে। এখনও কলি যুগ।"
+    }
+  }
+}

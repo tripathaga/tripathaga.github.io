@@ -32,16 +32,17 @@ export const SONGS: readonly Song[] = [
   { what: 'the song of Chhath at evening', from: 941, to: 964, tone: 'bow', each: 0.5, loud: 0.46, tune: SUN },
   { what: 'the song of Chhath before sunrise', from: 967, to: 984, tone: 'bow', each: 0.5, loud: 0.42, tune: SUN },
   { what: 'her theme, into Bengal', from: 1349, to: 1362, tone: 'flute', each: 0.8, loud: 0.52, tune: HER },
-  { what: 'kirtan: Nimai sings in the street', from: 1490.4, to: 1495, tone: 'bow', each: 0.3, loud: 0.42, tune: KIRTAN },
-  { what: 'kirtan on his birthday', from: 1601, to: 1617.4, tone: 'bow', each: 0.29, loud: 0.5, tune: KIRTAN },
-  { what: 'songs in the river: Ramprasad', from: 1926.6, to: 1942, tone: 'bow', each: 0.62, loud: 0.5, tune: PRASAD },
-  { what: 'his last songs', from: 1963.4, to: 1976, tone: 'bow', each: 0.74, loud: 0.5, tune: PRASAD },
-  { what: 'her theme, no deep water', from: 2224.6, to: 2232, tone: 'veena', each: 0.5, loud: 0.5, tune: RISING },
-  { what: 'her theme, next year', from: 2586.4, to: 2599.1, tone: 'flute', each: 0.8, loud: 0.5, tune: HER },
+  { what: 'kirtan: Nimai sings in the street', from: 1589.4, to: 1594, tone: 'bow', each: 0.3, loud: 0.42, tune: KIRTAN },
+  { what: 'kirtan on his birthday', from: 1700, to: 1716.4, tone: 'bow', each: 0.29, loud: 0.5, tune: KIRTAN },
+  { what: 'songs in the river: Ramprasad', from: 2025.6, to: 2041, tone: 'bow', each: 0.62, loud: 0.5, tune: PRASAD },
+  { what: 'his last songs', from: 2062.4, to: 2075, tone: 'bow', each: 0.74, loud: 0.5, tune: PRASAD },
+  { what: 'her theme, no deep water', from: 2411.6, to: 2419, tone: 'veena', each: 0.5, loud: 0.5, tune: RISING },
+  { what: 'her theme, in a lake beyond the sea', from: 2954.6, to: 2965, tone: 'veena', each: 0.78, loud: 0.5, tune: RISING },
+  { what: 'her theme, near her own sea', from: 2967.6, to: 2980.1, tone: 'flute', each: 0.8, loud: 0.5, tune: HER },
 ];
 
 /** At the height of a story nothing plays: only fire, water or wind. */
-export const HUSH: readonly (readonly [number, number])[] = [[271, 275], [589.6, 593.4], [837.4, 841.6], [894.4, 897.8], [1071, 1074.4], [1524.4, 1528], [1537, 1540], [1694.4, 1698], [1976.4, 1980.4], [2155.4, 2158.6], [2218, 2222], [2291.6, 2294.6]];
+export const HUSH: readonly (readonly [number, number])[] = [[271, 275], [589.6, 593.4], [837.4, 841.6], [894.4, 897.8], [1071, 1074.4], [1421.6, 1424.8], [1623.4, 1627], [1636, 1639], [1793.4, 1797], [2075.4, 2079.4], [2165.4, 2168.6], [2342.4, 2345.6], [2405, 2409], [2478.6, 2481.6], [2556, 2559.4], [2914.8, 2917.8]];
 /** How much of the music is left at a second: none in a hush. */
 export function music(s: number): number { const h = HUSH.find(([a, b]) => s > a - 0.8 && s < b + 1.2); return h ? Math.min(1, Math.max(0, (h[0] - s) / 0.8, (s - h[1]) / 1.2)) : 1; }
 
@@ -60,9 +61,9 @@ export const TAKES: readonly Take[] = [
   { file: 'oars', from: 508, to: 530.4, loud: 0.8 },
   { file: 'loom', from: 648.2, to: 656.4, loud: 0.5 },
   { file: 'puja', from: 725.6, to: 745, loud: 0.5 },
-  { file: 'dhak-naihati', from: 1981.4, to: 1995.6, loud: 0.66, drum: true },
-  { file: 'kalighat', from: 1997, to: 2011, loud: 0.5 },
-  { file: 'dhak-morning', from: 2533, to: 2547.6, loud: 0.6, drum: true },
-  { file: 'dhak-nights', from: 2548.4, to: 2565.6, loud: 0.74, drum: true },
-  { file: 'dhak-farewell', from: 2566.4, to: 2584, loud: 0.62, drum: true },
+  { file: 'dhak-naihati', from: 2080.4, to: 2094.6, loud: 0.66, drum: true },
+  { file: 'kalighat', from: 2096, to: 2110, loud: 0.5 },
+  { file: 'dhak-morning', from: 2802, to: 2816.6, loud: 0.6, drum: true },
+  { file: 'dhak-nights', from: 2817.4, to: 2834.6, loud: 0.74, drum: true },
+  { file: 'dhak-farewell', from: 2835.4, to: 2853, loud: 0.62, drum: true },
 ];

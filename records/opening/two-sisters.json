@@ -1,11 +1,11 @@
 {
   "id": "two-sisters",
   "kind": "event",
-  "at": 2375,
-  "from": 2365,
+  "at": 2644,
+  "from": 2634,
   "said": [
-    2373,
-    2378.2
+    2642,
+    2647.2
   ],
   "name": {
     "en": "Two sisters",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        2367.8,
-        2372.2
+        2636.8,
+        2641.2
       ],
       "line": {
         "en": "The Mountain, Himalaya, and his wife Mena have two daughters.",
@@ -28,8 +28,8 @@
     },
     {
       "said": [
-        2380,
-        2384.8
+        2649,
+        2653.8
       ],
       "line": {
         "en": "The gods ask for Ganga. Her father lets her go.",
@@ -38,8 +38,8 @@
     },
     {
       "said": [
-        2385.8,
-        2390.6
+        2654.8,
+        2659.6
       ],
       "line": {
         "en": "She goes up to heaven, and flows there as a river. Uma stays.",
@@ -48,8 +48,8 @@
     },
     {
       "said": [
-        2392.2,
-        2396.8
+        2661.2,
+        2665.8
       ],
       "line": {
         "en": "Uma marries Shiva. He lives far away, on a mountain of snow.",
@@ -58,8 +58,8 @@
     },
     {
       "said": [
-        2397.8,
-        2403
+        2666.8,
+        2672
       ],
       "line": {
         "en": "As poor as a beggar, her mother hears. She worries.",
@@ -68,8 +68,8 @@
     },
     {
       "said": [
-        2405.2,
-        2409.6
+        2674.2,
+        2678.6
       ],
       "line": {
         "en": "Autumn comes. Her mother says: “Mountain, bring my daughter home.”",
@@ -78,8 +78,8 @@
     },
     {
       "said": [
-        2410.6,
-        2414.4
+        2679.6,
+        2683.4
       ],
       "line": {
         "en": "And Uma comes, with her children, for three days only.",
@@ -88,8 +88,8 @@
     },
     {
       "said": [
-        2415.2,
-        2419.4
+        2684.2,
+        2688.4
       ],
       "line": {
         "en": "That visit is Durga Puja. Uma is Durga, Bengal her mother’s house.",
@@ -98,8 +98,8 @@
     },
     {
       "said": [
-        2420.2,
-        2424.4
+        2689.2,
+        2693.4
       ],
       "line": {
         "en": "“This time,” her mother says, “I shall not send her back.”",

@@ -1,11 +1,11 @@
 {
   "id": "the-wedding-night",
   "kind": "event",
-  "at": 1786,
-  "from": 1781,
+  "at": 1885,
+  "from": 1880,
   "said": [
-    1783,
-    1787.4
+    1882,
+    1886.4
   ],
   "name": {
     "en": "The wedding night",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        1788.8,
-        1792.6
+        1887.8,
+        1891.6
       ],
       "line": {
         "en": "It bites him on his wedding night. He dies beside Behula.",

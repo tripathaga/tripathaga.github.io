@@ -1,11 +1,11 @@
 {
   "id": "he-leaves-at-night",
   "kind": "event",
-  "at": 1523.4,
-  "from": 1516,
+  "at": 1622.4,
+  "from": 1615,
   "said": [
-    1523.4,
-    1527.8
+    1622.4,
+    1626.8
   ],
   "name": {
     "en": "He leaves at night",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        1518.6,
-        1522.4
+        1617.6,
+        1621.4
       ],
       "line": {
         "en": "Nimai is twenty-three. Tonight he leaves home, to be a monk.",
@@ -28,8 +28,8 @@
     },
     {
       "said": [
-        1528.6,
-        1533
+        1627.6,
+        1632
       ],
       "line": {
         "en": "She cannot speak. He crosses Ganga in the dark.",

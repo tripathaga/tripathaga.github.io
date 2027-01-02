@@ -1,11 +1,11 @@
 {
   "id": "the-raft",
   "kind": "event",
-  "at": 1803,
-  "from": 1793,
+  "at": 1902,
+  "from": 1892,
   "said": [
-    1801.6,
-    1807
+    1900.6,
+    1906
   ],
   "name": {
     "en": "The raft",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        1795.4,
-        1800
+        1894.4,
+        1899
       ],
       "line": {
         "en": "“I will bring him back to life,” says Behula, and goes with him.",

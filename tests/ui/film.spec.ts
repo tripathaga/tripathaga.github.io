@@ -71,13 +71,13 @@ test('everything works by keyboard', async ({ page }) => {
   await expect(page.locator('#view')).toBeFocused();
   await page.locator('#whole').focus();
   await page.keyboard.press('Enter');
-  await expect(page.locator('#menu .moments li')).toHaveCount(117);
+  await expect(page.locator('#menu .moments li')).toHaveCount(145);
   await page.getByRole('button', { name: 'Gomukh' }).click();
   await expect.poll(() => second(page)).toBeCloseTo(57.3, 0);
 });
 
 for (const address of ['/', '/bn/']) test(`fits the screen, with room for a thumb: ${address}`, async ({ page }) => {
-  await film(page, `${address}#next-year`);
+  await film(page, `${address}#salt-in-the-wind`);
   const small = (within: string) => page.evaluate((where) => [...document.querySelectorAll<HTMLElement>(`${where} button, ${where} a[id], ${where} .moments a`)].filter((e) => e.checkVisibility()).map((e) => [e.id || e.textContent, e.getBoundingClientRect()] as const).filter(([, r]) => r.width < 44 || r.height < 44).map(([id, r]) => `${id} ${r.width}x${r.height}`), within);
   const wide = () => page.evaluate(() => document.documentElement.scrollWidth <= innerWidth && [...document.querySelectorAll('#paper, #menu')].every((e) => e.scrollWidth <= e.clientWidth));
   await page.locator('#view').focus();
@@ -149,7 +149,7 @@ for (const address of ['/', '/bn/']) test(`no words lie over others, at the begi
   await page.locator('#view').focus();
   await page.keyboard.press('ArrowRight');
   await expect.poll(() => second(page), { timeout: 20_000 }).toBe(384);
-  for (let i = 0; i < 92; i++) { await page.keyboard.press('ArrowRight'); await page.waitForTimeout(500); expect(await over(), `moment ${i} after the crossing`).toEqual([]); }
+  for (let i = 0; i < 120; i++) { await page.keyboard.press('ArrowRight'); await page.waitForTimeout(500); expect(await over(), `moment ${i} after the crossing`).toEqual([]); }
   await expect(page.locator('#end')).toBeVisible();
   await page.waitForTimeout(600);
   expect(await over(), 'at the end').toEqual([]);
@@ -320,7 +320,7 @@ test.describe('once', () => {
       HTMLCanvasElement.prototype.getContext = function (this: HTMLCanvasElement, kind: string) { return kind === '2d' ? get.call(this, kind) : null; } as typeof get;
     });
     await page.goto('/');
-    await expect(page.locator('#menu .moments li')).toHaveCount(117);
+    await expect(page.locator('#menu .moments li')).toHaveCount(145);
     await page.locator('#menu .moments button').nth(4).click();
     await expect(reading(page)).toContainText('as vast as the Himalaya');
   });
@@ -358,6 +358,13 @@ test.describe('once', () => {
     'at Kali Puja today': ['boro-ma', 'kalighat', 'kali-of-the-burning-ground', 'the-new-moon'],
     'where she takes land and gives it': ['the-village-she-eats', 'sand-that-rises', 'padma-in-bangladesh', 'three-in-one-house', 'lakshmi-a-river'],
     'on the Padma': ['a-song-at-two', 'the-postmans-tune', 'the-silver-crowd', 'twenty-two-nights', 'up-to-the-gates'],
+    'at Plassey': ['palashi-today', 'boats-against-the-stream', 'alone-in-the-tent', 'heavy-guns'],
+    'after the battle': ['the-turban', 'they-stand-still', 'seven-hundred-chests', 'she-ate-the-grove'],
+    'in the towns of the Europeans': ['four-nations', 'the-leap', 'the-elephant-of-agra', 'guru-ma-has-come', 'first-bengali-page', 'the-flags-are-gone'],
+    'at the burning ground': ['a-quiet-ghat', 'drums-for-a-widow', 'he-begs-the-family'],
+    'with Rammohun Roy': ['eight-hundred-thirty-nine', 'the-law-of-1829', 'she-lives'],
+    'at the port': ['man-and-woman-with-bundles', 'five-years', 'a-number-of-tin', 'she-looks-back'],
+    'over the sea and back': ['the-open-sea', 'cane', 'a-lake-over-the-sea', 'salt-in-the-wind'],
     'where Behula sets out': ['tribeni', 'the-iron-room', 'the-wedding-night', 'the-raft'],
     'where Behula meets Ganga': ['she-meets-ganga', 'neta-washes', 'she-dances', 'home-with-fourteen-ships'],
     'where Chaitanya is born': ['two-waters', 'advaita-calls', 'born-in-an-eclipse', 'the-boy-at-the-ghat'],

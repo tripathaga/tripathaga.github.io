@@ -1,11 +1,11 @@
 {
   "id": "the-proud-scholar",
   "kind": "event",
-  "at": 1454.2,
-  "from": 1447,
+  "at": 1553.2,
+  "from": 1546,
   "said": [
-    1454.2,
-    1459.4
+    1553.2,
+    1558.4
   ],
   "name": {
     "en": "The man nobody could beat",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        1449.6,
-        1453.4
+        1548.6,
+        1552.4
       ],
       "line": {
         "en": "Nimai teaches now. A great scholar rides in, with elephants.",

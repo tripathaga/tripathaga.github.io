@@ -1,0 +1,116 @@
+{
+  "id": "salt-in-the-wind",
+  "kind": "event",
+  "at": 2972.4,
+  "from": 2966,
+  "said": [
+    2967.4,
+    2971.6
+  ],
+  "name": {
+    "en": "She grows wide",
+    "bn": "তিনি চওড়া হন"
+  },
+  "line": {
+    "en": "Home again. She grows wide here. The sea is not far.",
+    "bn": "আবার দেশে। এখানে তিনি চওড়া। সাগর আর দূরে নয়।"
+  },
+  "lines": [
+    {
+      "said": [
+        2972.8,
+        2977.4
+      ],
+      "line": {
+        "en": "Here the journey rests for now.",
+        "bn": "আপাতত যাত্রা এখানেই থামল।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "moon",
+      "name": {
+        "en": "The Moon",
+        "bn": "চাঁদ"
+      },
+      "says": {
+        "en": "We drew it. It is the same over the lake and over the river.",
+        "bn": "এটা আমাদের আঁকা। সরোবরের উপরে যে চাঁদ, নদীর উপরেও সেই।"
+      }
+    },
+    {
+      "id": "ferry",
+      "name": {
+        "en": "The ferry",
+        "bn": "খেয়া"
+      },
+      "says": {
+        "en": "We drew the last ferry of the evening.",
+        "bn": "রাতের শেষ খেয়া, আমাদের আঁকা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Below Kolkata the Hooghly grows wider and wider, until it is sea. All the ships of this story went down here.",
+      "The film goes on here, when the next part is ready."
+    ],
+    "bn": [
+      "কলকাতার নীচে হুগলি চওড়া হতে থাকে, শেষে সাগর হয়ে যায়। এ কাহিনির সব জাহাজ গেছে এই পথে।",
+      "পরের অংশ তৈরি হলে ছবি এখান থেকেই এগোবে।"
+    ]
+  },
+  "withoutHer": "It is she.",
+  "place": {
+    "world": "earth",
+    "lat": 22.2,
+    "lon": 88.15
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "The ships lay in the Hooghly at Garden Reach and sailed from there.",
+        "bn": "জাহাজ থাকত হুগলিতে, গার্ডেনরিচে, সেখান থেকেই ছাড়ত।"
+      },
+      "source": {
+        "id": "bound-for-the-colonies",
+        "ref": {
+          "en": "“Bound for the Colonies”, 1905, in Brij V. Lal, Chalo Jahaji, pages 138 to 141",
+          "bn": "“Bound for the Colonies”, ১৯০৫, in Brij V. Lal, Chalo Jahaji, ১৩৮-১৪১ পৃষ্ঠা"
+        },
+        "url": "https://press-files.anu.edu.au/downloads/press/p212781/pdf/7.-Bound-for-the-Colonies-in-1905.pdf"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "What still lies ahead: Ganga Sagar, where she meets the sea.",
+    "bn": "যা এখনও বাকি: গঙ্গাসাগর, যেখানে তিনি সাগরে মেশেন।"
+  },
+  "ours": {
+    "en": "The night is drawn.",
+    "bn": "রাতটা আঁকা।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "today",
+      "bn": "আজ"
+    },
+    "go": {
+      "en": "And back to today. It is still Kali yuga.",
+      "bn": "আবার আজকের দিনে। এখনও কলি যুগ।"
+    }
+  }
+}

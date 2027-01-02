@@ -1,0 +1,115 @@
+{
+  "id": "the-flags-are-gone",
+  "kind": "event",
+  "at": 2222,
+  "from": 2216,
+  "said": [
+    2217,
+    2220.8
+  ],
+  "name": {
+    "en": "The flags are gone",
+    "bn": "নিশানগুলো নেই"
+  },
+  "line": {
+    "en": "In 1845 the Danes gave Serampore up to the English.",
+    "bn": "১৮৪৫-এ দিনেমারেরা শ্রীরামপুর ছেড়ে দিল ইংরেজকে।"
+  },
+  "lines": [
+    {
+      "said": [
+        2221.6,
+        2226.2
+      ],
+      "line": {
+        "en": "All those flags are gone. The river still passes their churches.",
+        "bn": "সে সব নিশান আর নেই। নদী আজও বয়ে যায় গির্জার পাশ দিয়ে।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "serampore",
+      "kind": "history",
+      "name": {
+        "en": "Serampore this evening",
+        "bn": "আজ সন্ধ্যার শ্রীরামপুর"
+      },
+      "says": {
+        "en": "The Danish governor signed it away on 22 February 1845.",
+        "bn": "দিনেমার গভর্নর সই করেন ১৮৪৫-এর ২২ ফেব্রুয়ারি।"
+      }
+    },
+    {
+      "id": "chandannagar",
+      "name": {
+        "en": "Chandannagar",
+        "bn": "চন্দননগর"
+      },
+      "says": {
+        "en": "We drew its bank by lamplight.",
+        "bn": "বাতির আলোয় তার পাড় আমাদের আঁকা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "One after another the towns went to the English. Serampore was made over to them by a treaty of 22 February 1845. Later the English had to go as well."
+    ],
+    "bn": [
+      "একে একে শহরগুলো যায় ইংরেজের হাতে। শ্রীরামপুর হাতবদল হয় ১৮৪৫-এর ২২ ফেব্রুয়ারির চুক্তিতে। পরে যেতে হয়েছে ইংরেজকেও।"
+    ]
+  },
+  "withoutHer": "They all came on her, and she carried them all away.",
+  "place": {
+    "world": "earth",
+    "lat": 22.75,
+    "lon": 88.35
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "P. Hansen, governor of Serampore, signed the treaty of 22 February 1845.",
+        "bn": "শ্রীরামপুরের গভর্নর পি. হানসেন সই করেন ১৮৪৫-এর ২২ ফেব্রুয়ারির চুক্তিতে।"
+      },
+      "source": {
+        "id": "hooghly-gazetteer-1912",
+        "ref": {
+          "en": "L. S. S. O’Malley and M. Chakravarti, Bengal District Gazetteers: Hooghly, 1912, page 80",
+          "bn": "L. S. S. O’Malley and M. Chakravarti, Bengal District Gazetteers: Hooghly, ১৯১২, ৮০ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.206870"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "What people in the towns felt when the flag changed.",
+    "bn": "নিশান বদলের সময় শহরের লোকের কেমন লেগেছিল।"
+  },
+  "ours": {
+    "en": "The evening and its lamps are ours.",
+    "bn": "সন্ধ্যা আর তার বাতি আমাদের আঁকা।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "today",
+      "bn": "আজ"
+    },
+    "go": {
+      "en": "And back to today. It is still Kali yuga.",
+      "bn": "আবার আজকের দিনে। এখনও কলি যুগ।"
+    }
+  }
+}

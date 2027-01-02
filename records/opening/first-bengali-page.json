@@ -1,0 +1,180 @@
+{
+  "id": "first-bengali-page",
+  "kind": "event",
+  "at": 2212.6,
+  "from": 2200,
+  "said": [
+    2211.4,
+    2215.5
+  ],
+  "name": {
+    "en": "The first page",
+    "bn": "প্রথম পাতা"
+  },
+  "line": {
+    "en": "18 March: the first page, in the language of this river.",
+    "bn": "১৮ মার্চ: প্রথম পাতা, এই নদীর ভাষায়।"
+  },
+  "lines": [
+    {
+      "said": [
+        2201,
+        2205
+      ],
+      "line": {
+        "en": "Serampore, 1800. The blacksmith Panchanan cuts Bengali letters in metal.",
+        "bn": "শ্রীরামপুর, ১৮০০। পঞ্চানন কর্মকার ধাতুতে কাটেন বাংলা অক্ষর।"
+      }
+    },
+    {
+      "said": [
+        2205.8,
+        2210
+      ],
+      "line": {
+        "en": "William Carey, a missionary, wants to print the Bible in Bengali.",
+        "bn": "পাদরি উইলিয়াম কেরি বাংলায় বাইবেল ছাপতে চান।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "smith",
+      "kind": "history",
+      "name": {
+        "en": "Panchanan",
+        "bn": "পঞ্চানন"
+      },
+      "says": {
+        "en": "A Bengali blacksmith. He had learnt to cut letters from Charles Wilkins.",
+        "bn": "বাঙালি কর্মকার। অক্ষর কাটা শেখেন চার্লস উইলকিন্সের কাছে।"
+      }
+    },
+    {
+      "id": "letters",
+      "kind": "history",
+      "name": {
+        "en": "The letters",
+        "bn": "অক্ষর"
+      },
+      "says": {
+        "en": "With his help a whole set of Bengali type was cast.",
+        "bn": "তাঁর সাহায্যে ঢালাই হয় পুরো এক প্রস্থ বাংলা হরফ।"
+      }
+    },
+    {
+      "id": "press",
+      "kind": "history",
+      "name": {
+        "en": "The press",
+        "bn": "ছাপাখানা"
+      },
+      "says": {
+        "en": "Carey brought a press to Serampore.",
+        "bn": "কেরির সঙ্গে শ্রীরামপুরে এসেছিল ছাপার কল।"
+      }
+    },
+    {
+      "id": "carey",
+      "kind": "history",
+      "name": {
+        "en": "William Carey",
+        "bn": "উইলিয়াম কেরি"
+      },
+      "says": {
+        "en": "The English Company did not want missionaries. The Danes at Serampore protected him.",
+        "bn": "ইংরেজ কোম্পানি পাদরি চাইত না। আশ্রয় দেয় শ্রীরামপুরের দিনেমারেরা।"
+      }
+    },
+    {
+      "id": "page",
+      "kind": "history",
+      "name": {
+        "en": "The page",
+        "bn": "পাতা"
+      },
+      "says": {
+        "en": "From the Gospel of Matthew. Our drawing shows only loose letters.",
+        "bn": "মথি লিখিত সুসমাচারের পাতা। ছবিতে শুধু কয়েকটা আলাদা অক্ষর।"
+      }
+    },
+    {
+      "id": "window",
+      "name": {
+        "en": "The window",
+        "bn": "জানলা"
+      },
+      "says": {
+        "en": "We drew her outside it.",
+        "bn": "বাইরে নদীকে আমরা এঁকেছি।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "In 1800 William Carey, a Baptist missionary from England, came to Serampore, where the Danes gave missionaries shelter. The blacksmith Panchanan helped to cast Bengali type. On 18 March Carey took a print of the first page of the Gospel of Matthew. The last page was printed on 10 February 1801.",
+      "It was not the very first Bengali print. A grammar had been printed at Hooghly in 1778. But from Serampore came books and, in 1818, a Bengali newspaper.",
+      "They had come to convert people. What stayed for everybody was print."
+    ],
+    "bn": [
+      "১৮০০ সালে ইংল্যান্ডের ব্যাপটিস্ট পাদরি উইলিয়াম কেরি আসেন শ্রীরামপুরে, যেখানে দিনেমারেরা পাদরিদের আশ্রয় দিত। কর্মকার পঞ্চানন বাংলা হরফ ঢালতে সাহায্য করেন। ১৮ মার্চ কেরি ছাপেন মথির সুসমাচারের প্রথম পাতা। শেষ পাতা ছাপা হয় ১৮০১-এর ১০ ফেব্রুয়ারি।",
+      "বাংলা ছাপার এটাই একেবারে শুরু নয়। ১৭৭৮-এ হুগলিতে ছাপা হয় এক ব্যাকরণ। কিন্তু শ্রীরামপুর থেকে বেরোয় বই, আর ১৮১৮-তে বাংলা খবরের কাগজ।",
+      "তাঁরা এসেছিলেন ধর্মান্তর করতে। সবার জন্য রয়ে গেল ছাপা অক্ষর।"
+    ]
+  },
+  "withoutHer": "The Danish town existed only because ships could reach it on her, and there the mission found shelter.",
+  "place": {
+    "world": "earth",
+    "lat": 22.75,
+    "lon": 88.35
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1800-03-18",
+    "sure": "day"
+  },
+  "people": [
+    "carey",
+    "panchanan"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "A Bengali blacksmith named Panchanan, who had learnt to cut punches from Dr Wilkins; the first page on 18 March 1800; the last on 10 February 1801; the newspaper of 1818; the grammar printed at Hooghly in 1778.",
+        "bn": "বাঙালি কর্মকার পঞ্চানন, অক্ষর কাটা শেখেন ড. উইলকিন্সের কাছে; প্রথম পাতা ১৮ মার্চ ১৮০০; শেষ পাতা ১০ ফেব্রুয়ারি ১৮০১; ১৮১৮-র খবরের কাগজ; ১৭৭৮-এ হুগলিতে ছাপা ব্যাকরণ।"
+      },
+      "source": {
+        "id": "hooghly-gazetteer-1912",
+        "ref": {
+          "en": "L. S. S. O’Malley and M. Chakravarti, Bengal District Gazetteers: Hooghly, 1912, pages 266 and 267",
+          "bn": "L. S. S. O’Malley and M. Chakravarti, Bengal District Gazetteers: Hooghly, ১৯১২, ২৬৬, ২৬৭ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.206870"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How much of the cutting was Panchanan’s and how much was done by his helpers.",
+    "bn": "কাটার কতটা পঞ্চাননের, কতটা তাঁর সহকারীদের।"
+  },
+  "ours": {
+    "en": "The room, and that both work in it at one time. The letters on our sheet say nothing.",
+    "bn": "ঘরটা, আর সেখানে দু’জনের একসঙ্গে কাজ। আমাদের পাতার অক্ষরগুলোর কোনও মানে নেই।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "about 225 years ago",
+      "bn": "প্রায় ২২৫ বছর আগে"
+    },
+    "go": {
+      "en": "To Kali yuga, about 225 years ago, to a room where letters are made.",
+      "bn": "চলুন কলি যুগে, প্রায় ২২৫ বছর আগে, যে ঘরে অক্ষর তৈরি হয়।"
+    }
+  }
+}

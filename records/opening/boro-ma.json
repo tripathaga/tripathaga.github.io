@@ -1,11 +1,11 @@
 {
   "id": "boro-ma",
   "kind": "event",
-  "at": 1983.6,
-  "from": 1981,
+  "at": 2082.6,
+  "from": 2080,
   "said": [
-    1983.6,
-    1987.8
+    2082.6,
+    2086.8
   ],
   "name": {
     "en": "Boro Ma",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        1989,
-        1993.6
+        2088,
+        2092.6
       ],
       "line": {
         "en": "Over six metres tall, she rolls to the river on wheels.",

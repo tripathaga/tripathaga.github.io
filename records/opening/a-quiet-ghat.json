@@ -1,0 +1,91 @@
+{
+  "id": "a-quiet-ghat",
+  "kind": "event",
+  "at": 2538.4,
+  "from": 2532,
+  "said": [
+    2537.8,
+    2541.6
+  ],
+  "name": {
+    "en": "A burning ghat",
+    "bn": "শ্মশানঘাট"
+  },
+  "line": {
+    "en": "Two hundred years ago, not all of them were dead.",
+    "bn": "দু’শো বছর আগে সকলে মৃত ছিলেন না।"
+  },
+  "lines": [
+    {
+      "said": [
+        2533.4,
+        2537
+      ],
+      "line": {
+        "en": "Kolkata. Here the dead are burned, beside her water.",
+        "bn": "কলকাতা। এখানে মৃতদেহ পোড়ানো হয়, তাঁর জলের ধারে।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "ghat",
+      "name": {
+        "en": "The ghat",
+        "bn": "ঘাট"
+      },
+      "says": {
+        "en": "We drew it. It stands for many on this bank.",
+        "bn": "এটা আমাদের আঁকা। এ পাড়ে এমন ঘাট অনেক।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "To be burned beside Ganga is a last wish of many people. This is about something else that was done on the same banks: widows were burned alive with their dead husbands. It was called sati, in old English books suttee. We show no burning.",
+      "It was never what every widow did. But around Calcutta the number was high, and rising."
+    ],
+    "bn": [
+      "গঙ্গার ধারে দাহ হওয়া বহু মানুষের শেষ ইচ্ছে। এখানে বলছি অন্য কিছু, যা হত এই পাড়েই: মৃত স্বামীর সঙ্গে জীবন্ত পোড়ানো হত বিধবাকে। নাম ছিল সতীদাহ। আগুনে পোড়ানো আমরা দেখাইনি।",
+      "সব বিধবা কোনও দিনই এ ভাবে মরেননি। কিন্তু কলকাতার আশপাশে সংখ্যাটা বড় ছিল, আর বাড়ছিল।"
+    ]
+  },
+  "withoutHer": "The burning grounds stood on her banks, and so this stood there too.",
+  "place": {
+    "world": "earth",
+    "lat": 22.59,
+    "lon": 88.35
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "In the Calcutta division 253 widows were burned in 1815 and 544 in 1818.",
+        "bn": "কলকাতা বিভাগে ১৮১৫-য় পোড়ানো হয় ২৫৩ জন বিধবাকে, ১৮১৮-য় ৫৪৪ জনকে।"
+      },
+      "source": {
+        "id": "collet-1914",
+        "ref": {
+          "en": "S. D. Collet, Life and Letters of Raja Rammohun Roy, 2nd edition, 1914, page 46",
+          "bn": "S. D. Collet, Life and Letters of Raja Rammohun Roy, ২nd edition, ১৯১৪, ৪৬ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/lifelettersofraj00collrich"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How many there were before anybody counted.",
+    "bn": "কেউ গোনার আগে কত জন ছিলেন।"
+  },
+  "ours": {
+    "en": "The ghat and the houses behind it are a drawing, not one certain place.",
+    "bn": "ঘাট আর পিছনের বাড়িঘর আঁকা ছবি, নির্দিষ্ট কোনও জায়গা নয়।"
+  },
+  "media": []
+}

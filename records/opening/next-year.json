@@ -1,11 +1,11 @@
 {
   "id": "next-year",
   "kind": "event",
-  "at": 2591,
-  "from": 2585,
+  "at": 2860,
+  "from": 2854,
   "said": [
-    2590.8,
-    2594.6
+    2859.8,
+    2863.6
   ],
   "name": {
     "en": "Come again next year",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        2585.4,
-        2590
+        2854.4,
+        2859
       ],
       "line": {
         "en": "Paint fouls her water. So Kolkata pulls the frames out at once.",
@@ -28,12 +28,12 @@
     },
     {
       "said": [
-        2595.2,
-        2598.6
+        2864.2,
+        2867.6
       ],
       "line": {
-        "en": "The houses grow quiet. Here the journey rests for now.",
-        "bn": "বাড়িগুলো চুপচাপ হয়ে যায়। আপাতত যাত্রা এখানেই থামল।"
+        "en": "The houses grow quiet. She goes on, towards the port.",
+        "bn": "বাড়িগুলো চুপচাপ হয়ে যায়। তিনি এগোন বন্দরের দিকে।"
       }
     }
   ],
@@ -88,13 +88,11 @@
   "story": {
     "en": [
       "In 2025 there were about 3,500 pujas in Kolkata, and most of their images went into the river at 18 ghats. The port took frames, cloth and plastic out again, with a floating crane. In 2026 workers with trolleys did it. What the city can lift, it lifts. The clay stays in her, and some of the colour.",
-      "Then everyone embraces and eats sweets, and calls the words that end each Durga Puja: asche bochhor abar hobe, next year it will be again.",
-      "The film goes on here, when the next part is ready."
+      "Then everyone embraces and eats sweets, and calls the words that end each Durga Puja: asche bochhor abar hobe, next year it will be again."
     ],
     "bn": [
       "২০২৫-এ কলকাতায় পুজো হয়েছিল প্রায় সাড়ে তিন হাজার, বেশির ভাগ প্রতিমা ভাসানো হয় ১৮টা ঘাটে। ভাসমান ক্রেন দিয়ে কাঠামো, কাপড়, প্লাস্টিক তুলে নেয় বন্দর। ২০২৬-এ সে কাজ করেছেন ট্রলি নিয়ে মজুরেরা। যতটা তোলা যায় শহর তোলে। মাটি থেকে যায় তাঁরই জলে, খানিকটা রংও।",
-      "তারপর কোলাকুলি, মিষ্টিমুখ, আর সেই ডাক, যা দিয়ে প্রতি বছর পুজো শেষ হয়: আসছে বছর আবার হবে।",
-      "পরের অংশ তৈরি হলে ছবি এখান থেকেই এগোবে।"
+      "তারপর কোলাকুলি, মিষ্টিমুখ, আর সেই ডাক, যা দিয়ে প্রতি বছর পুজো শেষ হয়: আসছে বছর আবার হবে।"
     ]
   },
   "withoutHer": "What people give her, she has to carry.",

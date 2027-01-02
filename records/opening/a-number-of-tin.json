@@ -1,0 +1,126 @@
+{
+  "id": "a-number-of-tin",
+  "kind": "event",
+  "at": 2904.2,
+  "from": 2894,
+  "said": [
+    2904,
+    2907.4
+  ],
+  "name": {
+    "en": "A number",
+    "bn": "একটা নম্বর"
+  },
+  "line": {
+    "en": "From now on he is a number.",
+    "bn": "এবার থেকে তিনি একটা নম্বর।"
+  },
+  "lines": [
+    {
+      "said": [
+        2895,
+        2898.8
+      ],
+      "line": {
+        "en": "The depot by the river. A dip in her, and new clothes.",
+        "bn": "নদীর ধারে ডিপো। তাঁর জলে একটা ডুব, আর নতুন কাপড়।"
+      }
+    },
+    {
+      "said": [
+        2899.6,
+        2903
+      ],
+      "line": {
+        "en": "Round the neck comes a disc of tin.",
+        "bn": "গলায় ঝোলে টিনের চাকতি।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "farmer",
+      "kind": "history",
+      "name": {
+        "en": "The disc",
+        "bn": "চাকতি"
+      },
+      "says": {
+        "en": "A witness of 1905 saw numbers on tin discs round every neck. This number is ours.",
+        "bn": "১৯০৫-এর এক প্রত্যক্ষদর্শী দেখেন, সবার গলায় টিনের চাকতিতে নম্বর। এ নম্বরটা আমাদের।"
+      }
+    },
+    {
+      "id": "bath",
+      "kind": "history",
+      "name": {
+        "en": "The dip",
+        "bn": "ডুব"
+      },
+      "says": {
+        "en": "Those who arrived first took a dip from the bathing steps.",
+        "bn": "যাঁরা আসতেন, আগে স্নানের ঘাটে একটা ডুব দিতেন।"
+      }
+    },
+    {
+      "id": "clerk",
+      "name": {
+        "en": "The clerk",
+        "bn": "কেরানি"
+      },
+      "says": {
+        "en": "We drew him.",
+        "bn": "এঁকে আমরা এঁকেছি।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Somebody who watched in 1905 described it. Those who came stayed in a depot at Garden Reach. On arriving they bathed from the steps. Before the ship they got new clothes. Each had a number on a tin disc round the neck."
+    ],
+    "bn": [
+      "১৯০৫-এ চোখে দেখে এক জন লিখেছেন। গার্ডেনরিচের ডিপোয় থাকতেন সবাই। এসেই ঘাটে স্নান। জাহাজের আগে নতুন কাপড়। প্রত্যেকের গলায় টিনের চাকতিতে একটা নম্বর।"
+    ]
+  },
+  "withoutHer": "They bathed in her before they left.",
+  "place": {
+    "world": "earth",
+    "lat": 22.55,
+    "lon": 88.29
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1905",
+    "sure": "about"
+  },
+  "people": [
+    "girmitiyas",
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "The depot at Garden Reach, the dip from the bathing steps, new clothes, and the number on a tin disc round the neck.",
+        "bn": "গার্ডেনরিচের ডিপো, স্নানের ঘাট থেকে ডুব, নতুন কাপড়, আর গলায় টিনের চাকতিতে নম্বর।"
+      },
+      "source": {
+        "id": "bound-for-the-colonies",
+        "ref": {
+          "en": "“Bound for the Colonies”, 1905, in Brij V. Lal, Chalo Jahaji, pages 138 to 141",
+          "bn": "“Bound for the Colonies”, ১৯০৫, in Brij V. Lal, Chalo Jahaji, ১৩৮-১৪১ পৃষ্ঠা"
+        },
+        "url": "https://press-files.anu.edu.au/downloads/press/p212781/pdf/7.-Bound-for-the-Colonies-in-1905.pdf"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Whether it was done the same way in the early years.",
+    "bn": "গোড়ার দিকেও এমনই হত কি না।"
+  },
+  "ours": {
+    "en": "The clerk, and the number 123.",
+    "bn": "কেরানি, আর ১২৩ নম্বরটা।"
+  },
+  "media": []
+}

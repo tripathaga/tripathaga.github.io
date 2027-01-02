@@ -18,11 +18,11 @@ import { touchable, type Moving } from './things.ts';
 export const DAWN = colours('#5c98c8', '#a8ccd4', '#f8e0bc', '#ffe8b8', '#ffe8b8'), SUNSET = colours('#2c3c74', '#8c6490', '#f09474', '#ffcc8c', '#ffcc8c'), NIGHTLY = colours('#060a20', '#101a40', '#242c5c', '#4c4470', '#4c4470');
 const RIVER = colours('#f4ead0', '#b0b494', '#4c6c60'), LAWN = colours('#dce0a8', '#a4b468', '#5c7c40');
 
-export interface Front { sky: readonly Rgb[]; haze: Rgb; /** From 0 to 1: how much of the night lies over everything. */ night: number; aside: number; cam: readonly [number, number, number]; /** Where her water ends and the temple’s bank begins. */ bank?: number; high?: number; level?: number }
+export interface Front { sky: readonly Rgb[]; haze: Rgb; /** From 0 to 1: how much of the night lies over everything. */ night: number; aside: number; cam: readonly [number, number, number, number?]; /** Where her water ends and the temple’s bank begins. */ bank?: number; high?: number; level?: number }
 /** The visitor is on the river and looks at her eastern bank. */
 export function front(p: Painter, m: Moving, o: Front): { v: View; row: Row; fog: (z: number) => readonly [Rgb, number]; dim: (c: readonly Rgb[]) => Rgb[]; bank: number } {
   const { s, time, look } = m, bank = o.bank ?? 2.7, v: View = { x: 195 - look * 60, level: o.level ?? 400, high: o.high ?? 300, aside: o.aside }, dim = (c: readonly Rgb[]) => c.map((x) => blend(x, rgb('#101a44'), 0.66 * o.night)), fog = (z: number): readonly [Rgb, number] => [blend(o.haze, rgb('#141c44'), 0.5 * o.night), Math.min(0.8, z / 15 + 0.3 * o.night)];
-  p.near(o.cam[0], o.cam[1], o.cam[2], 1); p.sky(o.sky, [0.18, 0.34, 0.47]); starry(p, time, 320, o.night, look); clouds(p, 110, time, look, ['#ffffff', '#ffe8c8'], 0.28 * (1 - o.night));
+  p.near(o.cam[0], o.cam[1], o.cam[2], o.cam[3] ?? 1); p.sky(o.sky, [0.18, 0.34, 0.47]); starry(p, time, 320, o.night, look); clouds(p, 110, time, look, ['#ffffff', '#ffe8c8'], 0.28 * (1 - o.night));
   level(p, v, 'lawn', dim(LAWN), undefined, undefined, { near: bank - 0.1 }); horizon(p, v, o.haze, dim([rgb('#6c8c64')])[0], 15);
   level(p, v, 'wet', dim(colours('#c8b088', '#a08860', '#6c5440')), undefined, undefined, { near: 0.4, far: bank + 0.06 }); level(p, v, 'water', dim(RIVER), undefined, undefined, { near: 0.4, far: bank }); waves(p, v, { gone: s * 0.16, time, n: 190, light: o.night > 0.5 ? '#c8d8ff' : '#fffae4', dark: o.night > 0.5 ? '#14244c' : '#4c6458', alpha: 0.52, far: bank - 0.2 });
   for (let i = 0; i < 5; i++) { const w = p.wide + 260; p.glow(195 - w + wrap(hash(i, 51) * w * 2 + s * (60 + i * 9), w * 2), v.level + v.high / bank + 46 + i * 44, 180, o.night > 0.5 ? '#8ca0d8' : i % 2 ? '#fff4c8' : '#2c3c34', o.night > 0.5 ? 0.2 : 0.22, 0.3, undefined, 0); }

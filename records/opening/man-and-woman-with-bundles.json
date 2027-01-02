@@ -1,0 +1,101 @@
+{
+  "id": "man-and-woman-with-bundles",
+  "kind": "event",
+  "at": 2874.6,
+  "from": 2868,
+  "said": [
+    2869.6,
+    2873.6
+  ],
+  "name": {
+    "en": "With a bundle each",
+    "bn": "হাতে একটা পুঁটলি"
+  },
+  "line": {
+    "en": "Garden Reach, Kolkata’s port. A man, a woman, all they own.",
+    "bn": "গার্ডেনরিচ, কলকাতা বন্দর। এক পুরুষ, এক নারী, এই তাঁদের সব।"
+  },
+  "lines": [
+    {
+      "said": [
+        2874.4,
+        2878.8
+      ],
+      "line": {
+        "en": "They stand for those who left from here, across the sea.",
+        "bn": "এখান থেকে যাঁরা সাগর পেরিয়েছিলেন, এঁরা তাঁদের স্মৃতি।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "mai-baap",
+      "kind": "history",
+      "name": {
+        "en": "Mai-Baap, mother and father",
+        "bn": "মাই-বাপ"
+      },
+      "says": {
+        "en": "Put up at Suriname Ghat in 2015.",
+        "bn": "সুরিনাম ঘাটে বসানো, ২০১৫ সালে।"
+      }
+    },
+    {
+      "id": "ferry",
+      "name": {
+        "en": "The ferry",
+        "bn": "খেয়া"
+      },
+      "says": {
+        "en": "We drew it.",
+        "bn": "এটা আমাদের আঁকা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "At Suriname Ghat in Garden Reach stand a man and a woman, each with a small bundle. People call them Mai-Baap, mother and father. They were unveiled on 7 October 2015, for the people who were taken from here to Suriname in South America."
+    ],
+    "bn": [
+      "গার্ডেনরিচের সুরিনাম ঘাটে দাঁড়িয়ে এক পুরুষ আর এক নারী, হাতে ছোট একটা করে পুঁটলি। লোকে বলে মাই-বাপ। ২০১৫-র ৭ অক্টোবর এঁদের আবরণ খোলা হয়, এখান থেকে দক্ষিণ আমেরিকার সুরিনামে যাঁদের নিয়ে যাওয়া হয়েছিল, তাঁদের স্মৃতিতে।"
+    ]
+  },
+  "withoutHer": "The ships left from her bank.",
+  "place": {
+    "world": "earth",
+    "lat": 22.55,
+    "lon": 88.29
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "The Mai-Baap statue at Suriname Ghat in Garden Reach, a man and a woman each with a small bundle, unveiled on 7 October 2015.",
+        "bn": "গার্ডেনরিচের সুরিনাম ঘাটে মাই-বাপ মূর্তি, হাতে ছোট পুঁটলি নিয়ে পুরুষ আর নারী; আবরণ খোলা হয় ২০১৫-র ৭ অক্টোবর।"
+      },
+      "source": {
+        "id": "live-history-suriname",
+        "ref": {
+          "en": "Live History India, Suriname Ghat",
+          "bn": "Live History India, সুরিনাম ঘাট"
+        },
+        "url": "https://www.livehistoryindia.com/story/living-culture/suriname-ghat-tracing-the-journey-of-suriname-indians"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Most of the names of those who left from this bank.",
+    "bn": "এ পাড় থেকে যাঁরা গিয়েছিলেন, তাঁদের বেশির ভাগের নাম।"
+  },
+  "ours": {
+    "en": "The statue is drawn after descriptions, in our own way. The trees and cranes are ours.",
+    "bn": "মূর্তিটা বর্ণনা পড়ে, নিজেদের মতো করে আঁকা। গাছ আর ক্রেন আমাদের।"
+  },
+  "media": []
+}

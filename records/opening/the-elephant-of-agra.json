@@ -1,0 +1,143 @@
+{
+  "id": "the-elephant-of-agra",
+  "kind": "event",
+  "at": 2179.2,
+  "from": 2170,
+  "said": [
+    2178.2,
+    2181.6
+  ],
+  "name": {
+    "en": "The elephant",
+    "bn": "হাতি"
+  },
+  "line": {
+    "en": "It lays its trunk on him, gently.",
+    "bn": "হাতি আস্তে করে শুঁড় রাখে তাঁর গায়ে।"
+  },
+  "lines": [
+    {
+      "said": [
+        2171,
+        2175
+      ],
+      "line": {
+        "en": "Agra. Father da Cruz, a priest, is thrown before an elephant.",
+        "bn": "আগ্রা। পাদরি দা ক্রুজকে ফেলা হল হাতির সামনে।"
+      }
+    },
+    {
+      "said": [
+        2182.3,
+        2185.6
+      ],
+      "line": {
+        "en": "So the story goes. Scholars doubt he was there.",
+        "bn": "কাহিনি এমনই। পণ্ডিতরা বলেন, তিনি হয়তো সেখানে ছিলেনই না।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "elephant",
+      "kind": "tradition",
+      "name": {
+        "en": "The elephant",
+        "bn": "হাতি"
+      },
+      "says": {
+        "en": "It was to kill him. It bent down and caressed him.",
+        "bn": "মেরে ফেলার কথা। সে নুয়ে আদর করল।"
+      }
+    },
+    {
+      "id": "priest",
+      "kind": "tradition",
+      "name": {
+        "en": "Father John da Cruz",
+        "bn": "ফাদার জন দা ক্রুজ"
+      },
+      "says": {
+        "en": "After this he was set free, the story says, and could go back to Hooghly.",
+        "bn": "কাহিনি বলে, এরপর তিনি ছাড়া পান, ফিরতে পারেন হুগলিতে।"
+      }
+    },
+    {
+      "id": "emperor",
+      "kind": "tradition",
+      "name": {
+        "en": "Shah Jahan",
+        "bn": "শাহ জাহান"
+      },
+      "says": {
+        "en": "He let them go and gave them land, it is told.",
+        "bn": "তিনি এদের ছেড়ে দেন, জমিও দেন, এমনই বলা হয়।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "The prisoners were led to Agra. There, it is told, Father John da Cruz was to be killed by an elephant, but it bent down before him and caressed him with its trunk. The emperor let him and the others go, and gave them land by the river.",
+      "The gazetteer adds that later research found no proof that he was taken to Agra at all. That the Portuguese came back to Hooghly in 1633 is history."
+    ],
+    "bn": [
+      "বন্দিদের নিয়ে যাওয়া হয় আগ্রায়। বলা হয়, সেখানে ফাদার জন দা ক্রুজকে ফেলা হয় হাতির সামনে, মারার জন্য। কিন্তু সে নুয়ে পড়ে শুঁড় দিয়ে আদর করে। বাদশাহ তাঁকে আর অন্যদের ছেড়ে দেন, নদীর ধারে জমিও দেন।",
+      "গেজেটিয়ার যোগ করে, পরে খোঁজ করে তাঁর আগ্রায় যাওয়ার কোনও প্রমাণ মেলেনি। পর্তুগিজরা যে ১৬৩৩-এ হুগলিতে ফেরে, সেটা ইতিহাস।"
+    ]
+  },
+  "withoutHer": "The story tells how they were allowed back to her bank.",
+  "place": {
+    "world": "earth",
+    "lat": 27.18,
+    "lon": 78.02
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1633",
+    "sure": "about"
+  },
+  "people": [
+    "shah-jahan"
+  ],
+  "claims": [
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "Father da Cruz was thrown before an elephant, which caressed him. Recent research found no proof that he was taken to Agra.",
+        "bn": "ফাদার দা ক্রুজকে হাতির সামনে ফেলা হয়, হাতি তাঁকে আদর করে। পরের খোঁজে তাঁর আগ্রা যাওয়ার প্রমাণ মেলেনি।"
+      },
+      "source": {
+        "id": "hooghly-gazetteer-1912",
+        "ref": {
+          "en": "L. S. S. O’Malley and M. Chakravarti, Bengal District Gazetteers: Hooghly, 1912, page 52",
+          "bn": "L. S. S. O’Malley and M. Chakravarti, Bengal District Gazetteers: Hooghly, ১৯১২, ৫২ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.206870"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The Portuguese returned in 1633 and were given land, 777 bighas.",
+        "bn": "পর্তুগিজরা ১৬৩৩-এ ফেরে, পায় ৭৭৭ বিঘা জমি।"
+      },
+      "source": {
+        "id": "hooghly-gazetteer-1912",
+        "ref": {
+          "en": "L. S. S. O’Malley and M. Chakravarti, Bengal District Gazetteers: Hooghly, 1912, page 52",
+          "bn": "L. S. S. O’Malley and M. Chakravarti, Bengal District Gazetteers: Hooghly, ১৯১২, ৫২ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.206870"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Whether any of it happened at Agra.",
+    "bn": "আগ্রায় এর কিছু আদৌ ঘটেছিল কি না।"
+  },
+  "ours": {
+    "en": "The court, the canopy and the crowd are ours.",
+    "bn": "দরবার, চাঁদোয়া আর ভিড় আমাদের আঁকা।"
+  },
+  "media": []
+}

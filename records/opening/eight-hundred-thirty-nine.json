@@ -1,0 +1,132 @@
+{
+  "id": "eight-hundred-thirty-nine",
+  "kind": "event",
+  "at": 2583.4,
+  "from": 2574,
+  "said": [
+    2579.6,
+    2583
+  ],
+  "name": {
+    "en": "839",
+    "bn": "৮৩৯"
+  },
+  "line": {
+    "en": "In the year 1818 the officials counted 839 women.",
+    "bn": "১৮১৮ সালে সরকারি লোক গুনেছিল ৮৩৯ জন মেয়ে।"
+  },
+  "lines": [
+    {
+      "said": [
+        2575,
+        2578.8
+      ],
+      "line": {
+        "en": "He writes against it in Bengali, so that many can read it.",
+        "bn": "এর বিরুদ্ধে তিনি লেখেন বাংলায়, যাতে অনেকে পড়তে পারে।"
+      }
+    },
+    {
+      "said": [
+        2583.7,
+        2587.4
+      ],
+      "line": {
+        "en": "Each light here is one of them.",
+        "bn": "এখানে প্রতিটা আলো তাঁদের এক জন।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "lights",
+      "kind": "history",
+      "name": {
+        "en": "839 lights",
+        "bn": "৮৩৯টা আলো"
+      },
+      "says": {
+        "en": "Counted in the lands under the Company’s Bengal government: 378 in 1815, 839 in 1818.",
+        "bn": "বাংলা সরকারের এলাকায় গোনা: ১৮১৫-য় ৩৭৮, ১৮১৮-য় ৮৩৯।"
+      }
+    },
+    {
+      "id": "rammohun",
+      "kind": "history",
+      "name": {
+        "en": "Rammohun Roy",
+        "bn": "রামমোহন রায়"
+      },
+      "says": {
+        "en": "His first tract on it came out in Bengali in 1818, then in English.",
+        "bn": "এ নিয়ে তাঁর প্রথম বই বেরোয় বাংলায়, ১৮১৮-য়, পরে ইংরেজিতে।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "From 1815 the Company’s officials counted the widows who were burned. In four years they counted 378, 441, 707 and 839. The government counted, and did not forbid it. It feared for its rule.",
+      "Rammohun Roy wrote a talk between somebody who is for it and somebody who is against it, in plain Bengali, and had it spread where widows were burned most."
+    ],
+    "bn": [
+      "১৮১৫ থেকে কোম্পানির লোক সতীদাহের হিসেব রাখত। চার বছরে গোনা হয় ৩৭৮, ৪৪১, ৭০৭ আর ৮৩৯। সরকার গুনত, বারণ করত না। ভয় ছিল রাজত্ব নিয়ে।",
+      "রামমোহন রায় লেখেন এক কথোপকথন, এক জন পক্ষে, এক জন বিপক্ষে, সহজ বাংলায়। যেখানে সতীদাহ সবচেয়ে বেশি, সেখানে ছড়িয়ে দেন।"
+    ]
+  },
+  "withoutHer": "Almost two in three of them died in the Calcutta division, the land of her last stretch.",
+  "place": {
+    "world": "earth",
+    "lat": 22.59,
+    "lon": 88.35
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1818",
+    "sure": "year"
+  },
+  "people": [
+    "rammohun",
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "Widows burned in 1815 to 1818: 378, 441, 707, 839. In the Calcutta division 544 in 1818.",
+        "bn": "১৮১৫ থেকে ১৮১৮: ৩৭৮, ৪৪১, ৭০৭, ৮৩৯। ১৮১৮-য় কলকাতা বিভাগে ৫৪৪।"
+      },
+      "source": {
+        "id": "collet-1914",
+        "ref": {
+          "en": "S. D. Collet, Life and Letters of Raja Rammohun Roy, 2nd edition, 1914, page 46",
+          "bn": "S. D. Collet, Life and Letters of Raja Rammohun Roy, ২nd edition, ১৯১৪, ৪৬ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/lifelettersofraj00collrich"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The tract had been for several weeks in wide circulation in Bengali before the English translation of 30 November 1818.",
+        "bn": "১৮১৮-র ৩০ নভেম্বরের ইংরেজি অনুবাদের আগেই বাংলা বইটা কয়েক সপ্তাহ ধরে ছড়িয়েছিল।"
+      },
+      "source": {
+        "id": "collet-1914",
+        "ref": {
+          "en": "S. D. Collet, Life and Letters of Raja Rammohun Roy, 2nd edition, 1914, page 51",
+          "bn": "S. D. Collet, Life and Letters of Raja Rammohun Roy, ২nd edition, ১৯১৪, ৫১ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/lifelettersofraj00collrich"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How many were not counted.",
+    "bn": "কত জন হিসেবের বাইরে ছিলেন।"
+  },
+  "ours": {
+    "en": "The lights are our sign for them. There are exactly 839 in the picture.",
+    "bn": "আলোগুলো আমাদের চিহ্ন। ছবিতে ঠিক ৮৩৯টাই আছে।"
+  },
+  "media": []
+}

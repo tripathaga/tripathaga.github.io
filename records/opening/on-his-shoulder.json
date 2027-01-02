@@ -1,11 +1,11 @@
 {
   "id": "on-his-shoulder",
   "kind": "event",
-  "at": 2305.6,
-  "from": 2304,
+  "at": 2492.6,
+  "from": 2491,
   "said": [
-    2305.6,
-    2310
+    2492.6,
+    2497
   ],
   "name": {
     "en": "On his shoulder",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        2311.2,
-        2315.8
+        2498.2,
+        2502.8
       ],
       "line": {
         "en": "“Where you carry me on your shoulder, there I will live.”",
@@ -28,8 +28,8 @@
     },
     {
       "said": [
-        2317,
-        2321
+        2504,
+        2508
       ],
       "line": {
         "en": "That place is Belur, the home of his monks today.",

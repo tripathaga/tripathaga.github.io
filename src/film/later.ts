@@ -36,4 +36,8 @@ export { across, arrives, vesper } from './dakshineswar.ts';
 export { carries, chains, dreams, formless, lantern, longs, melts, raises, rupee, salt, steams, struck, wadesIn } from './dakshineswar-then.ts';
 export { eats, laysDown, padmaWide, postman, quarrel, shoal, spared, threeFall, upstream, window } from './padma.ts';
 export { bridal, dancing, floats, homeward, iron, joins, tribeni, wash } from './behula.ts';
+export { alone, eaten, field, idle, palashi, silver, towed, turban } from './plassey.ts';
+export { dims, leaps, returns, sail, spares, types } from './towns.ts';
+export { burningGhat, counted, forbidden, lives, pleads, procession } from './rammohun.ts';
+export { blackWater, boards, cane, depot, farLake, recruiter, statue, widens } from './ships.ts';
 export const plates = { ...PRAYAG, ...KASHI, ...STORIES, ...PATNA, ...PARTING, ...DURGA, ...SHYAMA, ...NADIA, ...RASHMONI, ...PEOPLE }, even = { ...PRAYAG_EVEN, ...KASHI_EVEN, ...STORIES_EVEN, ...PATNA_EVEN, ...PARTING_EVEN, ...DURGA_EVEN, ...SHYAMA_EVEN, ...NADIA_EVEN, ...RASHMONI_EVEN, ...PEOPLE_EVEN }, larger = { ...PRAYAG_LARGER, ...KASHI_LARGER, ...STORIES_LARGER, ...PATNA_LARGER, ...PARTING_LARGER, ...DURGA_LARGER, ...SHYAMA_LARGER, ...NADIA_LARGER, ...RASHMONI_LARGER, ...PEOPLE_LARGER };

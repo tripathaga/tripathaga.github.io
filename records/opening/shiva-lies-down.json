@@ -1,11 +1,11 @@
 {
   "id": "shiva-lies-down",
   "kind": "event",
-  "at": 1692,
-  "from": 1686,
+  "at": 1791,
+  "from": 1785,
   "said": [
-    1692,
-    1695.6
+    1791,
+    1794.6
   ],
   "name": {
     "en": "She stops",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        1687.2,
-        1691
+        1786.2,
+        1790
       ],
       "line": {
         "en": "She has won. Wild with joy she dances, and the earth shakes.",
@@ -28,8 +28,8 @@
     },
     {
       "said": [
-        1696.6,
-        1701.2
+        1795.6,
+        1800.2
       ],
       "line": {
         "en": "Her foot is on him! Ashamed, she bites her tongue, and stops.",

@@ -1,0 +1,108 @@
+{
+  "id": "seven-hundred-chests",
+  "kind": "event",
+  "at": 1445,
+  "from": 1440.2,
+  "said": [
+    1441.2,
+    1445.4
+  ],
+  "name": {
+    "en": "Seven hundred chests",
+    "bn": "সাতশো সিন্দুক"
+  },
+  "line": {
+    "en": "Now Bengal pays. Seven hundred chests of silver go down the river.",
+    "bn": "এবার দাম দেয় বাংলা। সাতশো সিন্দুক রুপো চলে নদী বেয়ে।"
+  },
+  "lines": [
+    {
+      "said": [
+        1446.2,
+        1451
+      ],
+      "line": {
+        "en": "A hundred boats, 72 lakh rupees, with flags and music.",
+        "bn": "একশো নৌকো, ৭২ লাখ টাকা, সঙ্গে নিশান আর বাজনা।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "chests",
+      "kind": "history",
+      "name": {
+        "en": "The chests",
+        "bn": "সিন্দুক"
+      },
+      "says": {
+        "en": "72,71,666 rupees in coined silver, the first part of what was promised.",
+        "bn": "৭২,৭১,৬৬৬ টাকার রুপোর মুদ্রা। যা কথা হয়েছিল তার প্রথম কিস্তি।"
+      }
+    },
+    {
+      "id": "flag",
+      "kind": "history",
+      "name": {
+        "en": "The flags",
+        "bn": "নিশান"
+      },
+      "says": {
+        "en": "The boats went with banners displayed.",
+        "bn": "নৌকো চলেছিল নিশান উড়িয়ে।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "The new Nawab had to pay for his seat. On 6 July 1757 the first 72,71,666 rupees in silver left Murshidabad, packed in 700 chests on 100 boats. All the boats of the English ships met them and brought them down to Calcutta, with banners and music.",
+      "By the account of Orme 1,07,65,737 rupees were paid in all at that time."
+    ],
+    "bn": [
+      "আসনের দাম দিতে হল নতুন নবাবকে। ১৭৫৭ সালের ৬ জুলাই মুর্শিদাবাদ থেকে রওনা হল প্রথম ৭২,৭১,৬৬৬ টাকার রুপো, ৭০০ সিন্দুকে, ১০০ নৌকোয়। ইংরেজ জাহাজের সব নৌকো এসে সঙ্গ নিল, নিশান উড়িয়ে বাজনা বাজিয়ে নিয়ে গেল কলকাতা।",
+      "অর্মের হিসেবে সে সময় মোট দেওয়া হয় ১,০৭,৬৫,৭৩৭ টাকা।"
+    ]
+  },
+  "withoutHer": "She carried Bengal’s silver away.",
+  "place": {
+    "world": "earth",
+    "lat": 23.6,
+    "lon": 88.35
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1757-07",
+    "sure": "month"
+  },
+  "people": [
+    "mir-jafar",
+    "clive",
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "On 6 July 72,71,666 rupees in coined silver, packed in 700 chests, were laden on 100 boats; the boats of the squadron escorted them with banners displayed and music sounding.",
+        "bn": "৬ জুলাই ৭২,৭১,৬৬৬ টাকার রৌপ্যমুদ্রা ৭০০ সিন্দুকে ভরে ১০০ নৌকোয় তোলা হয়; নিশান উড়িয়ে, বাজনা বাজিয়ে সঙ্গে যায় নৌবহরের নৌকো।"
+      },
+      "source": {
+        "id": "orme-1861",
+        "ref": {
+          "en": "Robert Orme, Military Transactions of the British Nation in Indostan, vol. 2, reprint of 1861, pages 187 and 188",
+          "bn": "Robert Orme, Military Transactions of the British Nation in Indostan, vol. ২, reprint of ১৮৬১, ১৮৭, ১৮৮ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/historyofmilitar02ormeuoft"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How this money was gathered, and who in the end had less.",
+    "bn": "এ টাকা কী ভাবে জোগাড় হয়েছিল, আর শেষ পর্যন্ত কার কমল।"
+  },
+  "ours": {
+    "en": "The number of boats in the picture, and the look of the chests and flags.",
+    "bn": "ছবিতে নৌকোর সংখ্যা, সিন্দুক আর নিশানের চেহারা।"
+  },
+  "media": []
+}

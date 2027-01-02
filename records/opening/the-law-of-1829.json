@@ -1,0 +1,164 @@
+{
+  "id": "the-law-of-1829",
+  "kind": "event",
+  "at": 2594.8,
+  "from": 2588,
+  "said": [
+    2589,
+    2593
+  ],
+  "name": {
+    "en": "The law",
+    "bn": "আইন"
+  },
+  "line": {
+    "en": "4 December 1829. Burning widows is now a crime.",
+    "bn": "৪ ডিসেম্বর ১৮২৯। সতীদাহ এখন অপরাধ।"
+  },
+  "lines": [
+    {
+      "said": [
+        2593.8,
+        2597.9
+      ],
+      "line": {
+        "en": "800 men of Calcutta sign against the law. London rejects them.",
+        "bn": "আইনের বিরুদ্ধে সই করে কলকাতার ৮০০ জন। লন্ডন মানে না।"
+      }
+    },
+    {
+      "said": [
+        2598.5,
+        2601.6
+      ],
+      "line": {
+        "en": "She turns round, and walks home.",
+        "bn": "উনি ঘুরে দাঁড়ান। বাড়ি যান হেঁটে।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "law",
+      "kind": "history",
+      "name": {
+        "en": "The law",
+        "bn": "আইন"
+      },
+      "says": {
+        "en": "The governor-general, William Bentinck, signed it.",
+        "bn": "সই করেন গভর্নর-জেনারেল উইলিয়াম বেন্টিঙ্ক।"
+      }
+    },
+    {
+      "id": "torch",
+      "name": {
+        "en": "The torch",
+        "bn": "মশাল"
+      },
+      "says": {
+        "en": "We drew how it goes out in her water.",
+        "bn": "তাঁর জলে এটা নেভে, আমরা এঁকেছি।"
+      }
+    },
+    {
+      "id": "drums",
+      "name": {
+        "en": "The drums",
+        "bn": "ঢাক"
+      },
+      "says": {
+        "en": "We drew them falling silent.",
+        "bn": "এঁকেছি, কী ভাবে চুপ করে যায়।"
+      }
+    },
+    {
+      "id": "woman",
+      "name": {
+        "en": "The widow",
+        "bn": "বিধবা"
+      },
+      "says": {
+        "en": "We drew her, for all who were not burned after this day.",
+        "bn": "এঁকে এঁকেছি তাঁদের সকলের হয়ে, এ দিনের পরে যাঁরা পুড়লেন না।"
+      }
+    },
+    {
+      "id": "wood",
+      "name": {
+        "en": "The wood",
+        "bn": "কাঠ"
+      },
+      "says": {
+        "en": "We drew it unlit.",
+        "bn": "আগুন ছাড়াই এঁকেছি।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "On 4 December 1829 the governor-general, Lord William Bentinck, made the burning of widows a crime in the Company’s Bengal lands. The law itself says that the religion of the Hindus nowhere demands it as a duty.",
+      "Six weeks later 800 inhabitants of Calcutta asked him to take it back, and pandits signed with them. They appealed to London. Rammohun Roy went there to speak against them. In July 1833 the appeal was rejected."
+    ],
+    "bn": [
+      "১৮২৯ সালের ৪ ডিসেম্বর গভর্নর-জেনারেল লর্ড উইলিয়াম বেন্টিঙ্ক কোম্পানির বাংলা এলাকায় সতীদাহকে অপরাধ ঘোষণা করেন। আইনেই লেখা, হিন্দুদের ধর্মে কোথাও এটা অবশ্যকর্তব্য নয়।",
+      "ছ’সপ্তাহ পরে কলকাতার ৮০০ বাসিন্দা আইন ফেরাতে বলেন, সঙ্গে সই করেন পণ্ডিতরাও। আপিল যায় লন্ডনে। তার বিরুদ্ধে বলতে সেখানে যান রামমোহন রায়। ১৮৩৩-এর জুলাইয়ে আপিল খারিজ হয়।"
+    ]
+  },
+  "withoutHer": "On her banks the wood was no longer lit for the living.",
+  "place": {
+    "world": "earth",
+    "lat": 22.59,
+    "lon": 88.35
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1829-12-04",
+    "sure": "day"
+  },
+  "people": [
+    "rammohun",
+    "bentinck"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "The regulation of 4 December 1829, which calls the practice nowhere enjoined as an imperative duty, and the petition against it by 800 inhabitants of Calcutta of 14 January 1830.",
+        "bn": "১৮২৯-এর ৪ ডিসেম্বরের আইন, যাতে লেখা এটা কোথাও অবশ্যকর্তব্য নয়; আর ১৮৩০-এর ১৪ জানুয়ারি তার বিরুদ্ধে কলকাতার ৮০০ বাসিন্দার আবেদন।"
+      },
+      "source": {
+        "id": "collet-1914",
+        "ref": {
+          "en": "S. D. Collet, Life and Letters of Raja Rammohun Roy, 2nd edition, 1914, pages 148 to 151",
+          "bn": "S. D. Collet, Life and Letters of Raja Rammohun Roy, ২nd edition, ১৯১৪, ১৪৮-১৫১ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/lifelettersofraj00collrich"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "On 11 July 1833 the appeal against the abolition was rejected by Parliament.",
+        "bn": "১৮৩৩-এর ১১ জুলাই আইনের বিরুদ্ধে আপিল খারিজ করে পার্লামেন্ট।"
+      },
+      "source": {
+        "id": "collet-1914",
+        "ref": {
+          "en": "S. D. Collet, Life and Letters of Raja Rammohun Roy, 2nd edition, 1914, page 173",
+          "bn": "S. D. Collet, Life and Letters of Raja Rammohun Roy, ২nd edition, ১৯১৪, ১৭৩ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/lifelettersofraj00collrich"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How many widows the law saved, and how many were still burned in secret.",
+    "bn": "এ আইন কত বিধবাকে বাঁচিয়েছে, আর লুকিয়ে কত জনকে তবু পোড়ানো হয়েছে।"
+  },
+  "ours": {
+    "en": "No such scene is recorded for that day. We put into one picture what the law meant.",
+    "bn": "সে দিন এমন দৃশ্যের কোনও বিবরণ নেই। আইনের মানেটুকু এক ছবিতে এঁকেছি।"
+  },
+  "media": []
+}

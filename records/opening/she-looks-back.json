@@ -1,0 +1,141 @@
+{
+  "id": "she-looks-back",
+  "kind": "event",
+  "at": 2913.6,
+  "from": 2908,
+  "said": [
+    2912.9,
+    2916.8
+  ],
+  "name": {
+    "en": "She looks back",
+    "bn": "ফিরে তাকান"
+  },
+  "line": {
+    "en": "Halfway up she understands: she is leaving home.",
+    "bn": "মাঝপথে উনি বোঝেন, দেশ ছেড়ে যাচ্ছেন।"
+  },
+  "lines": [
+    {
+      "said": [
+        2909,
+        2912.2
+      ],
+      "line": {
+        "en": "Six at a time they go on board.",
+        "bn": "ছ’জন ছ’জন করে জাহাজে ওঠেন।"
+      }
+    },
+    {
+      "said": [
+        2918.6,
+        2923
+      ],
+      "line": {
+        "en": "Mauritius, Guyana, Trinidad, Suriname, Fiji: so far the ships go.",
+        "bn": "মরিশাস, গায়ানা, ত্রিনিদাদ, সুরিনাম, ফিজি: এত দূর যায় জাহাজ।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "weeps",
+      "kind": "history",
+      "name": {
+        "en": "She who weeps",
+        "bn": "যিনি কাঁদেন"
+      },
+      "says": {
+        "en": "A witness of 1905 saw a woman understand it all at once, and weep.",
+        "bn": "১৯০৫-এর এক প্রত্যক্ষদর্শী দেখেছিলেন, এক নারী হঠাৎ সব বুঝে কেঁদে ফেললেন।"
+      }
+    },
+    {
+      "id": "ship",
+      "kind": "history",
+      "name": {
+        "en": "The ship",
+        "bn": "জাহাজ"
+      },
+      "says": {
+        "en": "The first to Suriname, the Lalla Rookh, left on 26 February 1873 with 410 people.",
+        "bn": "সুরিনামের প্রথম জাহাজ লালা রুখ ছাড়ে ১৮৭৩-এর ২৬ ফেব্রুয়ারি, ৪১০ জন নিয়ে।"
+      }
+    },
+    {
+      "id": "clerk",
+      "name": {
+        "en": "The clerk",
+        "bn": "কেরানি"
+      },
+      "says": {
+        "en": "We drew him with his list.",
+        "bn": "এঁকেছি, হাতে তালিকা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "They went up the gangway six at a time, each with a bright blanket. The witness of 1905 tells of a woman who suddenly knew that she was leaving her home. She began to weep, and others wept with her. The red sun was sinking in the Hooghly."
+    ],
+    "bn": [
+      "ছ’জন ছ’জন করে তাঁরা উঠতেন, হাতে উজ্জ্বল রঙের কম্বল। ১৯০৫-এর সেই বিবরণে আছে এক নারীর কথা, যিনি হঠাৎ বোঝেন দেশ ছেড়ে যাচ্ছেন। তিনি কাঁদতে থাকেন, সঙ্গে আরও কয়েক জন। হুগলির জলে তখন ডুবছে লাল সূর্য।"
+    ]
+  },
+  "withoutHer": "What she looks back at is Ganga, and the land behind her.",
+  "place": {
+    "world": "earth",
+    "lat": 22.55,
+    "lon": 88.29
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1905",
+    "sure": "about"
+  },
+  "people": [
+    "girmitiyas",
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "Sent on board six at a time, with a bright blanket; a woman realises that she is leaving home and weeps, and others with her; the red sun sinking in the Hooghly.",
+        "bn": "ছ’জন ছ’জন করে জাহাজে, উজ্জ্বল কম্বল নিয়ে; এক নারী বোঝেন দেশ ছাড়ছেন, কাঁদেন, সঙ্গে অন্যেরাও; হুগলিতে ডুবন্ত লাল সূর্য।"
+      },
+      "source": {
+        "id": "bound-for-the-colonies",
+        "ref": {
+          "en": "“Bound for the Colonies”, 1905, in Brij V. Lal, Chalo Jahaji, pages 138 to 141",
+          "bn": "“Bound for the Colonies”, ১৯০৫, in Brij V. Lal, Chalo Jahaji, ১৩৮-১৪১ পৃষ্ঠা"
+        },
+        "url": "https://press-files.anu.edu.au/downloads/press/p212781/pdf/7.-Bound-for-the-Colonies-in-1905.pdf"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The Lalla Rookh left Calcutta on 26 February 1873 with 410 people and reached Suriname on 5 June with 399.",
+        "bn": "লালা রুখ কলকাতা ছাড়ে ১৮৭৩-এর ২৬ ফেব্রুয়ারি, ৪১০ জন নিয়ে; ৫ জুন সুরিনামে পৌঁছন ৩৯৯ জন।"
+      },
+      "source": {
+        "id": "live-history-suriname",
+        "ref": {
+          "en": "Live History India, Suriname Ghat",
+          "bn": "Live History India, সুরিনাম ঘাট"
+        },
+        "url": "https://www.livehistoryindia.com/story/living-culture/suriname-ghat-tracing-the-journey-of-suriname-indians"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Her name.",
+    "bn": "ওঁর নাম।"
+  },
+  "ours": {
+    "en": "That she sinks down on the plank, and that one woman holds her. In 1905 ships had steam; ours is an older one with sails.",
+    "bn": "ওঁর তক্তার উপর বসে পড়া, আর এক নারীর জড়িয়ে ধরা। ১৯০৫-এ জাহাজ চলত বাষ্পে; আমাদেরটা পুরনো, পালের।"
+  },
+  "media": []
+}

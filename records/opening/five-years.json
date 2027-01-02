@@ -1,0 +1,172 @@
+{
+  "id": "five-years",
+  "kind": "event",
+  "at": 2885.4,
+  "from": 2880,
+  "said": [
+    2885.5,
+    2888.9
+  ],
+  "name": {
+    "en": "Only five years",
+    "bn": "মাত্র পাঁচ বছর"
+  },
+  "line": {
+    "en": "Good wages, they promise. Only five years.",
+    "bn": "ভাল মাইনে, তারা কথা দেয়। মাত্র পাঁচ বছর।"
+  },
+  "lines": [
+    {
+      "said": [
+        2881,
+        2884.8
+      ],
+      "line": {
+        "en": "After 1834. In villages far up the river, recruiters go round.",
+        "bn": "১৮৩৪-এর পরে। উজানের গ্রামে গ্রামে ঘোরে আড়কাঠি।"
+      }
+    },
+    {
+      "said": [
+        2889.6,
+        2893.3
+      ],
+      "line": {
+        "en": "Some agree. Some are tricked. Some are kidnapped.",
+        "bn": "কেউ রাজি হয়। কেউ ঠকে। কাউকে তুলে নিয়ে যায়।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "recruiter",
+      "kind": "history",
+      "name": {
+        "en": "The recruiter",
+        "bn": "আড়কাঠি"
+      },
+      "says": {
+        "en": "In 1838 a magistrate punished twenty kidnappers and set 125 people free.",
+        "bn": "১৮৩৮-এ এক ম্যাজিস্ট্রেট কুড়ি জন ছেলেধরাকে সাজা দেন, ছাড়িয়ে দেন ১২৫ জনকে।"
+      }
+    },
+    {
+      "id": "farmer",
+      "name": {
+        "en": "A farmer",
+        "bn": "এক চাষি"
+      },
+      "says": {
+        "en": "We drew him. Nobody wrote down what he thought.",
+        "bn": "এঁকে আমরা এঁকেছি। কী ভাবছিলেন, কেউ লেখেনি।"
+      }
+    },
+    {
+      "id": "wife",
+      "name": {
+        "en": "His wife",
+        "bn": "তাঁর স্ত্রী"
+      },
+      "says": {
+        "en": "We drew her. In the first years very few women went.",
+        "bn": "এঁকেও এঁকেছি। গোড়ার দিকে মেয়েরা যেতেন খুব কম।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "The British Empire had ended slavery, and the owners of its sugar islands wanted new hands. From 1834 on ships took people from India, first to Mauritius. They were bound for five years. They came to be called girmitiyas, the people of the agreement.",
+      "A report of 1840 tells of kidnapping, and of prison houses in villages near Calcutta. But many also went by their own choice, away from debt or hunger or a bad home."
+    ],
+    "bn": [
+      "ব্রিটিশ সাম্রাজ্যে দাসপ্রথা উঠে যাচ্ছে, চিনির দ্বীপগুলোর মালিকদের চাই নতুন হাত। ১৮৩৪ থেকে জাহাজ লোক নিয়ে যেতে থাকে ভারত থেকে, প্রথমে মরিশাসে। চুক্তি পাঁচ বছরের। পরে তাঁদের নাম হয় গিরমিটিয়া, চুক্তির মানুষ।",
+      "১৮৪০-এর এক বিবরণে আছে অপহরণের কথা, কলকাতার কাছের গ্রামে কয়েদখানার কথা। আবার অনেকে গিয়েছিলেন নিজের ইচ্ছেয়, ধার, খিদে বা অশান্তির সংসার ছেড়ে।"
+    ]
+  },
+  "withoutHer": "They came down on her to the port.",
+  "place": {
+    "world": "earth",
+    "lat": 25.6,
+    "lon": 84.1
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1834",
+    "to": "1917",
+    "sure": "about"
+  },
+  "people": [
+    "girmitiyas",
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "Kidnapping, prison depots in the villages near Calcutta, twenty kidnappers punished and 125 people released in 1838.",
+        "bn": "অপহরণ, কলকাতার কাছের গ্রামে কয়েদখানা, ১৮৩৮-এ কুড়ি জন অপহরণকারীর সাজা আর ১২৫ জনের মুক্তি।"
+      },
+      "source": {
+        "id": "scoble-1840",
+        "ref": {
+          "en": "John Scoble, Hill Coolies, 1840, pages 7 and 8",
+          "bn": "John Scoble, Hill Coolies, ১৮৪০, ৭, ৮ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/hillcooliesbrief00scob_0"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The recruiter’s promises, five years, and the way down the river to the depot at Garden Reach.",
+        "bn": "আড়কাঠির প্রতিশ্রুতি, পাঁচ বছর, আর নদী বেয়ে গার্ডেনরিচের ডিপোয় আসা।"
+      },
+      "source": {
+        "id": "bound-for-the-colonies",
+        "ref": {
+          "en": "“Bound for the Colonies”, 1905, in Brij V. Lal, Chalo Jahaji, pages 138 to 141",
+          "bn": "“Bound for the Colonies”, ১৯০৫, in Brij V. Lal, Chalo Jahaji, ১৩৮-১৪১ পৃষ্ঠা"
+        },
+        "url": "https://press-files.anu.edu.au/downloads/press/p212781/pdf/7.-Bound-for-the-Colonies-in-1905.pdf"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The first ships took people to Mauritius from 1834.",
+        "bn": "১৮৩৪ থেকে প্রথম জাহাজগুলো লোক নিয়ে যায় মরিশাসে।"
+      },
+      "source": {
+        "id": "live-history-suriname",
+        "ref": {
+          "en": "Live History India, Suriname Ghat",
+          "bn": "Live History India, সুরিনাম ঘাট"
+        },
+        "url": "https://www.livehistoryindia.com/story/living-culture/suriname-ghat-tracing-the-journey-of-suriname-indians"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How many went freely and how many were deceived. Historians still argue about it.",
+    "bn": "কত জন নিজের ইচ্ছেয় গিয়েছিলেন, কত জন ঠকে। ইতিহাসবিদেরা আজও একমত নন।"
+  },
+  "ours": {
+    "en": "The village, the two people and the coins are drawn.",
+    "bn": "গ্রাম, দু’জন মানুষ আর টাকা আমাদের আঁকা।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "about 190 to 110 years ago",
+      "bn": "প্রায় ১৯০ থেকে ১১০ বছর আগে"
+    },
+    "go": {
+      "en": "To Kali yuga, about 190 years ago, when people were shipped over the sea.",
+      "bn": "চলুন কলি যুগে, প্রায় ১৯০ বছর আগে, যখন মানুষ চালান যেত সাগরপারে।"
+    }
+  }
+}

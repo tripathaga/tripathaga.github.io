@@ -1,0 +1,121 @@
+{
+  "id": "the-open-sea",
+  "kind": "event",
+  "at": 2929.4,
+  "from": 2924,
+  "said": [
+    2925.2,
+    2929.4
+  ],
+  "name": {
+    "en": "The open sea",
+    "bn": "খোলা সাগর"
+  },
+  "line": {
+    "en": "In 1838 some were locked below the deck. One man suffocated.",
+    "bn": "১৮৩৮-এ কয়েক জনকে আটকে রাখা হয় ডেকের নীচে। এক জন দম আটকে মারা যান।"
+  },
+  "lines": [
+    {
+      "said": [
+        2930.2,
+        2934.8
+      ],
+      "line": {
+        "en": "In 1873, 410 people sailed for Suriname. 399 arrived.",
+        "bn": "১৮৭৩-এ সুরিনামের পথে ৪১০ জন। পৌঁছন ৩৯৯ জন।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "ship",
+      "kind": "history",
+      "name": {
+        "en": "The ship",
+        "bn": "জাহাজ"
+      },
+      "says": {
+        "en": "On the Hesperus the hatches were bolted down over the people.",
+        "bn": "হেসপেরাস জাহাজে মানুষের মাথার উপর বন্ধ করা হয় ডেকের ঢাকনা।"
+      }
+    },
+    {
+      "id": "moon",
+      "name": {
+        "en": "The Moon",
+        "bn": "চাঁদ"
+      },
+      "says": {
+        "en": "We drew it.",
+        "bn": "এটা আমাদের আঁকা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "The report of 1840 tells of the Hesperus. People were forced on board and the hatches were bolted down. One man died because he could not breathe. Later there were rules, doctors and better food, and still people died on the way.",
+      "The Lalla Rookh needed more than three months to Suriname."
+    ],
+    "bn": [
+      "১৮৪০-এর বিবরণে আছে হেসপেরাস জাহাজের কথা। জোর করে তোলা হয় লোক, বন্ধ করে দেওয়া হয় ডেকের ঢাকনা। দম আটকে মারা যান এক জন। পরে নিয়ম হয়, ডাক্তার থাকে, খাবার ভাল হয়, তবু পথে মানুষ মরত।",
+      "সুরিনামে পৌঁছতে লালা রুখের লেগেছিল তিন মাসের বেশি।"
+    ]
+  },
+  "withoutHer": "The sea they crossed begins where she ends.",
+  "place": {
+    "world": "earth",
+    "lat": 21.0,
+    "lon": 88.2
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1838",
+    "to": "1873",
+    "sure": "about"
+  },
+  "people": [
+    "girmitiyas"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "On the Hesperus coolies were forced on board, the hatches were bolted down, and one man died of suffocation.",
+        "bn": "হেসপেরাসে জোর করে তোলা হয়, ডেকের ঢাকনা বন্ধ করা হয়, দম আটকে মারা যান এক জন।"
+      },
+      "source": {
+        "id": "scoble-1840",
+        "ref": {
+          "en": "John Scoble, Hill Coolies, 1840, pages 7 and 8",
+          "bn": "John Scoble, Hill Coolies, ১৮৪০, ৭, ৮ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/hillcooliesbrief00scob_0"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "410 people on the Lalla Rookh, 399 on arrival.",
+        "bn": "লালা রুখে ৪১০ জন, পৌঁছনোর সময় ৩৯৯।"
+      },
+      "source": {
+        "id": "live-history-suriname",
+        "ref": {
+          "en": "Live History India, Suriname Ghat",
+          "bn": "Live History India, সুরিনাম ঘাট"
+        },
+        "url": "https://www.livehistoryindia.com/story/living-culture/suriname-ghat-tracing-the-journey-of-suriname-indians"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How many died at sea in all those years.",
+    "bn": "এত বছরে সাগরে মোট কত জন মারা যান।"
+  },
+  "ours": {
+    "en": "The ship and the night.",
+    "bn": "জাহাজ আর রাত।"
+  },
+  "media": []
+}

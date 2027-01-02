@@ -1,11 +1,11 @@
 {
   "id": "tribeni",
   "kind": "place",
-  "at": 1764,
-  "from": 1755,
+  "at": 1863,
+  "from": 1854,
   "said": [
-    1763.6,
-    1768.6
+    1862.6,
+    1867.6
   ],
   "name": {
     "en": "Tribeni",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        1757.8,
-        1762.4
+        1856.8,
+        1861.4
       ],
       "line": {
         "en": "Downstream to Tribeni, today. Three rivers used to part here.",

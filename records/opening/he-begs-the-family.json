@@ -1,0 +1,153 @@
+{
+  "id": "he-begs-the-family",
+  "kind": "event",
+  "at": 2566.6,
+  "from": 2560,
+  "said": [
+    2561,
+    2564.8
+  ],
+  "name": {
+    "en": "He begs them",
+    "bn": "তিনি মিনতি করেন"
+  },
+  "line": {
+    "en": "Rammohun Roy goes to the burning grounds and begs the families.",
+    "bn": "রামমোহন রায় শ্মশানে গিয়ে বাড়ির লোকের কাছে মিনতি করেন।"
+  },
+  "lines": [
+    {
+      "said": [
+        2565.6,
+        2569.2
+      ],
+      "line": {
+        "en": "No scripture makes it a duty, he says. They insult him.",
+        "bn": "তিনি বলেন, কোনও শাস্ত্রে এটা বাধ্যতা নয়। জোটে অপমান।"
+      }
+    },
+    {
+      "said": [
+        2570,
+        2573.4
+      ],
+      "line": {
+        "en": "He comes again, and again.",
+        "bn": "তিনি আবার আসেন। আবার।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "rammohun",
+      "kind": "history",
+      "name": {
+        "en": "Rammohun Roy",
+        "bn": "রামমোহন রায়"
+      },
+      "says": {
+        "en": "A Bengali scholar. He argued from the scriptures themselves.",
+        "bn": "বাঙালি পণ্ডিত। তর্ক করতেন শাস্ত্র দিয়েই।"
+      }
+    },
+    {
+      "id": "kin",
+      "kind": "history",
+      "name": {
+        "en": "The family",
+        "bn": "বাড়ির লোক"
+      },
+      "says": {
+        "en": "Relatives often insulted him for coming.",
+        "bn": "আসার জন্য আত্মীয়েরা প্রায়ই তাঁকে অপমান করত।"
+      }
+    },
+    {
+      "id": "woman",
+      "name": {
+        "en": "The widow",
+        "bn": "বিধবা"
+      },
+      "says": {
+        "en": "We drew her. Whether he saved this one, nobody knows.",
+        "bn": "এঁকে আমরা এঁকেছি। এঁকে তিনি বাঁচাতে পেরেছিলেন কি না, কেউ জানে না।"
+      }
+    },
+    {
+      "id": "wood",
+      "name": {
+        "en": "The wood",
+        "bn": "কাঠ"
+      },
+      "says": {
+        "en": "We drew it unlit.",
+        "bn": "আগুন ছাড়াই এঁকেছি।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "From 1818 on Rammohun Roy went down to the burning grounds of Calcutta and tried to stop it by talking. Two cases are recorded. Relatives often insulted him.",
+      "He fought with the texts themselves. Manu tells a widow to live on, simply and strictly. Others, such as Angira, praise the widow who follows her husband into the fire. He knew both, and wrote both down. But no text, he said, allows anyone to tie her there."
+    ],
+    "bn": [
+      "১৮১৮ থেকে রামমোহন রায় কলকাতার শ্মশানে গিয়ে কথা বলে থামানোর চেষ্টা করতেন। দু’টো ঘটনার কথা লেখা আছে। আত্মীয়েরা প্রায়ই তাঁকে অপমান করত।",
+      "তিনি লড়েছিলেন শাস্ত্র দিয়েই। মনু বিধবাকে বলেন সংযমে বেঁচে থাকতে। অঙ্গিরার মতো কেউ কেউ সহমরণের প্রশংসা করেন। তিনি দু’টোই জানতেন, দু’টোই লিখেছেন। কিন্তু বেঁধে ফেলার অনুমতি, তিনি বলেন, কোনও শাস্ত্রে নেই।"
+    ]
+  },
+  "withoutHer": "He had to come to her bank, because it was there that it was done.",
+  "place": {
+    "world": "earth",
+    "lat": 22.59,
+    "lon": 88.35
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1818",
+    "sure": "year"
+  },
+  "people": [
+    "rammohun"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "He used to go down to the Calcutta burning-grounds and try earnest persuasion, and often met the displeasure and insult of the relatives.",
+        "bn": "তিনি কলকাতার শ্মশানে গিয়ে বোঝানোর চেষ্টা করতেন, আর প্রায়ই পেতেন আত্মীয়দের বিরক্তি আর অপমান।"
+      },
+      "source": {
+        "id": "collet-1914",
+        "ref": {
+          "en": "S. D. Collet, Life and Letters of Raja Rammohun Roy, 2nd edition, 1914, pages 50 and 51",
+          "bn": "S. D. Collet, Life and Letters of Raja Rammohun Roy, ২nd edition, ১৯১৪, ৫০, ৫১ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/lifelettersofraj00collrich"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "His dialogue: the other side quotes Angira in praise of the burning; he answers with Manu, who tells the widow to live.",
+        "bn": "তাঁর কথোপকথন: অন্য পক্ষ অঙ্গিরা থেকে সহমরণের প্রশংসা তোলে; তিনি উত্তর দেন মনু দিয়ে, যিনি বিধবাকে বাঁচতে বলেন।"
+      },
+      "source": {
+        "id": "rammohun-works-2",
+        "ref": {
+          "en": "The English Works of Raja Rammohun Roy, vol. 2, pages 123 to 136",
+          "bn": "The English Works of Raja Rammohun Roy, vol. ২, ১২৩-১৩৬ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/theenglishworks02rammuoft"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "What he said to them, word for word.",
+    "bn": "ঠিক কী কী বলেছিলেন।"
+  },
+  "ours": {
+    "en": "That a man of the family pushes him is our picture for the insults.",
+    "bn": "বাড়ির এক জন ধাক্কা দেয়, এটা অপমানের ছবি হিসেবে আমাদের আঁকা।"
+  },
+  "media": []
+}

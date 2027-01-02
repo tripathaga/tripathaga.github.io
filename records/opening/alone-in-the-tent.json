@@ -1,0 +1,137 @@
+{
+  "id": "alone-in-the-tent",
+  "kind": "event",
+  "at": 1399.2,
+  "from": 1388.6,
+  "said": [
+    1398.6,
+    1402.6
+  ],
+  "name": {
+    "en": "Alone",
+    "bn": "একা"
+  },
+  "line": {
+    "en": "A stranger walks in, unseen. “Surely they see me dead!”",
+    "bn": "অচেনা এক লোক ঢুকে পড়ে। “এরা বুঝি আমায় মৃত ভাবে!”"
+  },
+  "lines": [
+    {
+      "said": [
+        1389.6,
+        1393.4
+      ],
+      "line": {
+        "en": "The evening before. His people go out to pray, one by one.",
+        "bn": "আগের দিন সন্ধ্যা। একে একে সবাই বেরিয়ে যায় নমাজ পড়তে।"
+      }
+    },
+    {
+      "said": [
+        1394.1,
+        1397.5
+      ],
+      "line": {
+        "en": "Siraj ud-Daulah is left all alone.",
+        "bn": "সিরাজউদ্দৌলা একেবারে একা।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "siraj",
+      "kind": "history",
+      "name": {
+        "en": "Siraj ud-Daulah",
+        "bn": "সিরাজউদ্দৌলা"
+      },
+      "says": {
+        "en": "The Nawab of Bengal, lost in gloomy thoughts.",
+        "bn": "বাংলার নবাব, দুশ্চিন্তায় ডুবে।"
+      }
+    },
+    {
+      "id": "attendants",
+      "kind": "history",
+      "name": {
+        "en": "His people",
+        "bn": "তাঁর লোকজন"
+      },
+      "says": {
+        "en": "They went to their prayers at sunset. Nobody stayed.",
+        "bn": "সূর্যাস্তে তারা গেল নমাজে। কেউ রইল না।"
+      }
+    },
+    {
+      "id": "stranger",
+      "kind": "history",
+      "name": {
+        "en": "The stranger",
+        "bn": "অচেনা লোক"
+      },
+      "says": {
+        "en": "Perhaps a thief, perhaps only lost.",
+        "bn": "হয়তো চোর, হয়তো পথ ভুলে এসেছে।"
+      }
+    },
+    {
+      "id": "lamp",
+      "name": {
+        "en": "The lamp",
+        "bn": "বাতি"
+      },
+      "says": {
+        "en": "We drew it.",
+        "bn": "এটা আমাদের আঁকা।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "An English historian of that time tells this. The day before the battle the Nawab reached the camp. In the evening he sat in his tent. His attendants left one after another to say their prayers at sunset, until he was alone. A common man came in without being seen. The Nawab started up and called his people back with the words: surely they see me dead."
+    ],
+    "bn": [
+      "সে যুগেরই এক ইংরেজ ঐতিহাসিক এটা লিখেছেন। যুদ্ধের আগের দিন নবাব পৌঁছন ছাউনিতে। সন্ধ্যায় তিনি তাঁবুতে বসে। সূর্যাস্তের নমাজের জন্য লোকজন একে একে বেরিয়ে যায়, শেষে তিনি একা। এক সাধারণ লোক চোখ এড়িয়ে ঢুকে পড়ে। নবাব চমকে উঠে লোক ডাকেন: এরা নিশ্চয়ই আমায় মৃত ভাবছে।"
+    ]
+  },
+  "withoutHer": "He had come to her bank to bar the Company’s way along her.",
+  "place": {
+    "world": "earth",
+    "lat": 23.78,
+    "lon": 88.27
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1757-06-22",
+    "sure": "day"
+  },
+  "people": [
+    "siraj"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "The attendants quitted him one after another for their prayers at sunset. A common fellow entered unperceived. “Sure they see me dead.”",
+        "bn": "সূর্যাস্তের নমাজের জন্য লোকজন একে একে তাঁকে ছেড়ে যায়। এক সাধারণ লোক অলক্ষে ঢোকে। “Sure they see me dead।”"
+      },
+      "source": {
+        "id": "orme-1861",
+        "ref": {
+          "en": "Robert Orme, Military Transactions of the British Nation in Indostan, vol. 2, reprint of 1861, pages 172 and 173",
+          "bn": "Robert Orme, Military Transactions of the British Nation in Indostan, vol. ২, reprint of ১৮৬১, ১৭২, ১৭৩ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/historyofmilitar02ormeuoft"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "Whether it happened just so. Orme heard it from others.",
+    "bn": "ঠিক এমনই হয়েছিল কি না। অর্ম শুনেছিলেন অন্যদের মুখে।"
+  },
+  "ours": {
+    "en": "The tent and the faces are ours. We show the people walking out one behind the other.",
+    "bn": "তাঁবু আর মুখ আমাদের। লোকজনের একে একে বেরিয়ে যাওয়া আমরা নিজেদের মতো এঁকেছি।"
+  },
+  "media": []
+}

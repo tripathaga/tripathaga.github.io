@@ -1,0 +1,116 @@
+{
+  "id": "she-lives",
+  "kind": "event",
+  "at": 2608,
+  "from": 2602,
+  "said": [
+    2607.8,
+    2612.6
+  ],
+  "name": {
+    "en": "She lives",
+    "bn": "উনি বেঁচে আছেন"
+  },
+  "line": {
+    "en": "But she could live, and sit by the river in the sun.",
+    "bn": "তবু বেঁচে থাকা গেল, রোদে বসা গেল নদীর ধারে।"
+  },
+  "lines": [
+    {
+      "said": [
+        2603.2,
+        2607
+      ],
+      "line": {
+        "en": "For a long time a widow’s life stayed hard.",
+        "bn": "বহুদিন বিধবার জীবন কষ্টেরই রইল।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "widow",
+      "name": {
+        "en": "An old widow",
+        "bn": "এক বৃদ্ধা বিধবা"
+      },
+      "says": {
+        "en": "We drew her, on a morning like today.",
+        "bn": "এঁকে আমরা এঁকেছি, আজকের মতো এক সকালে।"
+      }
+    },
+    {
+      "id": "girl",
+      "name": {
+        "en": "The girl",
+        "bn": "মেয়েটি"
+      },
+      "says": {
+        "en": "We drew her too.",
+        "bn": "এঁকেও আমরা এঁকেছি।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "The law did not make a widow’s life easy. By the rules that Rammohun Roy himself quotes she was to live as an ascetic. To change that was the work of others after him.",
+      "But she lived."
+    ],
+    "bn": [
+      "আইনে বিধবার জীবন সহজ হয়নি। রামমোহন রায় নিজে যে বিধান তোলেন, তাতেও তাঁকে থাকতে হত সন্ন্যাসিনীর মতো। সেটা বদলানোর কাজ করেছেন পরের মানুষেরা।",
+      "কিন্তু তিনি বেঁচে রইলেন।"
+    ]
+  },
+  "withoutHer": "The river that had seen the pyres now sees her grow old.",
+  "place": {
+    "world": "earth",
+    "lat": 22.59,
+    "lon": 88.35
+  },
+  "time": {
+    "stretch": "always"
+  },
+  "people": [
+    "ganga"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "Rammohun Roy quotes Manu: a widow should live on, in a strict and simple life.",
+        "bn": "রামমোহন রায় মনু থেকে তোলেন: বিধবা বেঁচে থাকবেন, সংযমে, সরল জীবনে।"
+      },
+      "source": {
+        "id": "rammohun-works-2",
+        "ref": {
+          "en": "The English Works of Raja Rammohun Roy, vol. 2, page 126",
+          "bn": "The English Works of Raja Rammohun Roy, vol. ২, ১২৬ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/theenglishworks02rammuoft"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How widows along the river live today. We have read no count of it for this film.",
+    "bn": "আজ নদীর ধারে বিধবারা কেমন আছেন। এ ছবির জন্য কোনও হিসেব আমরা পড়িনি।"
+  },
+  "ours": {
+    "en": "The two people and the morning are drawn.",
+    "bn": "দু’জন মানুষ আর সকালটা আঁকা।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "today",
+      "bn": "আজ"
+    },
+    "go": {
+      "en": "And back to today. It is still Kali yuga.",
+      "bn": "আবার আজকের দিনে। এখনও কলি যুগ।"
+    }
+  }
+}

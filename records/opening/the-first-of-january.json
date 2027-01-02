@@ -1,11 +1,11 @@
 {
   "id": "the-first-of-january",
   "kind": "event",
-  "at": 2323.8,
-  "from": 2322,
+  "at": 2510.8,
+  "from": 2509,
   "said": [
-    2323.8,
-    2328.2
+    2510.8,
+    2515.2
   ],
   "name": {
     "en": "The first of January",
@@ -32,8 +32,8 @@
   "lines": [
     {
       "said": [
-        2329.4,
-        2333.4
+        2516.4,
+        2520.4
       ],
       "line": {
         "en": "On this day in 1886 he blessed his friends: “Awake!”",
@@ -42,8 +42,8 @@
     },
     {
       "said": [
-        2335.8,
-        2340.4
+        2522.8,
+        2527.4
       ],
       "line": {
         "en": "Over the river at Belur, the evening lamps are lit.",

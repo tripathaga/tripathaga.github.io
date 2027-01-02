@@ -40,8 +40,8 @@ export function buffalo(p: Painter, at: At, lit: Lit, o: { run?: number; low?: n
   }, alpha);
 }
 /** An elephant, with a cloth and a seat on its back when `seat` is given. `walk` is how far it has gone. */
-export function elephant(p: Painter, at: At, lit: Lit, o: { walk?: number; time?: number; alpha?: number; seat?: boolean } = {}): void {
-  const { walk = 0, time = 0, alpha = 1, seat = true } = o, c = rgb('#4a4048'), flap = Math.sin(time * 1.6) * 7, sway = Math.sin(time * 0.9) * 12;
+export function elephant(p: Painter, at: At, lit: Lit, o: { walk?: number; time?: number; alpha?: number; seat?: boolean; /** Where the tip of the trunk reaches, and how far it has got there, from 0 to 1. */ trunk?: readonly [number, number, number] } = {}): void {
+  const { walk = 0, time = 0, alpha = 1, seat = true } = o, [tx, ty, tm] = o.trunk ?? [0, 0, 0], to = (x: number, y: number, u: number): [number, number] => [x + (200 + (tx - 200) * u - x) * tm, y + (-168 + (ty + 168) * u - Math.sin(u * 3.14) * 26 - y) * tm], c = rgb('#4a4048'), flap = Math.sin(time * 1.6) * 7, sway = Math.sin(time * 0.9) * 12;
   thing(p, at, lit, (s) => {
     const leg = (x: number, far: boolean, ph: number): void => { const w = Math.sin(walk + ph), l = Math.max(0, Math.cos(walk + ph)) * 8, t = far ? dark(c, 0.46) : c; s.limb([[x, -170], [x + 4 + w * 8, -90], [x + w * 20, -14 - l]], [33, 24, 22], t, { rim: far ? 0.35 : 1, round: [0.3, 0.5] }); for (let i = -1; i < 3; i++) s.line([[x + w * 20 - 10 + i * 9, -5 - l], [x + w * 20 - 6 + i * 9, -9 - l], [x + w * 20 - 2 + i * 9, -5 - l]], 2, pale(c, 0.5), 0.6, 2); };
     leg(-96, true, 1.6); leg(70, true, 4.7);
@@ -51,7 +51,7 @@ export function elephant(p: Painter, at: At, lit: Lit, o: { walk?: number; time?
     leg(-112, false, 0); leg(56, false, 3.1);
     // The head, and a trunk that swings.
     const tusk = (d: number, t: Rgb): void => s.limb([[168 + d, -196], [190 + d, -176], [222 + d, -184]], [7, 5, 1], t); tusk(8, rgb('#a8947c'));
-    s.limb([[176, -214], [200, -168], [198 + sway * 0.4, -104], [204 + sway, -52], [226 + sway * 1.4, -36]], [26, 17, 11, 8, 6], c, { right: [22, 15, 10, 7, 5], steps: 9 }); for (let i = 0; i < 9; i++) { const y = -176 + i * 13; s.line([[192 - i * 0.6, y], [200, y + 3], [209 - i * 0.9, y]], 1.2, dark(c, 0.5), 0.5, 3); }
+    s.limb([[176, -214], [200, -168], to(198 + sway * 0.4, -104, 0.4), to(204 + sway, -52, 0.76), to(226 + sway * 1.4, -36, 1)], [26, 17, 11, 8, 6], c, { right: [22, 15, 10, 7, 5], steps: 9 }); if (tm < 0.05) for (let i = 0; i < 9; i++) { const y = -176 + i * 13; s.line([[192 - i * 0.6, y], [200, y + 3], [209 - i * 0.9, y]], 1.2, dark(c, 0.5), 0.5, 3); }
     s.loft(smooth([[92, -262], [116, -302], [150, -308], [182, -282], [200, -236]]), smooth([[96, -170], [122, -164], [152, -172], [176, -182], [192, -206]]), c); tusk(0, rgb('#f0e0c0'));
     s.line([[166, -232], [173, -228], [181, -230]], 2, rgb('#ffe0b0'), 0.9, 3); s.line([[162, -240], [172, -240], [182, -236]], 1.6, dark(c, 0.6), 0.6, 3);
     s.loft(smooth([[138, -282], [112 - flap * 0.4, -286], [82 - flap, -256], [78 - flap, -214], [96 - flap * 0.6, -180]]), smooth([[138, -270], [134, -244], [126, -218], [118, -196], [102 - flap * 0.6, -178]]), dark(c, 0.2));

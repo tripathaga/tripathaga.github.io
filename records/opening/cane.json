@@ -1,0 +1,142 @@
+{
+  "id": "cane",
+  "kind": "event",
+  "at": 2942.2,
+  "from": 2936,
+  "said": [
+    2941.6,
+    2945.8
+  ],
+  "name": {
+    "en": "Sugar cane",
+    "bn": "আখ"
+  },
+  "line": {
+    "en": "Five years pass. Some go home. Most never do.",
+    "bn": "পাঁচ বছর যায়। কেউ কেউ ফেরেন। বেশির ভাগ আর ফেরেননি।"
+  },
+  "lines": [
+    {
+      "said": [
+        2937,
+        2940.8
+      ],
+      "line": {
+        "en": "Mauritius. They cut sugar cane, day after day.",
+        "bn": "মরিশাস। দিনের পর দিন আখ কাটা।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "farmer",
+      "name": {
+        "en": "The farmer",
+        "bn": "চাষি"
+      },
+      "says": {
+        "en": "We drew him here, an island away from his river.",
+        "bn": "এঁকেছি এখানে, নিজের নদী থেকে কত দূরে এক দ্বীপে।"
+      }
+    },
+    {
+      "id": "wife",
+      "name": {
+        "en": "His wife",
+        "bn": "তাঁর স্ত্রী"
+      },
+      "says": {
+        "en": "We drew her.",
+        "bn": "এঁকেও আমরা এঁকেছি।"
+      }
+    },
+    {
+      "id": "overseer",
+      "name": {
+        "en": "The overseer",
+        "bn": "পাহারাদার"
+      },
+      "says": {
+        "en": "We drew him.",
+        "bn": "এঁকে আমরা এঁকেছি।"
+      }
+    },
+    {
+      "id": "sun",
+      "name": {
+        "en": "The Sun",
+        "bn": "সূর্য"
+      },
+      "says": {
+        "en": "We drew five years as a few days.",
+        "bn": "পাঁচটা বছর এঁকেছি কয়েকটা দিনের মতো।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "The agreement was for five years of work. Up to 1870 about one in five of those who had left India for the colonies came back.",
+      "The others stayed, had children, and told them of a river."
+    ],
+    "bn": [
+      "চুক্তি ছিল পাঁচ বছরের কাজের। ১৮৭০ পর্যন্ত ভারত থেকে উপনিবেশে যাওয়া মানুষদের প্রায় পাঁচ জনে এক জন ফিরেছিলেন।",
+      "বাকিরা রয়ে গেলেন, ছেলেমেয়ে হল, তাদের বললেন এক নদীর কথা।"
+    ]
+  },
+  "withoutHer": "What they missed had a name: hers.",
+  "place": {
+    "world": "earth",
+    "lat": -20.25,
+    "lon": 57.6
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1834",
+    "to": "1910",
+    "sure": "about"
+  },
+  "people": [
+    "girmitiyas"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "Up to 1870, 1,12,178 or 21 per cent had returned.",
+        "bn": "১৮৭০ পর্যন্ত ফিরেছিলেন ১,১২,১৭৮ জন, মোটের ২১ শতাংশ।"
+      },
+      "source": {
+        "id": "lal-girmitiyas",
+        "ref": {
+          "en": "Brij V. Lal, Chalo Jahaji, chapter on the origins of the Girmitiyas, note 5",
+          "bn": "Brij V. Lal, Chalo Jahaji, chapter on the origins of the Girmitiyas, ৫ নম্বর টীকা"
+        },
+        "url": "https://press.anu.edu.au/publications/chalo-jahaji"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The agreement was for five years.",
+        "bn": "চুক্তি ছিল পাঁচ বছরের।"
+      },
+      "source": {
+        "id": "bound-for-the-colonies",
+        "ref": {
+          "en": "“Bound for the Colonies”, 1905, in Brij V. Lal, Chalo Jahaji, pages 138 to 141",
+          "bn": "“Bound for the Colonies”, ১৯০৫, in Brij V. Lal, Chalo Jahaji, ১৩৮-১৪১ পৃষ্ঠা"
+        },
+        "url": "https://press-files.anu.edu.au/downloads/press/p212781/pdf/7.-Bound-for-the-Colonies-in-1905.pdf"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How each of them had imagined it.",
+    "bn": "প্রত্যেকে কী ভেবে এসেছিলেন।"
+  },
+  "ours": {
+    "en": "The couple, the overseer and the field are drawn. That they told their children of the river we conclude from what their children did.",
+    "bn": "স্বামী-স্ত্রী, পাহারাদার আর খেত আঁকা। ছেলেমেয়েদের নদীর কথা বলেছিলেন, এটা আমরা ধরে নিয়েছি সন্তানদের কাজ দেখে।"
+  },
+  "media": []
+}

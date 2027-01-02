@@ -1,0 +1,170 @@
+{
+  "id": "heavy-guns",
+  "kind": "event",
+  "at": 1405.6,
+  "from": 1402.6,
+  "said": [
+    1404,
+    1408
+  ],
+  "name": {
+    "en": "Fifty cannon",
+    "bn": "পঞ্চাশটা কামান"
+  },
+  "line": {
+    "en": "His fifty cannon stand on high stages. Oxen pull, elephants push.",
+    "bn": "তাঁর পঞ্চাশটা কামান উঁচু মাচায়। বলদ টানে, হাতি ঠেলে।"
+  },
+  "lines": [
+    {
+      "said": [
+        1409.6,
+        1414
+      ],
+      "line": {
+        "en": "At noon heavy rain falls. His powder gets wet. Theirs does not.",
+        "bn": "দুপুরে মুষলধারে বৃষ্টি। তাঁর বারুদ ভেজে। ওদের ভেজে না।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "guns",
+      "kind": "history",
+      "name": {
+        "en": "The guns",
+        "bn": "কামান"
+      },
+      "says": {
+        "en": "Large stages, six feet high, carried the gun, its powder and its men.",
+        "bn": "ছ’ফুট উঁচু বড় মাচায় থাকত কামান, বারুদ আর গোলন্দাজ।"
+      }
+    },
+    {
+      "id": "oxen",
+      "kind": "history",
+      "name": {
+        "en": "The oxen",
+        "bn": "বলদ"
+      },
+      "says": {
+        "en": "Forty or fifty pairs of white oxen for each stage.",
+        "bn": "প্রতি মাচায় চল্লিশ-পঞ্চাশ জোড়া সাদা বলদ।"
+      }
+    },
+    {
+      "id": "elephants",
+      "kind": "history",
+      "name": {
+        "en": "The elephants",
+        "bn": "হাতি"
+      },
+      "says": {
+        "en": "One walked behind each gun and pushed it with its forehead.",
+        "bn": "প্রতিটা কামানের পিছনে একটা, কপাল দিয়ে ঠেলত।"
+      }
+    },
+    {
+      "id": "soldiers",
+      "kind": "history",
+      "name": {
+        "en": "The thin red line",
+        "bn": "সরু লাল সারি"
+      },
+      "says": {
+        "en": "The Company’s few stood before the mango grove.",
+        "bn": "কোম্পানির অল্প লোক দাঁড়িয়ে আমবাগানের সামনে।"
+      }
+    },
+    {
+      "id": "grove",
+      "kind": "history",
+      "name": {
+        "en": "The mango grove",
+        "bn": "আমবাগান"
+      },
+      "says": {
+        "en": "About 730 metres long, the trees in rows. One corner was close to the river.",
+        "bn": "প্রায় ৭৩০ মিটার লম্বা, সারি সারি গাছ। এক কোণ নদীর গায়ে।"
+      }
+    },
+    {
+      "id": "house",
+      "kind": "history",
+      "name": {
+        "en": "The hunting house",
+        "bn": "শিকারবাড়ি"
+      },
+      "says": {
+        "en": "The Nawab’s own house on the bank. Clive was in it before the battle.",
+        "bn": "নদীর পাড়ে নবাবেরই বাড়ি। যুদ্ধের আগে ক্লাইভ ছিলেন সেখানে।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Siraj ud-Daulah came with about 50,000 men on foot, 18,000 riders and 50 cannon. The Company had about 3,100 men. The first shot fell at eight in the morning.",
+      "About noon a very heavy shower fell. It spoiled the Nawab’s powder, and his fire grew weaker. The English ammunition still worked."
+    ],
+    "bn": [
+      "সিরাজউদ্দৌলার সঙ্গে প্রায় ৫০,০০০ পদাতিক, ১৮,০০০ ঘোড়সওয়ার, ৫০টা কামান। কোম্পানির প্রায় ৩,১০০ লোক। প্রথম গোলা ছোটে সকাল আটটায়।",
+      "দুপুর নাগাদ নামে ভারী বৃষ্টি। নবাবের বারুদ নষ্ট হয়, কামানের গর্জন কমে আসে। ইংরেজের গোলাবারুদ তখনও চলে।"
+    ]
+  },
+  "withoutHer": "The armies met at the edge of her water, and the Company’s men had her at their side.",
+  "place": {
+    "world": "earth",
+    "lat": 23.78,
+    "lon": 88.27
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1757-06-23",
+    "sure": "day"
+  },
+  "people": [
+    "siraj",
+    "clive"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "50,000 foot, 18,000 horse, 50 pieces of cannon on stages six feet high, drawn by 40 or 50 yoke of white oxen, an elephant behind each, shoving with its forehead.",
+        "bn": "৫০,০০০ পদাতিক, ১৮,০০০ ঘোড়া, ছ’ফুট উঁচু মাচায় ৫০টা কামান, টানে ৪০-৫০ জোড়া সাদা বলদ, প্রতিটার পিছনে হাতি, কপাল দিয়ে ঠেলে।"
+      },
+      "source": {
+        "id": "orme-1861",
+        "ref": {
+          "en": "Robert Orme, Military Transactions of the British Nation in Indostan, vol. 2, reprint of 1861, pages 173 and 174",
+          "bn": "Robert Orme, Military Transactions of the British Nation in Indostan, vol. ২, reprint of ১৮৬১, ১৭৩, ১৭৪ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/historyofmilitar02ormeuoft"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "About noon a very heavy shower damaged the enemy’s powder; the English ammunition served on.",
+        "bn": "দুপুর নাগাদ ভারী বৃষ্টিতে শত্রুর বারুদ নষ্ট হয়; ইংরেজের গোলাবারুদ চলতে থাকে।"
+      },
+      "source": {
+        "id": "orme-1861",
+        "ref": {
+          "en": "Robert Orme, Military Transactions of the British Nation in Indostan, vol. 2, reprint of 1861, page 175",
+          "bn": "Robert Orme, Military Transactions of the British Nation in Indostan, vol. ২, reprint of ১৮৬১, ১৭৫ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/historyofmilitar02ormeuoft"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "The true size of the armies. All numbers come from the winning side.",
+    "bn": "দু’দলের আসল সংখ্যা। সব হিসেবই জয়ী পক্ষের।"
+  },
+  "ours": {
+    "en": "We show fewer oxen and fewer men than there were. Nobody is shown dying.",
+    "bn": "যত ছিল তার চেয়ে কম বলদ আর মানুষ এঁকেছি। কারও মৃত্যু দেখাইনি।"
+  },
+  "media": []
+}

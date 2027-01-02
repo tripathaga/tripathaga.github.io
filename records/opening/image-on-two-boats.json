@@ -1,11 +1,11 @@
 {
   "id": "image-on-two-boats",
   "kind": "event",
-  "at": 2503,
-  "from": 2493,
+  "at": 2772,
+  "from": 2762,
   "said": [
-    2501,
-    2506.2
+    2770,
+    2775.2
   ],
   "name": {
     "en": "A stranger looks on",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        2495.8,
-        2500
+        2764.8,
+        2769
       ],
       "line": {
         "en": "Bengal, 1803. William Ward comes by, a missionary from England.",
@@ -28,8 +28,8 @@
     },
     {
       "said": [
-        2507,
-        2511.4
+        2776,
+        2780.4
       ],
       "line": {
         "en": "He thinks it wrong. But he writes it down: dancing, boats, farewell.",

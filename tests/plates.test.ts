@@ -33,7 +33,7 @@ it('of every drawing it is known when it is seen, and none lies there unused', (
   expect(seen.filter((n) => !here.includes(n))).toEqual([]);
 });
 it('only what is near is asked for, and the nearest first', () => {
-  for (let s = 0; s < 2599; s += 40) expect(near(s, 50, 90).length).toBeLessThan(75);
+  for (let s = 0; s < 2980; s += 40) expect(near(s, 50, 90).length).toBeLessThan(75);
   expect(near(590, 0, 0)).toContain('pyre');
   expect(near(1700, 50, 90)).not.toContain('foot');
 });

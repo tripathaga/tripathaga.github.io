@@ -1,11 +1,11 @@
 {
   "id": "two-waters",
   "kind": "event",
-  "at": 1366.4,
-  "from": 1365,
+  "at": 1465.4,
+  "from": 1464,
   "said": [
-    1366.4,
-    1370.6
+    1465.4,
+    1469.6
   ],
   "name": {
     "en": "Where the Jalangi comes in",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        1371.6,
-        1375.8
+        1470.6,
+        1474.8
       ],
       "line": {
         "en": "Five hundred years ago it was a town of teachers and pupils.",
@@ -28,8 +28,8 @@
     },
     {
       "said": [
-        1376.8,
-        1381.4
+        1475.8,
+        1480.4
       ],
       "line": {
         "en": "Here Chaitanya was born. Krishna himself, say those who love him.",

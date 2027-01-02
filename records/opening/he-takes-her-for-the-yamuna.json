@@ -1,11 +1,11 @@
 {
   "id": "he-takes-her-for-the-yamuna",
   "kind": "event",
-  "at": 1558,
-  "from": 1552,
+  "at": 1657,
+  "from": 1651,
   "said": [
-    1558,
-    1562.2
+    1657,
+    1661.2
   ],
   "name": {
     "en": "Ganga or Yamuna?",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        1553,
-        1557.2
+        1652,
+        1656.2
       ],
       "line": {
         "en": "For three days he runs, seeking the Yamuna, Krishna’s river.",
@@ -28,8 +28,8 @@
     },
     {
       "said": [
-        1563,
-        1567.6
+        1662,
+        1666.6
       ],
       "line": {
         "en": "Advaita comes by boat. “It is true. In her the Yamuna flows too.”",

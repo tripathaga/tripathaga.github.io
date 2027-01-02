@@ -1,11 +1,11 @@
 {
   "id": "the-barber-weeps",
   "kind": "event",
-  "at": 1535,
-  "from": 1534,
+  "at": 1634,
+  "from": 1633,
   "said": [
-    1535,
-    1539.4
+    1634,
+    1638.4
   ],
   "name": {
     "en": "The barber weeps",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        1540.2,
-        1544.4
+        1639.2,
+        1643.4
       ],
       "line": {
         "en": "By evening it is done. He bathes in Ganga, now a monk.",
@@ -28,8 +28,8 @@
     },
     {
       "said": [
-        1545.2,
-        1550.4
+        1644.2,
+        1649.4
       ],
       "line": {
         "en": "His new name: Krishna Chaitanya, who wakes the world to Krishna.",

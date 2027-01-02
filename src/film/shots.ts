@@ -10,6 +10,7 @@ import { ghat } from './ghat.ts';
 import { plain, risen } from './plain.ts';
 import { days } from './days.ts';
 import { HARIDWAR, RUNS } from './times.ts';
+import { NEW } from './length.ts';
 import { things, touchable, type Moving } from './things.ts';
 
 /**
@@ -89,6 +90,8 @@ const then = (name: Exclude<keyof Later, 'plates' | 'even' | 'larger' | 'cast'>)
 
 /** One scene of the way: up to which second it goes, and how it becomes the next, from `over` seconds before that to as many after. Where nothing else is said the way leads through her: she rises over the eye, and when she falls again the next place stands there. That is only for where her water is the story. `via` is how one story ends and the next begins: the first draws back to a spot on the bank, the visitor is on her again and goes on, and the next opens from another spot. It names the picture of her, its second, and the two spots. */
 interface Shot { to: number; over?: number; draw: (p: Painter, m: Moving) => void; how?: Becomes; via?: readonly [(p: Painter, m: Moving) => void, number, readonly [number, number], readonly [number, number]] }
+/** Scenes that keep the seconds they were written with, though something new was put before them in the film. */
+const moved = (by: number, shots: readonly Shot[]): Shot[] => shots.map((x) => ({ ...x, to: x.to + by, draw: (p, m) => { x.draw(p, { ...m, s: m.s - by }); } }));
 const WAY: readonly Shot[] = [
   { to: 93.3, over: 0, draw: drinks }, { to: 101.9, over: 1.1, draw: inside }, { to: 108.6, over: 1.2, draw: outside },
   { to: 129.7, over: 1.1, draw: (p, m) => { ride(p, m); if (m.s > 128.3) hold(p, m); } }, { to: 144.9, over: 0, draw: lifted }, { to: HARIDWAR.from, over: 0, draw: ride },
@@ -110,7 +113,12 @@ const WAY: readonly Shot[] = [
   // What she takes and gives, and most of her water, which goes east: the Padma today, heaven, the Padma by night, the postman, and the hilsa who bring the visitor back.
   { to: 1158, draw: then('eats'), how: 'along' }, { to: 1174, draw: then('laysDown') }, { to: 1190, draw: then('padmaWide'), how: 'up' }, { to: 1220, draw: then('quarrel'), how: 'down' }, { to: 1242, draw: then('threeFall'), how: 'sun' },
   { to: 1266, draw: then('window'), how: 'along' }, { to: 1290, draw: then('postman'), how: 'down' }, { to: 1308, draw: then('shoal'), how: 'up' }, { to: 1328, draw: then('spared'), how: 'along' }, { to: 1348, draw: then('upstream'), how: 'along' },
-  { to: 1364.6, draw: then('bengal'), how: [262, 520, 130, 420] },
+  { to: 1364.6, draw: then('bengal'), how: 'along' },
+  // Palashi, which the English wrote Plassey. What was added in January 2027 has a clock of its own, from 0.
+  ...moved(NEW.plassey, [
+    { to: 13, draw: then('palashi'), how: 'sun' }, { to: 24, draw: then('towed'), how: [318, 392, 195, 420] }, { to: 38, draw: then('alone'), how: 'sun' }, { to: 50, draw: then('field'), how: 'along' },
+    { to: 65.6, draw: then('turban'), how: [195, 480, 195, 420] }, { to: 75.6, draw: then('idle'), how: 'pass' }, { to: 87.4, draw: then('silver'), how: 'sun' }, { to: 99, draw: then('eaten'), how: 'along' }]),
+  ...moved(99, [
   // Nabadwip: today, before his birth and as a boy, as a teacher, as a monk, and today again.
   { to: 1384, draw: then('waters'), how: 'along' }, { to: 1402, draw: then('shout'), how: [195, 230, 150, 230] }, { to: 1425, draw: then('eclipse'), how: [260, 600, 45, 590] }, { to: 1447, draw: then('mischief'), how: 'pass' },
   { to: 1461, draw: then('victory'), how: 'sun' },
@@ -129,12 +137,20 @@ const WAY: readonly Shot[] = [
   { to: 1911, draw: then('pond'), via: [then('bengal'), 1357.5, [330, 420], [70, 420]] },
   { to: 1926, draw: then('ledger'), how: [130, 565, 165, 460] }, { to: 1942.6, draw: then('sings'), how: 'along' }, { to: 1956.6, draw: then('fence'), how: 'pass' }, { to: 1981, draw: then('enters'), how: 'along' },
   { to: 1996, draw: then('tall'), how: 'down' },
-  { to: 2011.6, draw: then('oldbed'), how: [150, 470, 215, 540] }, { to: 2024.4, draw: then('pyres'), how: 'along' }, { to: 2041, draw: then('given'), how: 'sun' },
+  { to: 2011.6, draw: then('oldbed'), how: [150, 470, 215, 540] }, { to: 2024.4, draw: then('pyres'), how: 'along' }, { to: 2041, draw: then('given'), how: 'sun' }]),
+  // The towns of the Europeans, on the way down to Dakshineswar.
+  ...moved(NEW.towns, [
+    { to: 14, draw: then('sail'), how: 'sun' }, { to: 30, draw: then('leaps'), how: 'sun' }, { to: 46, draw: then('spares'), how: 'pass' }, { to: 60, draw: then('returns'), how: 'sun' }, { to: 76, draw: then('types'), how: [195, 320, 195, 420] }, { to: 88, draw: then('dims'), how: 'sun' }]),
+  ...moved(187, [
   // Dakshineswar: today, Rani Rashmoni, Ramakrishna, Sarada Devi, and today again as far as Belur.
   { to: 2061, draw: then('arrives'), how: [95, 560, 195, 440] }, { to: 2094, draw: then('chains'), how: 'sun' }, { to: 2114, draw: then('dreams'), how: 'along' }, { to: 2140, draw: then('raises'), via: [then('arrives'), 2055, [195, 400], [60, 480]] },
   { to: 2176, draw: then('longs'), how: 'ripples' }, { to: 2190, draw: then('rupee'), how: 'along' }, { to: 2202, draw: then('struck'), how: 'pass' }, { to: 2214, draw: then('formless'), how: 'down' }, { to: 2232, draw: then('wadesIn'), how: 'sun' },
   { to: 2254, draw: then('lantern'), how: [290, 282, 195, 420] }, { to: 2265, draw: then('steams'), how: [168, 480, 195, 430] }, { to: 2282, draw: then('salt') }, { to: 2304, draw: then('melts'), how: 'along' },
-  { to: 2322, draw: then('carries'), how: 'sun' }, { to: 2334, draw: then('vesper'), how: 'along' }, { to: 2345, draw: then('across'), how: 'sun' },
+  { to: 2322, draw: then('carries'), how: 'sun' }, { to: 2334, draw: then('vesper'), how: 'along' }, { to: 2345, draw: then('across'), how: 'sun' }]),
+  // The widows, and Rammohun Roy, in the city that the Company made its own.
+  ...moved(NEW.rammohun, [
+    { to: 10, draw: then('burningGhat'), how: 'sun' }, { to: 28, draw: then('procession'), how: 'along' }, { to: 42, draw: then('pleads'), how: 'pass' }, { to: 56, draw: then('counted'), how: 'sun' }, { to: 70, draw: then('forbidden'), how: 'sun' }, { to: 82, draw: then('lives'), how: 'along' }]),
+  ...moved(269, [
   // Kolkata, and the next autumn: Durga.
   { to: 2365, draw: then('autumn'), how: 'up' }, { to: 2379.4, draw: then('sisters'), how: [100, 620, 110, 560] }, { to: 2391.2, draw: then('taken'), how: 'up' }, { to: 2404, draw: then('kailasa'), how: 'down' },
   { to: 2414, draw: then('asks'), how: 'along' },
@@ -142,7 +158,10 @@ const WAY: readonly Shot[] = [
   { to: 2493, draw: then('sandbank'), how: 'along' },
   { to: 2514, draw: then('regatta'), how: [215, 420, 195, 400] }, { to: 2532.4, draw: then('maker'), how: 'along' }, { to: 2548, draw: then('nine'), how: 'sun' }, { to: 2566, draw: then('nights'), how: [190, 620, 195, 560] },
   { to: 2575.2, draw: then('farewell'), how: 'along' },
-  { to: 2585, draw: then('into') }, { to: Infinity, draw: then('after') },
+  { to: 2585, draw: then('into') }, { to: 2599, draw: then('after'), how: 'along' }]),
+  // The ships that took workers over the sea, and a lake on the other side of it.
+  ...moved(NEW.ships, [
+    { to: 12, draw: then('statue'), how: 'sun' }, { to: 26, draw: then('recruiter'), how: 'along' }, { to: 40, draw: then('depot'), how: 'along' }, { to: 56, draw: then('boards'), how: 'along' }, { to: 68, draw: then('blackWater'), how: 'sun' }, { to: 80, draw: then('cane'), how: 'sun' }, { to: 98, draw: then('farLake') }, { to: Infinity, draw: then('widens') }]),
 ];
 
 const TAKES: Partial<Record<string, number>> = { along: 1.6, pass: 1.3, sun: 1.7 };

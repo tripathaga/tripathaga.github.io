@@ -1,11 +1,11 @@
 {
   "id": "lantern-on-the-steps",
   "kind": "event",
-  "at": 2233.6,
-  "from": 2232,
+  "at": 2420.6,
+  "from": 2419,
   "said": [
-    2233.6,
-    2238.2
+    2420.6,
+    2425.2
   ],
   "name": {
     "en": "A lantern on the steps",
@@ -32,8 +32,8 @@
   "lines": [
     {
       "said": [
-        2239.4,
-        2243.4
+        2426.4,
+        2430.4
       ],
       "line": {
         "en": "Once, in the dark, a crocodile lies on the steps.",
@@ -42,8 +42,8 @@
     },
     {
       "said": [
-        2244.6,
-        2247.8
+        2431.6,
+        2434.8
       ],
       "line": {
         "en": "After that she carries a lantern.",
@@ -52,8 +52,8 @@
     },
     {
       "said": [
-        2249,
-        2253.2
+        2436,
+        2440.2
       ],
       "line": {
         "en": "“Even the Moon has spots,” she prays. “Let me have none.”",

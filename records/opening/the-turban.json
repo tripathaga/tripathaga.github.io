@@ -1,0 +1,129 @@
+{
+  "id": "the-turban",
+  "kind": "event",
+  "at": 1422,
+  "from": 1414.6,
+  "said": [
+    1421.8,
+    1425.6
+  ],
+  "name": {
+    "en": "The turban",
+    "bn": "পাগড়ি"
+  },
+  "line": {
+    "en": "“Jafar, that turban you must defend!” It is his honour.",
+    "bn": "“জাফর, এই পাগড়ি রক্ষা করো!” পাগড়ি মানে সম্মান।"
+  },
+  "lines": [
+    {
+      "said": [
+        1415.6,
+        1419.8
+      ],
+      "line": {
+        "en": "His best general is dying. He sends for Mir Jafar.",
+        "bn": "তাঁর সেরা সেনাপতি মৃত্যুমুখে। তিনি ডাকলেন মির জাফরকে।"
+      }
+    },
+    {
+      "said": [
+        1426.3,
+        1429.8
+      ],
+      "line": {
+        "en": "Mir Jafar bows. Then he writes to the English.",
+        "bn": "মির জাফর মাথা নোয়ান। তারপর চিঠি লেখেন ইংরেজকে।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "turban",
+      "kind": "history",
+      "name": {
+        "en": "The turban",
+        "bn": "পাগড়ি"
+      },
+      "says": {
+        "en": "The Nawab threw it on the ground before the man he had to trust.",
+        "bn": "যাঁকে বিশ্বাস না করে উপায় নেই, তাঁর সামনে নবাব এটা মাটিতে ছুড়ে দেন।"
+      }
+    },
+    {
+      "id": "siraj",
+      "kind": "history",
+      "name": {
+        "en": "Siraj ud-Daulah",
+        "bn": "সিরাজউদ্দৌলা"
+      },
+      "says": {
+        "en": "About noon he had heard that Mir Madan, his most faithful general, was dying.",
+        "bn": "দুপুরে খবর পান, সবচেয়ে বিশ্বস্ত সেনাপতি মির মদন মৃত্যুমুখে।"
+      }
+    },
+    {
+      "id": "jafar",
+      "kind": "history",
+      "name": {
+        "en": "Mir Jafar",
+        "bn": "মির জাফর"
+      },
+      "says": {
+        "en": "Hands on his breast, he promised everything. He had already promised it to the other side.",
+        "bn": "বুকে হাত রেখে কথা দিলেন সব। সেই কথা তিনি আগেই দিয়েছিলেন অন্য পক্ষকে।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Mir Madan, whom the Nawab trusted most, was mortally wounded. Siraj ud-Daulah sent for Mir Jafar, who led a large part of the army, and flung his turban on the ground: Jafar, that turban you must defend.",
+      "Mir Jafar bowed, his hands on his breast, and promised his utmost. Back with his men he at once wrote to Clive what had passed, and advised him to attack."
+    ],
+    "bn": [
+      "নবাবের সবচেয়ে বিশ্বস্ত মির মদন মারাত্মক জখম হন। সিরাজউদ্দৌলা ডেকে পাঠান মির জাফরকে, সেনার বড় অংশ যাঁর হাতে। পাগড়ি মাটিতে ছুড়ে বলেন: জাফর, এই পাগড়ি তোমায় রক্ষা করতে হবে।",
+      "বুকে হাত রেখে মির জাফর মাথা নোয়ান, কথা দেন প্রাণপণ লড়বেন। নিজের লোকদের কাছে ফিরেই ক্লাইভকে সব লিখে জানান, আর পরামর্শ দেন আক্রমণ করতে।"
+    ]
+  },
+  "withoutHer": "What was thrown down on her bank that noon was the rule over her whole lower land.",
+  "place": {
+    "world": "earth",
+    "lat": 23.78,
+    "lon": 88.27
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1757-06-23",
+    "sure": "day"
+  },
+  "people": [
+    "siraj",
+    "mir-jafar"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "“Jaffier, that turban you must defend.” The other bowed, and with his hands on his breast promised his utmost services; then he dispatched a letter to Clive.",
+        "bn": "“Jaffier, that turban you must defend.” অন্যজন মাথা নোয়ান, বুকে হাত রেখে কথা দেন; তারপর চিঠি পাঠান ক্লাইভকে।"
+      },
+      "source": {
+        "id": "orme-1861",
+        "ref": {
+          "en": "Robert Orme, Military Transactions of the British Nation in Indostan, vol. 2, reprint of 1861, page 175",
+          "bn": "Robert Orme, Military Transactions of the British Nation in Indostan, vol. ২, reprint of ১৮৬১, ১৭৫ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/historyofmilitar02ormeuoft"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "What Mir Jafar thought. Only the letter and what he did are known.",
+    "bn": "মির জাফর কী ভেবেছিলেন। জানা আছে শুধু চিঠি আর তাঁর কাজ।"
+  },
+  "ours": {
+    "en": "The tent, the rain outside and the bearing of the two men are drawn after Orme’s few lines.",
+    "bn": "তাঁবু, বাইরের বৃষ্টি আর দু’জনের ভঙ্গি অর্মের কয়েক লাইন ধরে আঁকা।"
+  },
+  "media": []
+}

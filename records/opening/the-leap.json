@@ -1,0 +1,182 @@
+{
+  "id": "the-leap",
+  "kind": "event",
+  "at": 2165.4,
+  "from": 2154,
+  "said": [
+    2165.8,
+    2169.6
+  ],
+  "name": {
+    "en": "The leap",
+    "bn": "ঝাঁপ"
+  },
+  "line": {
+    "en": "A merchant leaps into her, holding the image of Mary.",
+    "bn": "এক বণিক মেরির মূর্তি বুকে ঝাঁপ দেন গঙ্গায়।"
+  },
+  "lines": [
+    {
+      "said": [
+        2155,
+        2159
+      ],
+      "line": {
+        "en": "About 1632. The emperor’s army takes Hooghly from the Portuguese.",
+        "bn": "আনুমানিক ১৬৩২। পর্তুগিজদের হাত থেকে হুগলি কাড়ে বাদশাহের সেনা।"
+      }
+    },
+    {
+      "said": [
+        2159.6,
+        2164
+      ],
+      "line": {
+        "en": "They were accused of seizing villagers. Now their own town falls.",
+        "bn": "অভিযোগ, এরা গ্রামের লোক ধরে নিত। এবার পড়ল এদেরই শহর।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "wall",
+      "kind": "history",
+      "name": {
+        "en": "Hooghly",
+        "bn": "হুগলি"
+      },
+      "says": {
+        "en": "The siege lasted three and a half months.",
+        "bn": "ঘেরাও চলে সাড়ে তিন মাস।"
+      }
+    },
+    {
+      "id": "boats",
+      "kind": "history",
+      "name": {
+        "en": "The emperor’s men",
+        "bn": "বাদশাহের লোক"
+      },
+      "says": {
+        "en": "Shah Jahan had sent them. We show them on boats.",
+        "bn": "শাহ জাহান পাঠিয়েছিলেন। আমরা দেখিয়েছি নৌকোয়।"
+      }
+    },
+    {
+      "id": "soldiers",
+      "kind": "history",
+      "name": {
+        "en": "Soldiers",
+        "bn": "সৈন্য"
+      },
+      "says": {
+        "en": "Thousands of people were taken prisoner.",
+        "bn": "বন্দি হয়েছিল হাজার হাজার মানুষ।"
+      }
+    },
+    {
+      "id": "merchant",
+      "kind": "tradition",
+      "name": {
+        "en": "The merchant",
+        "bn": "বণিক"
+      },
+      "says": {
+        "en": "His name is not told. He was a friend of the priest, and was seen no more.",
+        "bn": "নাম কেউ বলে না। পাদরির বন্ধু ছিলেন, আর দেখা যায়নি।"
+      }
+    },
+    {
+      "id": "rings",
+      "kind": "tradition",
+      "name": {
+        "en": "The water",
+        "bn": "জল"
+      },
+      "says": {
+        "en": "He swam across with the image, people say.",
+        "bn": "লোকে বলে, মূর্তি নিয়ে সাঁতরে পার হন।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Shah Jahan, emperor at Delhi, sent an army against the Portuguese of Hooghly. They were accused of carrying off villagers and of forcing people to become Christians. After three and a half months the town fell. Thousands were taken prisoner and led to Agra.",
+      "Of that day the church at Bandel tells its legend. A pious merchant feared for the image of Our Lady of Happy Voyage. He took it from the altar, jumped into the river and was seen no more."
+    ],
+    "bn": [
+      "দিল্লির বাদশাহ শাহ জাহান হুগলির পর্তুগিজদের বিরুদ্ধে সেনা পাঠান। অভিযোগ, তারা গ্রামের লোক ধরে নিয়ে যেত, জোর করে খ্রিস্টান করত। সাড়ে তিন মাস পরে শহর পড়ে। হাজার হাজার বন্দিকে নিয়ে যাওয়া হয় আগ্রায়।",
+      "সেই দিনের এক কাহিনি বলে ব্যান্ডেলের গির্জা। শুভযাত্রার মাতার মূর্তির জন্য ভয় পেয়ে এক ভক্ত বণিক বেদি থেকে সেটা তুলে নিয়ে নদীতে ঝাঁপ দেন। তাঁকে আর দেখা যায়নি।"
+    ]
+  },
+  "withoutHer": "He gives the image to her, and she keeps it.",
+  "place": {
+    "world": "earth",
+    "lat": 22.91,
+    "lon": 88.4
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1632",
+    "sure": "about"
+  },
+  "people": [
+    "ganga",
+    "shah-jahan"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "The siege of Hooghly, three and a half months, in 1631 or 1632, the charges against the Portuguese, and the prisoners who came to Agra in July 1633.",
+        "bn": "হুগলির অবরোধ, সাড়ে তিন মাস, ১৬৩১ বা ১৬৩২; পর্তুগিজদের বিরুদ্ধে অভিযোগ; ১৬৩৩-এর জুলাইয়ে আগ্রায় পৌঁছনো বন্দিরা।"
+      },
+      "source": {
+        "id": "hooghly-gazetteer-1912",
+        "ref": {
+          "en": "L. S. S. O’Malley and M. Chakravarti, Bengal District Gazetteers: Hooghly, 1912, pages 51 and 52",
+          "bn": "L. S. S. O’Malley and M. Chakravarti, Bengal District Gazetteers: Hooghly, ১৯১২, ৫১, ৫২ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.206870"
+      }
+    },
+    {
+      "kind": "tradition",
+      "says": {
+        "en": "The merchant took the image from the altar, jumped into the river, swam across with it, and was seen no more.",
+        "bn": "বণিক বেদি থেকে মূর্তি তুলে নদীতে ঝাঁপ দেন, সাঁতরে পার হন, আর দেখা যায়নি।"
+      },
+      "source": {
+        "id": "hooghly-gazetteer-1912",
+        "ref": {
+          "en": "L. S. S. O’Malley and M. Chakravarti, Bengal District Gazetteers: Hooghly, 1912, page 242",
+          "bn": "L. S. S. O’Malley and M. Chakravarti, Bengal District Gazetteers: Hooghly, ১৯১২, ২৪২ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/in.ernet.dli.2015.206870"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "The year: the sources say 1631 and 1632. How many were taken: 4,400 or 1,400.",
+    "bn": "সাল: কোথাও ১৬৩১, কোথাও ১৬৩২। কতজন বন্দি: ৪,৪০০ না ১,৪০০।"
+  },
+  "ours": {
+    "en": "The burning wall, the people who run and the boats are our drawing of a siege.",
+    "bn": "জ্বলন্ত দেওয়াল, ছুটন্ত মানুষ আর নৌকো আমাদের আঁকা অবরোধের ছবি।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "about 400 years ago",
+      "bn": "প্রায় ৪০০ বছর আগে"
+    },
+    "go": {
+      "en": "To Kali yuga, about 400 years ago, when Shah Jahan was emperor.",
+      "bn": "চলুন কলি যুগে, প্রায় ৪০০ বছর আগে, যখন বাদশাহ শাহ জাহান।"
+    }
+  }
+}

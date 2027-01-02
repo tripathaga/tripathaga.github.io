@@ -1,0 +1,146 @@
+{
+  "id": "they-stand-still",
+  "kind": "event",
+  "at": 1436.2,
+  "from": 1430.2,
+  "said": [
+    1431.2,
+    1435.2
+  ],
+  "name": {
+    "en": "They stand still",
+    "bn": "ওরা নড়ে না"
+  },
+  "line": {
+    "en": "The English have promised him the throne. His soldiers do not fight.",
+    "bn": "ইংরেজ তাঁকে সিংহাসন দেবে বলেছে। তাঁর সৈন্যরা লড়ে না।"
+  },
+  "lines": [
+    {
+      "said": [
+        1435.9,
+        1439.9
+      ],
+      "line": {
+        "en": "By evening the Nawab flees on a camel.",
+        "bn": "সন্ধ্যার আগেই উটে চড়ে পালান নবাব।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "jafar",
+      "kind": "history",
+      "name": {
+        "en": "Mir Jafar",
+        "bn": "মির জাফর"
+      },
+      "says": {
+        "en": "He became Nawab. The Company became the real master.",
+        "bn": "নবাব হলেন তিনি। আসল মালিক হল কোম্পানি।"
+      }
+    },
+    {
+      "id": "men",
+      "kind": "history",
+      "name": {
+        "en": "His soldiers",
+        "bn": "তাঁর সৈন্যরা"
+      },
+      "says": {
+        "en": "They stood apart and looked on.",
+        "bn": "আলাদা দাঁড়িয়ে তারা শুধু দেখল।"
+      }
+    },
+    {
+      "id": "camel",
+      "kind": "history",
+      "name": {
+        "en": "The Nawab on a camel",
+        "bn": "উটের পিঠে নবাব"
+      },
+      "says": {
+        "en": "He fled with about 2,000 riders.",
+        "bn": "সঙ্গে প্রায় ২,০০০ ঘোড়সওয়ার নিয়ে পালালেন।"
+      }
+    },
+    {
+      "id": "camp",
+      "kind": "history",
+      "name": {
+        "en": "The camp",
+        "bn": "ছাউনি"
+      },
+      "says": {
+        "en": "At five the English stood in it.",
+        "bn": "বিকেল পাঁচটায় ইংরেজরা সেখানে।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Mir Jafar’s men stood apart and did not fight. When the Nawab heard that they did nothing, he fled on a camel, with about 2,000 riders. At five in the afternoon the English entered his camp.",
+      "Mir Jafar was made Nawab. From now on the Company decided who sat on that seat."
+    ],
+    "bn": [
+      "মির জাফরের লোকেরা আলাদা দাঁড়িয়ে রইল, লড়ল না। ওরা কিছুই করছে না শুনে নবাব উটে চড়ে পালালেন, সঙ্গে প্রায় ২,০০০ ঘোড়সওয়ার। বিকেল পাঁচটায় ইংরেজ ঢুকল তাঁর ছাউনিতে।",
+      "মির জাফরকে নবাব করা হল। এরপর সেই আসনে কে বসবে, ঠিক করত কোম্পানি।"
+    ]
+  },
+  "withoutHer": "With this field the Company won her lower course, and soon the land above it.",
+  "place": {
+    "world": "earth",
+    "lat": 23.78,
+    "lon": 88.27
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1757-06-23",
+    "sure": "day"
+  },
+  "people": [
+    "siraj",
+    "mir-jafar"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "Mir Jafar’s troops did not act. The Nawab mounted a camel and fled with about 2,000 horsemen. At five the English entered the camp.",
+        "bn": "মির জাফরের সেনা কিছু করেনি। নবাব উটে চড়ে প্রায় ২,০০০ ঘোড়সওয়ার নিয়ে পালান। পাঁচটায় ইংরেজ ছাউনিতে ঢোকে।"
+      },
+      "source": {
+        "id": "orme-1861",
+        "ref": {
+          "en": "Robert Orme, Military Transactions of the British Nation in Indostan, vol. 2, reprint of 1861, pages 176 and 177",
+          "bn": "Robert Orme, Military Transactions of the British Nation in Indostan, vol. ২, reprint of ১৮৬১, ১৭৬, ১৭৭ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/historyofmilitar02ormeuoft"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "The promise to make Mir Jafar Nawab; the victory made the British masters of Bengal.",
+        "bn": "মির জাফরকে নবাব করার কথা; এই জয়ে ব্রিটিশরা বাংলার মালিক।"
+      },
+      "source": {
+        "id": "nadia-gazetteer-1910",
+        "ref": {
+          "en": "J. H. E. Garrett, Bengal District Gazetteers: Nadia, 1910, pages 185 and 186",
+          "bn": "J. H. E. Garrett, Bengal District Gazetteers: Nadia, ১৯১০, ১৮৫, ১৮৬ পৃষ্ঠা"
+        },
+        "url": "https://archive.org/details/dli.ministry.07416"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "How many of his own men knew of the plan.",
+    "bn": "তাঁর নিজের লোকেদের ক’জন চক্রান্তের কথা জানত।"
+  },
+  "ours": {
+    "en": "That Mir Jafar lowers his head as the Nawab rides past is ours.",
+    "bn": "নবাব চলে যাওয়ার সময় মির জাফরের মাথা নোয়ানো আমাদের কল্পনা।"
+  },
+  "media": []
+}

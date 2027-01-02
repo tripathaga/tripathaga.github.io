@@ -1,11 +1,11 @@
 {
   "id": "the-dream-on-the-boat",
   "kind": "event",
-  "at": 2095.6,
-  "from": 2094,
+  "at": 2282.6,
+  "from": 2281,
   "said": [
-    2095.6,
-    2100
+    2282.6,
+    2287
   ],
   "name": {
     "en": "The dream on the boat",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        2101.8,
-        2106.4
+        2288.8,
+        2293.4
       ],
       "line": {
         "en": "Kali says: “Not Kashi. Give me a house beside Ganga.”",
@@ -28,8 +28,8 @@
     },
     {
       "said": [
-        2108.4,
-        2112.4
+        2295.4,
+        2299.4
       ],
       "line": {
         "en": "So the money for the journey will build a temple.",

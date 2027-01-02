@@ -49,12 +49,16 @@ describe('the film', () => {
     expect([750, 790, 870, 920, 960, 985].map(timeAt)).toEqual([3, 0, 1, 2, 3, 3]);
     expect([1035, 1060, 1105, 1125, 1180].map(timeAt)).toEqual([2, 0, 1, 2, 2]);
     expect([1188, 1200, 1230, 1250, 1280, 1300, 1355].map(timeAt)).toEqual([2, 0, 0, 1, 1, 2, 2]);
-    expect([1369, 1394, 1464, 1524, 1594, 1614].map(timeAt)).toEqual([3, 0, 1, 2, 3, 3]);
-    expect([1624, 1664, 1724, 1764].map(timeAt)).toEqual([2, 0, 1, 2]);
-    expect([1770, 1800, 1850, 1900].map(timeAt)).toEqual([2, 0, 1, 2]);
-    expect([1909, 1952, 1992, 2032].map(timeAt)).toEqual([1, 0, 1, 1]);
-    expect([2047, 2072, 2152, 2252, 2332].map(timeAt)).toEqual([3, 0, 1, 2, 3]);
-    expect([2351, 2376, 2446, 2501, 2526, 2596].map(timeAt)).toEqual([3, 0, 1, 2, 3, 3]);
+    expect([1368, 1390, 1440, 1453, 1462].map(timeAt)).toEqual([1, 0, 0, 1, 1]);
+    expect([1468, 1493, 1563, 1623, 1693, 1713].map(timeAt)).toEqual([3, 0, 1, 2, 3, 3]);
+    expect([1723, 1763, 1823, 1863].map(timeAt)).toEqual([2, 0, 1, 2]);
+    expect([1869, 1899, 1949, 1999].map(timeAt)).toEqual([2, 0, 1, 2]);
+    expect([2008, 2051, 2091, 2131].map(timeAt)).toEqual([1, 0, 1, 1]);
+    expect([2145, 2160, 2190, 2208, 2225].map(timeAt)).toEqual([2, 0, 0, 1, 2]);
+    expect([2234, 2259, 2339, 2439, 2519].map(timeAt)).toEqual([3, 0, 1, 2, 3]);
+    expect([2535, 2550, 2590, 2610].map(timeAt)).toEqual([1, 0, 0, 1]);
+    expect([2620, 2645, 2715, 2770, 2795, 2865].map(timeAt)).toEqual([3, 0, 1, 2, 3, 3]);
+    expect([2872, 2890, 2930, 2955, 2975].map(timeAt)).toEqual([2, 0, 0, 1, 2]);
     expect(timeAt(100)).toBe(-1); expect(timeAt(215)).toBe(-1);
     for (const place of PLACES) place.ages.forEach((x, i) => {
       expect(timeAt(x.start)).toBe(i); expect(x.start).toBeLessThan(x.to);
@@ -104,7 +108,7 @@ describe('how sharp it is drawn', () => {
 });
 describe('the recordings', () => {
   it('none is played twice, and each only while its picture is there', () => { TAKES.forEach((x, i) => { expect(x.to).toBeGreaterThan(x.from); expect(x.to - x.from).toBeLessThan(25); if (i) expect(x.from).toBeGreaterThanOrEqual(TAKES[i - 1]!.to); }); });
-  it('her theme comes at ten moments, and no two songs overlap', () => { expect(SONGS.filter((x) => x.what.startsWith('her theme'))).toHaveLength(10); SONGS.forEach((x, i) => { if (i) expect(x.from, x.what).toBeGreaterThanOrEqual(SONGS[i - 1]!.to); }); });
+  it('her theme comes at eleven moments, and no two songs overlap', () => { expect(SONGS.filter((x) => x.what.startsWith('her theme'))).toHaveLength(11); SONGS.forEach((x, i) => { if (i) expect(x.from, x.what).toBeGreaterThanOrEqual(SONGS[i - 1]!.to); }); });
   it('in a hush no tune is heard', () => { for (const [a, b] of HUSH) { expect(b - a).toBeGreaterThanOrEqual(2.9); expect(music((a + b) / 2)).toBe(0); } expect(music(300)).toBe(1); });
   it('each round of the drums has sixteen steps', () => { for (const [name] of ROUNDS) expect(round(name)).toHaveLength(16); for (const k of KHOL) expect(k).toHaveLength(16); expect(new Set(ROUNDS.map(([n]) => n)).size).toBeGreaterThan(2); expect(new Set(ROUNDS.map(([, f]) => f)).size).toBe(2); });
 });

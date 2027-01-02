@@ -1,11 +1,11 @@
 {
   "id": "she-meets-ganga",
   "kind": "event",
-  "at": 1821,
-  "from": 1811,
+  "at": 1920,
+  "from": 1910,
   "said": [
-    1819.2,
-    1824.2
+    1918.2,
+    1923.2
   ],
   "name": {
     "en": "She comes to Ganga",
@@ -18,8 +18,8 @@
   "lines": [
     {
       "said": [
-        1813.2,
-        1817.8
+        1912.2,
+        1916.8
       ],
       "line": {
         "en": "For months she floats. Then the small river runs into Ganga.",
@@ -28,8 +28,8 @@
     },
     {
       "said": [
-        1825.6,
-        1830
+        1924.6,
+        1929
       ],
       "line": {
         "en": "Three days more she floats with her, to Tribeni.",

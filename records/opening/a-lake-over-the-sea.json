@@ -1,0 +1,159 @@
+{
+  "id": "a-lake-over-the-sea",
+  "kind": "event",
+  "at": 2955.6,
+  "from": 2948,
+  "said": [
+    2959.2,
+    2964
+  ],
+  "name": {
+    "en": "Ganga’s lake",
+    "bn": "গঙ্গার সরোবর"
+  },
+  "line": {
+    "en": "Since then it bears her name: Ganga Talao, Ganga’s lake.",
+    "bn": "সেই থেকে তাঁরই নামে নাম: গঙ্গা তালাও, গঙ্গার সরোবর।"
+  },
+  "lines": [
+    {
+      "said": [
+        2949,
+        2952.8
+      ],
+      "line": {
+        "en": "Their children’s children walk to a lake in the hills.",
+        "bn": "তাঁদের নাতি-নাতনিরা হেঁটে যান পাহাড়ের এক সরোবরে।"
+      }
+    },
+    {
+      "said": [
+        2953.9,
+        2958.2
+      ],
+      "line": {
+        "en": "1972: water from Gomukh, where she is born, is poured in.",
+        "bn": "১৯৭২: ঢালা হয় গোমুখের জল, যেখানে তাঁর জন্ম।"
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "lake",
+      "kind": "history",
+      "name": {
+        "en": "Ganga Talao",
+        "bn": "গঙ্গা তালাও"
+      },
+      "says": {
+        "en": "The first pilgrims walked here before 1900. The sources differ about the year.",
+        "bn": "প্রথম যাত্রীরা হেঁটে আসেন ১৯০০-র আগে। কোন সালে, তা নিয়ে মতভেদ আছে।"
+      }
+    },
+    {
+      "id": "kanwar",
+      "kind": "history",
+      "name": {
+        "en": "The frames",
+        "bn": "কাঁওয়ার"
+      },
+      "says": {
+        "en": "Made of bamboo and decorated, carried on the shoulder.",
+        "bn": "বাঁশের তৈরি, সাজানো, কাঁধে নিয়ে হাঁটা।"
+      }
+    },
+    {
+      "id": "pours",
+      "kind": "history",
+      "name": {
+        "en": "The water",
+        "bn": "জল"
+      },
+      "says": {
+        "en": "It was brought from Gomukh in 1972, when Mauritius was a young country.",
+        "bn": "১৯৭২-এ আনা হয় গোমুখ থেকে। মরিশাস তখন নতুন দেশ।"
+      }
+    }
+  ],
+  "story": {
+    "en": [
+      "Before 1900, it is told, a priest named Jhummun Giri dreamed of a forgotten lake in the south of Mauritius. He took a decorated frame on his shoulder and walked there, and others followed.",
+      "In 1972 water of Ganga was brought from Gomukh and poured into the lake, and it got the name Ganga Talao. On Shiva’s great night very many people walk there, with frames of bamboo on their shoulders, and carry its water home."
+    ],
+    "bn": [
+      "বলা হয়, ১৯০০-র আগে ঝুম্মন গিরি নামে এক পুরোহিত স্বপ্নে দেখেন মরিশাসের দক্ষিণে ভুলে-যাওয়া এক সরোবর। সাজানো কাঁওয়ার কাঁধে তিনি হেঁটে যান সেখানে, তারপর আরও অনেকে।",
+      "১৯৭২-এ গোমুখ থেকে গঙ্গার জল এনে ঢালা হয় সরোবরে, নাম হয় গঙ্গা তালাও। শিবরাত্রিতে কাঁধে বাঁশের কাঁওয়ার নিয়ে হেঁটে আসেন বহু মানুষ, জল নিয়ে বাড়ি ফেরেন।"
+    ]
+  },
+  "withoutHer": "They could not come back to her, so they gave her a place where they were.",
+  "place": {
+    "world": "earth",
+    "lat": -20.42,
+    "lon": 57.49
+  },
+  "time": {
+    "stretch": "years",
+    "from": "1972",
+    "sure": "year"
+  },
+  "people": [
+    "ganga",
+    "shiva",
+    "girmitiyas"
+  ],
+  "claims": [
+    {
+      "kind": "history",
+      "says": {
+        "en": "In 1972 water of Ganga was brought from Gomukh and mixed with the lake, which was named Ganga Talao. The first pilgrims after Jhummun Giri’s dream.",
+        "bn": "১৯৭২-এ গোমুখ থেকে গঙ্গার জল এনে সরোবরে মেশানো হয়, নাম হয় গঙ্গা তালাও। ঝুম্মন গিরির স্বপ্নের পরে প্রথম যাত্রীরা।"
+      },
+      "source": {
+        "id": "defimedia-ganga-talao",
+        "ref": {
+          "en": "Le Defi Media, How the lake became sacred: Ganga Talao",
+          "bn": "Le Defi Media, গঙ্গা তালাও"
+        },
+        "url": "https://defimedia.info/how-lake-became-sacred-ganga-talao"
+      }
+    },
+    {
+      "kind": "history",
+      "says": {
+        "en": "At Maha Shivaratri pilgrims walk to the lake with decorated bamboo kanwars and take its water home.",
+        "bn": "মহাশিবরাত্রিতে সাজানো বাঁশের কাঁওয়ার নিয়ে যাত্রীরা হেঁটে আসেন, জল নিয়ে বাড়ি ফেরেন।"
+      },
+      "source": {
+        "id": "hinduism-today-2001",
+        "ref": {
+          "en": "Hinduism Today, September 2001, Siva’s great night in Mauritius",
+          "bn": "Hinduism Today, সেপ্টেম্বর ২০০১, মরিশাসে শিবরাত্রি"
+        },
+        "url": "https://www.hinduismtoday.com/magazine/september-october-2001/2001-09-siva-s-great-night-in-mauritius/"
+      }
+    }
+  ],
+  "unknown": {
+    "en": "The year of the first walk: 1887, 1897 and 1898 are all given.",
+    "bn": "প্রথম যাত্রার সাল: ১৮৮৭, ১৮৯৭, ১৮৯৮, তিনটেই লেখা আছে।"
+  },
+  "ours": {
+    "en": "The pilgrims walk here on one morning and the water of 1972 is poured on the same one. That is our drawing, and so is the man who pours. So is the light in the lake.",
+    "bn": "এখানে একই সকালে যাত্রীরা আসছেন, আর ঢালা হচ্ছে ১৯৭২-এর জল। এটা আমাদের আঁকা, যিনি ঢালছেন তিনিও। সরোবরের আলোও তাই।"
+  },
+  "media": [],
+  "age": {
+    "name": {
+      "en": "Kali yuga",
+      "bn": "কলি যুগ"
+    },
+    "when": {
+      "en": "about 55 years ago",
+      "bn": "প্রায় ৫৫ বছর আগে"
+    },
+    "go": {
+      "en": "Still Kali yuga, about 55 years ago, on an island far away.",
+      "bn": "কলি যুগই, প্রায় ৫৫ বছর আগে, বহু দূরের এক দ্বীপে।"
+    }
+  }
+}
